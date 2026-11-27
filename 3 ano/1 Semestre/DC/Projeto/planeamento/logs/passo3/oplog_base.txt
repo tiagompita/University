@@ -1,0 +1,67 @@
+130 INFO MAIN: cartao montado
+152 WARN MAIN: config.json invalido, defaults
+448 WARN SENSOR_LOG: DHT20 sem resposta no arranque
+128 INFO MAIN: cartao montado
+135 WARN MAIN: config.json invalido, defaults
+428 WARN SENSOR_LOG: DHT20 sem resposta no arranque
+130 INFO MAIN: cartao montado
+137 WARN MAIN: config.json invalido, defaults
+448 WARN SENSOR_LOG: DHT20 sem resposta no arranque
+128 INFO MAIN: cartao montado
+135 WARN MAIN: config.json invalido, defaults
+438 WARN SENSOR_LOG: DHT20 sem resposta no arranque
+128 INFO MAIN: cartao montado
+135 WARN MAIN: config.json invalido, defaults
+438 WARN SENSOR_LOG: DHT20 sem resposta no arranque
+128 INFO MAIN: cartao montado
+135 WARN MAIN: config.json invalido, defaults
+438 WARN SENSOR_LOG: DHT20 sem resposta no arranque
+690519 INFO SENSOR_LOG: sensor recuperado
+128 INFO MAIN: cartao montado
+135 WARN MAIN: config.json invalido, defaults
+215581 INFO SD_DATALOG: cartao remontado, ausente desde 100518 ms
+128 INFO MAIN: cartao montado
+128 INFO MAIN: cartao montado
+5591 INFO SD_DATALOG: cartao remontado, ausente desde 63 ms
+5579 INFO SD_DATALOG: cartao remontado, ausente desde 63 ms
+128 INFO MAIN: cartao montado
+128 INFO MAIN: cartao montado
+463 WARN SENSOR_LOG: DHT20 sem resposta no arranque
+15539 INFO SENSOR_LOG: sensor recuperado
+55829 INFO SD_DATALOG: cartao remontado, ausente desde 62 ms
+128 INFO MAIN: cartao montado
+25628 WARN SENSOR_LOG: sensor sem resposta
+40709 INFO SENSOR_LOG: sensor recuperado
+128 INFO MAIN: cartao montado
+128 INFO MAIN: cartao montado
+50842 INFO SD_DATALOG: cartao remontado, ausente desde 25748 ms
+130 INFO MAIN: cartao montado
+137 WARN MAIN: config.json invalido, defaults
+128 INFO MAIN: cartao montado
+135 WARN MAIN: config.json invalido, defaults
+65581 INFO SD_DATALOG: cartao remontado, ausente desde 62 ms
+128 INFO MAIN: cartao montado
+135 WARN MAIN: config em falta, defaults
+128 INFO MAIN: cartao montado
+135 WARN MAIN: config em falta, defaults
+128 INFO MAIN: cartao montado
+135 WARN MAIN: config em falta, defaults
+230759 INFO SD_DATALOG: cartao remontado, ausente desde 160518 ms
+128 INFO MAIN: cartao montado
+136 WARN MAIN: config.json invalido, defaults
+185579 INFO SD_DATALOG: cartao remontado, ausente desde 35518 ms
+128 INFO MAIN: cartao montado
+136 WARN MAIN: config.json invalido, defaults
+5255589 INFO SD_DATALOG: cartao remontado, ausente desde 40528 ms
+5599 INFO SD_DATALOG: cartao remontado, ausente desde 63 ms
+128 INFO MAIN: cartao montado
+128 INFO MAIN: cartao montado
+128 INFO MAIN: cartao montado
+128 INFO MAIN: cartao montado
+65521 INFO SD_DATALOG: cartao remontado, ausente desde 63 ms
+128 INFO MAIN: cartao montado
+643 WARN SENSOR_LOG: DHT20 sem resposta no arranque
+60849 INFO SENSOR_LOG: sensor recuperado
+105631 INFO SD_DATALOG: cartao remontado, ausente desde 63 ms
+128 INFO MAIN: cartao montado
+190859 INFO SD_DATALOG: cartao remontado, ausente desde 70718 ms

@@ -1,0 +1,118 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0xe (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (23) boot: ESP-IDF v6.1 2nd stage bootloader
+I (24) boot: compile time Nov 26 2026 22:50:32
+I (24) boot: chip revision: v0.2
+I (24) boot: efuse block revision: v0.3
+I (27) boot.esp32c6: SPI Speed      : 80MHz
+I (31) boot.esp32c6: SPI Mode       : DIO
+I (34) boot.esp32c6: SPI Flash Size : 8MB
+I (38) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (45) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00300000
+I (71) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42130020 size=34554h (214356) map
+I (123) esp_image: segment 1: paddr=0004457c vaddr=40800000 size=0ba9ch ( 47772) load
+I (134) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=12e550h (1238352) map
+I (370) esp_image: segment 3: paddr=0017e578 vaddr=4080ba9c size=16d08h ( 93448) load
+I (391) esp_image: segment 4: paddr=00195288 vaddr=408227b0 size=04608h ( 17928) load
+I (404) boot: Loaded app from partition at offset 0x10000
+I (404) boot: Disabling RNG early entropy source...
+I (414) cpu_start: Unicore app
+I (422) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (423) cpu_start: Pro cpu start user code
+I (423) cpu_start: cpu freq: 160000000 Hz
+I (425) app_init: Application information:
+I (428) app_init: Project name:     econode
+I (432) app_init: App version:      semana-4-19-g255c30a-dirty
+I (438) app_init: Compile time:     Nov 27 2026 16:35:37
+I (443) app_init: ELF file SHA256:  eae9f6fe4...
+I (447) app_init: ESP-IDF:          v6.1
+I (451) efuse_init: Min chip rev:     v0.0
+I (455) efuse_init: Max chip rev:     v0.99 
+I (459) efuse_init: Chip rev:         v0.2
+I (463) heap_init: Initializing. RAM available for dynamic allocation:
+I (469) heap_init: At 4082D430 len 0004F1E0 (316 KiB): RAM
+I (474) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (479) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM
+I (485) spi_flash: detected chip: generic
+I (488) spi_flash: flash io: dio
+I (492) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (498) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (504) coexist: coex firmware version: a830d28
+I (508) coexist: coexist rom version 5b8dcfa
+I (513) main_task: Started on CPU0
+I (533) main_task: Calling app_main()
+I (543) sdspi_transaction: cmd=52, R1 response: command not supported
+I (583) sdspi_transaction: cmd=5, R1 response: command not supported
+I (603) SD_CARD: cartao montado em /sdcard
+Name: 00000
+Type: SDHC
+Speed: 20.00 MHz (limit: 20.00 MHz)
+Size: 29820MB
+CSD: ver=2, sector_size=512, capacity=61071360 read_bl_len=9
+SSR: bus_width=1
+I (603) SD_OPLOG: iniciado
+E (613) CONFIG: config.json invalido... A usar valores por omissao
+I (613) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+I (623) pp: pp rom version: 5b8dcfa
+I (623) net80211: net80211 rom version: 5b8dcfa
+I (633) wifi:wifi driver task: 40839148, prio:23, stack:6656, core=0
+I (643) wifi:wifi firmware version: e12a754
+I (643) wifi:wifi certification version: v7.0
+I (643) wifi:config NVS flash: enabled
+I (643) wifi:config nano formatting: disabled
+I (653) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (653) wifi:Init data frame dynamic rx buffer num: 32
+I (663) wifi:Init static rx mgmt buffer num: 5
+I (663) wifi:Init management short buffer num: 32
+I (663) wifi:Init dynamic tx buffer num: 32
+I (673) wifi:Init static tx FG buffer num: 2
+I (673) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (683) wifi:Init static rx buffer num: 10
+I (683) wifi:Init dynamic rx buffer num: 32
+I (693) wifi_init: rx ba win: 6
+I (693) wifi_init: accept mbox: 6
+I (693) wifi_init: tcpip mbox: 32
+I (703) wifi_init: udp mbox: 6
+I (703) wifi_init: tcp mbox: 6
+I (703) wifi_init: tcp tx win: 5760
+I (703) wifi_init: tcp rx win: 5760
+I (713) wifi_init: tcp mss: 1440
+I (713) wifi_init: WiFi IRAM OP enabled
+I (713) wifi_init: WiFi RX IRAM OP enabled
+I (723) wifi_init: WiFi SLP IRAM OP enabled
+I (723) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (793) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (793) wifi:mode : sta (10:51:db:01:e6:c4)
+I (793) wifi:enable tsf
+W (793) WIFI_MGR: SSID não configurado; a aguardar provisionamento BLE (RF10)
+I (803) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=0)
+I (803) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (813) SAMPLE_BUS_LOG: Cliente 3 inscrito (overwrite=1)
+I (813) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 4 clientes
+I (923) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (923) BLE_INIT: ble controller commit:[a651979]
+I (923) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (933) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (933) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (943) NimBLE: GAP procedure initiated: stop advertising.
+
+I (943) NimBLE: GAP procedure initiated: advertise; 
+I (943) NimBLE: disc_mode=2
+I (943) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (953) NimBLE: 
+
+I (963) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+I (963) main_task: Returned from app_main()

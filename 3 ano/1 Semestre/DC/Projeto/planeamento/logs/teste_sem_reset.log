@@ -1,0 +1,14 @@
+W (151023) gpio: conflict found for GPIO[18]
+I (151023) sdspi_transaction: cmd=52, R1 response: command not supported
+I (151063) sdspi_transaction: cmd=5, R1 response: command not supported
+E (151073) sdmmc_sd: sdmmc_check_scr: send_scr returned 0x108
+E (151073) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).
+W (151073) gpio: conflict found for GPIO[18]
+E (151083) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).
+W (156023) gpio: conflict found for GPIO[18]
+I (156023) sdspi_transaction: cmd=52, R1 response: command not supported
+I (156063) sdspi_transaction: cmd=5, R1 response: command not supported
+E (156073) sdmmc_sd: sdmmc_check_scr: send_scr returned 0x108
+E (156073) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).
+W (156073) gpio: conflict found for GPIO[18]
+E (156083) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x108).
