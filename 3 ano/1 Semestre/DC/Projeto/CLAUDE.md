@@ -19,7 +19,10 @@ A defesa oral é sem IA e ambos têm de dominar todo o código. Por isso:
 - **Um tópico de cada vez.** Não antecipar os tópicos seguintes.
 - **Sem perguntas didáticas:** introduzir o tema e explicar o que é preciso saber (hardware, driver do ESP-IDF v6.1, armadilhas, encaixe na arquitetura, decisões a tomar).
 - **Pseudocódigo sempre com tipos** (variáveis, assinaturas, parâmetros, retornos), como resposta no chat.
+  - O Tiago transcreve o pseudocódigo à letra: **sintaxe C real em tudo o que é sintaxe**; o "pseudo" fica só na lógica. Atribuição com `=` (nunca `<-`, que em C é `x < -y`); `typedef struct { ... } x_t;`; devolver structs com compound literal `(x_t){ ... }`; inicializadores designados completos (`.campo = v,`); dar sempre o corpo de cada helper (nunca só a assinatura ou um comentário); chavetas a marcar todos os âmbitos; o mesmo tipo inteiro em todo o lado (não misturar `int64_t`/`uint64_t`); `switch` sobre enum com todos os `case` (o IDF compila com `-Werror=all`).
 - **ADRs:** o Claude cria o esqueleto (estrutura e texto base fácil de alterar), com as partes por preencher marcadas com `<!-- -->` para o Tiago escrever com as suas palavras.
+- **No VSCode o Claude só entrega pseudocódigo** (no chat). Tudo o resto (decisões, erros encontrados, dúvidas, pontos fracos) não se decide aqui: vai num bloco `MENSAGEM PARA A APP`, pronto a colar na app do Claude.
+- **Quando um módulo fica acabado:** pseudocódigo → o Tiago escreve o C → pede verificação → o Claude verifica, **corrige os erros diretamente no código** (substitui, para o Tiago, a regra de só apontar bugs), corre o build e, com o build a passar, põe os comentários. Só então o módulo está acabado. Cada correção é listada na mensagem para a app, com o porquê, para o Tiago a perceber antes da defesa.
 - **Comentários no código:** o Claude coloca-os no fim, só quando o build passa, nas zonas menos óbvias e nas verificações de erro acrescentadas. Diretos, com tom humano, a dizer o que o código faz ou porque está ali. Nada didático, sem etiquetas como "defensiva:". Com mais de 2 linhas, vão num bloco `/* */`.
 - **Testes de hardware:** o Tiago não tem a placa. Os testes acumulam-se em `planeamento/TESTES_HW.md`, por blocos de montagem, para o Dinis executar.
 - **Fluxo com a app do Claude:** a app explica o tema e gera um prompt para aqui. Aqui responde-se a esse prompt lendo o código real do repo (ver `planeamento/CLAUDE_APP.md`). O ponto de situação está em `planeamento/CONTEXTO.md`, que se atualiza no fim de cada semana.
@@ -28,8 +31,24 @@ A defesa oral é sem IA e ambos têm de dominar todo o código. Por isso:
 - O repo oficial é `Projeto/econode/` (remoto: `detiuaveiro/dispositivos-conectados-projeto-final-group-34`, branch **`master`**, commits diretos). Só aí vai código e documentação do projeto.
 - **Nunca** fazer commit de: `.claude/`, `CLAUDE.md`, `planeamento/`, `build/`, `sdkconfig`, `managed_components/`, credenciais reais.
 - `planeamento/`, `.claude/` e `CLAUDE.md` vão para o repo pessoal `tiagompita/University` (o repo pai), nunca para o repo do projeto.
-- Não fazer commit nem push sem o utilizador pedir. O commit do log semanal (`log: semana N` + tag `semana-N`) é escrito por eles.
+- Não fazer commit sem o utilizador pedir. Quando pedido, o Claude faz **só o commit** (um por módulo/assunto); **o push é sempre do Tiago**, depois de analisar o commit. O commit do log semanal (`log: semana N` + tag `semana-N`) é escrito por eles.
 - O `gh` pode estar bloqueado pelo SSO da organização; o `git` direto funciona.
+
+## Build
+No PC Windows compila-se no WSL2 (distro `Ubuntu-24.04`, instalada em `E:\WSL\Ubuntu-24.04`), com o ESP-IDF v6.1 em `~/esp/v6.1/esp-idf`, só para o esp32c6. Só há build: sem placa, nada de flash nem monitor.
+
+Para compilar, correr a partir do Windows (PowerShell ou terminal do VSCode):
+
+```
+wsl -d Ubuntu-24.04 -e bash -lc ". ~/.espressif/tools/activate_idf_v6.1.sh >/dev/null && idf.py -C '/mnt/c/Users/tiago/Documents/University/3 ano/1 Semestre/DC/Projeto/econode' -B ~/econode-build build"
+```
+
+- Compila a working tree tal como está, com ou sem commit.
+- Os ficheiros de build ficam em `~/econode-build`, no Linux. Nunca usar o `build/` do repo.
+- O alvo vem do `sdkconfig.defaults` (`esp32c6`), por isso não é preciso `set-target`. O `sdkconfig` e o `managed_components/` são gerados na pasta do repo e estão no `.gitignore`.
+- Se o `dependencies.lock` aparecer alterado no `git status`, vai no commit do `idf_component.yml` que o mudou.
+- Exit code diferente de 0 quer dizer que o build falhou. Ler o primeiro erro antes de propor correções.
+- Tempos medidos: o primeiro build demora cerca de 1 min 40 s e um build sem alterações cerca de 2 s.
 
 ## Onde está o resto
 Pasta `planeamento/` (privada, partilhada com o Dinis): `PLANO.md` (prazos, regras do log, checklist 20/20), `DIVISAO.md` (frentes e tarefas por semana), `EXTRAS.md` (backlog de inovação), `REGRAS_IA.md`. O enunciado é `projeto_v1.pdf` e as regras da UC estão em `../dp-v1.1.pdf`. O enunciado manda sempre.

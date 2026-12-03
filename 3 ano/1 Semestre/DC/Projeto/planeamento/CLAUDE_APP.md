@@ -17,7 +17,7 @@ Como montar e usar o projeto na app do Claude (claude.ai) para ter as mesmas reg
 
 | Onde | Para quê |
 |---|---|
-| **App (claude.ai)** | Explicar o tema da semana, um tópico de cada vez. Listar alternativas para decisões (ADRs). No fim de cada tópico, escrever um **prompt para o VSCode** |
+| **App (claude.ai)** | Explicar o tema da semana, um tópico de cada vez. Listar alternativas para decisões (ADRs). Discutir até as decisões estarem fechadas; só então escrever o **prompt para o VSCode** |
 | **VSCode (extensão Claude)** | Recebe o prompt da app. Responde com o pseudocódigo tipado e o que mais for preciso, lendo o código real do repo. Revê o código que escrevo. Coloca os comentários no código quando o build passa. Cria ficheiros que não são matéria da UC (ADR em esqueleto, CMake, testes de hardware) |
 
 Porquê: só tenho um monitor. Na app leio a explicação; no VSCode tenho o código e o pseudocódigo ao lado.
@@ -62,9 +62,10 @@ COMO TRABALHAMOS:
    A escolha é nossa. Quando decidirmos, o VSCode cria o esqueleto do ADR
    (estrutura e texto base fácil de alterar, com partes por preencher marcadas
    com <!-- --> para eu escrever com as minhas palavras).
-7. No fim de cada tópico, escreve um PROMPT PARA O VSCODE num bloco de código,
-   pronto a copiar, para a extensão do Claude no VSCode (que tem acesso ao
-   repo). O prompt deve: dizer o tópico e o que já foi decidido aqui; pedir o
+7. Primeiro dialogamos: explicas o tema e as decisões, discutimos e só quando
+   eu disser que está tudo decidido escreves o PROMPT PARA O VSCODE (uma vez,
+   já final) num bloco de código, pronto a copiar, para a extensão do Claude
+   no VSCode (que tem acesso ao repo). O prompt deve: dizer o tópico e o que já foi decidido aqui; pedir o
    pseudocódigo tipado como resposta no chat (não em ficheiros), com base no
    código real do repo; listar o que deve verificar no código existente; e,
    se aplicável, pedir ficheiros que não são matéria da UC (esqueleto de ADR,
@@ -87,7 +88,7 @@ Log semanal: até sexta, commit "log: semana N" + tag semana-N, só acrescentar.
 
 ## 4. Modelo do prompt para o VSCode
 
-O Claude da app gera isto no fim de cada tópico. Guardado aqui para referência.
+O Claude da app gera isto no fim de cada tópico, só depois de as decisões estarem fechadas. Guardado aqui para referência.
 
 ```text
 [EcoNode · Semana N · Tópico: <tópico>]
