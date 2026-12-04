@@ -1,0 +1,680 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x4f (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (23) boot: ESP-IDF v6.1 2nd stage bootloader
+I (24) boot: compile time Nov 26 2026 22:50:32
+I (24) boot: chip revision: v0.2
+I (24) boot: efuse block revision: v0.3
+I (27) boot.esp32c6: SPI Speed      : 80MHz
+I (31) boot.esp32c6: SPI Mode       : DIO
+I (35) boot.esp32c6: SPI Flash Size : 8MB
+I (38) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (45) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00300000
+I (71) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42140020 size=35ac0h (219840) map
+I (124) esp_image: segment 1: paddr=00045ae8 vaddr=40800000 size=0a530h ( 42288) load
+I (134) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=13275ch (1255260) map
+I (374) esp_image: segment 3: paddr=00182784 vaddr=4080a530 size=188ach (100524) load
+I (396) esp_image: segment 4: paddr=0019b038 vaddr=40822de0 size=04700h ( 18176) load
+I (400) esp_image: segment 5: paddr=0019f740 vaddr=50000000 size=00024h (    36) load
+I (409) boot: Loaded app from partition at offset 0x10000
+I (410) boot: Disabling RNG early entropy source...
+I (421) cpu_start: Unicore app
+I (429) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (430) cpu_start: Pro cpu start user code
+I (430) cpu_start: cpu freq: 160000000 Hz
+I (432) app_init: Application information:
+I (435) app_init: Project name:     econode
+I (439) app_init: App version:      rnf8-ref-dirty
+I (444) app_init: Compile time:     Dec  3 2026 20:50:33
+I (449) app_init: ELF file SHA256:  2c7d8d8e6...
+I (453) app_init: ESP-IDF:          v6.1
+I (457) efuse_init: Min chip rev:     v0.0
+I (461) efuse_init: Max chip rev:     v0.99 
+I (465) efuse_init: Chip rev:         v0.2
+I (469) heap_init: Initializing. RAM available for dynamic allocation:
+I (475) heap_init: At 4082E030 len 0004E5E0 (313 KiB): RAM
+I (480) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (485) heap_init: At 50000024 len 00003FC4 (15 KiB): RTCRAM
+I (491) spi_flash: detected chip: generic
+I (494) spi_flash: flash io: dio
+I (498) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (504) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (510) coexist: coex firmware version: a830d28
+I (514) coexist: coexist rom version 5b8dcfa
+I (519) main_task: Started on CPU0
+I (539) main_task: Calling app_main()
+I (549) sdspi_transaction: cmd=52, R1 response: command not supported
+I (589) sdspi_transaction: cmd=5, R1 response: command not supported
+I (609) SD_CARD: cartao montado em /sdcard
+Name: 00000
+Type: SDHC
+Speed: 10.00 MHz (limit: 10.00 MHz)
+Size: 29820MB
+CSD: ver=2, sector_size=512, capacity=61071360 read_bl_len=9
+SSR: bus_width=1
+I (609) SD_OPLOG: iniciado
+I (619) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+I (629) pp: pp rom version: 5b8dcfa
+I (629) net80211: net80211 rom version: 5b8dcfa
+I (639) wifi:wifi driver task: 40839d48, prio:23, stack:6656, core=0
+I (639) wifi:wifi firmware version: e12a754
+I (639) wifi:wifi certification version: v7.0
+I (639) wifi:config NVS flash: enabled
+I (649) wifi:config nano formatting: disabled
+I (649) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (659) wifi:Init data frame dynamic rx buffer num: 32
+I (659) wifi:Init static rx mgmt buffer num: 5
+I (669) wifi:Init management short buffer num: 32
+I (669) wifi:Init dynamic tx buffer num: 32
+I (669) wifi:Init static tx FG buffer num: 2
+I (679) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (679) wifi:Init static rx buffer num: 10
+I (689) wifi:Init dynamic rx buffer num: 32
+I (689) wifi_init: rx ba win: 6
+I (689) wifi_init: accept mbox: 6
+I (699) wifi_init: tcpip mbox: 32
+I (699) wifi_init: udp mbox: 6
+I (699) wifi_init: tcp mbox: 6
+I (709) wifi_init: tcp tx win: 5760
+I (709) wifi_init: tcp rx win: 5760
+I (709) wifi_init: tcp mss: 1440
+I (719) wifi_init: WiFi IRAM OP enabled
+I (719) wifi_init: WiFi RX IRAM OP enabled
+I (719) wifi_init: WiFi SLP IRAM OP enabled
+I (729) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (799) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (799) wifi:mode : sta (10:51:db:01:e6:c4)
+I (799) wifi:enable tsf
+I (799) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (809) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=0)
+I (809) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (809) SAMPLE_BUS_LOG: Cliente 3 inscrito (overwrite=1)
+I (819) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 4 clientes
+I (819) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (829) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (839) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (839) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (849) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (859) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (869) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (879) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (879) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (899) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (899) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (909) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (919) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (929) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (929) wifi:state: init -> auth (0xb0)
+I (939) DISPLAY: DBG pot raw=3206 ema=3217 applied=3228 duty=1023
+I (949) wifi:state: auth -> assoc (0x0)
+I (989) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (989) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (989) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (999) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (1009) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (1009) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (1019) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (1029) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (1039) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (1039) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (1049) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (1059) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (1069) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (1079) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (1089) wifi:state: assoc -> run (0x10)
+I (1089) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (1099) wifi:(trc)phytype:CBW20-SGI, snr:31, maxRate:172, highestRateIdx:0
+W (1099) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1109) wifi:(trc)band:2G, rate(L-MCS6, rateIdx:2), ampdu(rate:L-MCS6, schedIdx(2, stop:8)), snr:31, ampduState:wait operational
+I (1119) wifi:ifidx:0, rssi:-65, nf:-96, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (1129) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (1139) DISPLAY: DBG pot raw=3230 ema=3223 applied=3228 duty=1023
+I (1149) DISPLAY: DBG pot raw=3230 ema=3226 applied=3228 duty=1023
+I (1149) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (1159) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (1169) wifi:connected with Vodafone-Casa 2GHz, aid = 1, channel 1, BW20, bssid = 94:a4:f9:43:03:9c
+I (1179) wifi:security: WPA2-PSK, phy: ax, rssi: -65, cipher(pairwise:0x3, group:0x3), pmf:0
+I (1189) wifi:pm start, type: 1, twt_start:0
+
+I (1189) wifi:pm start, type:1, aid:0x1, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (1199) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (1209) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (1219) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (1229) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (1239) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (1249) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (1259) DISPLAY: DBG pot raw=3182 ema=3204 applied=3228 duty=1023
+I (1259) BLE_INIT: ble controller commit:[a651979]
+I (1269) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (1269) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (1279) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (1299) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (1309) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (1309) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (1309) NimBLE: GAP procedure initiated: stop advertising.
+
+I (1319) NimBLE: GAP procedure initiated: advertise; 
+I (1319) NimBLE: disc_mode=2
+I (1319) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (1329) NimBLE: 
+
+I (1329) DISPLAY: DBG pot raw=3231 ema=3217 applied=3228 duty=1023
+I (1339) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+I (1339) main_task: Returned from app_main()
+I (1419) DISPLAY: DBG pot raw=3233 ema=3225 applied=3228 duty=1023
+I (1519) DISPLAY: DBG pot raw=3228 ema=3226 applied=3228 duty=1023
+I (1619) DISPLAY: DBG pot raw=3230 ema=3228 applied=3228 duty=1023
+I (1719) DISPLAY: DBG pot raw=3229 ema=3228 applied=3228 duty=1023
+I (1819) DISPLAY: DBG pot raw=3230 ema=3229 applied=3228 duty=1023
+I (1919) DISPLAY: DBG pot raw=3157 ema=3193 applied=3228 duty=1023
+I (2019) DISPLAY: DBG pot raw=3228 ema=3210 applied=3193 duty=1023
+I (2119) DISPLAY: DBG pot raw=3229 ema=3219 applied=3193 duty=1023
+I (2219) DISPLAY: DBG pot raw=3229 ema=3224 applied=3193 duty=1023
+I (2319) DISPLAY: DBG pot raw=3229 ema=3226 applied=3193 duty=1023
+I (2419) DISPLAY: DBG pot raw=3227 ema=3226 applied=3226 duty=1023
+I (2519) DISPLAY: DBG pot raw=3226 ema=3226 applied=3226 duty=1023
+I (2619) DISPLAY: DBG pot raw=3225 ema=3226 applied=3226 duty=1023
+I (2719) DISPLAY: DBG pot raw=3223 ema=3225 applied=3226 duty=1023
+I (2819) DISPLAY: DBG pot raw=3226 ema=3225 applied=3226 duty=1023
+I (2919) DISPLAY: DBG pot raw=3224 ema=3225 applied=3226 duty=1023
+I (3019) DISPLAY: DBG pot raw=3227 ema=3226 applied=3226 duty=1023
+I (3119) DISPLAY: DBG pot raw=3226 ema=3226 applied=3226 duty=1023
+I (3219) DISPLAY: DBG pot raw=3226 ema=3226 applied=3226 duty=1023
+I (3319) DISPLAY: DBG pot raw=3226 ema=3226 applied=3226 duty=1023
+I (3419) DISPLAY: DBG pot raw=3225 ema=3226 applied=3226 duty=1023
+W (3469) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (3519) DISPLAY: DBG pot raw=3228 ema=3227 applied=3226 duty=1023
+I (3619) DISPLAY: DBG pot raw=3226 ema=3227 applied=3226 duty=1023
+I (3719) DISPLAY: DBG pot raw=3227 ema=3227 applied=3226 duty=1023
+I (3819) DISPLAY: DBG pot raw=3226 ema=3227 applied=3226 duty=1023
+I (3919) DISPLAY: DBG pot raw=3225 ema=3226 applied=3226 duty=1023
+I (4019) DISPLAY: DBG pot raw=3227 ema=3226 applied=3226 duty=1023
+I (4119) DISPLAY: DBG pot raw=3223 ema=3225 applied=3226 duty=1023
+I (4219) DISPLAY: DBG pot raw=3224 ema=3225 applied=3226 duty=1023
+I (4319) DISPLAY: DBG pot raw=3227 ema=3226 applied=3226 duty=1023
+I (4419) DISPLAY: DBG pot raw=3227 ema=3226 applied=3226 duty=1023
+I (4519) DISPLAY: DBG pot raw=3226 ema=3226 applied=3226 duty=1023
+I (4569) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4569) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4569) TELEMETRY: Cliente de telemetria iniciado com URI: mqtt://192.168.1.207:1883
+W (4589) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4609) TELEMETRY: Ligado ao servidor de telemetria
+I (4619) DISPLAY: DBG pot raw=3223 ema=3225 applied=3226 duty=1023
+I (4619) TELEMETRY: Amostra seq=0 confirmada por PUBACK (pendentes=0)
+I (4719) DISPLAY: DBG pot raw=3227 ema=3226 applied=3226 duty=1023
+I (4819) DISPLAY: DBG pot raw=3223 ema=3225 applied=3226 duty=1023
+I (4919) DISPLAY: DBG pot raw=3225 ema=3225 applied=3226 duty=1023
+I (5019) DISPLAY: DBG pot raw=3228 ema=3226 applied=3226 duty=1023
+I (5119) DISPLAY: DBG pot raw=3226 ema=3226 applied=3226 duty=1023
+I (5219) DISPLAY: DBG pot raw=3223 ema=3225 applied=3226 duty=1023
+I (5319) DISPLAY: DBG pot raw=3226 ema=3225 applied=3226 duty=1023
+I (5419) DISPLAY: DBG pot raw=3226 ema=3225 applied=3226 duty=1023
+I (5519) DISPLAY: DBG pot raw=3222 ema=3224 applied=3226 duty=1023
+I (5619) DISPLAY: DBG pot raw=3222 ema=3223 applied=3226 duty=1023
+I (5719) DISPLAY: DBG pot raw=3222 ema=3223 applied=3226 duty=1023
+I (5819) DISPLAY: DBG pot raw=3218 ema=3221 applied=3226 duty=1023
+I (5919) DISPLAY: DBG pot raw=3223 ema=3222 applied=3226 duty=1023
+I (6019) DISPLAY: DBG pot raw=3224 ema=3223 applied=3226 duty=1023
+I (6119) DISPLAY: DBG pot raw=3226 ema=3224 applied=3226 duty=1023
+I (6219) DISPLAY: DBG pot raw=3226 ema=3225 applied=3226 duty=1023
+I (6239) TELEMETRY: Amostra seq=1 confirmada por PUBACK (pendentes=0)
+I (6319) DISPLAY: DBG pot raw=3226 ema=3225 applied=3226 duty=1023
+I (6419) DISPLAY: DBG pot raw=3226 ema=3225 applied=3226 duty=1023
+I (6519) DISPLAY: DBG pot raw=3226 ema=3225 applied=3226 duty=1023
+I (6619) DISPLAY: DBG pot raw=3227 ema=3226 applied=3226 duty=1023
+I (6719) DISPLAY: DBG pot raw=3225 ema=3226 applied=3226 duty=1023
+I (6819) DISPLAY: DBG pot raw=3227 ema=3226 applied=3226 duty=1023
+I (6919) DISPLAY: DBG pot raw=3225 ema=3226 applied=3226 duty=1023
+I (7019) DISPLAY: DBG pot raw=3226 ema=3226 applied=3226 duty=1023
+I (7119) DISPLAY: DBG pot raw=3224 ema=3225 applied=3226 duty=1023
+I (7219) DISPLAY: DBG pot raw=3223 ema=3224 applied=3226 duty=1023
+I (7319) DISPLAY: DBG pot raw=3224 ema=3224 applied=3226 duty=1023
+I (7419) DISPLAY: DBG pot raw=3225 ema=3224 applied=3226 duty=1023
+I (7519) DISPLAY: DBG pot raw=3222 ema=3223 applied=3226 duty=1023
+I (7619) DISPLAY: DBG pot raw=3223 ema=3223 applied=3226 duty=1023
+I (7719) DISPLAY: DBG pot raw=3224 ema=3223 applied=3226 duty=1023
+I (7819) DISPLAY: DBG pot raw=3226 ema=3224 applied=3226 duty=1023
+I (7919) DISPLAY: DBG pot raw=3226 ema=3225 applied=3226 duty=1023
+I (8019) DISPLAY: DBG pot raw=3227 ema=3226 applied=3226 duty=1023
+I (8119) DISPLAY: DBG pot raw=3228 ema=3227 applied=3226 duty=1023
+I (8219) DISPLAY: DBG pot raw=3226 ema=3227 applied=3226 duty=1023
+I (8319) DISPLAY: DBG pot raw=3227 ema=3227 applied=3226 duty=1023
+I (8419) DISPLAY: DBG pot raw=3229 ema=3228 applied=3226 duty=1023
+I (8519) DISPLAY: DBG pot raw=3218 ema=3223 applied=3226 duty=1023
+I (8619) DISPLAY: DBG pot raw=3227 ema=3225 applied=3226 duty=1023
+I (8719) DISPLAY: DBG pot raw=3230 ema=3227 applied=3226 duty=1023
+I (8819) DISPLAY: DBG pot raw=3230 ema=3228 applied=3226 duty=1023
+I (8919) DISPLAY: DBG pot raw=3229 ema=3228 applied=3226 duty=1023
+I (9019) DISPLAY: DBG pot raw=3228 ema=3228 applied=3226 duty=1023
+I (9119) DISPLAY: DBG pot raw=3226 ema=3227 applied=3226 duty=1023
+I (9219) DISPLAY: DBG pot raw=3226 ema=3227 applied=3226 duty=1023
+I (9319) DISPLAY: DBG pot raw=3226 ema=3227 applied=3226 duty=1023
+I (9419) DISPLAY: DBG pot raw=3227 ema=3227 applied=3226 duty=1023
+I (9519) DISPLAY: DBG pot raw=3226 ema=3227 applied=3226 duty=1023
+I (9619) DISPLAY: DBG pot raw=3225 ema=3226 applied=3226 duty=1023
+I (9719) DISPLAY: DBG pot raw=3224 ema=3225 applied=3226 duty=1023
+I (9819) DISPLAY: DBG pot raw=3223 ema=3224 applied=3226 duty=1023
+I (9919) DISPLAY: DBG pot raw=3223 ema=3224 applied=3226 duty=1023
+I (10019) DISPLAY: DBG pot raw=3220 ema=3222 applied=3226 duty=1023
+I (10119) DISPLAY: DBG pot raw=3220 ema=3221 applied=3226 duty=1023
+I (10219) DISPLAY: DBG pot raw=3212 ema=3217 applied=3226 duty=1023
+I (10319) DISPLAY: DBG pot raw=3204 ema=3211 applied=3226 duty=1023
+I (10419) DISPLAY: DBG pot raw=3202 ema=3207 applied=3226 duty=1023
+I (10519) DISPLAY: DBG pot raw=3196 ema=3202 applied=3226 duty=1023
+I (10619) DISPLAY: DBG pot raw=3053 ema=3128 applied=3226 duty=1023
+I (10719) DISPLAY: DBG pot raw=3134 ema=3131 applied=3128 duty=1023
+I (10819) DISPLAY: DBG pot raw=3117 ema=3124 applied=3128 duty=1023
+I (10919) DISPLAY: DBG pot raw=3157 ema=3140 applied=3128 duty=1023
+I (11019) DISPLAY: DBG pot raw=3166 ema=3153 applied=3128 duty=1023
+I (11119) DISPLAY: DBG pot raw=3164 ema=3158 applied=3128 duty=1023
+I (11219) DISPLAY: DBG pot raw=3197 ema=3177 applied=3128 duty=1023
+I (11249) TELEMETRY: Amostra seq=2 confirmada por PUBACK (pendentes=0)
+I (11319) DISPLAY: DBG pot raw=3218 ema=3197 applied=3177 duty=1023
+I (11419) DISPLAY: DBG pot raw=3216 ema=3206 applied=3177 duty=1023
+I (11519) DISPLAY: DBG pot raw=3219 ema=3212 applied=3177 duty=1023
+I (11619) DISPLAY: DBG pot raw=3220 ema=3216 applied=3212 duty=1023
+I (11719) DISPLAY: DBG pot raw=3221 ema=3218 applied=3212 duty=1023
+I (11819) DISPLAY: DBG pot raw=3220 ema=3219 applied=3212 duty=1023
+I (11919) DISPLAY: DBG pot raw=3222 ema=3220 applied=3212 duty=1023
+I (12019) DISPLAY: DBG pot raw=3222 ema=3221 applied=3212 duty=1023
+I (12119) DISPLAY: DBG pot raw=3221 ema=3221 applied=3212 duty=1023
+I (12219) DISPLAY: DBG pot raw=3222 ema=3221 applied=3212 duty=1023
+I (12319) DISPLAY: DBG pot raw=3219 ema=3220 applied=3212 duty=1023
+I (12419) DISPLAY: DBG pot raw=3221 ema=3220 applied=3212 duty=1023
+I (12519) DISPLAY: DBG pot raw=3221 ema=3220 applied=3212 duty=1023
+I (12619) DISPLAY: DBG pot raw=3221 ema=3220 applied=3212 duty=1023
+I (12719) DISPLAY: DBG pot raw=3222 ema=3221 applied=3212 duty=1023
+I (12819) DISPLAY: DBG pot raw=3222 ema=3221 applied=3212 duty=1023
+I (12919) DISPLAY: DBG pot raw=3222 ema=3221 applied=3212 duty=1023
+I (13019) DISPLAY: DBG pot raw=3221 ema=3221 applied=3212 duty=1023
+I (13119) DISPLAY: DBG pot raw=3221 ema=3221 applied=3212 duty=1023
+I (13219) DISPLAY: DBG pot raw=3219 ema=3220 applied=3212 duty=1023
+I (13319) DISPLAY: DBG pot raw=3222 ema=3221 applied=3212 duty=1023
+I (13419) DISPLAY: DBG pot raw=3221 ema=3221 applied=3212 duty=1023
+I (13519) DISPLAY: DBG pot raw=3223 ema=3222 applied=3212 duty=1023
+I (13619) DISPLAY: DBG pot raw=3224 ema=3223 applied=3212 duty=1023
+I (13719) DISPLAY: DBG pot raw=3225 ema=3224 applied=3212 duty=1023
+I (13819) DISPLAY: DBG pot raw=3225 ema=3224 applied=3212 duty=1023
+I (13919) DISPLAY: DBG pot raw=3223 ema=3224 applied=3212 duty=1023
+I (14019) DISPLAY: DBG pot raw=3224 ema=3224 applied=3212 duty=1023
+I (14119) DISPLAY: DBG pot raw=3221 ema=3223 applied=3212 duty=1023
+I (14219) DISPLAY: DBG pot raw=3223 ema=3223 applied=3212 duty=1023
+I (14319) DISPLAY: DBG pot raw=3223 ema=3223 applied=3212 duty=1023
+I (14419) DISPLAY: DBG pot raw=3226 ema=3224 applied=3212 duty=1023
+I (14519) DISPLAY: DBG pot raw=3057 ema=3141 applied=3212 duty=1023
+I (14619) DISPLAY: DBG pot raw=2511 ema=2826 applied=3141 duty=830
+I (14719) DISPLAY: DBG pot raw=2197 ema=2512 applied=2826 duty=633
+I (14819) DISPLAY: DBG pot raw=1815 ema=2164 applied=2512 duty=447
+I (14919) DISPLAY: DBG pot raw=1505 ema=1835 applied=2164 duty=301
+I (15019) DISPLAY: DBG pot raw=1191 ema=1513 applied=1835 duty=186
+I (15119) DISPLAY: DBG pot raw=842 ema=1178 applied=1513 duty=97
+I (15219) DISPLAY: DBG pot raw=406 ema=792 applied=1178 duty=31
+I (15319) DISPLAY: DBG pot raw=335 ema=564 applied=792 duty=10
+I (15419) DISPLAY: DBG pot raw=191 ema=378 applied=564 duty=5
+I (15519) DISPLAY: DBG pot raw=187 ema=283 applied=378 duty=5
+I (15619) DISPLAY: DBG pot raw=190 ema=237 applied=283 duty=5
+I (15719) DISPLAY: DBG pot raw=189 ema=213 applied=237 duty=5
+I (15819) DISPLAY: DBG pot raw=190 ema=202 applied=237 duty=5
+I (15919) DISPLAY: DBG pot raw=187 ema=195 applied=202 duty=5
+I (16019) DISPLAY: DBG pot raw=188 ema=192 applied=202 duty=5
+I (16119) DISPLAY: DBG pot raw=186 ema=189 applied=202 duty=5
+I (16219) DISPLAY: DBG pot raw=186 ema=188 applied=202 duty=5
+I (16259) TELEMETRY: Amostra seq=3 confirmada por PUBACK (pendentes=0)
+I (16319) DISPLAY: DBG pot raw=188 ema=188 applied=202 duty=5
+I (16419) DISPLAY: DBG pot raw=185 ema=187 applied=202 duty=5
+I (16519) DISPLAY: DBG pot raw=187 ema=187 applied=202 duty=5
+I (16619) DISPLAY: DBG pot raw=185 ema=186 applied=202 duty=5
+I (16719) DISPLAY: DBG pot raw=189 ema=187 applied=202 duty=5
+I (16819) DISPLAY: DBG pot raw=187 ema=187 applied=202 duty=5
+I (16919) DISPLAY: DBG pot raw=187 ema=187 applied=202 duty=5
+I (17019) DISPLAY: DBG pot raw=191 ema=189 applied=202 duty=5
+I (17119) DISPLAY: DBG pot raw=186 ema=188 applied=202 duty=5
+I (17219) DISPLAY: DBG pot raw=193 ema=190 applied=202 duty=5
+I (17319) DISPLAY: DBG pot raw=187 ema=189 applied=202 duty=5
+I (17419) DISPLAY: DBG pot raw=189 ema=189 applied=202 duty=5
+I (17519) DISPLAY: DBG pot raw=187 ema=188 applied=202 duty=5
+I (17619) DISPLAY: DBG pot raw=191 ema=189 applied=202 duty=5
+I (17719) DISPLAY: DBG pot raw=188 ema=189 applied=202 duty=5
+I (17819) DISPLAY: DBG pot raw=190 ema=189 applied=202 duty=5
+I (17919) DISPLAY: DBG pot raw=188 ema=189 applied=202 duty=5
+I (18019) DISPLAY: DBG pot raw=189 ema=189 applied=202 duty=5
+I (18119) DISPLAY: DBG pot raw=189 ema=189 applied=202 duty=5
+I (18219) DISPLAY: DBG pot raw=269 ema=229 applied=202 duty=5
+I (18319) DISPLAY: DBG pot raw=389 ema=309 applied=202 duty=5
+I (18419) DISPLAY: DBG pot raw=190 ema=250 applied=309 duty=5
+I (18519) DISPLAY: DBG pot raw=201 ema=226 applied=250 duty=5
+I (18619) DISPLAY: DBG pot raw=158 ema=192 applied=250 duty=5
+I (18719) DISPLAY: DBG pot raw=166 ema=179 applied=192 duty=5
+I (18819) DISPLAY: DBG pot raw=163 ema=171 applied=192 duty=5
+I (18919) DISPLAY: DBG pot raw=155 ema=163 applied=192 duty=5
+I (19019) DISPLAY: DBG pot raw=168 ema=165 applied=192 duty=5
+I (19119) DISPLAY: DBG pot raw=166 ema=165 applied=192 duty=5
+I (19219) DISPLAY: DBG pot raw=165 ema=165 applied=192 duty=5
+I (19319) DISPLAY: DBG pot raw=165 ema=165 applied=192 duty=5
+I (19419) DISPLAY: DBG pot raw=168 ema=166 applied=192 duty=5
+I (19519) DISPLAY: DBG pot raw=165 ema=166 applied=192 duty=5
+I (19619) DISPLAY: DBG pot raw=171 ema=168 applied=192 duty=5
+I (19719) DISPLAY: DBG pot raw=167 ema=168 applied=192 duty=5
+I (19819) DISPLAY: DBG pot raw=164 ema=166 applied=192 duty=5
+I (19919) DISPLAY: DBG pot raw=165 ema=166 applied=192 duty=5
+I (20019) DISPLAY: DBG pot raw=165 ema=166 applied=192 duty=5
+I (20119) DISPLAY: DBG pot raw=169 ema=167 applied=192 duty=5
+I (20219) DISPLAY: DBG pot raw=161 ema=164 applied=192 duty=5
+I (20319) DISPLAY: DBG pot raw=165 ema=164 applied=192 duty=5
+I (20419) DISPLAY: DBG pot raw=167 ema=165 applied=192 duty=5
+I (20519) DISPLAY: DBG pot raw=166 ema=165 applied=192 duty=5
+I (20619) DISPLAY: DBG pot raw=162 ema=164 applied=192 duty=5
+I (20719) DISPLAY: DBG pot raw=164 ema=164 applied=192 duty=5
+I (20819) DISPLAY: DBG pot raw=161 ema=163 applied=192 duty=5
+I (20919) DISPLAY: DBG pot raw=169 ema=166 applied=192 duty=5
+I (21019) DISPLAY: DBG pot raw=166 ema=166 applied=192 duty=5
+I (21119) DISPLAY: DBG pot raw=166 ema=166 applied=192 duty=5
+I (21219) DISPLAY: DBG pot raw=167 ema=166 applied=192 duty=5
+I (21289) TELEMETRY: Amostra seq=4 confirmada por PUBACK (pendentes=0)
+I (21319) DISPLAY: DBG pot raw=165 ema=166 applied=192 duty=5
+I (21419) DISPLAY: DBG pot raw=167 ema=166 applied=192 duty=5
+I (21519) DISPLAY: DBG pot raw=165 ema=166 applied=192 duty=5
+I (21619) DISPLAY: DBG pot raw=166 ema=166 applied=192 duty=5
+I (21719) DISPLAY: DBG pot raw=168 ema=167 applied=192 duty=5
+I (21819) DISPLAY: DBG pot raw=164 ema=166 applied=192 duty=5
+I (21919) DISPLAY: DBG pot raw=170 ema=168 applied=192 duty=5
+I (22019) DISPLAY: DBG pot raw=165 ema=167 applied=192 duty=5
+I (22119) DISPLAY: DBG pot raw=165 ema=166 applied=192 duty=5
+I (22219) DISPLAY: DBG pot raw=164 ema=165 applied=192 duty=5
+I (22319) DISPLAY: DBG pot raw=162 ema=164 applied=192 duty=5
+I (22419) DISPLAY: DBG pot raw=168 ema=166 applied=192 duty=5
+I (22519) DISPLAY: DBG pot raw=162 ema=164 applied=192 duty=5
+I (22619) DISPLAY: DBG pot raw=165 ema=164 applied=192 duty=5
+I (22719) DISPLAY: DBG pot raw=167 ema=165 applied=192 duty=5
+I (22819) DISPLAY: DBG pot raw=167 ema=166 applied=192 duty=5
+I (22919) DISPLAY: DBG pot raw=164 ema=165 applied=192 duty=5
+I (23019) DISPLAY: DBG pot raw=166 ema=165 applied=192 duty=5
+I (23119) DISPLAY: DBG pot raw=166 ema=165 applied=192 duty=5
+I (23219) DISPLAY: DBG pot raw=165 ema=165 applied=192 duty=5
+I (23319) DISPLAY: DBG pot raw=167 ema=166 applied=192 duty=5
+I (23419) DISPLAY: DBG pot raw=164 ema=165 applied=192 duty=5
+I (23519) DISPLAY: DBG pot raw=166 ema=165 applied=192 duty=5
+I (23619) DISPLAY: DBG pot raw=167 ema=166 applied=192 duty=5
+I (23719) DISPLAY: DBG pot raw=164 ema=165 applied=192 duty=5
+I (23819) DISPLAY: DBG pot raw=168 ema=166 applied=192 duty=5
+I (23919) DISPLAY: DBG pot raw=153 ema=160 applied=192 duty=5
+I (24019) DISPLAY: DBG pot raw=163 ema=161 applied=160 duty=5
+I (24119) DISPLAY: DBG pot raw=165 ema=163 applied=160 duty=5
+I (24219) DISPLAY: DBG pot raw=162 ema=163 applied=160 duty=5
+I (24319) DISPLAY: DBG pot raw=166 ema=164 applied=160 duty=5
+I (24419) DISPLAY: DBG pot raw=164 ema=164 applied=160 duty=5
+I (24519) DISPLAY: DBG pot raw=166 ema=165 applied=160 duty=5
+I (24619) DISPLAY: DBG pot raw=168 ema=166 applied=160 duty=5
+I (24719) DISPLAY: DBG pot raw=167 ema=166 applied=160 duty=5
+I (24819) DISPLAY: DBG pot raw=168 ema=167 applied=160 duty=5
+I (24919) DISPLAY: DBG pot raw=164 ema=166 applied=160 duty=5
+I (25019) DISPLAY: DBG pot raw=167 ema=166 applied=160 duty=5
+I (25119) DISPLAY: DBG pot raw=170 ema=168 applied=160 duty=5
+I (25219) DISPLAY: DBG pot raw=164 ema=166 applied=160 duty=5
+I (25319) DISPLAY: DBG pot raw=167 ema=166 applied=160 duty=5
+I (25419) DISPLAY: DBG pot raw=165 ema=166 applied=160 duty=5
+I (25519) DISPLAY: DBG pot raw=167 ema=166 applied=160 duty=5
+I (25619) DISPLAY: DBG pot raw=166 ema=166 applied=160 duty=5
+I (25719) DISPLAY: DBG pot raw=165 ema=166 applied=160 duty=5
+I (25819) DISPLAY: DBG pot raw=166 ema=166 applied=160 duty=5
+I (25919) DISPLAY: DBG pot raw=163 ema=165 applied=160 duty=5
+I (26019) DISPLAY: DBG pot raw=164 ema=165 applied=160 duty=5
+I (26119) DISPLAY: DBG pot raw=164 ema=165 applied=160 duty=5
+I (26219) DISPLAY: DBG pot raw=165 ema=165 applied=160 duty=5
+I (26299) TELEMETRY: Amostra seq=5 confirmada por PUBACK (pendentes=0)
+I (26319) DISPLAY: DBG pot raw=164 ema=165 applied=160 duty=5
+I (26419) DISPLAY: DBG pot raw=165 ema=165 applied=160 duty=5
+I (26519) DISPLAY: DBG pot raw=165 ema=165 applied=160 duty=5
+I (26619) DISPLAY: DBG pot raw=167 ema=166 applied=160 duty=5
+I (26719) DISPLAY: DBG pot raw=165 ema=166 applied=160 duty=5
+I (26819) DISPLAY: DBG pot raw=167 ema=166 applied=160 duty=5
+I (26919) DISPLAY: DBG pot raw=164 ema=165 applied=160 duty=5
+I (27019) DISPLAY: DBG pot raw=164 ema=165 applied=160 duty=5
+I (27119) DISPLAY: DBG pot raw=1019 ema=592 applied=160 duty=12
+I (27219) DISPLAY: DBG pot raw=3227 ema=1909 applied=592 duty=331
+I (27319) DISPLAY: DBG pot raw=3214 ema=2561 applied=1909 duty=662
+I (27419) DISPLAY: DBG pot raw=3151 ema=2856 applied=2561 duty=850
+I (27519) DISPLAY: DBG pot raw=3174 ema=3015 applied=2856 duty=960
+I (27619) DISPLAY: DBG pot raw=3171 ema=3093 applied=3015 duty=1023
+I (27719) DISPLAY: DBG pot raw=3172 ema=3132 applied=3093 duty=1023
+I (27819) DISPLAY: DBG pot raw=3170 ema=3151 applied=3132 duty=1023
+I (27919) DISPLAY: DBG pot raw=3170 ema=3160 applied=3132 duty=1023
+I (28019) DISPLAY: DBG pot raw=3171 ema=3165 applied=3132 duty=1023
+I (28119) DISPLAY: DBG pot raw=3170 ema=3167 applied=3165 duty=1023
+I (28219) DISPLAY: DBG pot raw=3170 ema=3168 applied=3165 duty=1023
+I (28319) DISPLAY: DBG pot raw=3169 ema=3168 applied=3165 duty=1023
+I (28419) DISPLAY: DBG pot raw=3168 ema=3168 applied=3165 duty=1023
+I (28519) DISPLAY: DBG pot raw=3169 ema=3168 applied=3165 duty=1023
+I (28619) DISPLAY: DBG pot raw=3170 ema=3169 applied=3165 duty=1023
+I (28719) DISPLAY: DBG pot raw=3169 ema=3169 applied=3165 duty=1023
+I (28819) DISPLAY: DBG pot raw=3169 ema=3169 applied=3165 duty=1023
+I (28919) DISPLAY: DBG pot raw=3170 ema=3169 applied=3165 duty=1023
+I (29019) DISPLAY: DBG pot raw=3171 ema=3170 applied=3165 duty=1023
+I (29119) DISPLAY: DBG pot raw=3164 ema=3167 applied=3165 duty=1023
+I (29219) DISPLAY: DBG pot raw=3173 ema=3170 applied=3165 duty=1023
+I (29319) DISPLAY: DBG pot raw=3171 ema=3170 applied=3165 duty=1023
+I (29419) DISPLAY: DBG pot raw=3174 ema=3172 applied=3165 duty=1023
+I (29519) DISPLAY: DBG pot raw=3172 ema=3172 applied=3165 duty=1023
+I (29619) DISPLAY: DBG pot raw=3172 ema=3172 applied=3165 duty=1023
+I (29719) DISPLAY: DBG pot raw=3173 ema=3172 applied=3165 duty=1023
+I (29819) DISPLAY: DBG pot raw=3173 ema=3172 applied=3165 duty=1023
+I (29919) DISPLAY: DBG pot raw=3173 ema=3172 applied=3165 duty=1023
+I (30019) DISPLAY: DBG pot raw=3174 ema=3173 applied=3165 duty=1023
+I (30119) DISPLAY: DBG pot raw=3174 ema=3173 applied=3165 duty=1023
+I (30219) DISPLAY: DBG pot raw=3175 ema=3174 applied=3165 duty=1023
+I (30319) DISPLAY: DBG pot raw=3173 ema=3174 applied=3165 duty=1023
+I (30419) DISPLAY: DBG pot raw=3173 ema=3174 applied=3165 duty=1023
+I (30519) DISPLAY: DBG pot raw=3173 ema=3174 applied=3165 duty=1023
+I (30619) DISPLAY: DBG pot raw=3173 ema=3174 applied=3165 duty=1023
+I (30719) DISPLAY: DBG pot raw=3174 ema=3174 applied=3165 duty=1023
+I (30819) DISPLAY: DBG pot raw=3176 ema=3175 applied=3165 duty=1023
+I (30919) DISPLAY: DBG pot raw=2747 ema=2961 applied=3165 duty=922
+I (31019) DISPLAY: DBG pot raw=1373 ema=2167 applied=2961 duty=449
+I (31119) DISPLAY: DBG pot raw=189 ema=1178 applied=2167 duty=97
+I (31219) DISPLAY: DBG pot raw=162 ema=670 applied=1178 duty=18
+I (31239) TELEMETRY: Amostra seq=6 confirmada por PUBACK (pendentes=0)
+I (31319) DISPLAY: DBG pot raw=161 ema=416 applied=670 duty=5
+I (31419) DISPLAY: DBG pot raw=165 ema=291 applied=416 duty=5
+I (31519) DISPLAY: DBG pot raw=161 ema=226 applied=291 duty=5
+I (31619) DISPLAY: DBG pot raw=165 ema=196 applied=226 duty=5
+I (31719) DISPLAY: DBG pot raw=165 ema=181 applied=226 duty=5
+I (31819) DISPLAY: DBG pot raw=162 ema=172 applied=181 duty=5
+I (31919) DISPLAY: DBG pot raw=166 ema=169 applied=181 duty=5
+I (32019) DISPLAY: DBG pot raw=160 ema=165 applied=181 duty=5
+I (32119) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (32219) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (32319) DISPLAY: DBG pot raw=162 ema=164 applied=181 duty=5
+I (32419) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (32519) DISPLAY: DBG pot raw=159 ema=162 applied=181 duty=5
+I (32619) DISPLAY: DBG pot raw=160 ema=161 applied=181 duty=5
+I (32719) DISPLAY: DBG pot raw=162 ema=161 applied=181 duty=5
+I (32819) DISPLAY: DBG pot raw=161 ema=161 applied=181 duty=5
+I (32919) DISPLAY: DBG pot raw=165 ema=163 applied=181 duty=5
+I (33019) DISPLAY: DBG pot raw=152 ema=158 applied=181 duty=5
+I (33119) DISPLAY: DBG pot raw=165 ema=161 applied=181 duty=5
+I (33219) DISPLAY: DBG pot raw=161 ema=161 applied=181 duty=5
+I (33319) DISPLAY: DBG pot raw=165 ema=163 applied=181 duty=5
+I (33419) DISPLAY: DBG pot raw=168 ema=165 applied=181 duty=5
+I (33519) DISPLAY: DBG pot raw=162 ema=164 applied=181 duty=5
+I (33619) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (33719) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (33819) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (33919) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (34019) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (34119) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (34219) DISPLAY: DBG pot raw=163 ema=163 applied=181 duty=5
+I (34319) DISPLAY: DBG pot raw=163 ema=163 applied=181 duty=5
+I (34419) DISPLAY: DBG pot raw=161 ema=162 applied=181 duty=5
+I (34519) DISPLAY: DBG pot raw=163 ema=162 applied=181 duty=5
+I (34619) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (34719) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (34819) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (34919) DISPLAY: DBG pot raw=167 ema=165 applied=181 duty=5
+I (35019) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (35119) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (35219) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (35319) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (35419) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (35519) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (35619) DISPLAY: DBG pot raw=158 ema=161 applied=181 duty=5
+I (35719) DISPLAY: DBG pot raw=164 ema=162 applied=181 duty=5
+I (35819) DISPLAY: DBG pot raw=163 ema=162 applied=181 duty=5
+I (35919) DISPLAY: DBG pot raw=159 ema=161 applied=181 duty=5
+I (36019) DISPLAY: DBG pot raw=165 ema=163 applied=181 duty=5
+I (36119) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (36219) DISPLAY: DBG pot raw=163 ema=163 applied=181 duty=5
+I (36259) TELEMETRY: Amostra seq=7 confirmada por PUBACK (pendentes=0)
+I (36319) DISPLAY: DBG pot raw=163 ema=163 applied=181 duty=5
+I (36419) DISPLAY: DBG pot raw=167 ema=165 applied=181 duty=5
+I (36519) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (36619) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (36719) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (36819) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (36919) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (37019) DISPLAY: DBG pot raw=162 ema=164 applied=181 duty=5
+I (37119) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (37219) DISPLAY: DBG pot raw=161 ema=163 applied=181 duty=5
+I (37319) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (37419) DISPLAY: DBG pot raw=161 ema=162 applied=181 duty=5
+I (37519) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (37619) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (37719) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (37819) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (37919) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (38019) DISPLAY: DBG pot raw=161 ema=163 applied=181 duty=5
+I (38119) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (38219) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (38319) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (38419) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (38519) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (38619) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (38719) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (38819) DISPLAY: DBG pot raw=158 ema=161 applied=181 duty=5
+I (38919) DISPLAY: DBG pot raw=165 ema=163 applied=181 duty=5
+I (39019) DISPLAY: DBG pot raw=163 ema=163 applied=181 duty=5
+I (39119) DISPLAY: DBG pot raw=163 ema=163 applied=181 duty=5
+I (39219) DISPLAY: DBG pot raw=166 ema=164 applied=181 duty=5
+I (39319) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (39419) DISPLAY: DBG pot raw=166 ema=164 applied=181 duty=5
+I (39519) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (39619) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (39719) DISPLAY: DBG pot raw=167 ema=165 applied=181 duty=5
+I (39819) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (39919) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (40019) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (40119) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (40219) DISPLAY: DBG pot raw=160 ema=162 applied=181 duty=5
+I (40319) DISPLAY: DBG pot raw=161 ema=162 applied=181 duty=5
+I (40419) DISPLAY: DBG pot raw=166 ema=164 applied=181 duty=5
+I (40519) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (40619) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (40719) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (40819) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (40919) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (41019) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (41119) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (41219) DISPLAY: DBG pot raw=167 ema=165 applied=181 duty=5
+I (41249) TELEMETRY: Amostra seq=8 confirmada por PUBACK (pendentes=0)
+I (41319) DISPLAY: DBG pot raw=162 ema=164 applied=181 duty=5
+I (41419) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (41519) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (41619) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (41719) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (41819) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (41919) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (42019) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (42119) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (42219) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (42319) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (42419) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (42519) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (42619) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (42719) DISPLAY: DBG pot raw=162 ema=164 applied=181 duty=5
+I (42819) DISPLAY: DBG pot raw=161 ema=163 applied=181 duty=5
+I (42919) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (43019) DISPLAY: DBG pot raw=159 ema=161 applied=181 duty=5
+I (43119) DISPLAY: DBG pot raw=162 ema=161 applied=181 duty=5
+I (43219) DISPLAY: DBG pot raw=166 ema=163 applied=181 duty=5
+I (43319) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (43419) DISPLAY: DBG pot raw=158 ema=161 applied=181 duty=5
+I (43519) DISPLAY: DBG pot raw=163 ema=162 applied=181 duty=5
+I (43619) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (43719) DISPLAY: DBG pot raw=166 ema=164 applied=181 duty=5
+I (43819) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (43919) DISPLAY: DBG pot raw=166 ema=164 applied=181 duty=5
+I (44019) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (44119) DISPLAY: DBG pot raw=159 ema=162 applied=181 duty=5
+I (44219) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (44319) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (44419) DISPLAY: DBG pot raw=163 ema=163 applied=181 duty=5
+I (44519) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (44619) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (44719) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (44819) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (44919) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (45019) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (45119) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (45219) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (45319) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (45419) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (45519) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (45619) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (45719) DISPLAY: DBG pot raw=162 ema=164 applied=181 duty=5
+I (45819) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (45919) DISPLAY: DBG pot raw=164 ema=164 applied=181 duty=5
+I (46019) DISPLAY: DBG pot raw=166 ema=165 applied=181 duty=5
+I (46119) DISPLAY: DBG pot raw=162 ema=164 applied=181 duty=5
+I (46219) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (46269) TELEMETRY: Amostra seq=9 confirmada por PUBACK (pendentes=0)
+I (46319) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (46419) DISPLAY: DBG pot raw=170 ema=167 applied=181 duty=5
+I (46519) DISPLAY: DBG pot raw=162 ema=165 applied=181 duty=5
+I (46619) DISPLAY: DBG pot raw=165 ema=165 applied=181 duty=5
+I (46719) DISPLAY: DBG pot raw=170 ema=167 applied=181 duty=5
+I (46819) DISPLAY: DBG pot raw=162 ema=165 applied=181 duty=5
+I (46919) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (47019) DISPLAY: DBG pot raw=161 ema=163 applied=181 duty=5
+I (47119) DISPLAY: DBG pot raw=163 ema=163 applied=181 duty=5
+I (47219) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (47319) DISPLAY: DBG pot raw=163 ema=163 applied=181 duty=5
+I (47419) DISPLAY: DBG pot raw=167 ema=165 applied=181 duty=5
+I (47519) DISPLAY: DBG pot raw=164 ema=165 applied=181 duty=5
+I (47619) DISPLAY: DBG pot raw=162 ema=164 applied=181 duty=5
+I (47719) DISPLAY: DBG pot raw=157 ema=161 applied=181 duty=5
+I (47819) DISPLAY: DBG pot raw=163 ema=162 applied=181 duty=5
+I (47919) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (48019) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (48119) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (48219) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (48319) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (48419) DISPLAY: DBG pot raw=160 ema=162 applied=181 duty=5
+I (48519) DISPLAY: DBG pot raw=164 ema=163 applied=181 duty=5
+I (48619) DISPLAY: DBG pot raw=159 ema=161 applied=181 duty=5
+I (48719) DISPLAY: DBG pot raw=165 ema=163 applied=181 duty=5
+I (48819) DISPLAY: DBG pot raw=166 ema=164 applied=181 duty=5
+I (48919) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (49019) DISPLAY: DBG pot raw=163 ema=164 applied=181 duty=5
+I (49119) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (49219) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (49319) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (49419) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (49519) DISPLAY: DBG pot raw=166 ema=164 applied=181 duty=5
+I (49619) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (49719) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (49819) DISPLAY: DBG pot raw=165 ema=164 applied=181 duty=5
+I (49919) DISPLAY: DBG pot raw=162 ema=163 applied=181 duty=5
+I (50019) DISPLAY: DBG pot raw=167 ema=165 applied=181 duty=5
+I (50119) DISPLAY: DBG pot raw=171 ema=168 applied=181 duty=5
+I (50219) DISPLAY: DBG pot raw=165 ema=167 applied=181 duty=5

@@ -82,6 +82,9 @@ Ordem combinada: **LED → potenciómetro → TFT → estado no ecrã**, um tóp
 
 ## 6. Avisos
 
+- **Pendentes de 03/12:** condensadores 100 µF (+100 nF) para o H.2 (A3), trazer da universidade e completar o H.1 até 20 ciclos (base do H.2); verificar no `datalog.csv` se falta a linha do `seq` do "data CRC failed" depois da remontagem; avisar o Dinis do B1 (ADR 0007), da latência do PUBACK no log (RF16, ex-E.10) e dos duplicados por retransmissão a ~1 s; pôr o serviço mosquitto do Windows em Manual. Seq no ecrã = `seq % 10000000` (o seq real nunca recomeça).
+
 - **Log da semana 4 em falta:** o prazo era 20/11 e o remoto só tem as tags `semana-1` a `semana-3` (confirmado a 21/11). Entregar quanto antes.
 - `econode/` tem por fazer commit: o ADR 0005 e a linha dele no índice `docs/adr/README.md`.
 - Ajuda da IA nesta sessão, para o log: Claude (120152) para a explicação do LED WS2812/RMT e do `system_status`, as alternativas para sinalizar a transmissão, o esqueleto do ADR 0005 e a organização dos testes de hardware.
+- **Limitação conhecida (B1, decidido a 03/12):** quando o cartão volta depois de um arranque sem cartão, a config **não** se relê (fica nos valores por omissão até ao próximo arranque). Passa para o RF7′/ADR 0007, com o conflito "valores provisionados em RAM vs. ficheiro antigo no cartão". O ADR 0007 ainda não existe no repo.

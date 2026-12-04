@@ -24,7 +24,7 @@ A defesa oral é sem IA e ambos têm de dominar todo o código. Por isso:
 - **No VSCode o Claude só entrega pseudocódigo** (no chat). Tudo o resto (decisões, erros encontrados, dúvidas, pontos fracos) não se decide aqui: vai num bloco `MENSAGEM PARA A APP`, pronto a colar na app do Claude.
 - **Quando um módulo fica acabado:** pseudocódigo → o Tiago escreve o C → pede verificação → o Claude verifica, **corrige os erros diretamente no código** (substitui, para o Tiago, a regra de só apontar bugs), corre o build e, com o build a passar, põe os comentários. Só então o módulo está acabado. Cada correção é listada na mensagem para a app, com o porquê, para o Tiago a perceber antes da defesa.
 - **Comentários no código:** o Claude coloca-os no fim, só quando o build passa, nas zonas menos óbvias e nas verificações de erro acrescentadas. Diretos, com tom humano, a dizer o que o código faz ou porque está ali. Nada didático, sem etiquetas como "defensiva:". Com mais de 2 linhas, vão num bloco `/* */`.
-- **Testes de hardware:** o Tiago não tem a placa. Os testes acumulam-se em `planeamento/TESTES_HW.md`, por blocos de montagem, para o Dinis executar.
+- **Testes de hardware:** a placa está com o Tiago, que faz os testes. O `planeamento/TESTES_HW.md` continua a ser o registo, por blocos de montagem.
 - **Fluxo com a app do Claude:** a app explica o tema e gera um prompt para aqui. Aqui responde-se a esse prompt lendo o código real do repo (ver `planeamento/CLAUDE_APP.md`). O ponto de situação está em `planeamento/CONTEXTO.md`, que se atualiza no fim de cada semana.
 
 ## Git e ficheiros
@@ -35,7 +35,7 @@ A defesa oral é sem IA e ambos têm de dominar todo o código. Por isso:
 - O `gh` pode estar bloqueado pelo SSO da organização; o `git` direto funciona.
 
 ## Build
-No PC Windows compila-se no WSL2 (distro `Ubuntu-24.04`, instalada em `E:\WSL\Ubuntu-24.04`), com o ESP-IDF v6.1 em `~/esp/v6.1/esp-idf`, só para o esp32c6. Só há build: sem placa, nada de flash nem monitor.
+No PC Windows compila-se no WSL2 (distro `Ubuntu-24.04`, instalada em `E:\WSL\Ubuntu-24.04`), com o ESP-IDF v6.1 em `~/esp/v6.1/esp-idf`, só para o esp32c6. A placa está com o Tiago: build, flash e captura série pelos scripts de `planeamento/tools/`.
 
 Para compilar, correr a partir do Windows (PowerShell ou terminal do VSCode):
 

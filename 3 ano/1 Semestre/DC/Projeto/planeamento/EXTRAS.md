@@ -42,3 +42,10 @@ Funcionalidades que o enunciado **não pede** mas que melhoram a qualidade do pr
 
 ## Novas ideias
 _Acrescentar aqui as ideias que surgirem durante o projeto._
+
+### Propostas de 03/12 (semana 6)
+| # | Ideia | Porque melhora o projeto | Resp. | Estado |
+|---|---|---|---|---|
+| 13 | **Ecrã com zona fixa + páginas + BOOT** (barras em cima e em baixo, páginas 1 e 2, regresso à página 1 ao fim de 30 s). Layout na maquete: https://claude.ai/artifact/U7WRKSfCRVfzyub8GDKrMe | Necessário para o RF18 (pendentes sempre visíveis), o RF19 e o RF9′. Vem **antes** da v2 | T | escolhido |
+| 14 | **Página ⚙ e definições com botão extra** (período, voltar à pág. 1, provisionar BLE; BOOT ◄► muda de definição, BTN ▲▼ passa ao valor seguinte e dá a volta; página final "Guardar e sair": BTN guarda, manter BTN sai sem guardar; 30 s sem toques cancela) | Terceira origem de configuração, RNF4 | T | proposto, **só depois do RF7′** (mesma validação e escrita atómica). GPIO do botão por decidir (2?) e debounce |
+| 15 | **Deteção USB vs. bateria**: ícone de raio no lugar da percentagem quando está no USB | Completa o RF19 | T + D | proposto, **decidir com o RF19**: depende de como a bateria entra (3V3 ou 5V, módulo carregador). Decidir também o que o Battery Service reporta no USB |
