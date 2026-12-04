@@ -43,6 +43,14 @@ Para compilar, correr a partir do Windows (PowerShell ou terminal do VSCode):
 wsl -d Ubuntu-24.04 -e bash -lc ". ~/.espressif/tools/activate_idf_v6.1.sh >/dev/null && idf.py -C '/mnt/c/Users/tiago/Documents/University/3 ano/1 Semestre/DC/Projeto/econode' -B ~/econode-build build"
 ```
 
+No portátil Ubuntu (build nativo, sem WSL), a partir da pasta `Projeto/`:
+
+```
+. ~/.espressif/tools/activate_idf_v6.1.sh >/dev/null && idf.py -C econode -B ~/econode-build build
+```
+
+Aqui a placa está ligada em `/dev/ttyUSB0`: gravar com `bash planeamento/tools/flash.sh` e capturar com `bash planeamento/tools/cap.sh <segundos> <ficheiro> [--reset]` (os dois scripts funcionam nos dois computadores).
+
 - Compila a working tree tal como está, com ou sem commit.
 - Os ficheiros de build ficam em `~/econode-build`, no Linux. Nunca usar o `build/` do repo.
 - O alvo vem do `sdkconfig.defaults` (`esp32c6`), por isso não é preciso `set-target`. O `sdkconfig` e o `managed_components/` são gerados na pasta do repo e estão no `.gitignore`.
