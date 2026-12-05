@@ -78,6 +78,14 @@ def seq_of(payload):
         return None
 
 
+def extra_of(payload):
+    try:
+        j = json.loads(payload.decode("utf-8"))
+        return "fv=%s bat=%s" % (j.get("format_version"), j.get("battery_pct"))
+    except Exception:
+        return ""
+
+
 def out(fh, line):
     print(line, flush=True)
     if fh:
@@ -111,9 +119,9 @@ def server(args):
                 if seq in seen_seq and seen_seq[seq] != tok:
                     marks.append("DUP_SEQ(token anterior %s)" % seen_seq[seq])
                 seen_seq[seq] = tok
-        out(fh, "%s %s:%d %s %s mid=%d token=%s path=/%s seq=%s %s" % (
+        out(fh, "%s %s:%d %s %s mid=%d token=%s path=/%s seq=%s %s %s" % (
             now(), addr[0], addr[1], TYPES[m["type"]], code_str(m["code"]),
-            m["mid"], tok, path, seq, " ".join(marks)))
+            m["mid"], tok, path, seq, extra_of(m["payload"]), " ".join(marks)))
         if m["type"] == 0:  # CON: ACK piggyback 2.04 com o mesmo MID e token
             hdr = bytes([0x60 | len(m["token"]), 0x44, m["mid"] >> 8, m["mid"] & 0xFF])
             s.sendto(hdr + m["token"], addr)
@@ -149,6 +157,15 @@ def observe(args):
             obs[0] if obs else "-", seq_of(m["payload"])))
         if m["type"] == 0:
             s.sendto(bytes([0x60, 0x00, m["mid"] >> 8, m["mid"] & 0xFF]), addr)
+    if args.dereg:
+        # GET com Observe=1 = cancelar o registo
+        mid = random.randint(0, 0xFFFF)
+        pkt = bytes([0x40 | len(token), 0x01, mid >> 8, mid & 0xFF]) + token + bytes([0x61, 0x01])
+        pkt += bytes([0x50 | len(path)]) + path if len(path) < 13 else bytes([0x5D, len(path) - 13]) + path
+        s.sendto(pkt, (args.ip, args.port))
+        out(fh, "%s GET Observe=1 (cancelar)" % now())
+    else:
+        out(fh, "%s sai sem cancelar o registo" % now())
     out(fh, "%s FIM: %d mensagens" % (now(), n))
 
 
@@ -164,6 +181,7 @@ def main():
     b.add_argument("--path", default="telemetry")
     b.add_argument("--secs", type=int, default=60)
     b.add_argument("--log")
+    b.add_argument("--dereg", action="store_true")
     args = p.parse_args()
     server(args) if args.cmd == "server" else observe(args)
 

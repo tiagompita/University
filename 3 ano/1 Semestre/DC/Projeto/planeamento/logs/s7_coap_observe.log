@@ -1,0 +1,65 @@
+14:42:13.888 GET Observe=0 coap://192.168.1.68:5683/telemetry token=d4287911
+14:42:16.412 ACK 2.05 mid=57809 observe=2 seq=14
+14:42:21.429 NON 2.05 mid=50526 observe=3 seq=15
+14:42:26.447 NON 2.05 mid=50527 observe=4 seq=16
+14:42:31.393 NON 2.05 mid=50528 observe=5 seq=17
+14:42:36.393 NON 2.05 mid=50529 observe=6 seq=18
+14:42:41.398 NON 2.05 mid=50530 observe=7 seq=19
+14:42:46.415 CON 2.05 mid=50531 observe=8 seq=20
+14:42:51.432 NON 2.05 mid=50532 observe=9 seq=21
+14:42:54.445 GET Observe=1 (cancelar)
+14:42:54.445 FIM: 8 mensagens
+14:47:23.874 GET Observe=0 coap://192.168.1.68:5683/telemetry token=349504ec
+14:47:26.394 ACK 2.05 mid=50076 observe=9 seq=76
+14:47:31.394 NON 2.05 mid=18330 observe=10 seq=77
+14:47:36.411 NON 2.05 mid=18331 observe=11 seq=78
+14:47:41.429 NON 2.05 mid=18332 observe=12 seq=79
+14:47:44.454 sai sem cancelar o registo
+14:47:44.454 FIM: 4 mensagens
+15:00:07.151 GET Observe=0 coap://192.168.1.68:5683/telemetry token=a77d84eb
+15:00:11.406 ACK 2.05 mid=25310 observe=27 seq=229
+15:02:08.134 GET Observe=1 (cancelar)
+15:02:08.134 FIM: 1 mensagens
+15:34:53.414 GET Observe=0 coap://192.168.1.68:5683/telemetry token=eaa0af32
+15:34:53.914 ACK 2.05 mid=48788 observe=2 seq=6
+15:34:54.875 NON 2.05 mid=56102 observe=3 seq=7
+15:34:55.873 NON 2.05 mid=56103 observe=4 seq=8
+15:34:56.884 NON 2.05 mid=56104 observe=5 seq=9
+15:34:57.908 NON 2.05 mid=56105 observe=6 seq=10
+15:34:58.932 NON 2.05 mid=56106 observe=7 seq=11
+15:34:59.874 CON 2.05 mid=56107 observe=8 seq=12
+15:35:00.877 NON 2.05 mid=56108 observe=9 seq=13
+15:35:01.901 NON 2.05 mid=56109 observe=10 seq=14
+15:35:02.927 NON 2.05 mid=56110 observe=11 seq=15
+15:35:03.874 NON 2.05 mid=56111 observe=12 seq=16
+15:35:04.879 NON 2.05 mid=56112 observe=13 seq=17
+15:35:05.895 CON 2.05 mid=56113 observe=14 seq=18
+15:35:06.920 NON 2.05 mid=56114 observe=15 seq=19
+15:35:07.874 NON 2.05 mid=56115 observe=16 seq=20
+15:35:08.875 NON 2.05 mid=56116 observe=17 seq=21
+15:35:09.890 NON 2.05 mid=56117 observe=18 seq=22
+15:35:10.913 NON 2.05 mid=56118 observe=19 seq=23
+15:35:11.873 CON 2.05 mid=56119 observe=20 seq=24
+15:35:12.874 NON 2.05 mid=56120 observe=21 seq=25
+15:35:13.882 NON 2.05 mid=56121 observe=22 seq=26
+15:35:14.909 NON 2.05 mid=56122 observe=23 seq=27
+15:35:15.932 NON 2.05 mid=56123 observe=24 seq=28
+15:35:16.875 NON 2.05 mid=56124 observe=25 seq=29
+15:35:17.877 CON 2.05 mid=56125 observe=26 seq=30
+15:35:18.900 NON 2.05 mid=56126 observe=27 seq=31
+15:35:19.924 NON 2.05 mid=56127 observe=28 seq=32
+15:35:20.874 NON 2.05 mid=56128 observe=29 seq=33
+15:35:21.879 NON 2.05 mid=56129 observe=30 seq=34
+15:35:22.894 NON 2.05 mid=56130 observe=31 seq=35
+15:35:23.926 CON 2.05 mid=56131 observe=32 seq=36
+15:35:24.874 NON 2.05 mid=56132 observe=33 seq=37
+15:35:25.874 NON 2.05 mid=56133 observe=34 seq=38
+15:35:26.888 NON 2.05 mid=56134 observe=35 seq=39
+15:35:27.921 NON 2.05 mid=56135 observe=36 seq=40
+15:35:28.936 NON 2.05 mid=56136 observe=37 seq=41
+15:35:29.873 CON 2.05 mid=56137 observe=38 seq=42
+15:35:30.881 NON 2.05 mid=56138 observe=39 seq=43
+15:35:31.907 NON 2.05 mid=56139 observe=40 seq=44
+15:35:32.417 NON 4.04 mid=56140 observe=- seq=None
+15:37:24.164 GET Observe=1 (cancelar)
+15:37:24.164 FIM: 40 mensagens

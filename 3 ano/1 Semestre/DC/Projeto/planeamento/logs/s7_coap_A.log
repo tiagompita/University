@@ -1,0 +1,328 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x4f (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (23) boot: ESP-IDF v6.1 2nd stage bootloader
+I (24) boot: compile time Nov 26 2026 22:50:32
+I (24) boot: chip revision: v0.2
+I (24) boot: efuse block revision: v0.3
+I (27) boot.esp32c6: SPI Speed      : 80MHz
+I (31) boot.esp32c6: SPI Mode       : DIO
+I (35) boot.esp32c6: SPI Flash Size : 8MB
+I (38) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (45) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00300000
+I (71) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42150020 size=3913ch (233788) map
+I (127) esp_image: segment 1: paddr=00049164 vaddr=40800000 size=06eb4h ( 28340) load
+I (133) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=14da04h (1366532) map
+I (394) esp_image: segment 3: paddr=0019da2c vaddr=40806eb4 size=1c044h (114756) load
+I (420) esp_image: segment 4: paddr=001b9a78 vaddr=40822f00 size=04b68h ( 19304) load
+I (424) esp_image: segment 5: paddr=001be5e8 vaddr=50000004 size=00024h (    36) load
+I (433) boot: Loaded app from partition at offset 0x10000
+I (434) boot: Disabling RNG early entropy source...
+I (445) cpu_start: Unicore app
+I (453) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (454) cpu_start: Pro cpu start user code
+I (454) cpu_start: cpu freq: 160000000 Hz
+I (456) app_init: Application information:
+I (459) app_init: Project name:     econode
+I (463) app_init: App version:      rnf8-ref-28-g8cd6f99-dirty
+I (469) app_init: Compile time:     Dec  5 2026 14:23:59
+I (474) app_init: ELF file SHA256:  304d836dc...
+I (478) app_init: ESP-IDF:          v6.1
+I (482) efuse_init: Min chip rev:     v0.0
+I (486) efuse_init: Max chip rev:     v0.99 
+I (490) efuse_init: Chip rev:         v0.2
+I (494) heap_init: Initializing. RAM available for dynamic allocation:
+I (500) heap_init: At 408315E0 len 0004B030 (300 KiB): RAM
+I (505) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (510) heap_init: At 50000028 len 00003FC0 (15 KiB): RTCRAM
+I (516) spi_flash: detected chip: generic
+I (519) spi_flash: flash io: dio
+I (523) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (529) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (535) coexist: coex firmware version: a830d28
+I (539) coexist: coexist rom version 5b8dcfa
+I (544) main_task: Started on CPU0
+I (564) main_task: Calling app_main()
+I (574) sdspi_transaction: cmd=52, R1 response: command not supported
+I (614) sdspi_transaction: cmd=5, R1 response: command not supported
+I (634) SD_CARD: cartao montado em /sdcard
+I (634) SD_OPLOG: iniciado
+I (644) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+I (644) pp: pp rom version: 5b8dcfa
+I (644) net80211: net80211 rom version: 5b8dcfa
+I (654) wifi:wifi driver task: 4083d2f8, prio:23, stack:6656, core=0
+I (654) wifi:wifi firmware version: e12a754
+I (654) wifi:wifi certification version: v7.0
+I (654) wifi:config NVS flash: enabled
+I (654) wifi:config nano formatting: disabled
+I (664) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (674) wifi:Init data frame dynamic rx buffer num: 32
+I (674) wifi:Init static rx mgmt buffer num: 5
+I (674) wifi:Init management short buffer num: 32
+I (684) wifi:Init dynamic tx buffer num: 32
+I (684) wifi:Init static tx FG buffer num: 2
+I (694) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (694) wifi:Init static rx buffer num: 10
+I (704) wifi:Init dynamic rx buffer num: 32
+I (704) wifi_init: rx ba win: 6
+I (704) wifi_init: accept mbox: 6
+I (714) wifi_init: tcpip mbox: 32
+I (714) wifi_init: udp mbox: 6
+I (714) wifi_init: tcp mbox: 6
+I (714) wifi_init: tcp tx win: 5760
+I (724) wifi_init: tcp rx win: 5760
+I (724) wifi_init: tcp mss: 1440
+I (724) wifi_init: WiFi IRAM OP enabled
+I (734) wifi_init: WiFi RX IRAM OP enabled
+I (734) wifi_init: WiFi SLP IRAM OP enabled
+I (744) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (804) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (804) wifi:mode : sta (10:51:db:01:e6:c4)
+I (804) wifi:enable tsf
+I (814) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (814) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=0)
+I (824) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (824) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (834) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (844) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (844) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (854) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (864) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (864) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (874) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (884) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (894) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (904) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (914) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (924) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (924) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (934) wifi:state: init -> auth (0xb0)
+I (934) SAMPLE_BUS_LOG: Cliente 3 inscrito (overwrite=1)
+I (944) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 4 clientes
+I (954) wifi:state: auth -> assoc (0x0)
+I (1054) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (1054) BLE_INIT: ble controller commit:[a651979]
+I (1054) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (1064) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (1064) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (1074) NimBLE: GAP procedure initiated: stop advertising.
+
+I (1074) NimBLE: GAP procedure initiated: advertise; 
+I (1074) NimBLE: disc_mode=2
+I (1074) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (1084) NimBLE: 
+
+I (1094) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+I (1094) main_task: Returned from app_main()
+I (1954) wifi:state: assoc -> init (0x400)
+I (1964) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (1964) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 5000 ms
+I (6964) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (6964) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (6964) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (6974) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (6974) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (6984) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (6994) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (7004) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (7014) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (7014) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (7024) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (7034) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (7044) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (7054) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (7064) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (7064) wifi:state: init -> auth (0xb0)
+I (7094) wifi:state: auth -> assoc (0x0)
+I (7104) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (7104) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (7114) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (7124) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (7124) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (7134) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (7144) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (7144) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (7154) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (7164) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (7174) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (7174) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (7194) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (7204) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (7204) wifi:state: assoc -> run (0x10)
+I (7214) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (7214) wifi:(trc)phytype:CBW20-SGI, snr:39, maxRate:172, highestRateIdx:0
+W (7224) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (7234) wifi:(trc)band:2G, rate(S-MCS7, rateIdx:0), ampdu(rate:S-MCS7, schedIdx(0, stop:8)), snr:39, ampduState:wait operational
+I (7244) wifi:ifidx:0, rssi:-57, nf:-96, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (7254) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (7284) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (7284) wifi:connected with Vodafone-Casa 2GHz, aid = 4, channel 1, BW20, bssid = 94:a4:f9:43:03:9c
+I (7294) wifi:security: WPA2-PSK, phy: ax, rssi: -57, cipher(pairwise:0x3, group:0x3), pmf:0
+I (7304) wifi:pm start, type: 1, twt_start:0
+
+I (7304) wifi:pm start, type:1, aid:0x4, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (7314) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (7324) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (7334) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (7344) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (7354) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (7374) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (7374) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (7384) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (7384) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+W (9634) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (10724) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (10724) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+W (10724) DIAG: telemetry_task: 3 acordares em 10180 ms (obs=0)
+I (10734) TELEMETRY: Recurso CoAP observavel (RFC 7641) ativo em coap://<ip>:5683/telemetry
+I (10734) TELEMETRY: Cliente CoAP iniciado: coap://192.168.1.207:5683/econode/1019/telemetry (path=/econode/1019/telemetry)
+W (10754) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (10764) TELEMETRY: Amostra seq=0 confirmada (CoAP ACK, pendentes=1)
+I (10774) TELEMETRY: Amostra seq=1 confirmada (CoAP ACK, pendentes=0)
+I (11154) TELEMETRY: Amostra seq=2 confirmada (CoAP ACK, pendentes=0)
+I (16194) TELEMETRY: Amostra seq=3 confirmada (CoAP ACK, pendentes=0)
+W (21134) DIAG: telemetry_task: 3 acordares em 10410 ms (obs=0)
+I (21194) TELEMETRY: Amostra seq=4 confirmada (CoAP ACK, pendentes=0)
+I (26144) TELEMETRY: Amostra seq=5 confirmada (CoAP ACK, pendentes=0)
+W (31134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (31154) TELEMETRY: Amostra seq=6 confirmada (CoAP ACK, pendentes=0)
+I (36164) TELEMETRY: Amostra seq=7 confirmada (CoAP ACK, pendentes=0)
+W (41134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (41184) TELEMETRY: Amostra seq=8 confirmada (CoAP ACK, pendentes=0)
+I (46194) TELEMETRY: Amostra seq=9 confirmada (CoAP ACK, pendentes=0)
+W (51134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (51194) TELEMETRY: Amostra seq=10 confirmada (CoAP ACK, pendentes=0)
+I (56144) TELEMETRY: Amostra seq=11 confirmada (CoAP ACK, pendentes=0)
+W (61134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (61144) TELEMETRY: Amostra seq=12 confirmada (CoAP ACK, pendentes=0)
+I (66144) TELEMETRY: Amostra seq=13 confirmada (CoAP ACK, pendentes=0)
+W (71134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (71164) TELEMETRY: Amostra seq=14 confirmada (CoAP ACK, pendentes=0)
+I (76174) TELEMETRY: Amostra seq=15 confirmada (CoAP ACK, pendentes=0)
+W (81134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (81204) TELEMETRY: Amostra seq=16 confirmada (CoAP ACK, pendentes=0)
+I (86144) TELEMETRY: Amostra seq=17 confirmada (CoAP ACK, pendentes=0)
+W (91134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (91144) TELEMETRY: Amostra seq=18 confirmada (CoAP ACK, pendentes=0)
+I (96164) TELEMETRY: Amostra seq=19 confirmada (CoAP ACK, pendentes=0)
+W (101134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (101164) TELEMETRY: Amostra seq=20 confirmada (CoAP ACK, pendentes=0)
+I (106184) TELEMETRY: Amostra seq=21 confirmada (CoAP ACK, pendentes=0)
+W (111134) DIAG: telemetry_task: 82 acordares em 10000 ms (obs=0)
+I (111214) TELEMETRY: Amostra seq=22 confirmada (CoAP ACK, pendentes=0)
+I (116154) TELEMETRY: Amostra seq=23 confirmada (CoAP ACK, pendentes=0)
+W (121134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (121144) TELEMETRY: Amostra seq=24 confirmada (CoAP ACK, pendentes=0)
+I (126154) TELEMETRY: Amostra seq=25 confirmada (CoAP ACK, pendentes=0)
+W (131134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (131164) TELEMETRY: Amostra seq=26 confirmada (CoAP ACK, pendentes=0)
+I (136204) TELEMETRY: Amostra seq=27 confirmada (CoAP ACK, pendentes=0)
+W (141134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (141204) TELEMETRY: Amostra seq=28 confirmada (CoAP ACK, pendentes=0)
+I (146154) TELEMETRY: Amostra seq=29 confirmada (CoAP ACK, pendentes=0)
+W (151134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (151164) TELEMETRY: Amostra seq=30 confirmada (CoAP ACK, pendentes=0)
+I (156154) TELEMETRY: Amostra seq=31 confirmada (CoAP ACK, pendentes=0)
+W (161134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (178474) TELEMETRY: Amostra seq=32 confirmada (CoAP ACK, pendentes=3)
+I (178494) TELEMETRY: Amostra seq=33 confirmada (CoAP ACK, pendentes=2)
+I (178494) TELEMETRY: Amostra seq=34 confirmada (CoAP ACK, pendentes=1)
+I (178504) TELEMETRY: Amostra seq=35 confirmada (CoAP ACK, pendentes=0)
+W (178504) DIAG: telemetry_task: 1 acordares em 17370 ms (obs=0)
+I (181144) TELEMETRY: Amostra seq=36 confirmada (CoAP ACK, pendentes=0)
+I (186174) TELEMETRY: Amostra seq=37 confirmada (CoAP ACK, pendentes=0)
+W (191134) DIAG: telemetry_task: 3 acordares em 12630 ms (obs=0)
+I (191184) TELEMETRY: Amostra seq=38 confirmada (CoAP ACK, pendentes=0)
+I (196194) TELEMETRY: Amostra seq=39 confirmada (CoAP ACK, pendentes=0)
+W (201134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (201164) TELEMETRY: Amostra seq=40 confirmada (CoAP ACK, pendentes=0)
+I (206144) TELEMETRY: Amostra seq=41 confirmada (CoAP ACK, pendentes=0)
+W (211134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (211154) TELEMETRY: Amostra seq=42 confirmada (CoAP ACK, pendentes=0)
+I (216164) TELEMETRY: Amostra seq=43 confirmada (CoAP ACK, pendentes=0)
+W (221134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (221194) TELEMETRY: Amostra seq=44 confirmada (CoAP ACK, pendentes=0)
+I (226194) TELEMETRY: Amostra seq=45 confirmada (CoAP ACK, pendentes=0)
+W (231134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+W (316434) TELEMETRY: Falha/NACK na entrega CoAP (reason=0); amostra mantida para retry
+W (316544) TELEMETRY: Timeout de ACK CoAP para seq=46; mantida na fila
+I (320714) TELEMETRY: Amostra seq=46 confirmada (CoAP ACK, pendentes=17)
+I (320724) TELEMETRY: Amostra seq=47 confirmada (CoAP ACK, pendentes=16)
+I (320734) TELEMETRY: Amostra seq=48 confirmada (CoAP ACK, pendentes=15)
+I (320734) TELEMETRY: Amostra seq=49 confirmada (CoAP ACK, pendentes=14)
+I (320744) TELEMETRY: Amostra seq=50 confirmada (CoAP ACK, pendentes=13)
+I (320814) TELEMETRY: Amostra seq=51 confirmada (CoAP ACK, pendentes=12)
+I (320824) TELEMETRY: Amostra seq=52 confirmada (CoAP ACK, pendentes=11)
+I (320824) TELEMETRY: Amostra seq=53 confirmada (CoAP ACK, pendentes=10)
+I (320834) TELEMETRY: Amostra seq=54 confirmada (CoAP ACK, pendentes=9)
+I (320834) TELEMETRY: Amostra seq=55 confirmada (CoAP ACK, pendentes=8)
+I (320844) TELEMETRY: Amostra seq=56 confirmada (CoAP ACK, pendentes=7)
+I (320844) TELEMETRY: Amostra seq=57 confirmada (CoAP ACK, pendentes=6)
+I (320854) TELEMETRY: Amostra seq=58 confirmada (CoAP ACK, pendentes=5)
+I (320914) TELEMETRY: Amostra seq=59 confirmada (CoAP ACK, pendentes=4)
+I (320924) TELEMETRY: Amostra seq=60 confirmada (CoAP ACK, pendentes=3)
+I (320924) TELEMETRY: Amostra seq=61 confirmada (CoAP ACK, pendentes=2)
+I (320934) TELEMETRY: Amostra seq=62 confirmada (CoAP ACK, pendentes=1)
+I (320934) TELEMETRY: Amostra seq=63 confirmada (CoAP ACK, pendentes=0)
+W (320934) DIAG: telemetry_task: 1 acordares em 89800 ms (obs=0)
+I (321144) TELEMETRY: Amostra seq=64 confirmada (CoAP ACK, pendentes=0)
+I (326154) TELEMETRY: Amostra seq=65 confirmada (CoAP ACK, pendentes=0)
+W (331134) DIAG: telemetry_task: 3 acordares em 10190 ms (obs=0)
+I (331154) TELEMETRY: Amostra seq=66 confirmada (CoAP ACK, pendentes=0)
+I (336174) TELEMETRY: Amostra seq=67 confirmada (CoAP ACK, pendentes=0)
+W (341134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (341194) TELEMETRY: Amostra seq=68 confirmada (CoAP ACK, pendentes=0)
+I (346144) TELEMETRY: Amostra seq=69 confirmada (CoAP ACK, pendentes=0)
+W (351134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (351224) TELEMETRY: Amostra seq=70 confirmada (CoAP ACK, pendentes=0)
+I (356164) TELEMETRY: Amostra seq=71 confirmada (CoAP ACK, pendentes=0)
+W (361134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (361154) TELEMETRY: Amostra seq=72 confirmada (CoAP ACK, pendentes=0)
+I (366174) TELEMETRY: Amostra seq=73 confirmada (CoAP ACK, pendentes=0)
+W (371134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (371194) TELEMETRY: Amostra seq=74 confirmada (CoAP ACK, pendentes=0)
+I (376144) TELEMETRY: Amostra seq=75 confirmada (CoAP ACK, pendentes=0)
+W (381134) DIAG: telemetry_task: 2 acordares em 10000 ms (obs=0)
+I (381144) TELEMETRY: Amostra seq=76 confirmada (CoAP ACK, pendentes=0)
+I (386154) TELEMETRY: Amostra seq=77 confirmada (CoAP ACK, pendentes=0)
+W (391134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (391164) TELEMETRY: Amostra seq=78 confirmada (CoAP ACK, pendentes=0)
+I (396184) TELEMETRY: Amostra seq=79 confirmada (CoAP ACK, pendentes=0)
+W (401134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (401194) TELEMETRY: Amostra seq=80 confirmada (CoAP ACK, pendentes=0)
+I (406234) TELEMETRY: Amostra seq=81 confirmada (CoAP ACK, pendentes=0)
+W (411134) DIAG: telemetry_task: 99 acordares em 10000 ms (obs=1)
+I (411154) TELEMETRY: Amostra seq=82 confirmada (CoAP ACK, pendentes=0)
+I (416144) TELEMETRY: Amostra seq=83 confirmada (CoAP ACK, pendentes=0)
+W (421134) DIAG: telemetry_task: 101 acordares em 10000 ms (obs=1)
+I (421184) TELEMETRY: Amostra seq=84 confirmada (CoAP ACK, pendentes=0)
+I (426184) TELEMETRY: Amostra seq=85 confirmada (CoAP ACK, pendentes=0)
+W (431134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (431204) TELEMETRY: Amostra seq=86 confirmada (CoAP ACK, pendentes=0)
+I (436214) TELEMETRY: Amostra seq=87 confirmada (CoAP ACK, pendentes=0)
+W (441134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (441154) TELEMETRY: Amostra seq=88 confirmada (CoAP ACK, pendentes=0)
+I (446154) TELEMETRY: Amostra seq=89 confirmada (CoAP ACK, pendentes=0)
+W (451134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (451204) TELEMETRY: Amostra seq=90 confirmada (CoAP ACK, pendentes=0)
+I (456194) TELEMETRY: Amostra seq=91 confirmada (CoAP ACK, pendentes=0)
+W (461134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (461204) TELEMETRY: Amostra seq=92 confirmada (CoAP ACK, pendentes=0)
+I (466144) TELEMETRY: Amostra seq=93 confirmada (CoAP ACK, pendentes=0)
+W (471134) DIAG: telemetry_task: 100 acordares em 10000 ms (obs=1)
+I (471154) TELEMETRY: Amostra seq=94 confirmada (CoAP ACK, pendentes=0)
+W (475454) TELEMETRY: Falha/NACK na entrega CoAP (reason=0); amostra mantida para retry
+I (476164) TELEMETRY: Amostra seq=95 confirmada (CoAP ACK, pendentes=0)

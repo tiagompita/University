@@ -1,0 +1,841 @@
+14:31:10.412 START servidor UDP 5683 (pid 35024)
+14:40:46.733 192.168.1.68:62060 CON 0.02 mid=49158 token=ddc6160d00517a92 path=/econode/1019/telemetry seq=0 fv=2 bat=100 
+14:40:46.743 192.168.1.68:62060 CON 0.02 mid=49159 token=4de3f64ce8200666 path=/econode/1019/telemetry seq=1 fv=2 bat=100 
+14:40:46.747 192.168.1.68:62060 CON 0.02 mid=49160 token=69e07922869eb62a path=/econode/1019/telemetry seq=2 fv=2 bat=100 
+14:40:48.348 192.168.1.68:62060 CON 0.02 mid=49161 token=a70c124bdc7a0d4e path=/econode/1019/telemetry seq=3 fv=2 bat=100 
+14:40:53.366 192.168.1.68:62060 CON 0.02 mid=49162 token=e9dd8ad89652fd28 path=/econode/1019/telemetry seq=4 fv=2 bat=100 
+14:40:58.310 192.168.1.68:62060 CON 0.02 mid=49163 token=e71d62f9a76846e8 path=/econode/1019/telemetry seq=5 fv=2 bat=100 
+14:41:03.321 192.168.1.68:62060 CON 0.02 mid=49164 token=18b155220aa02038 path=/econode/1019/telemetry seq=6 fv=2 bat=100 
+14:41:03.690 ===== CAPTURA A 480 s COM RESET
+14:41:16.004 192.168.1.68:62591 CON 0.02 mid=39886 token=303a6812d798bb32 path=/econode/1019/telemetry seq=0 fv=2 bat=100 DUP_SEQ(token anterior ddc6160d00517a92)
+14:41:16.022 192.168.1.68:62591 CON 0.02 mid=39887 token=b140af6d70ae3e52 path=/econode/1019/telemetry seq=1 fv=2 bat=100 DUP_SEQ(token anterior 4de3f64ce8200666)
+14:41:16.405 192.168.1.68:62591 CON 0.02 mid=39888 token=b93b827d824dd008 path=/econode/1019/telemetry seq=2 fv=2 bat=100 DUP_SEQ(token anterior 69e07922869eb62a)
+14:41:21.443 192.168.1.68:62591 CON 0.02 mid=39889 token=ac96b1f1eda83b9b path=/econode/1019/telemetry seq=3 fv=2 bat=100 DUP_SEQ(token anterior a70c124bdc7a0d4e)
+14:41:26.440 192.168.1.68:62591 CON 0.02 mid=39890 token=5990a13588e48270 path=/econode/1019/telemetry seq=4 fv=2 bat=100 DUP_SEQ(token anterior e9dd8ad89652fd28)
+14:41:31.394 192.168.1.68:62591 CON 0.02 mid=39891 token=4ef46bf735347f1d path=/econode/1019/telemetry seq=5 fv=2 bat=100 DUP_SEQ(token anterior e71d62f9a76846e8)
+14:41:36.395 192.168.1.68:62591 CON 0.02 mid=39892 token=e6e55ee1ee596563 path=/econode/1019/telemetry seq=6 fv=2 bat=100 DUP_SEQ(token anterior 18b155220aa02038)
+14:41:41.409 192.168.1.68:62591 CON 0.02 mid=39893 token=a39c076d6ce27270 path=/econode/1019/telemetry seq=7 fv=2 bat=100 
+14:41:46.409 192.168.1.68:62591 CON 0.02 mid=39894 token=bba6e5cf1239e678 path=/econode/1019/telemetry seq=8 fv=2 bat=100 
+14:41:51.427 192.168.1.68:62591 CON 0.02 mid=39895 token=8589c6c8c98c5c93 path=/econode/1019/telemetry seq=9 fv=2 bat=100 
+14:41:56.446 192.168.1.68:62591 CON 0.02 mid=39896 token=64f86104dba52367 path=/econode/1019/telemetry seq=10 fv=2 bat=100 
+14:42:01.394 192.168.1.68:62591 CON 0.02 mid=39897 token=13f5936517021c26 path=/econode/1019/telemetry seq=11 fv=2 bat=100 
+14:42:06.394 192.168.1.68:62591 CON 0.02 mid=39898 token=816b0481489e609e path=/econode/1019/telemetry seq=12 fv=2 bat=100 
+14:42:11.394 192.168.1.68:62591 CON 0.02 mid=39899 token=f017adee466f812e path=/econode/1019/telemetry seq=13 fv=2 bat=100 
+14:42:13.799 ===== T4: OBSERVE 40 s com cancelamento
+14:42:16.412 192.168.1.68:62591 CON 0.02 mid=39900 token=aea351f8fb524f01 path=/econode/1019/telemetry seq=14 fv=2 bat=100 
+14:42:21.429 192.168.1.68:62591 CON 0.02 mid=39901 token=ddde57df2a0ac1f8 path=/econode/1019/telemetry seq=15 fv=2 bat=100 
+14:42:26.447 192.168.1.68:62591 CON 0.02 mid=39902 token=10e537173a0a68b2 path=/econode/1019/telemetry seq=16 fv=2 bat=100 
+14:42:31.396 192.168.1.68:62591 CON 0.02 mid=39903 token=03e0395066f6352c path=/econode/1019/telemetry seq=17 fv=2 bat=100 
+14:42:36.397 192.168.1.68:62591 CON 0.02 mid=39904 token=6765ea91db8f24c2 path=/econode/1019/telemetry seq=18 fv=2 bat=100 
+14:42:41.398 192.168.1.68:62591 CON 0.02 mid=39905 token=832ee00e1a4439f9 path=/econode/1019/telemetry seq=19 fv=2 bat=100 
+14:42:46.415 192.168.1.68:62591 CON 0.02 mid=39906 token=211fc78526182b56 path=/econode/1019/telemetry seq=20 fv=2 bat=100 
+14:42:51.432 192.168.1.68:62591 CON 0.02 mid=39907 token=6d6d48046690a9ff path=/econode/1019/telemetry seq=21 fv=2 bat=100 
+14:42:56.452 192.168.1.68:62591 CON 0.02 mid=39908 token=082600f4a04ad69b path=/econode/1019/telemetry seq=22 fv=2 bat=100 
+14:43:01.394 192.168.1.68:62591 CON 0.02 mid=39909 token=8b276907a7316897 path=/econode/1019/telemetry seq=23 fv=2 bat=100 
+14:43:06.395 192.168.1.68:62591 CON 0.02 mid=39910 token=be5ff56fa8254aae path=/econode/1019/telemetry seq=24 fv=2 bat=100 
+14:43:11.400 192.168.1.68:62591 CON 0.02 mid=39911 token=a25089e569b887e7 path=/econode/1019/telemetry seq=25 fv=2 bat=100 
+14:43:16.418 192.168.1.68:62591 CON 0.02 mid=39912 token=c709f4862e9cb8cd path=/econode/1019/telemetry seq=26 fv=2 bat=100 
+14:43:21.436 192.168.1.68:62591 CON 0.02 mid=39913 token=57c6b229c2fb597a path=/econode/1019/telemetry seq=27 fv=2 bat=100 
+14:43:26.454 192.168.1.68:62591 CON 0.02 mid=39914 token=60accc8df02d46de path=/econode/1019/telemetry seq=28 fv=2 bat=100 
+14:43:31.395 192.168.1.68:62591 CON 0.02 mid=39915 token=a217a53688c65671 path=/econode/1019/telemetry seq=29 fv=2 bat=100 
+14:43:36.395 192.168.1.68:62591 CON 0.02 mid=39916 token=b275d73931d4ca23 path=/econode/1019/telemetry seq=30 fv=2 bat=100 
+14:43:41.404 192.168.1.68:62591 CON 0.02 mid=39917 token=cbc134274a827780 path=/econode/1019/telemetry seq=31 fv=2 bat=100 
+14:43:43.800 ===== SERVIDOR PARADO
+14:43:43.802 ===== T2: paragem de 15 s
+14:43:58.937 START servidor UDP 5683 (pid 21416)
+14:43:59.848 ===== T2: servidor de volta
+14:44:03.727 192.168.1.68:62591 CON 0.02 mid=39918 token=28cdb1d12e16b0b9 path=/econode/1019/telemetry seq=32 fv=2 bat=100 
+14:44:03.734 192.168.1.68:62591 CON 0.02 mid=39919 token=3cefe72118f6dddc path=/econode/1019/telemetry seq=33 fv=2 bat=100 
+14:44:03.745 192.168.1.68:62591 CON 0.02 mid=39920 token=1e14b87635408843 path=/econode/1019/telemetry seq=34 fv=2 bat=100 
+14:44:03.750 192.168.1.68:62591 CON 0.02 mid=39921 token=2614350bab50bc4e path=/econode/1019/telemetry seq=35 fv=2 bat=100 
+14:44:06.396 192.168.1.68:62591 CON 0.02 mid=39922 token=0fad4721f574c694 path=/econode/1019/telemetry seq=36 fv=2 bat=100 
+14:44:11.407 192.168.1.68:62591 CON 0.02 mid=39923 token=1da2373454c7f793 path=/econode/1019/telemetry seq=37 fv=2 bat=100 
+14:44:16.424 192.168.1.68:62591 CON 0.02 mid=39924 token=87193234a5b4533c path=/econode/1019/telemetry seq=38 fv=2 bat=100 
+14:44:21.442 192.168.1.68:62591 CON 0.02 mid=39925 token=0ee90ace5b37c842 path=/econode/1019/telemetry seq=39 fv=2 bat=100 
+14:44:26.395 192.168.1.68:62591 CON 0.02 mid=39926 token=d47ac0077204cad2 path=/econode/1019/telemetry seq=40 fv=2 bat=100 
+14:44:31.394 192.168.1.68:62591 CON 0.02 mid=39927 token=a684941a9fda97c1 path=/econode/1019/telemetry seq=41 fv=2 bat=100 
+14:44:36.395 192.168.1.68:62591 CON 0.02 mid=39928 token=21704fa791581850 path=/econode/1019/telemetry seq=42 fv=2 bat=100 
+14:44:41.410 192.168.1.68:62591 CON 0.02 mid=39929 token=581da59f7f963316 path=/econode/1019/telemetry seq=43 fv=2 bat=100 
+14:44:46.427 192.168.1.68:62591 CON 0.02 mid=39930 token=6cfa21ae65cdcc3b path=/econode/1019/telemetry seq=44 fv=2 bat=100 
+14:44:51.446 192.168.1.68:62591 CON 0.02 mid=39931 token=0197c0140bf1bced path=/econode/1019/telemetry seq=45 fv=2 bat=100 
+14:44:53.800 ===== SERVIDOR PARADO
+14:44:53.802 ===== T1: paragem de 90 s
+14:46:23.915 START servidor UDP 5683 (pid 412)
+14:46:24.834 ===== T1: servidor de volta
+14:46:25.968 192.168.1.68:62591 CON 0.02 mid=39933 token=49630c878a3c69ec path=/econode/1019/telemetry seq=46 fv=2 bat=100 
+14:46:25.975 192.168.1.68:62591 CON 0.02 mid=39934 token=01ca915feb22efe2 path=/econode/1019/telemetry seq=47 fv=2 bat=100 
+14:46:25.980 192.168.1.68:62591 CON 0.02 mid=39935 token=af1c64a843709106 path=/econode/1019/telemetry seq=48 fv=2 bat=100 
+14:46:25.987 192.168.1.68:62591 CON 0.02 mid=39936 token=47b14cf18b6df0fc path=/econode/1019/telemetry seq=49 fv=2 bat=100 
+14:46:25.993 192.168.1.68:62591 CON 0.02 mid=39937 token=50d6313dece3af03 path=/econode/1019/telemetry seq=50 fv=2 bat=100 
+14:46:26.062 192.168.1.68:62591 CON 0.02 mid=39938 token=8a1b11630e27739e path=/econode/1019/telemetry seq=51 fv=2 bat=100 
+14:46:26.070 192.168.1.68:62591 CON 0.02 mid=39939 token=40154cb4c205edab path=/econode/1019/telemetry seq=52 fv=2 bat=100 
+14:46:26.078 192.168.1.68:62591 CON 0.02 mid=39940 token=3f048afcc1e49767 path=/econode/1019/telemetry seq=53 fv=2 bat=100 
+14:46:26.084 192.168.1.68:62591 CON 0.02 mid=39941 token=28aa522999b35449 path=/econode/1019/telemetry seq=54 fv=2 bat=100 
+14:46:26.089 192.168.1.68:62591 CON 0.02 mid=39942 token=1bce56408bffe82e path=/econode/1019/telemetry seq=55 fv=2 bat=100 
+14:46:26.093 192.168.1.68:62591 CON 0.02 mid=39943 token=b8426776efa5c6be path=/econode/1019/telemetry seq=56 fv=2 bat=100 
+14:46:26.098 192.168.1.68:62591 CON 0.02 mid=39944 token=e2e9822088596a53 path=/econode/1019/telemetry seq=57 fv=2 bat=100 
+14:46:26.103 192.168.1.68:62591 CON 0.02 mid=39945 token=546883a54fc8d1b5 path=/econode/1019/telemetry seq=58 fv=2 bat=100 
+14:46:26.165 192.168.1.68:62591 CON 0.02 mid=39946 token=7d2c2a7a866c34dc path=/econode/1019/telemetry seq=59 fv=2 bat=100 
+14:46:26.171 192.168.1.68:62591 CON 0.02 mid=39947 token=beb7aac4424f4114 path=/econode/1019/telemetry seq=60 fv=2 bat=100 
+14:46:26.176 192.168.1.68:62591 CON 0.02 mid=39948 token=e627589ed10130cb path=/econode/1019/telemetry seq=61 fv=2 bat=100 
+14:46:26.181 192.168.1.68:62591 CON 0.02 mid=39949 token=c4adcb438685637f path=/econode/1019/telemetry seq=62 fv=2 bat=100 
+14:46:26.186 192.168.1.68:62591 CON 0.02 mid=39950 token=18b6e37859546c5b path=/econode/1019/telemetry seq=63 fv=2 bat=100 
+14:46:26.394 192.168.1.68:62591 CON 0.02 mid=39951 token=8313022e16b98368 path=/econode/1019/telemetry seq=64 fv=2 bat=100 
+14:46:31.395 192.168.1.68:62591 CON 0.02 mid=39952 token=6d9745b8af4e6bd9 path=/econode/1019/telemetry seq=65 fv=2 bat=100 
+14:46:36.405 192.168.1.68:62591 CON 0.02 mid=39953 token=b80fb159a29cb154 path=/econode/1019/telemetry seq=66 fv=2 bat=100 
+14:46:41.423 192.168.1.68:62591 CON 0.02 mid=39954 token=2fbb9bcfb76991d0 path=/econode/1019/telemetry seq=67 fv=2 bat=100 
+14:46:46.440 192.168.1.68:62591 CON 0.02 mid=39955 token=ae2207c541a94e83 path=/econode/1019/telemetry seq=68 fv=2 bat=100 
+14:46:51.394 192.168.1.68:62591 CON 0.02 mid=39956 token=390346336cc10372 path=/econode/1019/telemetry seq=69 fv=2 bat=100 
+14:46:56.444 192.168.1.68:62591 CON 0.02 mid=39957 token=9c0a36294fde0b88 path=/econode/1019/telemetry seq=70 fv=2 bat=100 
+14:47:01.401 192.168.1.68:62591 CON 0.02 mid=39958 token=08453208d625d91a path=/econode/1019/telemetry seq=71 fv=2 bat=100 
+14:47:06.408 192.168.1.68:62591 CON 0.02 mid=39959 token=121ae951c4c032e4 path=/econode/1019/telemetry seq=72 fv=2 bat=100 
+14:47:11.426 192.168.1.68:62591 CON 0.02 mid=39960 token=3d616ed7b6fa0113 path=/econode/1019/telemetry seq=73 fv=2 bat=100 
+14:47:16.443 192.168.1.68:62591 CON 0.02 mid=39961 token=221b181f210f28fa path=/econode/1019/telemetry seq=74 fv=2 bat=100 
+14:47:21.393 192.168.1.68:62591 CON 0.02 mid=39962 token=7ac02de7ebf58c79 path=/econode/1019/telemetry seq=75 fv=2 bat=100 
+14:47:23.795 ===== T9: OBSERVE 20 s e sai sem cancelar
+14:47:26.397 192.168.1.68:62591 CON 0.02 mid=39963 token=c67e8dc7f94d6aaf path=/econode/1019/telemetry seq=76 fv=2 bat=100 
+14:47:31.401 192.168.1.68:62591 CON 0.02 mid=39964 token=29f53904306e5cd3 path=/econode/1019/telemetry seq=77 fv=2 bat=100 
+14:47:36.411 192.168.1.68:62591 CON 0.02 mid=39965 token=493376b3857f7942 path=/econode/1019/telemetry seq=78 fv=2 bat=100 
+14:47:41.429 192.168.1.68:62591 CON 0.02 mid=39966 token=97f778ba7759bdf3 path=/econode/1019/telemetry seq=79 fv=2 bat=100 
+14:47:46.447 192.168.1.68:62591 CON 0.02 mid=39967 token=4b74e391dded89ea path=/econode/1019/telemetry seq=80 fv=2 bat=100 
+14:47:51.466 192.168.1.68:62591 CON 0.02 mid=39968 token=09240916ce7b3c5e path=/econode/1019/telemetry seq=81 fv=2 bat=100 
+14:47:56.396 192.168.1.68:62591 CON 0.02 mid=39969 token=c5289eef301b8f5a path=/econode/1019/telemetry seq=82 fv=2 bat=100 
+14:48:01.398 192.168.1.68:62591 CON 0.02 mid=39970 token=2f49597a7f7332b4 path=/econode/1019/telemetry seq=83 fv=2 bat=100 
+14:48:06.415 192.168.1.68:62591 CON 0.02 mid=39971 token=56b047943ba74a67 path=/econode/1019/telemetry seq=84 fv=2 bat=100 
+14:48:11.432 192.168.1.68:62591 CON 0.02 mid=39972 token=724dbe750ec26783 path=/econode/1019/telemetry seq=85 fv=2 bat=100 
+14:48:16.450 192.168.1.68:62591 CON 0.02 mid=39973 token=ebb8549f6c616924 path=/econode/1019/telemetry seq=86 fv=2 bat=100 
+14:48:21.447 192.168.1.68:62591 CON 0.02 mid=39974 token=dc095a5df437c282 path=/econode/1019/telemetry seq=87 fv=2 bat=100 
+14:48:26.399 192.168.1.68:62591 CON 0.02 mid=39975 token=aab526a748003877 path=/econode/1019/telemetry seq=88 fv=2 bat=100 
+14:48:31.400 192.168.1.68:62591 CON 0.02 mid=39976 token=ebbf0145fbf34e40 path=/econode/1019/telemetry seq=89 fv=2 bat=100 
+14:48:36.418 192.168.1.68:62591 CON 0.02 mid=39977 token=a940da3af7584d6f path=/econode/1019/telemetry seq=90 fv=2 bat=100 
+14:48:41.436 192.168.1.68:62591 CON 0.02 mid=39978 token=3179f5c21e33405d path=/econode/1019/telemetry seq=91 fv=2 bat=100 
+14:48:46.453 192.168.1.68:62591 CON 0.02 mid=39979 token=e9625a1ba2ea4d7c path=/econode/1019/telemetry seq=92 fv=2 bat=100 
+14:48:51.395 192.168.1.68:62591 CON 0.02 mid=39980 token=3ff4b41169aefa85 path=/econode/1019/telemetry seq=93 fv=2 bat=100 
+14:48:56.395 192.168.1.68:62591 CON 0.02 mid=39981 token=e856f885630607b1 path=/econode/1019/telemetry seq=94 fv=2 bat=100 
+14:49:01.404 192.168.1.68:62591 CON 0.02 mid=39982 token=518ebcb3fd594312 path=/econode/1019/telemetry seq=95 fv=2 bat=100 
+14:49:05.354 ===== FIM DA CAPTURA A
+14:49:06.421 192.168.1.68:62591 CON 0.02 mid=39983 token=4fa31f19f0e1873b path=/econode/1019/telemetry seq=96 fv=2 bat=100 
+14:49:11.438 192.168.1.68:62591 CON 0.02 mid=39984 token=9d1d7bf4b59a43f0 path=/econode/1019/telemetry seq=97 fv=2 bat=100 
+14:49:16.393 192.168.1.68:62591 CON 0.02 mid=39985 token=6f13037f4f2d6283 path=/econode/1019/telemetry seq=98 fv=2 bat=100 
+14:49:21.393 192.168.1.68:62591 CON 0.02 mid=39986 token=216007c133c3cf91 path=/econode/1019/telemetry seq=99 fv=2 bat=100 
+14:49:26.395 192.168.1.68:62591 CON 0.02 mid=39987 token=d127931ae32bf783 path=/econode/1019/telemetry seq=100 fv=2 bat=100 
+14:49:31.407 192.168.1.68:62591 CON 0.02 mid=39988 token=d59b93785b4580be path=/econode/1019/telemetry seq=101 fv=2 bat=100 
+14:49:36.425 192.168.1.68:62591 CON 0.02 mid=39989 token=97e7432bc143f909 path=/econode/1019/telemetry seq=102 fv=2 bat=100 
+14:49:41.442 192.168.1.68:62591 CON 0.02 mid=39990 token=0fef4925333ea08b path=/econode/1019/telemetry seq=103 fv=2 bat=100 
+14:49:46.394 192.168.1.68:62591 CON 0.02 mid=39991 token=f66d9dcbc1fd55d4 path=/econode/1019/telemetry seq=104 fv=2 bat=100 
+14:49:51.393 192.168.1.68:62591 CON 0.02 mid=39992 token=89b73f33696f79cd path=/econode/1019/telemetry seq=105 fv=2 bat=100 
+14:49:56.394 192.168.1.68:62591 CON 0.02 mid=39993 token=99ef5bfce2d5544c path=/econode/1019/telemetry seq=106 fv=2 bat=100 
+14:50:01.410 192.168.1.68:62591 CON 0.02 mid=39994 token=0ed42ae4ef3e4106 path=/econode/1019/telemetry seq=107 fv=2 bat=100 
+14:50:06.427 192.168.1.68:62591 CON 0.02 mid=39995 token=e65448b2d9afe23c path=/econode/1019/telemetry seq=108 fv=2 bat=100 
+14:50:11.445 192.168.1.68:62591 CON 0.02 mid=39996 token=3c13768c2ad2a920 path=/econode/1019/telemetry seq=109 fv=2 bat=100 
+14:50:16.395 192.168.1.68:62591 CON 0.02 mid=39997 token=8cc0674d321ea0b1 path=/econode/1019/telemetry seq=110 fv=2 bat=100 
+14:50:21.395 192.168.1.68:62591 CON 0.02 mid=39998 token=2cdc037bd1ad0c4d path=/econode/1019/telemetry seq=111 fv=2 bat=100 
+14:50:26.395 192.168.1.68:62591 CON 0.02 mid=39999 token=9aaf30f88101125f path=/econode/1019/telemetry seq=112 fv=2 bat=100 
+14:50:31.415 192.168.1.68:62591 CON 0.02 mid=40000 token=7571b8c427a343eb path=/econode/1019/telemetry seq=113 fv=2 bat=100 
+14:50:36.430 192.168.1.68:62591 CON 0.02 mid=40001 token=281a37362fe8bc23 path=/econode/1019/telemetry seq=114 fv=2 bat=100 
+14:50:41.448 192.168.1.68:62591 CON 0.02 mid=40002 token=240bae40b87d12fc path=/econode/1019/telemetry seq=115 fv=2 bat=100 
+14:50:46.395 192.168.1.68:62591 CON 0.02 mid=40003 token=95660bb255b91d00 path=/econode/1019/telemetry seq=116 fv=2 bat=100 
+14:50:51.393 192.168.1.68:62591 CON 0.02 mid=40004 token=27e29ddb6b411660 path=/econode/1019/telemetry seq=117 fv=2 bat=100 
+14:50:56.399 192.168.1.68:62591 CON 0.02 mid=40005 token=fcdaccc1b6b2f6b6 path=/econode/1019/telemetry seq=118 fv=2 bat=100 
+14:51:01.416 192.168.1.68:62591 CON 0.02 mid=40006 token=2242d7e9cabce5e7 path=/econode/1019/telemetry seq=119 fv=2 bat=100 
+14:51:06.434 192.168.1.68:62591 CON 0.02 mid=40007 token=b11183c1860f1d87 path=/econode/1019/telemetry seq=120 fv=2 bat=100 
+14:51:11.451 192.168.1.68:62591 CON 0.02 mid=40008 token=29b76a4d4801f615 path=/econode/1019/telemetry seq=121 fv=2 bat=100 
+14:51:16.393 192.168.1.68:62591 CON 0.02 mid=40009 token=6e994c3802927ced path=/econode/1019/telemetry seq=122 fv=2 bat=100 
+14:51:21.395 192.168.1.68:62591 CON 0.02 mid=40010 token=c80045c4184ab574 path=/econode/1019/telemetry seq=123 fv=2 bat=100 
+14:51:26.401 192.168.1.68:62591 CON 0.02 mid=40011 token=f2678122bdb364c5 path=/econode/1019/telemetry seq=124 fv=2 bat=100 
+14:51:31.421 192.168.1.68:62591 CON 0.02 mid=40012 token=f3833c0916d9c63e path=/econode/1019/telemetry seq=125 fv=2 bat=100 
+14:51:36.437 192.168.1.68:62591 CON 0.02 mid=40013 token=5f2b93e1f02d9a3c path=/econode/1019/telemetry seq=126 fv=2 bat=100 
+14:51:41.456 192.168.1.68:62591 CON 0.02 mid=40014 token=b60b7d9865255054 path=/econode/1019/telemetry seq=127 fv=2 bat=100 
+14:51:46.394 192.168.1.68:62591 CON 0.02 mid=40015 token=9ecadbf728b3ed07 path=/econode/1019/telemetry seq=128 fv=2 bat=100 
+14:51:51.397 192.168.1.68:62591 CON 0.02 mid=40016 token=ddda5f0322a8c226 path=/econode/1019/telemetry seq=129 fv=2 bat=100 
+14:51:56.404 192.168.1.68:62591 CON 0.02 mid=40017 token=ff4629d27502f3fe path=/econode/1019/telemetry seq=130 fv=2 bat=100 
+14:52:01.424 192.168.1.68:62591 CON 0.02 mid=40018 token=a86d6af62d03a170 path=/econode/1019/telemetry seq=131 fv=2 bat=100 
+14:52:06.440 192.168.1.68:62591 CON 0.02 mid=40019 token=595b48cfb02e84b0 path=/econode/1019/telemetry seq=132 fv=2 bat=100 
+14:52:11.394 192.168.1.68:62591 CON 0.02 mid=40020 token=d483308cb0fe4ac2 path=/econode/1019/telemetry seq=133 fv=2 bat=100 
+14:52:16.394 192.168.1.68:62591 CON 0.02 mid=40021 token=8a8e383e1e07b712 path=/econode/1019/telemetry seq=134 fv=2 bat=100 
+14:52:21.398 192.168.1.68:62591 CON 0.02 mid=40022 token=fc9c51b8b4e394ba path=/econode/1019/telemetry seq=135 fv=2 bat=100 
+14:52:26.408 192.168.1.68:62591 CON 0.02 mid=40023 token=cf0f2df85450200f path=/econode/1019/telemetry seq=136 fv=2 bat=100 
+14:52:31.426 192.168.1.68:62591 CON 0.02 mid=40024 token=bddc400284ad1b42 path=/econode/1019/telemetry seq=137 fv=2 bat=100 
+14:52:36.444 192.168.1.68:62591 CON 0.02 mid=40025 token=56299601bba9026c path=/econode/1019/telemetry seq=138 fv=2 bat=100 
+14:52:41.394 192.168.1.68:62591 CON 0.02 mid=40026 token=346d9403f3005272 path=/econode/1019/telemetry seq=139 fv=2 bat=100 
+14:52:46.393 192.168.1.68:62591 CON 0.02 mid=40027 token=a8dd2ab4f14c11ac path=/econode/1019/telemetry seq=140 fv=2 bat=100 
+14:52:51.394 192.168.1.68:62591 CON 0.02 mid=40028 token=892ddbae2a943f1d path=/econode/1019/telemetry seq=141 fv=2 bat=100 
+14:52:56.411 192.168.1.68:62591 CON 0.02 mid=40029 token=5e109cd35ec82bfe path=/econode/1019/telemetry seq=142 fv=2 bat=100 
+14:53:01.428 192.168.1.68:62591 CON 0.02 mid=40030 token=9dd60b9fdc293b9f path=/econode/1019/telemetry seq=143 fv=2 bat=100 
+14:53:06.446 192.168.1.68:62591 CON 0.02 mid=40031 token=ed20c8be6ad847c7 path=/econode/1019/telemetry seq=144 fv=2 bat=100 
+14:53:11.394 192.168.1.68:62591 CON 0.02 mid=40032 token=3b442abaca6e74cc path=/econode/1019/telemetry seq=145 fv=2 bat=100 
+14:53:16.394 192.168.1.68:62591 CON 0.02 mid=40033 token=804dee1daf71aba9 path=/econode/1019/telemetry seq=146 fv=2 bat=100 
+14:53:21.397 192.168.1.68:62591 CON 0.02 mid=40034 token=3aeb01bc0a4b90fc path=/econode/1019/telemetry seq=147 fv=2 bat=100 
+14:53:26.414 192.168.1.68:62591 CON 0.02 mid=40035 token=1b728649decd902d path=/econode/1019/telemetry seq=148 fv=2 bat=100 
+14:53:31.432 192.168.1.68:62591 CON 0.02 mid=40036 token=f42c8aa3702af536 path=/econode/1019/telemetry seq=149 fv=2 bat=100 
+14:53:36.450 192.168.1.68:62591 CON 0.02 mid=40037 token=ba442c38c0768410 path=/econode/1019/telemetry seq=150 fv=2 bat=100 
+14:53:41.396 192.168.1.68:62591 CON 0.02 mid=40038 token=c985a6a2cf19778f path=/econode/1019/telemetry seq=151 fv=2 bat=100 
+14:53:46.393 192.168.1.68:62591 CON 0.02 mid=40039 token=5695bdf5ec20fc45 path=/econode/1019/telemetry seq=152 fv=2 bat=100 
+14:53:51.400 192.168.1.68:62591 CON 0.02 mid=40040 token=3a88f2ebce86c162 path=/econode/1019/telemetry seq=153 fv=2 bat=100 
+14:53:56.417 192.168.1.68:62591 CON 0.02 mid=40041 token=49aa3fb6266d522e path=/econode/1019/telemetry seq=154 fv=2 bat=100 
+14:54:01.435 192.168.1.68:62591 CON 0.02 mid=40042 token=62a5276044ff8e31 path=/econode/1019/telemetry seq=155 fv=2 bat=100 
+14:54:06.452 192.168.1.68:62591 CON 0.02 mid=40043 token=867ee858efac5675 path=/econode/1019/telemetry seq=156 fv=2 bat=100 
+14:54:11.394 192.168.1.68:62591 CON 0.02 mid=40044 token=2190c89352b05e94 path=/econode/1019/telemetry seq=157 fv=2 bat=100 
+14:54:16.395 192.168.1.68:62591 CON 0.02 mid=40045 token=82678b9cc9d41ba7 path=/econode/1019/telemetry seq=158 fv=2 bat=100 
+14:54:21.403 192.168.1.68:62591 CON 0.02 mid=40046 token=d25debf8ceef27eb path=/econode/1019/telemetry seq=159 fv=2 bat=100 
+14:54:26.421 192.168.1.68:62591 CON 0.02 mid=40047 token=72e5d420ba0b17fe path=/econode/1019/telemetry seq=160 fv=2 bat=100 
+14:54:31.440 192.168.1.68:62591 CON 0.02 mid=40048 token=6bbcbb24dd7b41b4 path=/econode/1019/telemetry seq=161 fv=2 bat=100 
+14:54:36.393 192.168.1.68:62591 CON 0.02 mid=40049 token=4a33435bf1b0a136 path=/econode/1019/telemetry seq=162 fv=2 bat=100 
+14:54:41.394 192.168.1.68:62591 CON 0.02 mid=40050 token=a3dc4361ec775662 path=/econode/1019/telemetry seq=163 fv=2 bat=100 
+14:54:46.396 192.168.1.68:62591 CON 0.02 mid=40051 token=d6bd34bebb416dc5 path=/econode/1019/telemetry seq=164 fv=2 bat=100 
+14:54:51.408 192.168.1.68:62591 CON 0.02 mid=40052 token=e44603d5a00f54e0 path=/econode/1019/telemetry seq=165 fv=2 bat=100 
+14:54:56.424 192.168.1.68:62591 CON 0.02 mid=40053 token=96b4f2704cab4574 path=/econode/1019/telemetry seq=166 fv=2 bat=100 
+14:55:01.441 192.168.1.68:62591 CON 0.02 mid=40054 token=08acd5de99f057a2 path=/econode/1019/telemetry seq=167 fv=2 bat=100 
+14:55:06.394 192.168.1.68:62591 CON 0.02 mid=40055 token=d7a96480f3037da6 path=/econode/1019/telemetry seq=168 fv=2 bat=100 
+14:55:11.394 192.168.1.68:62591 CON 0.02 mid=40056 token=122d8790a6ef0f28 path=/econode/1019/telemetry seq=169 fv=2 bat=100 
+14:55:16.394 192.168.1.68:62591 CON 0.02 mid=40057 token=671bb2b3051b097c path=/econode/1019/telemetry seq=170 fv=2 bat=100 
+14:55:21.411 192.168.1.68:62591 CON 0.02 mid=40058 token=478548a61e7c425e path=/econode/1019/telemetry seq=171 fv=2 bat=100 
+14:55:26.429 192.168.1.68:62591 CON 0.02 mid=40059 token=69eb6f68e711e9af path=/econode/1019/telemetry seq=172 fv=2 bat=100 
+14:55:31.445 192.168.1.68:62591 CON 0.02 mid=40060 token=23c51db1f7f0221c path=/econode/1019/telemetry seq=173 fv=2 bat=100 
+14:55:36.394 192.168.1.68:62591 CON 0.02 mid=40061 token=8d37757cd1d469be path=/econode/1019/telemetry seq=174 fv=2 bat=100 
+14:55:41.397 192.168.1.68:62591 CON 0.02 mid=40062 token=c2ebe3a07d88e775 path=/econode/1019/telemetry seq=175 fv=2 bat=100 
+14:55:46.395 192.168.1.68:62591 CON 0.02 mid=40063 token=7c80c775d26f3130 path=/econode/1019/telemetry seq=176 fv=2 bat=100 
+14:55:51.413 192.168.1.68:62591 CON 0.02 mid=40064 token=ed7f1c7e2b00f683 path=/econode/1019/telemetry seq=177 fv=2 bat=100 
+14:55:56.430 192.168.1.68:62591 CON 0.02 mid=40065 token=a925f390a04cb77d path=/econode/1019/telemetry seq=178 fv=2 bat=100 
+14:56:01.448 192.168.1.68:62591 CON 0.02 mid=40066 token=e3182d54aff316f2 path=/econode/1019/telemetry seq=179 fv=2 bat=100 
+14:56:06.393 192.168.1.68:62591 CON 0.02 mid=40067 token=1afbb3531bfa1213 path=/econode/1019/telemetry seq=180 fv=2 bat=100 
+14:56:11.393 192.168.1.68:62591 CON 0.02 mid=40068 token=f2c7e173cdc504bc path=/econode/1019/telemetry seq=181 fv=2 bat=100 
+14:56:16.409 192.168.1.68:62591 CON 0.02 mid=40069 token=1758df8f59deee50 path=/econode/1019/telemetry seq=182 fv=2 bat=100 
+14:56:21.416 192.168.1.68:62591 CON 0.02 mid=40070 token=22683976b2ffc8ef path=/econode/1019/telemetry seq=183 fv=2 bat=100 
+14:56:26.434 192.168.1.68:62591 CON 0.02 mid=40071 token=9df97ba9ca71311d path=/econode/1019/telemetry seq=184 fv=2 bat=100 
+14:56:31.453 192.168.1.68:62591 CON 0.02 mid=40072 token=d26c359d5f38216f path=/econode/1019/telemetry seq=185 fv=2 bat=100 
+14:56:36.393 192.168.1.68:62591 CON 0.02 mid=40073 token=8e53854fd78a34c6 path=/econode/1019/telemetry seq=186 fv=2 bat=100 
+14:56:41.393 192.168.1.68:62591 CON 0.02 mid=40074 token=b6ec378ad49bddc5 path=/econode/1019/telemetry seq=187 fv=2 bat=100 
+14:56:46.402 192.168.1.68:62591 CON 0.02 mid=40075 token=3d0eaba691de84a1 path=/econode/1019/telemetry seq=188 fv=2 bat=100 
+14:56:51.419 192.168.1.68:62591 CON 0.02 mid=40076 token=67d6d3eb7cead94a path=/econode/1019/telemetry seq=189 fv=2 bat=100 
+14:56:56.437 192.168.1.68:62591 CON 0.02 mid=40077 token=c507936f17eb093c path=/econode/1019/telemetry seq=190 fv=2 bat=100 
+14:57:01.454 192.168.1.68:62591 CON 0.02 mid=40078 token=cce2ec71d8e099e1 path=/econode/1019/telemetry seq=191 fv=2 bat=100 
+14:57:06.393 192.168.1.68:62591 CON 0.02 mid=40079 token=782c6e2d46713803 path=/econode/1019/telemetry seq=192 fv=2 bat=100 
+14:57:11.444 192.168.1.68:62591 CON 0.02 mid=40080 token=864cb62aed9a976d path=/econode/1019/telemetry seq=193 fv=2 bat=100 
+14:57:16.405 192.168.1.68:62591 CON 0.02 mid=40081 token=12c75aa1c61f4c31 path=/econode/1019/telemetry seq=194 fv=2 bat=100 
+14:57:21.422 192.168.1.68:62591 CON 0.02 mid=40082 token=32dd7d0ac8820799 path=/econode/1019/telemetry seq=195 fv=2 bat=100 
+14:57:26.440 192.168.1.68:62591 CON 0.02 mid=40083 token=d45a08f368b2f0e8 path=/econode/1019/telemetry seq=196 fv=2 bat=100 
+14:57:31.393 192.168.1.68:62591 CON 0.02 mid=40084 token=0c57ce790b4ed8ea path=/econode/1019/telemetry seq=197 fv=2 bat=100 
+14:57:36.393 192.168.1.68:62591 CON 0.02 mid=40085 token=93133fcbe61ec48a path=/econode/1019/telemetry seq=198 fv=2 bat=100 
+14:57:41.393 192.168.1.68:62591 CON 0.02 mid=40086 token=094742562c75e0a6 path=/econode/1019/telemetry seq=199 fv=2 bat=100 
+14:57:46.407 192.168.1.68:62591 CON 0.02 mid=40087 token=78cc00f83359cb43 path=/econode/1019/telemetry seq=200 fv=2 bat=100 
+14:57:51.426 192.168.1.68:62591 CON 0.02 mid=40088 token=cad0d30bcddb8e54 path=/econode/1019/telemetry seq=201 fv=2 bat=100 
+14:57:56.443 192.168.1.68:62591 CON 0.02 mid=40089 token=cec2f786bdb823fb path=/econode/1019/telemetry seq=202 fv=2 bat=100 
+14:58:01.396 192.168.1.68:62591 CON 0.02 mid=40090 token=9d62e338aca85084 path=/econode/1019/telemetry seq=203 fv=2 bat=100 
+14:58:06.396 192.168.1.68:62591 CON 0.02 mid=40091 token=69f67646aa2c0cb6 path=/econode/1019/telemetry seq=204 fv=2 bat=100 
+14:58:11.394 192.168.1.68:62591 CON 0.02 mid=40092 token=af87713b2b059dda path=/econode/1019/telemetry seq=205 fv=2 bat=100 
+14:58:16.411 192.168.1.68:62591 CON 0.02 mid=40093 token=2a17e7cdb0ce43e0 path=/econode/1019/telemetry seq=206 fv=2 bat=100 
+14:58:21.428 192.168.1.68:62591 CON 0.02 mid=40094 token=9659e109eb4419be path=/econode/1019/telemetry seq=207 fv=2 bat=100 
+14:58:26.446 192.168.1.68:62591 CON 0.02 mid=40095 token=710b21213409b996 path=/econode/1019/telemetry seq=208 fv=2 bat=100 
+14:58:31.392 192.168.1.68:62591 CON 0.02 mid=40096 token=cf22377ad1fbeacd path=/econode/1019/telemetry seq=209 fv=2 bat=100 
+14:58:36.397 192.168.1.68:62591 CON 0.02 mid=40097 token=9d1c22cf7f331153 path=/econode/1019/telemetry seq=210 fv=2 bat=100 
+14:58:41.397 192.168.1.68:62591 CON 0.02 mid=40098 token=4e3d677c18843631 path=/econode/1019/telemetry seq=211 fv=2 bat=100 
+14:58:46.414 192.168.1.68:62591 CON 0.02 mid=40099 token=c54050cbe5fdf5cd path=/econode/1019/telemetry seq=212 fv=2 bat=100 
+14:58:51.432 192.168.1.68:62591 CON 0.02 mid=40100 token=5c78afa7a1f55bdc path=/econode/1019/telemetry seq=213 fv=2 bat=100 
+14:58:56.393 192.168.1.68:62591 CON 0.02 mid=40101 token=72d47cfebf9dde89 path=/econode/1019/telemetry seq=214 fv=2 bat=100 
+14:59:01.444 192.168.1.68:62591 CON 0.02 mid=40102 token=e153273b40c5465b path=/econode/1019/telemetry seq=215 fv=2 bat=100 
+14:59:06.393 192.168.1.68:62591 CON 0.02 mid=40103 token=6699f8bde0f2a96e path=/econode/1019/telemetry seq=216 fv=2 bat=100 
+14:59:11.400 192.168.1.68:62591 CON 0.02 mid=40104 token=2b8e39ea61a53849 path=/econode/1019/telemetry seq=217 fv=2 bat=100 
+14:59:16.419 192.168.1.68:62591 CON 0.02 mid=40105 token=a9ad7aa71eb4991b path=/econode/1019/telemetry seq=218 fv=2 bat=100 
+14:59:21.435 192.168.1.68:62591 CON 0.02 mid=40106 token=618d8baeb8a6dae0 path=/econode/1019/telemetry seq=219 fv=2 bat=100 
+14:59:26.453 192.168.1.68:62591 CON 0.02 mid=40107 token=a765cff8aca73716 path=/econode/1019/telemetry seq=220 fv=2 bat=100 
+14:59:31.395 192.168.1.68:62591 CON 0.02 mid=40108 token=34e646aa85d64915 path=/econode/1019/telemetry seq=221 fv=2 bat=100 
+14:59:36.396 192.168.1.68:62591 CON 0.02 mid=40109 token=c3f389034dff8796 path=/econode/1019/telemetry seq=222 fv=2 bat=100 
+14:59:41.403 192.168.1.68:62591 CON 0.02 mid=40110 token=a97e80c313f5ada5 path=/econode/1019/telemetry seq=223 fv=2 bat=100 
+14:59:46.420 192.168.1.68:62591 CON 0.02 mid=40111 token=aa8632fe1e3f4cf7 path=/econode/1019/telemetry seq=224 fv=2 bat=100 
+14:59:51.438 192.168.1.68:62591 CON 0.02 mid=40112 token=a119d0ced391fe56 path=/econode/1019/telemetry seq=225 fv=2 bat=100 
+14:59:54.950 ===== CAPTURA B 200 s COM RESET
+14:59:56.393 192.168.1.68:62591 CON 0.02 mid=40113 token=69ec10d38449558a path=/econode/1019/telemetry seq=226 fv=2 bat=100 
+15:00:01.392 192.168.1.68:62591 CON 0.02 mid=40114 token=c0c5d62ecc66d826 path=/econode/1019/telemetry seq=227 fv=2 bat=100 
+15:00:06.396 192.168.1.68:62591 CON 0.02 mid=40115 token=4e4c2605cc256b98 path=/econode/1019/telemetry seq=228 fv=2 bat=100 
+15:00:07.064 ===== T3: OBSERVE 120 s
+15:00:11.406 192.168.1.68:62591 CON 0.02 mid=40116 token=d7b011ee13c9f921 path=/econode/1019/telemetry seq=229 fv=2 bat=100 
+15:00:18.991 192.168.1.68:61153 CON 0.02 mid=56405 token=349f8bb989eb8bbe path=/econode/1019/telemetry seq=0 fv=2 bat=100 
+15:00:20.745 192.168.1.68:61153 CON 0.02 mid=56406 token=6fd6488934421d6f path=/econode/1019/telemetry seq=1 fv=2 bat=100 
+15:00:25.745 192.168.1.68:61153 CON 0.02 mid=56407 token=aaaf2ebbcb04f5bd path=/econode/1019/telemetry seq=2 fv=2 bat=100 
+15:00:30.760 192.168.1.68:61153 CON 0.02 mid=56408 token=8ef8b56136758043 path=/econode/1019/telemetry seq=3 fv=2 bat=100 
+15:00:35.779 192.168.1.68:61153 CON 0.02 mid=56409 token=ee0b3b26eb1eb18c path=/econode/1019/telemetry seq=4 fv=2 bat=100 
+15:00:40.796 192.168.1.68:61153 CON 0.02 mid=56410 token=373f273df8113c7d path=/econode/1019/telemetry seq=5 fv=2 bat=100 
+15:00:45.744 192.168.1.68:61153 CON 0.02 mid=56411 token=bf1a7cb4caf26916 path=/econode/1019/telemetry seq=6 fv=2 bat=100 
+15:00:50.744 192.168.1.68:61153 CON 0.02 mid=56412 token=b154e778f604cf1a path=/econode/1019/telemetry seq=7 fv=2 bat=100 
+15:00:55.748 192.168.1.68:61153 CON 0.02 mid=56413 token=05c67e68653898e6 path=/econode/1019/telemetry seq=8 fv=2 bat=100 
+15:01:00.764 192.168.1.68:61153 CON 0.02 mid=56414 token=286b606a9767b0a5 path=/econode/1019/telemetry seq=9 fv=2 bat=100 
+15:01:05.781 192.168.1.68:61153 CON 0.02 mid=56415 token=b1c58b155b5f4de7 path=/econode/1019/telemetry seq=10 fv=2 bat=100 
+15:01:10.798 192.168.1.68:61153 CON 0.02 mid=56416 token=126a85b9c245160a path=/econode/1019/telemetry seq=11 fv=2 bat=100 
+15:01:15.744 192.168.1.68:61153 CON 0.02 mid=56417 token=87894b08e7e5ef0d path=/econode/1019/telemetry seq=12 fv=2 bat=100 
+15:01:20.746 192.168.1.68:61153 CON 0.02 mid=56418 token=81b77d34cb52a834 path=/econode/1019/telemetry seq=13 fv=2 bat=100 
+15:01:25.749 192.168.1.68:61153 CON 0.02 mid=56419 token=1fcbde05eb22fab8 path=/econode/1019/telemetry seq=14 fv=2 bat=100 
+15:01:30.766 192.168.1.68:61153 CON 0.02 mid=56420 token=f433e72266920978 path=/econode/1019/telemetry seq=15 fv=2 bat=100 
+15:01:35.784 192.168.1.68:61153 CON 0.02 mid=56421 token=662e8eb6e8a4749e path=/econode/1019/telemetry seq=16 fv=2 bat=100 
+15:01:40.802 192.168.1.68:61153 CON 0.02 mid=56422 token=27528edb7b941a50 path=/econode/1019/telemetry seq=17 fv=2 bat=100 
+15:01:45.745 192.168.1.68:61153 CON 0.02 mid=56423 token=2b39c55b033af91f path=/econode/1019/telemetry seq=18 fv=2 bat=100 
+15:01:50.748 192.168.1.68:61153 CON 0.02 mid=56424 token=abc9be041e1fce27 path=/econode/1019/telemetry seq=19 fv=2 bat=100 
+15:01:55.754 192.168.1.68:61153 CON 0.02 mid=56425 token=4c52cf8c48145d07 path=/econode/1019/telemetry seq=20 fv=2 bat=100 
+15:02:00.769 192.168.1.68:61153 CON 0.02 mid=56426 token=2fd461283f841753 path=/econode/1019/telemetry seq=21 fv=2 bat=100 
+15:02:05.787 192.168.1.68:61153 CON 0.02 mid=56427 token=1f2ab43d11be01ed path=/econode/1019/telemetry seq=22 fv=2 bat=100 
+15:02:10.804 192.168.1.68:61153 CON 0.02 mid=56428 token=236eb28775e11a81 path=/econode/1019/telemetry seq=23 fv=2 bat=100 
+15:02:15.746 192.168.1.68:61153 CON 0.02 mid=56429 token=f6df1b3eae81294d path=/econode/1019/telemetry seq=24 fv=2 bat=100 
+15:02:20.750 192.168.1.68:61153 CON 0.02 mid=56430 token=335dbda3cb41159a path=/econode/1019/telemetry seq=25 fv=2 bat=100 
+15:02:25.755 192.168.1.68:61153 CON 0.02 mid=56431 token=2934629b461bd48f path=/econode/1019/telemetry seq=26 fv=2 bat=100 
+15:02:30.773 192.168.1.68:61154 CON 0.02 mid=52156 token=38fc5806144c1efd path=/econode/1019/t2 seq=27 fv=2 bat=100 
+15:02:35.791 192.168.1.68:61154 CON 0.02 mid=52157 token=3c32fc74c083384a path=/econode/1019/t2 seq=28 fv=2 bat=100 
+15:02:40.744 192.168.1.68:61154 CON 0.02 mid=52158 token=a9ae744ba2aa7fcb path=/econode/1019/t2 seq=29 fv=2 bat=100 
+15:02:45.744 192.168.1.68:61154 CON 0.02 mid=52159 token=3be51cd5fba2937f path=/econode/1019/t2 seq=30 fv=2 bat=100 
+15:02:50.747 192.168.1.68:61155 CON 0.02 mid=58051 token=600ed12357f7def5 path=/econode/1019/telemetry seq=31 fv=2 bat=100 
+15:02:55.759 192.168.1.68:61155 CON 0.02 mid=58052 token=c389453474323bf2 path=/econode/1019/telemetry seq=32 fv=2 bat=100 
+15:03:00.776 192.168.1.68:61156 CON 0.02 mid=15204 token=567aa9ca856a2d36 path=/econode/1019/t2 seq=33 fv=2 bat=100 
+15:03:05.793 192.168.1.68:61156 CON 0.02 mid=15205 token=c126deaecdf64390 path=/econode/1019/t2 seq=34 fv=2 bat=100 
+15:03:10.743 192.168.1.68:61156 CON 0.02 mid=15206 token=d881957ee9f319d1 path=/econode/1019/t2 seq=35 fv=2 bat=100 
+15:03:15.745 192.168.1.68:61156 CON 0.02 mid=15207 token=5d10270d7b273a6d path=/econode/1019/t2 seq=36 fv=2 bat=100 
+15:03:20.744 192.168.1.68:61157 CON 0.02 mid=58364 token=71198f38564fccd7 path=/econode/1019/t2 seq=37 fv=2 bat=100 
+15:03:25.762 192.168.1.68:61157 CON 0.02 mid=58365 token=358325604737b571 path=/econode/1019/t2 seq=38 fv=2 bat=100 
+15:03:30.779 192.168.1.68:61157 CON 0.02 mid=58366 token=62b67c8cb5e9b454 path=/econode/1019/t2 seq=39 fv=2 bat=100 
+15:03:34.688 ===== FIM DA CAPTURA B
+15:03:35.797 192.168.1.68:61158 CON 0.02 mid=41556 token=d6b9a953375d07d5 path=/econode/1019/telemetry seq=40 fv=2 bat=100 
+15:03:40.744 192.168.1.68:61158 CON 0.02 mid=41557 token=2dff7aa5fe9ceadc path=/econode/1019/telemetry seq=41 fv=2 bat=100 
+15:03:45.744 192.168.1.68:61159 CON 0.02 mid=9017 token=232802219c96d16c path=/econode/1019/t2 seq=42 fv=2 bat=100 
+15:03:50.747 192.168.1.68:61159 CON 0.02 mid=9018 token=9cf4baf5bbf69c35 path=/econode/1019/t2 seq=43 fv=2 bat=100 
+15:03:55.764 192.168.1.68:61159 CON 0.02 mid=9019 token=78b714a43ae5a95a path=/econode/1019/t2 seq=44 fv=2 bat=100 
+15:04:00.782 192.168.1.68:61159 CON 0.02 mid=9020 token=fbe8939c72a69415 path=/econode/1019/t2 seq=45 fv=2 bat=100 
+15:04:05.799 192.168.1.68:61159 CON 0.02 mid=9021 token=ce4bc662cae87147 path=/econode/1019/t2 seq=46 fv=2 bat=100 DUP_SEQ(token anterior 49630c878a3c69ec)
+15:04:10.743 192.168.1.68:61159 CON 0.02 mid=9022 token=5609704ad14e0fb6 path=/econode/1019/t2 seq=47 fv=2 bat=100 DUP_SEQ(token anterior 01ca915feb22efe2)
+15:04:15.744 192.168.1.68:61159 CON 0.02 mid=9023 token=72eb036803a4c963 path=/econode/1019/t2 seq=48 fv=2 bat=100 DUP_SEQ(token anterior af1c64a843709106)
+15:04:20.751 192.168.1.68:61159 CON 0.02 mid=9024 token=c803c0bfd72e78bd path=/econode/1019/t2 seq=49 fv=2 bat=100 DUP_SEQ(token anterior 47b14cf18b6df0fc)
+15:04:25.768 192.168.1.68:61159 CON 0.02 mid=9025 token=7ecb33db25b98646 path=/econode/1019/t2 seq=50 fv=2 bat=100 DUP_SEQ(token anterior 50d6313dece3af03)
+15:04:30.787 192.168.1.68:61159 CON 0.02 mid=9026 token=5d6c101e32285f03 path=/econode/1019/t2 seq=51 fv=2 bat=100 DUP_SEQ(token anterior 8a1b11630e27739e)
+15:04:35.803 192.168.1.68:61159 CON 0.02 mid=9027 token=01e2d73d26237a79 path=/econode/1019/t2 seq=52 fv=2 bat=100 DUP_SEQ(token anterior 40154cb4c205edab)
+15:04:40.744 192.168.1.68:61159 CON 0.02 mid=9028 token=dcb692e5737d65b6 path=/econode/1019/t2 seq=53 fv=2 bat=100 DUP_SEQ(token anterior 3f048afcc1e49767)
+15:04:45.745 192.168.1.68:61159 CON 0.02 mid=9029 token=de5d6a1100576e24 path=/econode/1019/t2 seq=54 fv=2 bat=100 DUP_SEQ(token anterior 28aa522999b35449)
+15:04:50.762 192.168.1.68:61159 CON 0.02 mid=9030 token=56e7c52f1ab52bbe path=/econode/1019/t2 seq=55 fv=2 bat=100 DUP_SEQ(token anterior 1bce56408bffe82e)
+15:04:55.772 192.168.1.68:61159 CON 0.02 mid=9031 token=f9e0920b509d40c8 path=/econode/1019/t2 seq=56 fv=2 bat=100 DUP_SEQ(token anterior b8426776efa5c6be)
+15:05:00.788 192.168.1.68:61159 CON 0.02 mid=9032 token=5e0062363dfed3e3 path=/econode/1019/t2 seq=57 fv=2 bat=100 DUP_SEQ(token anterior e2e9822088596a53)
+15:05:05.746 192.168.1.68:61159 CON 0.02 mid=9033 token=857b4fad79353886 path=/econode/1019/t2 seq=58 fv=2 bat=100 DUP_SEQ(token anterior 546883a54fc8d1b5)
+15:05:10.744 192.168.1.68:61159 CON 0.02 mid=9034 token=3a53969a52d465c5 path=/econode/1019/t2 seq=59 fv=2 bat=100 DUP_SEQ(token anterior 7d2c2a7a866c34dc)
+15:05:15.746 192.168.1.68:61159 CON 0.02 mid=9035 token=6c5e95ad7518887b path=/econode/1019/t2 seq=60 fv=2 bat=100 DUP_SEQ(token anterior beb7aac4424f4114)
+15:05:20.757 192.168.1.68:61159 CON 0.02 mid=9036 token=27897e147104434e path=/econode/1019/t2 seq=61 fv=2 bat=100 DUP_SEQ(token anterior e627589ed10130cb)
+15:05:25.775 192.168.1.68:61159 CON 0.02 mid=9037 token=14999b24b9d1ac15 path=/econode/1019/t2 seq=62 fv=2 bat=100 DUP_SEQ(token anterior c4adcb438685637f)
+15:05:30.791 192.168.1.68:61159 CON 0.02 mid=9038 token=e66904ce791fa8c6 path=/econode/1019/t2 seq=63 fv=2 bat=100 DUP_SEQ(token anterior 18b6e37859546c5b)
+15:05:35.745 192.168.1.68:61159 CON 0.02 mid=9039 token=fe73fdbfd2f07dce path=/econode/1019/t2 seq=64 fv=2 bat=100 DUP_SEQ(token anterior 8313022e16b98368)
+15:05:40.745 192.168.1.68:61159 CON 0.02 mid=9040 token=f844706bea31c86a path=/econode/1019/t2 seq=65 fv=2 bat=100 DUP_SEQ(token anterior 6d9745b8af4e6bd9)
+15:05:45.749 192.168.1.68:61159 CON 0.02 mid=9041 token=1992cbd8941e478e path=/econode/1019/t2 seq=66 fv=2 bat=100 DUP_SEQ(token anterior b80fb159a29cb154)
+15:05:50.760 192.168.1.68:61159 CON 0.02 mid=9042 token=d5df11530c75558b path=/econode/1019/t2 seq=67 fv=2 bat=100 DUP_SEQ(token anterior 2fbb9bcfb76991d0)
+15:05:55.777 192.168.1.68:61159 CON 0.02 mid=9043 token=d98fe89d00c83822 path=/econode/1019/t2 seq=68 fv=2 bat=100 DUP_SEQ(token anterior ae2207c541a94e83)
+15:06:00.794 192.168.1.68:61159 CON 0.02 mid=9044 token=e9407a1c69695bed path=/econode/1019/t2 seq=69 fv=2 bat=100 DUP_SEQ(token anterior 390346336cc10372)
+15:06:05.743 192.168.1.68:61159 CON 0.02 mid=9045 token=776b567b884c47f9 path=/econode/1019/t2 seq=70 fv=2 bat=100 DUP_SEQ(token anterior 9c0a36294fde0b88)
+15:06:10.744 192.168.1.68:61159 CON 0.02 mid=9046 token=dc0302931ccb5769 path=/econode/1019/t2 seq=71 fv=2 bat=100 DUP_SEQ(token anterior 08453208d625d91a)
+15:06:15.757 192.168.1.68:61159 CON 0.02 mid=9047 token=c5eec31b6f4569b2 path=/econode/1019/t2 seq=72 fv=2 bat=100 DUP_SEQ(token anterior 121ae951c4c032e4)
+15:06:20.763 192.168.1.68:61159 CON 0.02 mid=9048 token=33f45cfb91b2e7d9 path=/econode/1019/t2 seq=73 fv=2 bat=100 DUP_SEQ(token anterior 3d616ed7b6fa0113)
+15:06:25.780 192.168.1.68:61159 CON 0.02 mid=9049 token=efcff9287815d67c path=/econode/1019/t2 seq=74 fv=2 bat=100 DUP_SEQ(token anterior 221b181f210f28fa)
+15:06:30.798 192.168.1.68:61159 CON 0.02 mid=9050 token=9b7c7566ca74f9a5 path=/econode/1019/t2 seq=75 fv=2 bat=100 DUP_SEQ(token anterior 7ac02de7ebf58c79)
+15:06:35.743 192.168.1.68:61159 CON 0.02 mid=9051 token=8dda32c425f16b89 path=/econode/1019/t2 seq=76 fv=2 bat=100 DUP_SEQ(token anterior c67e8dc7f94d6aaf)
+15:06:40.745 192.168.1.68:61159 CON 0.02 mid=9052 token=e037b31fdf6f4b78 path=/econode/1019/t2 seq=77 fv=2 bat=100 DUP_SEQ(token anterior 29f53904306e5cd3)
+15:06:45.762 192.168.1.68:61159 CON 0.02 mid=9053 token=c26a7e766b967308 path=/econode/1019/t2 seq=78 fv=2 bat=100 DUP_SEQ(token anterior 493376b3857f7942)
+15:06:50.766 192.168.1.68:61159 CON 0.02 mid=9054 token=d145628f10d16d88 path=/econode/1019/t2 seq=79 fv=2 bat=100 DUP_SEQ(token anterior 97f778ba7759bdf3)
+15:06:55.784 192.168.1.68:61159 CON 0.02 mid=9055 token=450c4400afcef5be path=/econode/1019/t2 seq=80 fv=2 bat=100 DUP_SEQ(token anterior 4b74e391dded89ea)
+15:07:00.802 192.168.1.68:61159 CON 0.02 mid=9056 token=17314cc4ed11e074 path=/econode/1019/t2 seq=81 fv=2 bat=100 DUP_SEQ(token anterior 09240916ce7b3c5e)
+15:07:05.745 192.168.1.68:61159 CON 0.02 mid=9057 token=013744633201c239 path=/econode/1019/t2 seq=82 fv=2 bat=100 DUP_SEQ(token anterior c5289eef301b8f5a)
+15:07:10.744 192.168.1.68:61159 CON 0.02 mid=9058 token=c4cf28da4f04055e path=/econode/1019/t2 seq=83 fv=2 bat=100 DUP_SEQ(token anterior 2f49597a7f7332b4)
+15:07:15.752 192.168.1.68:61159 CON 0.02 mid=9059 token=69a97ab8775ac152 path=/econode/1019/t2 seq=84 fv=2 bat=100 DUP_SEQ(token anterior 56b047943ba74a67)
+15:07:20.769 192.168.1.68:61159 CON 0.02 mid=9060 token=5bb347b5869ae4b6 path=/econode/1019/t2 seq=85 fv=2 bat=100 DUP_SEQ(token anterior 724dbe750ec26783)
+15:07:25.787 192.168.1.68:61159 CON 0.02 mid=9061 token=90dbcceb9d096757 path=/econode/1019/t2 seq=86 fv=2 bat=100 DUP_SEQ(token anterior ebb8549f6c616924)
+15:07:30.806 192.168.1.68:61159 CON 0.02 mid=9062 token=200ae53bf29ce5a1 path=/econode/1019/t2 seq=87 fv=2 bat=100 DUP_SEQ(token anterior dc095a5df437c282)
+15:07:35.745 192.168.1.68:61159 CON 0.02 mid=9063 token=96680283a6453118 path=/econode/1019/t2 seq=88 fv=2 bat=100 DUP_SEQ(token anterior aab526a748003877)
+15:07:40.745 192.168.1.68:61159 CON 0.02 mid=9064 token=f1ebdb148fc3ab58 path=/econode/1019/t2 seq=89 fv=2 bat=100 DUP_SEQ(token anterior ebbf0145fbf34e40)
+15:07:45.757 192.168.1.68:61159 CON 0.02 mid=9065 token=18750baebbb6e114 path=/econode/1019/t2 seq=90 fv=2 bat=100 DUP_SEQ(token anterior a940da3af7584d6f)
+15:07:50.773 192.168.1.68:61159 CON 0.02 mid=9066 token=3fc254c526b08203 path=/econode/1019/t2 seq=91 fv=2 bat=100 DUP_SEQ(token anterior 3179f5c21e33405d)
+15:07:55.790 192.168.1.68:61159 CON 0.02 mid=9067 token=845a29aa138ae13d path=/econode/1019/t2 seq=92 fv=2 bat=100 DUP_SEQ(token anterior e9625a1ba2ea4d7c)
+15:08:00.744 192.168.1.68:61159 CON 0.02 mid=9068 token=e6712c54c90fa448 path=/econode/1019/t2 seq=93 fv=2 bat=100 DUP_SEQ(token anterior 3ff4b41169aefa85)
+15:08:05.749 192.168.1.68:61159 CON 0.02 mid=9069 token=943c7fe80c0fd9b5 path=/econode/1019/t2 seq=94 fv=2 bat=100 DUP_SEQ(token anterior e856f885630607b1)
+15:08:10.748 192.168.1.68:61159 CON 0.02 mid=9070 token=bc3c51cfa78b72d5 path=/econode/1019/t2 seq=95 fv=2 bat=100 DUP_SEQ(token anterior 518ebcb3fd594312)
+15:08:15.758 192.168.1.68:61159 CON 0.02 mid=9071 token=7f3073aeb52e21fb path=/econode/1019/t2 seq=96 fv=2 bat=100 DUP_SEQ(token anterior 4fa31f19f0e1873b)
+15:08:20.775 192.168.1.68:61159 CON 0.02 mid=9072 token=49b8c5f225789c4b path=/econode/1019/t2 seq=97 fv=2 bat=100 DUP_SEQ(token anterior 9d1d7bf4b59a43f0)
+15:08:25.796 192.168.1.68:61159 CON 0.02 mid=9073 token=b22f9547fe2f30b8 path=/econode/1019/t2 seq=98 fv=2 bat=100 DUP_SEQ(token anterior 6f13037f4f2d6283)
+15:08:30.743 192.168.1.68:61159 CON 0.02 mid=9074 token=95e03e426aa1fc3f path=/econode/1019/t2 seq=99 fv=2 bat=100 DUP_SEQ(token anterior 216007c133c3cf91)
+15:08:35.745 192.168.1.68:61159 CON 0.02 mid=9075 token=41accf8e746f7905 path=/econode/1019/t2 seq=100 fv=2 bat=100 DUP_SEQ(token anterior d127931ae32bf783)
+15:08:40.744 192.168.1.68:61159 CON 0.02 mid=9076 token=2653bf7a8dba95b2 path=/econode/1019/t2 seq=101 fv=2 bat=100 DUP_SEQ(token anterior d59b93785b4580be)
+15:08:45.761 192.168.1.68:61159 CON 0.02 mid=9077 token=48688c30d2cf69f1 path=/econode/1019/t2 seq=102 fv=2 bat=100 DUP_SEQ(token anterior 97e7432bc143f909)
+15:08:50.779 192.168.1.68:61159 CON 0.02 mid=9078 token=f563212bc57a411e path=/econode/1019/t2 seq=103 fv=2 bat=100 DUP_SEQ(token anterior 0fef4925333ea08b)
+15:08:55.797 192.168.1.68:61159 CON 0.02 mid=9079 token=65388e1e6fe655c1 path=/econode/1019/t2 seq=104 fv=2 bat=100 DUP_SEQ(token anterior f66d9dcbc1fd55d4)
+15:09:00.744 192.168.1.68:61159 CON 0.02 mid=9080 token=8e432dd06f62d82b path=/econode/1019/t2 seq=105 fv=2 bat=100 DUP_SEQ(token anterior 89b73f33696f79cd)
+15:09:05.745 192.168.1.68:61159 CON 0.02 mid=9081 token=98529366026ad6be path=/econode/1019/t2 seq=106 fv=2 bat=100 DUP_SEQ(token anterior 99ef5bfce2d5544c)
+15:09:10.746 192.168.1.68:61159 CON 0.02 mid=9082 token=b87cedf9318c5902 path=/econode/1019/t2 seq=107 fv=2 bat=100 DUP_SEQ(token anterior 0ed42ae4ef3e4106)
+15:09:15.765 192.168.1.68:61159 CON 0.02 mid=9083 token=fdc3e538b3048375 path=/econode/1019/t2 seq=108 fv=2 bat=100 DUP_SEQ(token anterior e65448b2d9afe23c)
+15:09:20.782 192.168.1.68:61159 CON 0.02 mid=9084 token=6212e4c0f29941b1 path=/econode/1019/t2 seq=109 fv=2 bat=100 DUP_SEQ(token anterior 3c13768c2ad2a920)
+15:09:25.800 192.168.1.68:61159 CON 0.02 mid=9085 token=4d68a895ad71369b path=/econode/1019/t2 seq=110 fv=2 bat=100 DUP_SEQ(token anterior 8cc0674d321ea0b1)
+15:09:30.744 192.168.1.68:61159 CON 0.02 mid=9086 token=e26983cf8f202cc1 path=/econode/1019/t2 seq=111 fv=2 bat=100 DUP_SEQ(token anterior 2cdc037bd1ad0c4d)
+15:09:35.745 192.168.1.68:61159 CON 0.02 mid=9087 token=2635b60381fea9f2 path=/econode/1019/t2 seq=112 fv=2 bat=100 DUP_SEQ(token anterior 9aaf30f88101125f)
+15:09:40.750 192.168.1.68:61159 CON 0.02 mid=9088 token=98f19debdaf872bc path=/econode/1019/t2 seq=113 fv=2 bat=100 DUP_SEQ(token anterior 7571b8c427a343eb)
+15:09:45.767 192.168.1.68:61159 CON 0.02 mid=9089 token=e8cb0dbaaa765481 path=/econode/1019/t2 seq=114 fv=2 bat=100 DUP_SEQ(token anterior 281a37362fe8bc23)
+15:09:50.785 192.168.1.68:61159 CON 0.02 mid=9090 token=d4fe5a06004c06ab path=/econode/1019/t2 seq=115 fv=2 bat=100 DUP_SEQ(token anterior 240bae40b87d12fc)
+15:09:55.803 192.168.1.68:61159 CON 0.02 mid=9091 token=f5324e8cd553914e path=/econode/1019/t2 seq=116 fv=2 bat=100 DUP_SEQ(token anterior 95660bb255b91d00)
+15:10:00.744 192.168.1.68:61159 CON 0.02 mid=9092 token=e117e132adc04d92 path=/econode/1019/t2 seq=117 fv=2 bat=100 DUP_SEQ(token anterior 27e29ddb6b411660)
+15:10:05.745 192.168.1.68:61159 CON 0.02 mid=9093 token=ed23aa7f6e941b1d path=/econode/1019/t2 seq=118 fv=2 bat=100 DUP_SEQ(token anterior fcdaccc1b6b2f6b6)
+15:10:10.753 192.168.1.68:61159 CON 0.02 mid=9094 token=73b7c5c2396ba4ec path=/econode/1019/t2 seq=119 fv=2 bat=100 DUP_SEQ(token anterior 2242d7e9cabce5e7)
+15:10:15.771 192.168.1.68:61159 CON 0.02 mid=9095 token=f2620afc60a6f53d path=/econode/1019/t2 seq=120 fv=2 bat=100 DUP_SEQ(token anterior b11183c1860f1d87)
+15:10:20.788 192.168.1.68:61159 CON 0.02 mid=9096 token=6262fb35373d0064 path=/econode/1019/t2 seq=121 fv=2 bat=100 DUP_SEQ(token anterior 29b76a4d4801f615)
+15:10:25.744 192.168.1.68:61159 CON 0.02 mid=9097 token=281999cc1f290457 path=/econode/1019/t2 seq=122 fv=2 bat=100 DUP_SEQ(token anterior 6e994c3802927ced)
+15:10:30.744 192.168.1.68:61159 CON 0.02 mid=9098 token=8b16f4cf83d0703c path=/econode/1019/t2 seq=123 fv=2 bat=100 DUP_SEQ(token anterior c80045c4184ab574)
+15:10:35.752 192.168.1.68:61159 CON 0.02 mid=9099 token=9fb2a5eb0679798c path=/econode/1019/t2 seq=124 fv=2 bat=100 DUP_SEQ(token anterior f2678122bdb364c5)
+15:10:40.756 192.168.1.68:61159 CON 0.02 mid=9100 token=fefd9bff498e3bfb path=/econode/1019/t2 seq=125 fv=2 bat=100 DUP_SEQ(token anterior f3833c0916d9c63e)
+15:10:45.774 192.168.1.68:61159 CON 0.02 mid=9101 token=34770a26a41acb85 path=/econode/1019/t2 seq=126 fv=2 bat=100 DUP_SEQ(token anterior 5f2b93e1f02d9a3c)
+15:10:50.791 192.168.1.68:61159 CON 0.02 mid=9102 token=3b04ebccb80a2729 path=/econode/1019/t2 seq=127 fv=2 bat=100 DUP_SEQ(token anterior b60b7d9865255054)
+15:10:55.744 192.168.1.68:61159 CON 0.02 mid=9103 token=0878d558b8ee71c8 path=/econode/1019/t2 seq=128 fv=2 bat=100 DUP_SEQ(token anterior 9ecadbf728b3ed07)
+15:11:00.745 192.168.1.68:61159 CON 0.02 mid=9104 token=d82a4c9430de9295 path=/econode/1019/t2 seq=129 fv=2 bat=100 DUP_SEQ(token anterior ddda5f0322a8c226)
+15:11:05.744 192.168.1.68:61159 CON 0.02 mid=9105 token=64100a62284b3054 path=/econode/1019/t2 seq=130 fv=2 bat=100 DUP_SEQ(token anterior ff4629d27502f3fe)
+15:11:10.760 192.168.1.68:61159 CON 0.02 mid=9106 token=8e43ba930f515e53 path=/econode/1019/t2 seq=131 fv=2 bat=100 DUP_SEQ(token anterior a86d6af62d03a170)
+15:11:15.777 192.168.1.68:61159 CON 0.02 mid=9107 token=32f05e8608ea6dc9 path=/econode/1019/t2 seq=132 fv=2 bat=100 DUP_SEQ(token anterior 595b48cfb02e84b0)
+15:11:20.794 192.168.1.68:61159 CON 0.02 mid=9108 token=e20f7bcc0ba50b88 path=/econode/1019/t2 seq=133 fv=2 bat=100 DUP_SEQ(token anterior d483308cb0fe4ac2)
+15:11:25.744 192.168.1.68:61159 CON 0.02 mid=9109 token=0fd5cb0d479e3674 path=/econode/1019/t2 seq=134 fv=2 bat=100 DUP_SEQ(token anterior 8a8e383e1e07b712)
+15:11:30.743 192.168.1.68:61159 CON 0.02 mid=9110 token=2c774e872b79d0d4 path=/econode/1019/t2 seq=135 fv=2 bat=100 DUP_SEQ(token anterior fc9c51b8b4e394ba)
+15:11:35.745 192.168.1.68:61159 CON 0.02 mid=9111 token=ea46fcfdd9d69e40 path=/econode/1019/t2 seq=136 fv=2 bat=100 DUP_SEQ(token anterior cf0f2df85450200f)
+15:11:40.762 192.168.1.68:61159 CON 0.02 mid=9112 token=3922958719fb7009 path=/econode/1019/t2 seq=137 fv=2 bat=100 DUP_SEQ(token anterior bddc400284ad1b42)
+15:11:45.781 192.168.1.68:61159 CON 0.02 mid=9113 token=904d598b2f856225 path=/econode/1019/t2 seq=138 fv=2 bat=100 DUP_SEQ(token anterior 56299601bba9026c)
+15:11:50.798 192.168.1.68:61159 CON 0.02 mid=9114 token=60c1fb476f3f4928 path=/econode/1019/t2 seq=139 fv=2 bat=100 DUP_SEQ(token anterior 346d9403f3005272)
+15:11:55.743 192.168.1.68:61159 CON 0.02 mid=9115 token=e8184b36b8c37a48 path=/econode/1019/t2 seq=140 fv=2 bat=100 DUP_SEQ(token anterior a8dd2ab4f14c11ac)
+15:12:00.744 192.168.1.68:61159 CON 0.02 mid=9116 token=2e52b844c6bc938b path=/econode/1019/t2 seq=141 fv=2 bat=100 DUP_SEQ(token anterior 892ddbae2a943f1d)
+15:12:05.748 192.168.1.68:61159 CON 0.02 mid=9117 token=90ee48ebdebe7566 path=/econode/1019/t2 seq=142 fv=2 bat=100 DUP_SEQ(token anterior 5e109cd35ec82bfe)
+15:12:10.767 192.168.1.68:61159 CON 0.02 mid=9118 token=a7588d8a20fa78be path=/econode/1019/t2 seq=143 fv=2 bat=100 DUP_SEQ(token anterior 9dd60b9fdc293b9f)
+15:12:15.783 192.168.1.68:61159 CON 0.02 mid=9119 token=1fc9b0ab9e9757ef path=/econode/1019/t2 seq=144 fv=2 bat=100 DUP_SEQ(token anterior ed20c8be6ad847c7)
+15:12:20.801 192.168.1.68:61159 CON 0.02 mid=9120 token=82912c1e02ec8d9d path=/econode/1019/t2 seq=145 fv=2 bat=100 DUP_SEQ(token anterior 3b442abaca6e74cc)
+15:12:25.744 192.168.1.68:61159 CON 0.02 mid=9121 token=a44d57d2164378b2 path=/econode/1019/t2 seq=146 fv=2 bat=100 DUP_SEQ(token anterior 804dee1daf71aba9)
+15:12:30.747 192.168.1.68:61159 CON 0.02 mid=9122 token=6c5c690e8244ed88 path=/econode/1019/t2 seq=147 fv=2 bat=100 DUP_SEQ(token anterior 3aeb01bc0a4b90fc)
+15:12:35.753 192.168.1.68:61159 CON 0.02 mid=9123 token=508726b495c31895 path=/econode/1019/t2 seq=148 fv=2 bat=100 DUP_SEQ(token anterior 1b728649decd902d)
+15:12:40.769 192.168.1.68:61159 CON 0.02 mid=9124 token=987a59324bf0d213 path=/econode/1019/t2 seq=149 fv=2 bat=100 DUP_SEQ(token anterior f42c8aa3702af536)
+15:12:45.786 192.168.1.68:61159 CON 0.02 mid=9125 token=b22e72d6646a7331 path=/econode/1019/t2 seq=150 fv=2 bat=100 DUP_SEQ(token anterior ba442c38c0768410)
+15:12:50.804 192.168.1.68:61159 CON 0.02 mid=9126 token=f6db15f9d39823ed path=/econode/1019/t2 seq=151 fv=2 bat=100 DUP_SEQ(token anterior c985a6a2cf19778f)
+15:12:55.744 192.168.1.68:61159 CON 0.02 mid=9127 token=41bc1b075efbad75 path=/econode/1019/t2 seq=152 fv=2 bat=100 DUP_SEQ(token anterior 5695bdf5ec20fc45)
+15:13:00.743 192.168.1.68:61159 CON 0.02 mid=9128 token=b3f51c44f5d87f24 path=/econode/1019/t2 seq=153 fv=2 bat=100 DUP_SEQ(token anterior 3a88f2ebce86c162)
+15:13:05.755 192.168.1.68:61159 CON 0.02 mid=9129 token=6653153c4e4eb131 path=/econode/1019/t2 seq=154 fv=2 bat=100 DUP_SEQ(token anterior 49aa3fb6266d522e)
+15:13:10.772 192.168.1.68:61159 CON 0.02 mid=9130 token=a5085c46b21dfb5f path=/econode/1019/t2 seq=155 fv=2 bat=100 DUP_SEQ(token anterior 62a5276044ff8e31)
+15:13:15.790 192.168.1.68:61159 CON 0.02 mid=9131 token=a8792c450f6dcfd7 path=/econode/1019/t2 seq=156 fv=2 bat=100 DUP_SEQ(token anterior 867ee858efac5675)
+15:13:20.743 192.168.1.68:61159 CON 0.02 mid=9132 token=de3f7f7f55f68d95 path=/econode/1019/t2 seq=157 fv=2 bat=100 DUP_SEQ(token anterior 2190c89352b05e94)
+15:13:25.743 192.168.1.68:61159 CON 0.02 mid=9133 token=61494e3a822792df path=/econode/1019/t2 seq=158 fv=2 bat=100 DUP_SEQ(token anterior 82678b9cc9d41ba7)
+15:13:30.745 192.168.1.68:61159 CON 0.02 mid=9134 token=ef778d1a3be9370e path=/econode/1019/t2 seq=159 fv=2 bat=100 DUP_SEQ(token anterior d25debf8ceef27eb)
+15:13:35.765 192.168.1.68:61159 CON 0.02 mid=9135 token=6f66e94bb854d28d path=/econode/1019/t2 seq=160 fv=2 bat=100 DUP_SEQ(token anterior 72e5d420ba0b17fe)
+15:13:40.777 192.168.1.68:61159 CON 0.02 mid=9136 token=b5e041c11bd0a0e3 path=/econode/1019/t2 seq=161 fv=2 bat=100 DUP_SEQ(token anterior 6bbcbb24dd7b41b4)
+15:13:45.793 192.168.1.68:61159 CON 0.02 mid=9137 token=451fd4fe1602df24 path=/econode/1019/t2 seq=162 fv=2 bat=100 DUP_SEQ(token anterior 4a33435bf1b0a136)
+15:13:50.745 192.168.1.68:61159 CON 0.02 mid=9138 token=e20c1c1a55d35a41 path=/econode/1019/t2 seq=163 fv=2 bat=100 DUP_SEQ(token anterior a3dc4361ec775662)
+15:13:55.744 192.168.1.68:61159 CON 0.02 mid=9139 token=58bd481287807c2f path=/econode/1019/t2 seq=164 fv=2 bat=100 DUP_SEQ(token anterior d6bd34bebb416dc5)
+15:14:00.746 192.168.1.68:61159 CON 0.02 mid=9140 token=0492418926901912 path=/econode/1019/t2 seq=165 fv=2 bat=100 DUP_SEQ(token anterior e44603d5a00f54e0)
+15:14:05.761 192.168.1.68:61159 CON 0.02 mid=9141 token=f71e6d903ba037e7 path=/econode/1019/t2 seq=166 fv=2 bat=100 DUP_SEQ(token anterior 96b4f2704cab4574)
+15:14:10.778 192.168.1.68:61159 CON 0.02 mid=9142 token=3ea1d6f12af2eef1 path=/econode/1019/t2 seq=167 fv=2 bat=100 DUP_SEQ(token anterior 08acd5de99f057a2)
+15:14:15.796 192.168.1.68:61159 CON 0.02 mid=9143 token=1959aa27970c3dc8 path=/econode/1019/t2 seq=168 fv=2 bat=100 DUP_SEQ(token anterior d7a96480f3037da6)
+15:14:20.744 192.168.1.68:61159 CON 0.02 mid=9144 token=744243876cd2f60c path=/econode/1019/t2 seq=169 fv=2 bat=100 DUP_SEQ(token anterior 122d8790a6ef0f28)
+15:14:25.744 192.168.1.68:61159 CON 0.02 mid=9145 token=9955c4b6f52dab5b path=/econode/1019/t2 seq=170 fv=2 bat=100 DUP_SEQ(token anterior 671bb2b3051b097c)
+15:14:30.746 192.168.1.68:61159 CON 0.02 mid=9146 token=0c66cb3ca476b4b4 path=/econode/1019/t2 seq=171 fv=2 bat=100 DUP_SEQ(token anterior 478548a61e7c425e)
+15:14:35.765 192.168.1.68:61159 CON 0.02 mid=9147 token=4f3eb2bf61bed0da path=/econode/1019/t2 seq=172 fv=2 bat=100 DUP_SEQ(token anterior 69eb6f68e711e9af)
+15:14:40.782 192.168.1.68:61159 CON 0.02 mid=9148 token=5068b176234d488a path=/econode/1019/t2 seq=173 fv=2 bat=100 DUP_SEQ(token anterior 23c51db1f7f0221c)
+15:14:45.799 192.168.1.68:61159 CON 0.02 mid=9149 token=d2e21fa14e68645f path=/econode/1019/t2 seq=174 fv=2 bat=100 DUP_SEQ(token anterior 8d37757cd1d469be)
+15:14:50.743 192.168.1.68:61159 CON 0.02 mid=9150 token=be9a8bc7e8ec0763 path=/econode/1019/t2 seq=175 fv=2 bat=100 DUP_SEQ(token anterior c2ebe3a07d88e775)
+15:14:55.743 192.168.1.68:61159 CON 0.02 mid=9151 token=e27fe4565e3f1aa7 path=/econode/1019/t2 seq=176 fv=2 bat=100 DUP_SEQ(token anterior 7c80c775d26f3130)
+15:15:00.751 192.168.1.68:61159 CON 0.02 mid=9152 token=d51a428921c6924e path=/econode/1019/t2 seq=177 fv=2 bat=100 DUP_SEQ(token anterior ed7f1c7e2b00f683)
+15:15:05.767 192.168.1.68:61159 CON 0.02 mid=9153 token=52e084d49e86bff0 path=/econode/1019/t2 seq=178 fv=2 bat=100 DUP_SEQ(token anterior a925f390a04cb77d)
+15:15:10.785 192.168.1.68:61159 CON 0.02 mid=9154 token=5fec5911f132b17f path=/econode/1019/t2 seq=179 fv=2 bat=100 DUP_SEQ(token anterior e3182d54aff316f2)
+15:15:15.803 192.168.1.68:61159 CON 0.02 mid=9155 token=939ff1ec9b688d15 path=/econode/1019/t2 seq=180 fv=2 bat=100 DUP_SEQ(token anterior 1afbb3531bfa1213)
+15:15:20.746 192.168.1.68:61159 CON 0.02 mid=9156 token=67c1e6002ebf6684 path=/econode/1019/t2 seq=181 fv=2 bat=100 DUP_SEQ(token anterior f2c7e173cdc504bc)
+15:15:25.745 192.168.1.68:61159 CON 0.02 mid=9157 token=dd4ddaca5f35056c path=/econode/1019/t2 seq=182 fv=2 bat=100 DUP_SEQ(token anterior 1758df8f59deee50)
+15:15:30.756 192.168.1.68:61159 CON 0.02 mid=9158 token=e97b7b362c387cc0 path=/econode/1019/t2 seq=183 fv=2 bat=100 DUP_SEQ(token anterior 22683976b2ffc8ef)
+15:15:35.771 192.168.1.68:61159 CON 0.02 mid=9159 token=78bf2c08add91485 path=/econode/1019/t2 seq=184 fv=2 bat=100 DUP_SEQ(token anterior 9df97ba9ca71311d)
+15:15:40.790 192.168.1.68:61159 CON 0.02 mid=9160 token=7a76423aeb48817d path=/econode/1019/t2 seq=185 fv=2 bat=100 DUP_SEQ(token anterior d26c359d5f38216f)
+15:15:45.744 192.168.1.68:61159 CON 0.02 mid=9161 token=49af0ff35621d556 path=/econode/1019/t2 seq=186 fv=2 bat=100 DUP_SEQ(token anterior 8e53854fd78a34c6)
+15:15:50.749 192.168.1.68:61159 CON 0.02 mid=9162 token=7f688afb1385e4a0 path=/econode/1019/t2 seq=187 fv=2 bat=100 DUP_SEQ(token anterior b6ec378ad49bddc5)
+15:15:55.746 192.168.1.68:61159 CON 0.02 mid=9163 token=9df0a3361bbb3098 path=/econode/1019/t2 seq=188 fv=2 bat=100 DUP_SEQ(token anterior 3d0eaba691de84a1)
+15:16:00.757 192.168.1.68:61159 CON 0.02 mid=9164 token=235219b28198dc2e path=/econode/1019/t2 seq=189 fv=2 bat=100 DUP_SEQ(token anterior 67d6d3eb7cead94a)
+15:16:05.774 192.168.1.68:61159 CON 0.02 mid=9165 token=18b2334852811a21 path=/econode/1019/t2 seq=190 fv=2 bat=100 DUP_SEQ(token anterior c507936f17eb093c)
+15:16:10.792 192.168.1.68:61159 CON 0.02 mid=9166 token=8b7f93d608168cd8 path=/econode/1019/t2 seq=191 fv=2 bat=100 DUP_SEQ(token anterior cce2ec71d8e099e1)
+15:16:15.744 192.168.1.68:61159 CON 0.02 mid=9167 token=3d6f21932738a2fa path=/econode/1019/t2 seq=192 fv=2 bat=100 DUP_SEQ(token anterior 782c6e2d46713803)
+15:16:20.744 192.168.1.68:61159 CON 0.02 mid=9168 token=01a873f8a3564afd path=/econode/1019/t2 seq=193 fv=2 bat=100 DUP_SEQ(token anterior 864cb62aed9a976d)
+15:16:25.744 192.168.1.68:61159 CON 0.02 mid=9169 token=f7f544e82ace3e61 path=/econode/1019/t2 seq=194 fv=2 bat=100 DUP_SEQ(token anterior 12c75aa1c61f4c31)
+15:16:30.759 192.168.1.68:61159 CON 0.02 mid=9170 token=6b59a21eae882c8e path=/econode/1019/t2 seq=195 fv=2 bat=100 DUP_SEQ(token anterior 32dd7d0ac8820799)
+15:16:35.777 192.168.1.68:61159 CON 0.02 mid=9171 token=88a3d7da2922eef8 path=/econode/1019/t2 seq=196 fv=2 bat=100 DUP_SEQ(token anterior d45a08f368b2f0e8)
+15:16:40.794 192.168.1.68:61159 CON 0.02 mid=9172 token=f5efd6764c610688 path=/econode/1019/t2 seq=197 fv=2 bat=100 DUP_SEQ(token anterior 0c57ce790b4ed8ea)
+15:16:45.743 192.168.1.68:61159 CON 0.02 mid=9173 token=5f5f9bd826ed30a1 path=/econode/1019/t2 seq=198 fv=2 bat=100 DUP_SEQ(token anterior 93133fcbe61ec48a)
+15:16:50.745 192.168.1.68:61159 CON 0.02 mid=9174 token=46e3feab4725cdc6 path=/econode/1019/t2 seq=199 fv=2 bat=100 DUP_SEQ(token anterior 094742562c75e0a6)
+15:16:55.745 192.168.1.68:61159 CON 0.02 mid=9175 token=a74cd11741b80238 path=/econode/1019/t2 seq=200 fv=2 bat=100 DUP_SEQ(token anterior 78cc00f83359cb43)
+15:17:00.763 192.168.1.68:61159 CON 0.02 mid=9176 token=c1034282335aa6bd path=/econode/1019/t2 seq=201 fv=2 bat=100 DUP_SEQ(token anterior cad0d30bcddb8e54)
+15:17:05.782 192.168.1.68:61159 CON 0.02 mid=9177 token=bf168eb3b9d0a273 path=/econode/1019/t2 seq=202 fv=2 bat=100 DUP_SEQ(token anterior cec2f786bdb823fb)
+15:17:10.807 192.168.1.68:61159 CON 0.02 mid=9178 token=b1c939a333fb3db0 path=/econode/1019/t2 seq=203 fv=2 bat=100 DUP_SEQ(token anterior 9d62e338aca85084)
+15:17:15.743 192.168.1.68:61159 CON 0.02 mid=9179 token=5d860816357643c1 path=/econode/1019/t2 seq=204 fv=2 bat=100 DUP_SEQ(token anterior 69f67646aa2c0cb6)
+15:17:20.744 192.168.1.68:61159 CON 0.02 mid=9180 token=3c985b095dc5616d path=/econode/1019/t2 seq=205 fv=2 bat=100 DUP_SEQ(token anterior af87713b2b059dda)
+15:17:25.750 192.168.1.68:61159 CON 0.02 mid=9181 token=2fc082a446c8200f path=/econode/1019/t2 seq=206 fv=2 bat=100 DUP_SEQ(token anterior 2a17e7cdb0ce43e0)
+15:17:30.766 192.168.1.68:61159 CON 0.02 mid=9182 token=82fb9609882b5341 path=/econode/1019/t2 seq=207 fv=2 bat=100 DUP_SEQ(token anterior 9659e109eb4419be)
+15:17:35.783 192.168.1.68:61159 CON 0.02 mid=9183 token=0dcba7f5d01ab79e path=/econode/1019/t2 seq=208 fv=2 bat=100 DUP_SEQ(token anterior 710b21213409b996)
+15:17:40.850 192.168.1.68:61159 CON 0.02 mid=9184 token=6a18b2c7b7365f8c path=/econode/1019/t2 seq=209 fv=2 bat=100 DUP_SEQ(token anterior cf22377ad1fbeacd)
+15:17:45.749 192.168.1.68:61159 CON 0.02 mid=9185 token=c0354a4d36340ff8 path=/econode/1019/t2 seq=210 fv=2 bat=100 DUP_SEQ(token anterior 9d1c22cf7f331153)
+15:17:50.744 192.168.1.68:61159 CON 0.02 mid=9186 token=a3b55c60d39fa570 path=/econode/1019/t2 seq=211 fv=2 bat=100 DUP_SEQ(token anterior 4e3d677c18843631)
+15:17:55.758 192.168.1.68:61159 CON 0.02 mid=9187 token=af07f2e04c38e742 path=/econode/1019/t2 seq=212 fv=2 bat=100 DUP_SEQ(token anterior c54050cbe5fdf5cd)
+15:18:00.770 192.168.1.68:61159 CON 0.02 mid=9188 token=0fda229b674adf1d path=/econode/1019/t2 seq=213 fv=2 bat=100 DUP_SEQ(token anterior 5c78afa7a1f55bdc)
+15:18:05.786 192.168.1.68:61159 CON 0.02 mid=9189 token=ffaeed902295a92a path=/econode/1019/t2 seq=214 fv=2 bat=100 DUP_SEQ(token anterior 72d47cfebf9dde89)
+15:18:10.805 192.168.1.68:61159 CON 0.02 mid=9190 token=047900eff3aa001d path=/econode/1019/t2 seq=215 fv=2 bat=100 DUP_SEQ(token anterior e153273b40c5465b)
+15:18:15.745 192.168.1.68:61159 CON 0.02 mid=9191 token=b87b7624cac8d739 path=/econode/1019/t2 seq=216 fv=2 bat=100 DUP_SEQ(token anterior 6699f8bde0f2a96e)
+15:18:20.743 192.168.1.68:61159 CON 0.02 mid=9192 token=3ed8e1d8ff292428 path=/econode/1019/t2 seq=217 fv=2 bat=100 DUP_SEQ(token anterior 2b8e39ea61a53849)
+15:18:25.754 192.168.1.68:61159 CON 0.02 mid=9193 token=2113a10cf6f6c5b5 path=/econode/1019/t2 seq=218 fv=2 bat=100 DUP_SEQ(token anterior a9ad7aa71eb4991b)
+15:18:30.773 192.168.1.68:61159 CON 0.02 mid=9194 token=309443a5e8bd16db path=/econode/1019/t2 seq=219 fv=2 bat=100 DUP_SEQ(token anterior 618d8baeb8a6dae0)
+15:18:35.791 192.168.1.68:61159 CON 0.02 mid=9195 token=f8e6417a35573a68 path=/econode/1019/t2 seq=220 fv=2 bat=100 DUP_SEQ(token anterior a765cff8aca73716)
+15:18:40.745 192.168.1.68:61159 CON 0.02 mid=9196 token=4c90d07c61680dba path=/econode/1019/t2 seq=221 fv=2 bat=100 DUP_SEQ(token anterior 34e646aa85d64915)
+15:18:45.743 192.168.1.68:61159 CON 0.02 mid=9197 token=19bae0410fe801fc path=/econode/1019/t2 seq=222 fv=2 bat=100 DUP_SEQ(token anterior c3f389034dff8796)
+15:18:50.747 192.168.1.68:61159 CON 0.02 mid=9198 token=a38995c6e233220d path=/econode/1019/t2 seq=223 fv=2 bat=100 DUP_SEQ(token anterior a97e80c313f5ada5)
+15:18:55.759 192.168.1.68:61159 CON 0.02 mid=9199 token=179108c68cc22f52 path=/econode/1019/t2 seq=224 fv=2 bat=100 DUP_SEQ(token anterior aa8632fe1e3f4cf7)
+15:19:00.775 192.168.1.68:61159 CON 0.02 mid=9200 token=a3bf7d96ba8aae0a path=/econode/1019/t2 seq=225 fv=2 bat=100 DUP_SEQ(token anterior a119d0ced391fe56)
+15:19:05.793 192.168.1.68:61159 CON 0.02 mid=9201 token=97e368d3d9868afc path=/econode/1019/t2 seq=226 fv=2 bat=100 DUP_SEQ(token anterior 69ec10d38449558a)
+15:19:10.792 192.168.1.68:61159 CON 0.02 mid=9202 token=4389e9087d3b6763 path=/econode/1019/t2 seq=227 fv=2 bat=100 DUP_SEQ(token anterior c0c5d62ecc66d826)
+15:19:15.744 192.168.1.68:61159 CON 0.02 mid=9203 token=474bbb5500f0563d path=/econode/1019/t2 seq=228 fv=2 bat=100 DUP_SEQ(token anterior 4e4c2605cc256b98)
+15:19:20.746 192.168.1.68:61159 CON 0.02 mid=9204 token=570699c804b39c1f path=/econode/1019/t2 seq=229 fv=2 bat=100 DUP_SEQ(token anterior d7b011ee13c9f921)
+15:19:25.761 192.168.1.68:61159 CON 0.02 mid=9205 token=adb476bbd2f20460 path=/econode/1019/t2 seq=230 fv=2 bat=100 
+15:19:30.779 192.168.1.68:61159 CON 0.02 mid=9206 token=3c2a72baaeac8ecd path=/econode/1019/t2 seq=231 fv=2 bat=100 
+15:19:35.796 192.168.1.68:61159 CON 0.02 mid=9207 token=295c1361f4115fdf path=/econode/1019/t2 seq=232 fv=2 bat=100 
+15:19:40.744 192.168.1.68:61159 CON 0.02 mid=9208 token=84ca28d9f41e3687 path=/econode/1019/t2 seq=233 fv=2 bat=100 
+15:19:45.743 192.168.1.68:61159 CON 0.02 mid=9209 token=785358076197b639 path=/econode/1019/t2 seq=234 fv=2 bat=100 
+15:19:50.746 192.168.1.68:61159 CON 0.02 mid=9210 token=4f4166a70f2edc0d path=/econode/1019/t2 seq=235 fv=2 bat=100 
+15:19:55.765 192.168.1.68:61159 CON 0.02 mid=9211 token=c512b709636f0e8a path=/econode/1019/t2 seq=236 fv=2 bat=100 
+15:20:00.782 192.168.1.68:61159 CON 0.02 mid=9212 token=db413f17ebef8ad2 path=/econode/1019/t2 seq=237 fv=2 bat=100 
+15:20:05.799 192.168.1.68:61159 CON 0.02 mid=9213 token=79d47dfe90c316e3 path=/econode/1019/t2 seq=238 fv=2 bat=100 
+15:20:10.743 192.168.1.68:61159 CON 0.02 mid=9214 token=f44a88e92dce4220 path=/econode/1019/t2 seq=239 fv=2 bat=100 
+15:20:15.743 192.168.1.68:61159 CON 0.02 mid=9215 token=41bd9db20c65a980 path=/econode/1019/t2 seq=240 fv=2 bat=100 
+15:20:20.750 192.168.1.68:61159 CON 0.02 mid=9216 token=623141813753f6da path=/econode/1019/t2 seq=241 fv=2 bat=100 
+15:20:25.768 192.168.1.68:61159 CON 0.02 mid=9217 token=7bc7e08608e2dad7 path=/econode/1019/t2 seq=242 fv=2 bat=100 
+15:20:30.784 192.168.1.68:61159 CON 0.02 mid=9218 token=021f6657577cfaff path=/econode/1019/t2 seq=243 fv=2 bat=100 
+15:20:35.803 192.168.1.68:61159 CON 0.02 mid=9219 token=8011be2d7bcb38c4 path=/econode/1019/t2 seq=244 fv=2 bat=100 
+15:20:40.793 192.168.1.68:61159 CON 0.02 mid=9220 token=941234388da732e1 path=/econode/1019/t2 seq=245 fv=2 bat=100 
+15:20:45.744 192.168.1.68:61159 CON 0.02 mid=9221 token=c5e04801a14164e2 path=/econode/1019/t2 seq=246 fv=2 bat=100 
+15:20:50.754 192.168.1.68:61159 CON 0.02 mid=9222 token=3ca5ddf1cc82b75a path=/econode/1019/t2 seq=247 fv=2 bat=100 
+15:20:55.770 192.168.1.68:61159 CON 0.02 mid=9223 token=794ff6648ebfed30 path=/econode/1019/t2 seq=248 fv=2 bat=100 
+15:21:00.788 192.168.1.68:61159 CON 0.02 mid=9224 token=0eb3f9933dd3466f path=/econode/1019/t2 seq=249 fv=2 bat=100 
+15:21:05.743 192.168.1.68:61159 CON 0.02 mid=9225 token=4514d3daa76cf45b path=/econode/1019/t2 seq=250 fv=2 bat=100 
+15:21:10.743 192.168.1.68:61159 CON 0.02 mid=9226 token=ae04accf1a439f1b path=/econode/1019/t2 seq=251 fv=2 bat=100 
+15:21:15.745 192.168.1.68:61159 CON 0.02 mid=9227 token=d01158e52808bbc3 path=/econode/1019/t2 seq=252 fv=2 bat=100 
+15:21:20.756 192.168.1.68:61159 CON 0.02 mid=9228 token=d6dfd8e3c24d614c path=/econode/1019/t2 seq=253 fv=2 bat=100 
+15:21:25.776 192.168.1.68:61159 CON 0.02 mid=9229 token=06fd49da48fddd8c path=/econode/1019/t2 seq=254 fv=2 bat=100 
+15:21:30.791 192.168.1.68:61159 CON 0.02 mid=9230 token=1a5f3a2fa7ac9c9b path=/econode/1019/t2 seq=255 fv=2 bat=100 
+15:21:35.749 192.168.1.68:61159 CON 0.02 mid=9231 token=7e47a16f03b00515 path=/econode/1019/t2 seq=256 fv=2 bat=100 
+15:21:40.743 192.168.1.68:61159 CON 0.02 mid=9232 token=33132b379621348d path=/econode/1019/t2 seq=257 fv=2 bat=100 
+15:21:45.743 192.168.1.68:61159 CON 0.02 mid=9233 token=61dd52f9eb0cf1a3 path=/econode/1019/t2 seq=258 fv=2 bat=100 
+15:21:50.759 192.168.1.68:61159 CON 0.02 mid=9234 token=9408d790394bc689 path=/econode/1019/t2 seq=259 fv=2 bat=100 
+15:21:55.777 192.168.1.68:61159 CON 0.02 mid=9235 token=c369e57269bb613c path=/econode/1019/t2 seq=260 fv=2 bat=100 
+15:22:00.796 192.168.1.68:61159 CON 0.02 mid=9236 token=bea03b4fdd988d09 path=/econode/1019/t2 seq=261 fv=2 bat=100 
+15:22:05.744 192.168.1.68:61159 CON 0.02 mid=9237 token=738079345e5efa4c path=/econode/1019/t2 seq=262 fv=2 bat=100 
+15:22:10.745 192.168.1.68:61159 CON 0.02 mid=9238 token=a70397d6800a6001 path=/econode/1019/t2 seq=263 fv=2 bat=100 
+15:22:15.747 192.168.1.68:61159 CON 0.02 mid=9239 token=a52c3918a286ba7c path=/econode/1019/t2 seq=264 fv=2 bat=100 
+15:22:20.762 192.168.1.68:61159 CON 0.02 mid=9240 token=70c7639d5ee1d797 path=/econode/1019/t2 seq=265 fv=2 bat=100 
+15:22:25.780 192.168.1.68:61159 CON 0.02 mid=9241 token=823cc63145b39b38 path=/econode/1019/t2 seq=266 fv=2 bat=100 
+15:22:30.797 192.168.1.68:61159 CON 0.02 mid=9242 token=c96f8584cc51bb92 path=/econode/1019/t2 seq=267 fv=2 bat=100 
+15:22:35.745 192.168.1.68:61159 CON 0.02 mid=9243 token=e5752c294c91334b path=/econode/1019/t2 seq=268 fv=2 bat=100 
+15:22:40.745 192.168.1.68:61159 CON 0.02 mid=9244 token=3ace4c6fbc331dea path=/econode/1019/t2 seq=269 fv=2 bat=100 
+15:22:45.748 192.168.1.68:61159 CON 0.02 mid=9245 token=edaede6b3df0461b path=/econode/1019/t2 seq=270 fv=2 bat=100 
+15:22:50.766 192.168.1.68:61159 CON 0.02 mid=9246 token=0425a5f69d13abc2 path=/econode/1019/t2 seq=271 fv=2 bat=100 
+15:22:55.783 192.168.1.68:61159 CON 0.02 mid=9247 token=dae0ea8e88f2255a path=/econode/1019/t2 seq=272 fv=2 bat=100 
+15:23:00.801 192.168.1.68:61159 CON 0.02 mid=9248 token=da29ac06c93b0f65 path=/econode/1019/t2 seq=273 fv=2 bat=100 
+15:23:05.744 192.168.1.68:61159 CON 0.02 mid=9249 token=150f795d7c9e20c3 path=/econode/1019/t2 seq=274 fv=2 bat=100 
+15:23:10.746 192.168.1.68:61159 CON 0.02 mid=9250 token=703df4dd30df3ceb path=/econode/1019/t2 seq=275 fv=2 bat=100 
+15:23:15.753 192.168.1.68:61159 CON 0.02 mid=9251 token=fc51cdb5cc9daf2e path=/econode/1019/t2 seq=276 fv=2 bat=100 
+15:23:20.768 192.168.1.68:61159 CON 0.02 mid=9252 token=0e76d154ccf590aa path=/econode/1019/t2 seq=277 fv=2 bat=100 
+15:23:25.786 192.168.1.68:61159 CON 0.02 mid=9253 token=a10ec14ec710f524 path=/econode/1019/t2 seq=278 fv=2 bat=100 
+15:23:30.804 192.168.1.68:61159 CON 0.02 mid=9254 token=fe5a5e50157d0265 path=/econode/1019/t2 seq=279 fv=2 bat=100 
+15:23:35.745 192.168.1.68:61159 CON 0.02 mid=9255 token=19ad04acdd013324 path=/econode/1019/t2 seq=280 fv=2 bat=100 
+15:23:40.744 192.168.1.68:61159 CON 0.02 mid=9256 token=8e63c835c2518656 path=/econode/1019/t2 seq=281 fv=2 bat=100 
+15:23:45.755 192.168.1.68:61159 CON 0.02 mid=9257 token=d38f27d910b1c445 path=/econode/1019/t2 seq=282 fv=2 bat=100 
+15:23:50.772 192.168.1.68:61159 CON 0.02 mid=9258 token=c1a42da570e12f15 path=/econode/1019/t2 seq=283 fv=2 bat=100 
+15:23:55.791 192.168.1.68:61159 CON 0.02 mid=9259 token=074a1f7b2ca7b466 path=/econode/1019/t2 seq=284 fv=2 bat=100 
+15:24:00.750 192.168.1.68:61159 CON 0.02 mid=9260 token=d58568a547d0558f path=/econode/1019/t2 seq=285 fv=2 bat=100 
+15:24:05.743 192.168.1.68:61159 CON 0.02 mid=9261 token=975b5ee702c099bd path=/econode/1019/t2 seq=286 fv=2 bat=100 
+15:24:10.748 192.168.1.68:61159 CON 0.02 mid=9262 token=fab5131efcf6478b path=/econode/1019/t2 seq=287 fv=2 bat=100 
+15:24:15.759 192.168.1.68:61159 CON 0.02 mid=9263 token=7a89c47473ef7fdf path=/econode/1019/t2 seq=288 fv=2 bat=100 
+15:24:20.775 192.168.1.68:61159 CON 0.02 mid=9264 token=ee4db86d188f64e9 path=/econode/1019/t2 seq=289 fv=2 bat=100 
+15:24:25.793 192.168.1.68:61159 CON 0.02 mid=9265 token=318872012e2821cc path=/econode/1019/t2 seq=290 fv=2 bat=100 
+15:24:30.743 192.168.1.68:61159 CON 0.02 mid=9266 token=040a3dbfe0356a34 path=/econode/1019/t2 seq=291 fv=2 bat=100 
+15:24:35.744 192.168.1.68:61159 CON 0.02 mid=9267 token=43194a7031e6959f path=/econode/1019/t2 seq=292 fv=2 bat=100 
+15:24:40.744 192.168.1.68:61159 CON 0.02 mid=9268 token=5a171bc49b4bc7bb path=/econode/1019/t2 seq=293 fv=2 bat=100 
+15:24:45.761 192.168.1.68:61159 CON 0.02 mid=9269 token=4a7107fd09964be5 path=/econode/1019/t2 seq=294 fv=2 bat=100 
+15:24:50.778 192.168.1.68:61159 CON 0.02 mid=9270 token=01528e3eb0d409ab path=/econode/1019/t2 seq=295 fv=2 bat=100 
+15:24:55.796 192.168.1.68:61159 CON 0.02 mid=9271 token=711b32f3ec1d90f3 path=/econode/1019/t2 seq=296 fv=2 bat=100 
+15:25:00.744 192.168.1.68:61159 CON 0.02 mid=9272 token=58857f3949460475 path=/econode/1019/t2 seq=297 fv=2 bat=100 
+15:25:05.743 192.168.1.68:61159 CON 0.02 mid=9273 token=54835582a0ab4555 path=/econode/1019/t2 seq=298 fv=2 bat=100 
+15:25:10.746 192.168.1.68:61159 CON 0.02 mid=9274 token=745f09711183af73 path=/econode/1019/t2 seq=299 fv=2 bat=100 
+15:25:15.764 192.168.1.68:61159 CON 0.02 mid=9275 token=8ebcc01fb572e18d path=/econode/1019/t2 seq=300 fv=2 bat=100 
+15:25:20.783 192.168.1.68:61159 CON 0.02 mid=9276 token=9a35ceff9c679c47 path=/econode/1019/t2 seq=301 fv=2 bat=100 
+15:25:25.799 192.168.1.68:61159 CON 0.02 mid=9277 token=3c6582115a8a3a58 path=/econode/1019/t2 seq=302 fv=2 bat=100 
+15:25:30.743 192.168.1.68:61159 CON 0.02 mid=9278 token=1cc44734694a8470 path=/econode/1019/t2 seq=303 fv=2 bat=100 
+15:25:35.743 192.168.1.68:61159 CON 0.02 mid=9279 token=83034f85ed297444 path=/econode/1019/t2 seq=304 fv=2 bat=100 
+15:25:40.752 192.168.1.68:61159 CON 0.02 mid=9280 token=97d4290fe915f4aa path=/econode/1019/t2 seq=305 fv=2 bat=100 
+15:25:45.767 192.168.1.68:61159 CON 0.02 mid=9281 token=2dc00c120540ed0a path=/econode/1019/t2 seq=306 fv=2 bat=100 
+15:25:50.785 192.168.1.68:61159 CON 0.02 mid=9282 token=1d0cc372189e4e04 path=/econode/1019/t2 seq=307 fv=2 bat=100 
+15:25:55.803 192.168.1.68:61159 CON 0.02 mid=9283 token=03e56f98fde83d45 path=/econode/1019/t2 seq=308 fv=2 bat=100 
+15:26:00.743 192.168.1.68:61159 CON 0.02 mid=9284 token=1aeab1ae83af0baf path=/econode/1019/t2 seq=309 fv=2 bat=100 
+15:26:05.745 192.168.1.68:61159 CON 0.02 mid=9285 token=8e99f7cb1e8e69ff path=/econode/1019/t2 seq=310 fv=2 bat=100 
+15:26:10.754 192.168.1.68:61159 CON 0.02 mid=9286 token=49beebb08e6ccb12 path=/econode/1019/t2 seq=311 fv=2 bat=100 
+15:26:15.770 192.168.1.68:61159 CON 0.02 mid=9287 token=3c41862baad48423 path=/econode/1019/t2 seq=312 fv=2 bat=100 
+15:26:20.790 192.168.1.68:61159 CON 0.02 mid=9288 token=0959d9884c4b18a2 path=/econode/1019/t2 seq=313 fv=2 bat=100 
+15:26:25.743 192.168.1.68:61159 CON 0.02 mid=9289 token=4a84d6739325bbd3 path=/econode/1019/t2 seq=314 fv=2 bat=100 
+15:26:30.743 192.168.1.68:61159 CON 0.02 mid=9290 token=5288a7d940871ed2 path=/econode/1019/t2 seq=315 fv=2 bat=100 
+15:26:35.746 192.168.1.68:61159 CON 0.02 mid=9291 token=e071b2780d316238 path=/econode/1019/t2 seq=316 fv=2 bat=100 
+15:26:40.757 192.168.1.68:61159 CON 0.02 mid=9292 token=419f0c556ebd09d5 path=/econode/1019/t2 seq=317 fv=2 bat=100 
+15:26:45.773 192.168.1.68:61159 CON 0.02 mid=9293 token=f784a834223cefd6 path=/econode/1019/t2 seq=318 fv=2 bat=100 
+15:26:50.791 192.168.1.68:61159 CON 0.02 mid=9294 token=0be4e01d3fd95b0b path=/econode/1019/t2 seq=319 fv=2 bat=100 
+15:26:55.744 192.168.1.68:61159 CON 0.02 mid=9295 token=d089a0d1259adaad path=/econode/1019/t2 seq=320 fv=2 bat=100 
+15:27:00.744 192.168.1.68:61159 CON 0.02 mid=9296 token=d85e68d5d57ecab4 path=/econode/1019/t2 seq=321 fv=2 bat=100 
+15:27:05.743 192.168.1.68:61159 CON 0.02 mid=9297 token=dfc7903af8ef4cf6 path=/econode/1019/t2 seq=322 fv=2 bat=100 
+15:27:10.760 192.168.1.68:61159 CON 0.02 mid=9298 token=b05d00d3f1b1b363 path=/econode/1019/t2 seq=323 fv=2 bat=100 
+15:27:15.778 192.168.1.68:61159 CON 0.02 mid=9299 token=616c758a94225cb5 path=/econode/1019/t2 seq=324 fv=2 bat=100 
+15:27:20.796 192.168.1.68:61159 CON 0.02 mid=9300 token=d66d082a283cca52 path=/econode/1019/t2 seq=325 fv=2 bat=100 
+15:27:25.742 192.168.1.68:61159 CON 0.02 mid=9301 token=6d9062277f8fc09a path=/econode/1019/t2 seq=326 fv=2 bat=100 
+15:27:30.742 192.168.1.68:61159 CON 0.02 mid=9302 token=a65d58a9bb9ca5f9 path=/econode/1019/t2 seq=327 fv=2 bat=100 
+15:27:35.745 192.168.1.68:61159 CON 0.02 mid=9303 token=b9992c62568a4e0b path=/econode/1019/t2 seq=328 fv=2 bat=100 
+15:27:40.762 192.168.1.68:61159 CON 0.02 mid=9304 token=7d55750a9c85d404 path=/econode/1019/t2 seq=329 fv=2 bat=100 
+15:27:45.780 192.168.1.68:61159 CON 0.02 mid=9305 token=e8bf40abf23034ea path=/econode/1019/t2 seq=330 fv=2 bat=100 
+15:27:50.798 192.168.1.68:61159 CON 0.02 mid=9306 token=d5e38df632371611 path=/econode/1019/t2 seq=331 fv=2 bat=100 
+15:27:55.743 192.168.1.68:61159 CON 0.02 mid=9307 token=40a844e533c927a4 path=/econode/1019/t2 seq=332 fv=2 bat=100 
+15:28:00.743 192.168.1.68:61159 CON 0.02 mid=9308 token=691bad2bac6752b9 path=/econode/1019/t2 seq=333 fv=2 bat=100 
+15:28:05.748 192.168.1.68:61159 CON 0.02 mid=9309 token=79cf6f68faacedb2 path=/econode/1019/t2 seq=334 fv=2 bat=100 
+15:28:10.765 192.168.1.68:61159 CON 0.02 mid=9310 token=965477b253480f52 path=/econode/1019/t2 seq=335 fv=2 bat=100 
+15:28:15.783 192.168.1.68:61159 CON 0.02 mid=9311 token=5c04ea059d0e0272 path=/econode/1019/t2 seq=336 fv=2 bat=100 
+15:28:20.801 192.168.1.68:61159 CON 0.02 mid=9312 token=6dfdc63e7d3f2b0b path=/econode/1019/t2 seq=337 fv=2 bat=100 
+15:28:25.743 192.168.1.68:61159 CON 0.02 mid=9313 token=e3385aed125443c3 path=/econode/1019/t2 seq=338 fv=2 bat=100 
+15:28:30.744 192.168.1.68:61159 CON 0.02 mid=9314 token=2c341e14a130223e path=/econode/1019/t2 seq=339 fv=2 bat=100 
+15:28:35.751 192.168.1.68:61159 CON 0.02 mid=9315 token=991b8e79c147d4bd path=/econode/1019/t2 seq=340 fv=2 bat=100 
+15:28:40.769 192.168.1.68:61159 CON 0.02 mid=9316 token=10eb7283135d2b8a path=/econode/1019/t2 seq=341 fv=2 bat=100 
+15:28:45.788 192.168.1.68:61159 CON 0.02 mid=9317 token=021857f5bc239e2c path=/econode/1019/t2 seq=342 fv=2 bat=100 
+15:28:50.743 192.168.1.68:61159 CON 0.02 mid=9318 token=0762ac3a42e1a6eb path=/econode/1019/t2 seq=343 fv=2 bat=100 
+15:28:55.744 192.168.1.68:61159 CON 0.02 mid=9319 token=1f8b54270f0b0ca6 path=/econode/1019/t2 seq=344 fv=2 bat=100 
+15:29:00.743 192.168.1.68:61159 CON 0.02 mid=9320 token=a51045a584ba8789 path=/econode/1019/t2 seq=345 fv=2 bat=100 
+15:29:05.756 192.168.1.68:61159 CON 0.02 mid=9321 token=227b79915f420f5b path=/econode/1019/t2 seq=346 fv=2 bat=100 
+15:29:10.775 192.168.1.68:61159 CON 0.02 mid=9322 token=22511d307e5a0a5e path=/econode/1019/t2 seq=347 fv=2 bat=100 
+15:29:15.789 192.168.1.68:61159 CON 0.02 mid=9323 token=a3a64cc427ddc9c3 path=/econode/1019/t2 seq=348 fv=2 bat=100 
+15:29:20.744 192.168.1.68:61159 CON 0.02 mid=9324 token=c0ffd3efa88cad97 path=/econode/1019/t2 seq=349 fv=2 bat=100 
+15:29:25.743 192.168.1.68:61159 CON 0.02 mid=9325 token=e8cbb7bcaea2c4cd path=/econode/1019/t2 seq=350 fv=2 bat=100 
+15:29:30.747 192.168.1.68:61159 CON 0.02 mid=9326 token=2b29aa9f6d393371 path=/econode/1019/t2 seq=351 fv=2 bat=100 
+15:29:35.758 192.168.1.68:61159 CON 0.02 mid=9327 token=2ed96dfdf148bfd8 path=/econode/1019/t2 seq=352 fv=2 bat=100 
+15:29:40.775 192.168.1.68:61159 CON 0.02 mid=9328 token=ef2643989dda8046 path=/econode/1019/t2 seq=353 fv=2 bat=100 
+15:29:45.795 192.168.1.68:61159 CON 0.02 mid=9329 token=86d0b6fe26325c18 path=/econode/1019/t2 seq=354 fv=2 bat=100 
+15:29:50.743 192.168.1.68:61159 CON 0.02 mid=9330 token=276e160ea89b1259 path=/econode/1019/t2 seq=355 fv=2 bat=100 
+15:29:55.745 192.168.1.68:61159 CON 0.02 mid=9331 token=f36471c09d06428b path=/econode/1019/t2 seq=356 fv=2 bat=100 
+15:30:00.743 192.168.1.68:61159 CON 0.02 mid=9332 token=3e7c72c082b51db3 path=/econode/1019/t2 seq=357 fv=2 bat=100 
+15:30:05.761 192.168.1.68:61159 CON 0.02 mid=9333 token=aedcd9847a7a5fbb path=/econode/1019/t2 seq=358 fv=2 bat=100 
+15:30:10.778 192.168.1.68:61159 CON 0.02 mid=9334 token=0eb490308ea7f067 path=/econode/1019/t2 seq=359 fv=2 bat=100 
+15:30:15.797 192.168.1.68:61159 CON 0.02 mid=9335 token=76687f96e7b4dd0c path=/econode/1019/t2 seq=360 fv=2 bat=100 
+15:30:20.743 192.168.1.68:61159 CON 0.02 mid=9336 token=4a8410a07fe3701b path=/econode/1019/t2 seq=361 fv=2 bat=100 
+15:30:25.745 192.168.1.68:61159 CON 0.02 mid=9337 token=c2c976380444bc1b path=/econode/1019/t2 seq=362 fv=2 bat=100 
+15:30:30.746 192.168.1.68:61159 CON 0.02 mid=9338 token=a57f8357bc200c4d path=/econode/1019/t2 seq=363 fv=2 bat=100 
+15:30:35.764 192.168.1.68:61159 CON 0.02 mid=9339 token=3ef7ecfc86f0f8a7 path=/econode/1019/t2 seq=364 fv=2 bat=100 
+15:30:40.781 192.168.1.68:61159 CON 0.02 mid=9340 token=ae56cccc26e98fa7 path=/econode/1019/t2 seq=365 fv=2 bat=100 
+15:30:45.799 192.168.1.68:61159 CON 0.02 mid=9341 token=d4a49a5605323b77 path=/econode/1019/t2 seq=366 fv=2 bat=100 
+15:30:50.834 192.168.1.68:61159 CON 0.02 mid=9342 token=d91b34deb30da497 path=/econode/1019/t2 seq=367 fv=2 bat=100 
+15:30:55.744 192.168.1.68:61159 CON 0.02 mid=9343 token=07860904c6303a73 path=/econode/1019/t2 seq=368 fv=2 bat=100 
+15:31:00.749 192.168.1.68:61159 CON 0.02 mid=9344 token=cf82488d6584ccd4 path=/econode/1019/t2 seq=369 fv=2 bat=100 
+15:31:05.768 192.168.1.68:61159 CON 0.02 mid=9345 token=969fb3207b752398 path=/econode/1019/t2 seq=370 fv=2 bat=100 
+15:31:10.786 192.168.1.68:61159 CON 0.02 mid=9346 token=09f7e2e81806b0bd path=/econode/1019/t2 seq=371 fv=2 bat=100 
+15:31:15.803 192.168.1.68:61159 CON 0.02 mid=9347 token=8ddb05703bc583c3 path=/econode/1019/t2 seq=372 fv=2 bat=100 
+15:31:20.743 192.168.1.68:61159 CON 0.02 mid=9348 token=3e5bacd7bedb5c03 path=/econode/1019/t2 seq=373 fv=2 bat=100 
+15:31:25.744 192.168.1.68:61159 CON 0.02 mid=9349 token=412c4a6993e97356 path=/econode/1019/t2 seq=374 fv=2 bat=100 
+15:31:30.753 192.168.1.68:61159 CON 0.02 mid=9350 token=30c60ec0262223a9 path=/econode/1019/t2 seq=375 fv=2 bat=100 
+15:31:35.771 192.168.1.68:61159 CON 0.02 mid=9351 token=61cf2ec40c28198b path=/econode/1019/t2 seq=376 fv=2 bat=100 
+15:31:40.788 192.168.1.68:61159 CON 0.02 mid=9352 token=73c8bb1f4969b983 path=/econode/1019/t2 seq=377 fv=2 bat=100 
+15:31:45.742 192.168.1.68:61159 CON 0.02 mid=9353 token=9e66cb1886f223f4 path=/econode/1019/t2 seq=378 fv=2 bat=100 
+15:31:50.743 192.168.1.68:61159 CON 0.02 mid=9354 token=f4e87098b295c88c path=/econode/1019/t2 seq=379 fv=2 bat=100 
+15:31:55.745 192.168.1.68:61159 CON 0.02 mid=9355 token=03477e482351562c path=/econode/1019/t2 seq=380 fv=2 bat=100 
+15:32:00.756 192.168.1.68:61159 CON 0.02 mid=9356 token=a40ee5164c78d240 path=/econode/1019/t2 seq=381 fv=2 bat=100 
+15:32:05.774 192.168.1.68:61159 CON 0.02 mid=9357 token=bc2b465341128096 path=/econode/1019/t2 seq=382 fv=2 bat=100 
+15:32:10.792 192.168.1.68:61159 CON 0.02 mid=9358 token=ed6ab900cfee4bd7 path=/econode/1019/t2 seq=383 fv=2 bat=100 
+15:32:15.743 192.168.1.68:61159 CON 0.02 mid=9359 token=8fee7ec674d097b9 path=/econode/1019/t2 seq=384 fv=2 bat=100 
+15:32:20.743 192.168.1.68:61159 CON 0.02 mid=9360 token=21e5083488d849c1 path=/econode/1019/t2 seq=385 fv=2 bat=100 
+15:32:25.743 192.168.1.68:61159 CON 0.02 mid=9361 token=7338864c2f6977c6 path=/econode/1019/t2 seq=386 fv=2 bat=100 
+15:32:30.767 192.168.1.68:61159 CON 0.02 mid=9362 token=81d493577d3c5ed1 path=/econode/1019/t2 seq=387 fv=2 bat=100 
+15:32:35.778 192.168.1.68:61159 CON 0.02 mid=9363 token=4274ae08b9337785 path=/econode/1019/t2 seq=388 fv=2 bat=100 
+15:32:40.797 192.168.1.68:61159 CON 0.02 mid=9364 token=d5befcf5f047a611 path=/econode/1019/t2 seq=389 fv=2 bat=100 
+15:32:45.742 192.168.1.68:61159 CON 0.02 mid=9365 token=b1b1f6cf55986bc9 path=/econode/1019/t2 seq=390 fv=2 bat=100 
+15:32:50.743 192.168.1.68:61159 CON 0.02 mid=9366 token=6f69bd5d7e5783f1 path=/econode/1019/t2 seq=391 fv=2 bat=100 
+15:32:55.744 192.168.1.68:61159 CON 0.02 mid=9367 token=3ac482cabdde2f82 path=/econode/1019/t2 seq=392 fv=2 bat=100 
+15:33:00.762 192.168.1.68:61159 CON 0.02 mid=9368 token=5f5243b1909ed866 path=/econode/1019/t2 seq=393 fv=2 bat=100 
+15:33:05.780 192.168.1.68:61159 CON 0.02 mid=9369 token=493c1872b0e27b0d path=/econode/1019/t2 seq=394 fv=2 bat=100 
+15:33:10.797 192.168.1.68:61159 CON 0.02 mid=9370 token=0c477b06d8fabf24 path=/econode/1019/t2 seq=395 fv=2 bat=100 
+15:33:15.743 192.168.1.68:61159 CON 0.02 mid=9371 token=c82878a1468208ba path=/econode/1019/t2 seq=396 fv=2 bat=100 
+15:33:20.743 192.168.1.68:61159 CON 0.02 mid=9372 token=dc49513820132ae5 path=/econode/1019/t2 seq=397 fv=2 bat=100 
+15:33:25.748 192.168.1.68:61159 CON 0.02 mid=9373 token=6e0ff3f4f84cf7e6 path=/econode/1019/t2 seq=398 fv=2 bat=100 
+15:33:30.766 192.168.1.68:61159 CON 0.02 mid=9374 token=ab5cbbd626041ba0 path=/econode/1019/t2 seq=399 fv=2 bat=100 
+15:33:35.783 192.168.1.68:61159 CON 0.02 mid=9375 token=0740e977b56707fc path=/econode/1019/t2 seq=400 fv=2 bat=100 
+15:33:40.800 192.168.1.68:61159 CON 0.02 mid=9376 token=9df77c178a623cd7 path=/econode/1019/t2 seq=401 fv=2 bat=100 
+15:33:41.742 192.168.1.68:61159 CON 0.02 mid=9377 token=69a19e82117d2d8c path=/econode/1019/t2 seq=402 fv=2 bat=100 
+15:33:42.746 192.168.1.68:61159 CON 0.02 mid=9378 token=4db5607810bae885 path=/econode/1019/t2 seq=403 fv=2 bat=100 
+15:33:43.772 192.168.1.68:61159 CON 0.02 mid=9379 token=dbb0847a907f6eed path=/econode/1019/t2 seq=404 fv=2 bat=100 
+15:33:44.794 192.168.1.68:61159 CON 0.02 mid=9380 token=465cae9bdf31729e path=/econode/1019/t2 seq=405 fv=2 bat=100 
+15:33:45.743 192.168.1.68:61159 CON 0.02 mid=9381 token=60ceb9f8b9c9976f path=/econode/1019/t2 seq=406 fv=2 bat=100 
+15:33:46.744 192.168.1.68:61159 CON 0.02 mid=9382 token=c9d7b56cadd8c852 path=/econode/1019/t2 seq=407 fv=2 bat=100 
+15:33:47.764 192.168.1.68:61159 CON 0.02 mid=9383 token=ff150c828c3b2891 path=/econode/1019/t2 seq=408 fv=2 bat=100 
+15:33:48.788 192.168.1.68:61159 CON 0.02 mid=9384 token=4e62cb708c113214 path=/econode/1019/t2 seq=409 fv=2 bat=100 
+15:33:49.743 192.168.1.68:61159 CON 0.02 mid=9385 token=4720698eb4f70c8c path=/econode/1019/t2 seq=410 fv=2 bat=100 
+15:33:50.742 192.168.1.68:61159 CON 0.02 mid=9386 token=53c023ba789107b4 path=/econode/1019/t2 seq=411 fv=2 bat=100 
+15:33:51.758 192.168.1.68:61159 CON 0.02 mid=9387 token=8fcdcaea80b72450 path=/econode/1019/t2 seq=412 fv=2 bat=100 
+15:33:52.781 192.168.1.68:61159 CON 0.02 mid=9388 token=6f3a4539fccd3e29 path=/econode/1019/t2 seq=413 fv=2 bat=100 
+15:33:53.742 192.168.1.68:61159 CON 0.02 mid=9389 token=f0e99e754cfd3f93 path=/econode/1019/t2 seq=414 fv=2 bat=100 
+15:33:54.746 192.168.1.68:61159 CON 0.02 mid=9390 token=c2ca197fbc5ce717 path=/econode/1019/t2 seq=415 fv=2 bat=100 
+15:33:55.791 192.168.1.68:61159 CON 0.02 mid=9391 token=92edaabab23d89f3 path=/econode/1019/t2 seq=416 fv=2 bat=100 
+15:33:56.777 192.168.1.68:61159 CON 0.02 mid=9392 token=e3fed54c60791456 path=/econode/1019/t2 seq=417 fv=2 bat=100 
+15:33:57.815 192.168.1.68:61159 CON 0.02 mid=9393 token=f408389b47a070c0 path=/econode/1019/t2 seq=418 fv=2 bat=100 
+15:33:58.753 192.168.1.68:61159 CON 0.02 mid=9394 token=562bf24a18b65d37 path=/econode/1019/t2 seq=419 fv=2 bat=100 
+15:33:59.753 192.168.1.68:61159 CON 0.02 mid=9395 token=5fb8a5d7791900d8 path=/econode/1019/t2 seq=420 fv=2 bat=100 
+15:34:00.769 192.168.1.68:61159 CON 0.02 mid=9396 token=0ae96444a9517732 path=/econode/1019/t2 seq=421 fv=2 bat=100 
+15:34:01.812 192.168.1.68:61159 CON 0.02 mid=9397 token=0df1e0e3336cb075 path=/econode/1019/t2 seq=422 fv=2 bat=100 
+15:34:02.743 192.168.1.68:61159 CON 0.02 mid=9398 token=79fa4b0a45a42da7 path=/econode/1019/t2 seq=423 fv=2 bat=100 
+15:34:03.749 192.168.1.68:61159 CON 0.02 mid=9399 token=b0097639f33cd701 path=/econode/1019/t2 seq=424 fv=2 bat=100 
+15:34:04.765 192.168.1.68:61159 CON 0.02 mid=9400 token=37f4ec2b0f528f8d path=/econode/1019/t2 seq=425 fv=2 bat=100 
+15:34:05.787 192.168.1.68:61159 CON 0.02 mid=9401 token=78568be5cdf42baa path=/econode/1019/t2 seq=426 fv=2 bat=100 
+15:34:06.745 192.168.1.68:61159 CON 0.02 mid=9402 token=26a93ec4b75f6b76 path=/econode/1019/t2 seq=427 fv=2 bat=100 
+15:34:07.743 192.168.1.68:61159 CON 0.02 mid=9403 token=8b36d47cdfd82f65 path=/econode/1019/t2 seq=428 fv=2 bat=100 
+15:34:08.767 192.168.1.68:61159 CON 0.02 mid=9404 token=b42e852242d73630 path=/econode/1019/t2 seq=429 fv=2 bat=100 
+15:34:09.780 192.168.1.68:61159 CON 0.02 mid=9405 token=91f2ac18918f0140 path=/econode/1019/t2 seq=430 fv=2 bat=100 
+15:34:10.804 192.168.1.68:61159 CON 0.02 mid=9406 token=609aa24b522c832c path=/econode/1019/t2 seq=431 fv=2 bat=100 
+15:34:11.743 192.168.1.68:61159 CON 0.02 mid=9407 token=f8e2f7f1253e03c8 path=/econode/1019/t2 seq=432 fv=2 bat=100 
+15:34:12.750 192.168.1.68:61159 CON 0.02 mid=9408 token=2c70a494a87954c4 path=/econode/1019/t2 seq=433 fv=2 bat=100 
+15:34:13.774 192.168.1.68:61159 CON 0.02 mid=9409 token=de025f13aed3804c path=/econode/1019/t2 seq=434 fv=2 bat=100 
+15:34:14.800 192.168.1.68:61159 CON 0.02 mid=9410 token=b9b34de001aff857 path=/econode/1019/t2 seq=435 fv=2 bat=100 
+15:34:15.745 192.168.1.68:61159 CON 0.02 mid=9411 token=67fac3dc44d58527 path=/econode/1019/t2 seq=436 fv=2 bat=100 
+15:34:16.743 192.168.1.68:61159 CON 0.02 mid=9412 token=58932b4825deb108 path=/econode/1019/t2 seq=437 fv=2 bat=100 
+15:34:17.780 192.168.1.68:61159 CON 0.02 mid=9413 token=b79d9a29fa4597b3 path=/econode/1019/t2 seq=438 fv=2 bat=100 
+15:34:18.791 192.168.1.68:61159 CON 0.02 mid=9414 token=3ede5cc96877ec36 path=/econode/1019/t2 seq=439 fv=2 bat=100 
+15:34:19.743 192.168.1.68:61159 CON 0.02 mid=9415 token=f06badee10a3812f path=/econode/1019/t2 seq=440 fv=2 bat=100 
+15:34:20.746 192.168.1.68:61159 CON 0.02 mid=9416 token=fda6073d0d3e0c61 path=/econode/1019/t2 seq=441 fv=2 bat=100 
+15:34:21.761 192.168.1.68:61159 CON 0.02 mid=9417 token=ce868440ce75421c path=/econode/1019/t2 seq=442 fv=2 bat=100 
+15:34:22.787 192.168.1.68:61159 CON 0.02 mid=9418 token=f92df942202eeeed path=/econode/1019/t2 seq=443 fv=2 bat=100 
+15:34:23.748 192.168.1.68:61159 CON 0.02 mid=9419 token=63b5ec1cc3fc1083 path=/econode/1019/t2 seq=444 fv=2 bat=100 
+15:34:24.742 192.168.1.68:61159 CON 0.02 mid=9420 token=ecb73d50c88895cf path=/econode/1019/t2 seq=445 fv=2 bat=100 
+15:34:25.552 ===== CAPTURA B2 200 s COM RESET
+15:34:25.755 192.168.1.68:61159 CON 0.02 mid=9421 token=2a354a55892b2cd1 path=/econode/1019/t2 seq=446 fv=2 bat=100 
+15:34:26.780 192.168.1.68:61159 CON 0.02 mid=9422 token=826ed34819483d39 path=/econode/1019/t2 seq=447 fv=2 bat=100 
+15:34:27.802 192.168.1.68:61159 CON 0.02 mid=9423 token=ee5144832e4b0426 path=/econode/1019/t2 seq=448 fv=2 bat=100 
+15:34:28.743 192.168.1.68:61159 CON 0.02 mid=9424 token=dbc37b4fb7eb2966 path=/econode/1019/t2 seq=449 fv=2 bat=100 
+15:34:29.756 192.168.1.68:61159 CON 0.02 mid=9425 token=3e9b0ea2bc433d11 path=/econode/1019/t2 seq=450 fv=2 bat=100 
+15:34:30.772 192.168.1.68:61159 CON 0.02 mid=9426 token=a02ecb19a6e087c6 path=/econode/1019/t2 seq=451 fv=2 bat=100 
+15:34:31.796 192.168.1.68:61159 CON 0.02 mid=9427 token=7b1a9e2b3c5228dc path=/econode/1019/t2 seq=452 fv=2 bat=100 
+15:34:32.743 192.168.1.68:61159 CON 0.02 mid=9428 token=f8ff54d33e99dc9a path=/econode/1019/t2 seq=453 fv=2 bat=100 
+15:34:33.743 192.168.1.68:61159 CON 0.02 mid=9429 token=8af37468abc11b9e path=/econode/1019/t2 seq=454 fv=2 bat=100 
+15:34:34.766 192.168.1.68:61159 CON 0.02 mid=9430 token=2b416ff248816ee5 path=/econode/1019/t2 seq=455 fv=2 bat=100 
+15:34:35.790 192.168.1.68:61159 CON 0.02 mid=9431 token=fecd8fb1595cc2c6 path=/econode/1019/t2 seq=456 fv=2 bat=100 
+15:34:36.744 192.168.1.68:61159 CON 0.02 mid=9432 token=55abe9391820da92 path=/econode/1019/t2 seq=457 fv=2 bat=100 
+15:34:37.744 192.168.1.68:61159 CON 0.02 mid=9433 token=825d58c7368a3f78 path=/econode/1019/t2 seq=458 fv=2 bat=100 
+15:34:38.759 192.168.1.68:61159 CON 0.02 mid=9434 token=7a3b1335159bfe06 path=/econode/1019/t2 seq=459 fv=2 bat=100 
+15:34:39.785 192.168.1.68:61159 CON 0.02 mid=9435 token=0ffdcc50e03bd0e1 path=/econode/1019/t2 seq=460 fv=2 bat=100 
+15:34:40.742 192.168.1.68:61159 CON 0.02 mid=9436 token=ebe40a95746132aa path=/econode/1019/t2 seq=461 fv=2 bat=100 
+15:34:41.743 192.168.1.68:61159 CON 0.02 mid=9437 token=173ffe43410ad363 path=/econode/1019/t2 seq=462 fv=2 bat=100 
+15:34:42.752 192.168.1.68:61159 CON 0.02 mid=9438 token=4c21dda3bf7d8a40 path=/econode/1019/t2 seq=463 fv=2 bat=100 
+15:34:43.777 192.168.1.68:61159 CON 0.02 mid=9439 token=412190d4492fa7d5 path=/econode/1019/t2 seq=464 fv=2 bat=100 
+15:34:44.801 192.168.1.68:61159 CON 0.02 mid=9440 token=d93e1cfb5f13dc30 path=/econode/1019/t2 seq=465 fv=2 bat=100 
+15:34:45.744 192.168.1.68:61159 CON 0.02 mid=9441 token=41481b659c4dc05f path=/econode/1019/t2 seq=466 fv=2 bat=100 
+15:34:51.157 192.168.1.68:59928 CON 0.02 mid=25318 token=7b37d077bce424a2 path=/econode/1019/t2 seq=0 fv=2 bat=100 DUP_SEQ(token anterior 349f8bb989eb8bbe)
+15:34:51.161 192.168.1.68:59928 CON 0.02 mid=25319 token=c2000e36d12ed111 path=/econode/1019/t2 seq=1 fv=2 bat=100 DUP_SEQ(token anterior 6fd6488934421d6f)
+15:34:51.167 192.168.1.68:59928 CON 0.02 mid=25320 token=d258815ac7d07c91 path=/econode/1019/t2 seq=2 fv=2 bat=100 DUP_SEQ(token anterior aaaf2ebbcb04f5bd)
+15:34:51.177 192.168.1.68:59928 CON 0.02 mid=25321 token=8d3f43fba0a0baa5 path=/econode/1019/t2 seq=3 fv=2 bat=100 DUP_SEQ(token anterior 8ef8b56136758043)
+15:34:51.924 192.168.1.68:59928 CON 0.02 mid=25322 token=164dff418a2999f8 path=/econode/1019/t2 seq=4 fv=2 bat=100 DUP_SEQ(token anterior ee0b3b26eb1eb18c)
+15:34:52.890 192.168.1.68:59928 CON 0.02 mid=25323 token=8b5397ca6d224dbe path=/econode/1019/t2 seq=5 fv=2 bat=100 DUP_SEQ(token anterior 373f273df8113c7d)
+15:34:53.333 ===== T3: OBSERVE 150 s depois do arranque
+15:34:53.914 192.168.1.68:59928 CON 0.02 mid=25324 token=4d84ecbe87491591 path=/econode/1019/t2 seq=6 fv=2 bat=100 DUP_SEQ(token anterior bf1a7cb4caf26916)
+15:34:54.876 192.168.1.68:59928 CON 0.02 mid=25325 token=69efd80e21fca871 path=/econode/1019/t2 seq=7 fv=2 bat=100 DUP_SEQ(token anterior b154e778f604cf1a)
+15:34:55.878 192.168.1.68:59928 CON 0.02 mid=25326 token=4df7ca057439fde4 path=/econode/1019/t2 seq=8 fv=2 bat=100 DUP_SEQ(token anterior 05c67e68653898e6)
+15:34:56.884 192.168.1.68:59928 CON 0.02 mid=25327 token=f210b5f43cfadd6d path=/econode/1019/t2 seq=9 fv=2 bat=100 DUP_SEQ(token anterior 286b606a9767b0a5)
+15:34:57.908 192.168.1.68:59928 CON 0.02 mid=25328 token=79225743412184fe path=/econode/1019/t2 seq=10 fv=2 bat=100 DUP_SEQ(token anterior b1c58b155b5f4de7)
+15:34:58.932 192.168.1.68:59928 CON 0.02 mid=25329 token=9f421658e7020594 path=/econode/1019/t2 seq=11 fv=2 bat=100 DUP_SEQ(token anterior 126a85b9c245160a)
+15:34:59.882 192.168.1.68:59928 CON 0.02 mid=25330 token=684dbb2ef1c18f9f path=/econode/1019/t2 seq=12 fv=2 bat=100 DUP_SEQ(token anterior 87894b08e7e5ef0d)
+15:35:00.877 192.168.1.68:59928 CON 0.02 mid=25331 token=493cbd19052adf51 path=/econode/1019/t2 seq=13 fv=2 bat=100 DUP_SEQ(token anterior 81b77d34cb52a834)
+15:35:01.901 192.168.1.68:59928 CON 0.02 mid=25332 token=71dbff898ab885f0 path=/econode/1019/t2 seq=14 fv=2 bat=100 DUP_SEQ(token anterior 1fcbde05eb22fab8)
+15:35:02.928 192.168.1.68:59928 CON 0.02 mid=25333 token=9b96cd09174b9f31 path=/econode/1019/t2 seq=15 fv=2 bat=100 DUP_SEQ(token anterior f433e72266920978)
+15:35:03.877 192.168.1.68:59928 CON 0.02 mid=25334 token=e64d6f8c423e7451 path=/econode/1019/t2 seq=16 fv=2 bat=100 DUP_SEQ(token anterior 662e8eb6e8a4749e)
+15:35:04.880 192.168.1.68:59928 CON 0.02 mid=25335 token=429aa25b75db3d3c path=/econode/1019/t2 seq=17 fv=2 bat=100 DUP_SEQ(token anterior 27528edb7b941a50)
+15:35:05.895 192.168.1.68:59928 CON 0.02 mid=25336 token=5118d29d89517ce7 path=/econode/1019/t2 seq=18 fv=2 bat=100 DUP_SEQ(token anterior 2b39c55b033af91f)
+15:35:06.920 192.168.1.68:59928 CON 0.02 mid=25337 token=603ff0d93f51718c path=/econode/1019/t2 seq=19 fv=2 bat=100 DUP_SEQ(token anterior abc9be041e1fce27)
+15:35:07.877 192.168.1.68:59928 CON 0.02 mid=25338 token=f950a3f712e4f320 path=/econode/1019/t2 seq=20 fv=2 bat=100 DUP_SEQ(token anterior 4c52cf8c48145d07)
+15:35:08.878 192.168.1.68:59928 CON 0.02 mid=25339 token=56f9046717431784 path=/econode/1019/t2 seq=21 fv=2 bat=100 DUP_SEQ(token anterior 2fd461283f841753)
+15:35:09.890 192.168.1.68:59928 CON 0.02 mid=25340 token=ba162f4c45175905 path=/econode/1019/t2 seq=22 fv=2 bat=100 DUP_SEQ(token anterior 1f2ab43d11be01ed)
+15:35:10.913 192.168.1.68:59928 CON 0.02 mid=25341 token=7313836574668234 path=/econode/1019/t2 seq=23 fv=2 bat=100 DUP_SEQ(token anterior 236eb28775e11a81)
+15:35:11.877 192.168.1.68:59928 CON 0.02 mid=25342 token=f66b7b9e6b758cce path=/econode/1019/t2 seq=24 fv=2 bat=100 DUP_SEQ(token anterior f6df1b3eae81294d)
+15:35:12.880 192.168.1.68:59928 CON 0.02 mid=25343 token=303d6c58d808b5bb path=/econode/1019/t2 seq=25 fv=2 bat=100 DUP_SEQ(token anterior 335dbda3cb41159a)
+15:35:13.882 192.168.1.68:59928 CON 0.02 mid=25344 token=b09dd4ce63b6270a path=/econode/1019/t2 seq=26 fv=2 bat=100 DUP_SEQ(token anterior 2934629b461bd48f)
+15:35:14.909 192.168.1.68:59928 CON 0.02 mid=25345 token=965a6543b19d622a path=/econode/1019/t2 seq=27 fv=2 bat=100 DUP_SEQ(token anterior 38fc5806144c1efd)
+15:35:15.932 192.168.1.68:59928 CON 0.02 mid=25346 token=01836470e6e884f5 path=/econode/1019/t2 seq=28 fv=2 bat=100 DUP_SEQ(token anterior 3c32fc74c083384a)
+15:35:16.877 192.168.1.68:59928 CON 0.02 mid=25347 token=250910b04a714f9e path=/econode/1019/t2 seq=29 fv=2 bat=100 DUP_SEQ(token anterior a9ae744ba2aa7fcb)
+15:35:17.879 192.168.1.68:59928 CON 0.02 mid=25348 token=c5abbad4de91d021 path=/econode/1019/t2 seq=30 fv=2 bat=100 DUP_SEQ(token anterior 3be51cd5fba2937f)
+15:35:18.900 192.168.1.68:59928 CON 0.02 mid=25349 token=dba7e8d0990ef87d path=/econode/1019/t2 seq=31 fv=2 bat=100 DUP_SEQ(token anterior 600ed12357f7def5)
+15:35:19.924 192.168.1.68:59928 CON 0.02 mid=25350 token=caadea32349c0374 path=/econode/1019/t2 seq=32 fv=2 bat=100 DUP_SEQ(token anterior c389453474323bf2)
+15:35:20.877 192.168.1.68:59928 CON 0.02 mid=25351 token=d1bcf429ecbe6b9f path=/econode/1019/t2 seq=33 fv=2 bat=100 DUP_SEQ(token anterior 567aa9ca856a2d36)
+15:35:21.879 192.168.1.68:59928 CON 0.02 mid=25352 token=1cab45a7c8799f79 path=/econode/1019/t2 seq=34 fv=2 bat=100 DUP_SEQ(token anterior c126deaecdf64390)
+15:35:22.894 192.168.1.68:59928 CON 0.02 mid=25353 token=53ff61bf3c9f7f02 path=/econode/1019/t2 seq=35 fv=2 bat=100 DUP_SEQ(token anterior d881957ee9f319d1)
+15:35:23.926 192.168.1.68:59928 CON 0.02 mid=25354 token=631198df96d8f70d path=/econode/1019/t2 seq=36 fv=2 bat=100 DUP_SEQ(token anterior 5d10270d7b273a6d)
+15:35:24.877 192.168.1.68:59928 CON 0.02 mid=25355 token=0ac7a82a9674e286 path=/econode/1019/t2 seq=37 fv=2 bat=100 DUP_SEQ(token anterior 71198f38564fccd7)
+15:35:25.877 192.168.1.68:59928 CON 0.02 mid=25356 token=da1340963a432d45 path=/econode/1019/t2 seq=38 fv=2 bat=100 DUP_SEQ(token anterior 358325604737b571)
+15:35:26.889 192.168.1.68:59928 CON 0.02 mid=25357 token=8c07023d8b855daf path=/econode/1019/t2 seq=39 fv=2 bat=100 DUP_SEQ(token anterior 62b67c8cb5e9b454)
+15:35:27.921 192.168.1.68:59928 CON 0.02 mid=25358 token=492e686a15286436 path=/econode/1019/t2 seq=40 fv=2 bat=100 DUP_SEQ(token anterior d6b9a953375d07d5)
+15:35:28.936 192.168.1.68:59928 CON 0.02 mid=25359 token=81b5c0c81c414489 path=/econode/1019/t2 seq=41 fv=2 bat=100 DUP_SEQ(token anterior 2dff7aa5fe9ceadc)
+15:35:29.876 192.168.1.68:59928 CON 0.02 mid=25360 token=b0e9872cf4d2d408 path=/econode/1019/t2 seq=42 fv=2 bat=100 DUP_SEQ(token anterior 232802219c96d16c)
+15:35:30.881 192.168.1.68:59928 CON 0.02 mid=25361 token=a82a5631bd59ab97 path=/econode/1019/t2 seq=43 fv=2 bat=100 DUP_SEQ(token anterior 9cf4baf5bbf69c35)
+15:35:31.907 192.168.1.68:59928 CON 0.02 mid=25362 token=cab3caa7c5b189ea path=/econode/1019/t2 seq=44 fv=2 bat=100 DUP_SEQ(token anterior 78b714a43ae5a95a)
+15:35:32.928 192.168.1.68:59929 CON 0.02 mid=28962 token=a5fdcf7a4ae48d5d path=/econode/1019/t2 seq=45 fv=2 bat=100 DUP_SEQ(token anterior fbe8939c72a69415)
+15:35:33.881 192.168.1.68:59929 CON 0.02 mid=28963 token=27f03aca411e4481 path=/econode/1019/t2 seq=46 fv=2 bat=100 DUP_SEQ(token anterior ce4bc662cae87147)
+15:35:34.874 192.168.1.68:59929 CON 0.02 mid=28964 token=cb63fb0bb8ab958d path=/econode/1019/t2 seq=47 fv=2 bat=100 DUP_SEQ(token anterior 5609704ad14e0fb6)
+15:35:35.899 192.168.1.68:59929 CON 0.02 mid=28965 token=f487a3a04c9d390a path=/econode/1019/t2 seq=48 fv=2 bat=100 DUP_SEQ(token anterior 72eb036803a4c963)
+15:35:36.922 192.168.1.68:59929 CON 0.02 mid=28966 token=7eb9aba38e375490 path=/econode/1019/t2 seq=49 fv=2 bat=100 DUP_SEQ(token anterior c803c0bfd72e78bd)
+15:35:37.876 192.168.1.68:59929 CON 0.02 mid=28967 token=9ac85679d78a043e path=/econode/1019/t2 seq=50 fv=2 bat=100 DUP_SEQ(token anterior 7ecb33db25b98646)
+15:35:38.875 192.168.1.68:59929 CON 0.02 mid=28968 token=6c273dbfa6f930de path=/econode/1019/t2 seq=51 fv=2 bat=100 DUP_SEQ(token anterior 5d6c101e32285f03)
+15:35:39.892 192.168.1.68:59929 CON 0.02 mid=28969 token=159b6b1034691197 path=/econode/1019/t2 seq=52 fv=2 bat=100 DUP_SEQ(token anterior 01e2d73d26237a79)
+15:35:40.918 192.168.1.68:59929 CON 0.02 mid=28970 token=a867ddb64851a0f0 path=/econode/1019/t2 seq=53 fv=2 bat=100 DUP_SEQ(token anterior dcb692e5737d65b6)
+15:35:41.874 192.168.1.68:59929 CON 0.02 mid=28971 token=4964bae70cf30303 path=/econode/1019/t2 seq=54 fv=2 bat=100 DUP_SEQ(token anterior de5d6a1100576e24)
+15:35:42.874 192.168.1.68:59929 CON 0.02 mid=28972 token=71b3bbf8eba38d13 path=/econode/1019/t2 seq=55 fv=2 bat=100 DUP_SEQ(token anterior 56e7c52f1ab52bbe)
+15:35:43.886 192.168.1.68:59929 CON 0.02 mid=28973 token=be786a3527206c07 path=/econode/1019/t2 seq=56 fv=2 bat=100 DUP_SEQ(token anterior f9e0920b509d40c8)
+15:35:44.910 192.168.1.68:59929 CON 0.02 mid=28974 token=ea67e01168a8a306 path=/econode/1019/t2 seq=57 fv=2 bat=100 DUP_SEQ(token anterior 5e0062363dfed3e3)
+15:35:45.937 192.168.1.68:59929 CON 0.02 mid=28975 token=284b6acd3a08ecfc path=/econode/1019/t2 seq=58 fv=2 bat=100 DUP_SEQ(token anterior 857b4fad79353886)
+15:35:46.875 192.168.1.68:59930 CON 0.02 mid=22225 token=b3741f385f894efa path=/econode/1019/telemetry seq=59 fv=2 bat=100 DUP_SEQ(token anterior 3a53969a52d465c5)
+15:35:47.879 192.168.1.68:59930 CON 0.02 mid=22226 token=dfff524a749fad9c path=/econode/1019/telemetry seq=60 fv=2 bat=100 DUP_SEQ(token anterior 6c5e95ad7518887b)
+15:35:48.953 192.168.1.68:59930 CON 0.02 mid=22227 token=8fac14d7484402c9 path=/econode/1019/telemetry seq=61 fv=2 bat=100 DUP_SEQ(token anterior 27897e147104434e)
+15:35:49.927 192.168.1.68:59930 CON 0.02 mid=22228 token=b2d154fe73b36730 path=/econode/1019/telemetry seq=62 fv=2 bat=100 DUP_SEQ(token anterior 14999b24b9d1ac15)
+15:35:50.879 192.168.1.68:59930 CON 0.02 mid=22229 token=2d67f3139f87556b path=/econode/1019/telemetry seq=63 fv=2 bat=100 DUP_SEQ(token anterior e66904ce791fa8c6)
+15:35:51.875 192.168.1.68:59930 CON 0.02 mid=22230 token=6678596be52eccf2 path=/econode/1019/telemetry seq=64 fv=2 bat=100 DUP_SEQ(token anterior fe73fdbfd2f07dce)
+15:35:52.904 192.168.1.68:59930 CON 0.02 mid=22231 token=95aa7950234d8f65 path=/econode/1019/telemetry seq=65 fv=2 bat=100 DUP_SEQ(token anterior f844706bea31c86a)
+15:35:53.920 192.168.1.68:59930 CON 0.02 mid=22232 token=674b1a716d74df88 path=/econode/1019/telemetry seq=66 fv=2 bat=100 DUP_SEQ(token anterior 1992cbd8941e478e)
+15:35:54.875 192.168.1.68:59930 CON 0.02 mid=22233 token=f869df5f7dc0b956 path=/econode/1019/telemetry seq=67 fv=2 bat=100 DUP_SEQ(token anterior d5df11530c75558b)
+15:35:55.875 192.168.1.68:59930 CON 0.02 mid=22234 token=ac46295b6391c287 path=/econode/1019/telemetry seq=68 fv=2 bat=100 DUP_SEQ(token anterior d98fe89d00c83822)
+15:35:56.891 192.168.1.68:59931 CON 0.02 mid=30989 token=94f8258dc36dc017 path=/econode/1019/t2 seq=69 fv=2 bat=100 DUP_SEQ(token anterior e9407a1c69695bed)
+15:35:57.914 192.168.1.68:59931 CON 0.02 mid=30990 token=489b6e6e7a692faf path=/econode/1019/t2 seq=70 fv=2 bat=100 DUP_SEQ(token anterior 776b567b884c47f9)
+15:35:58.874 192.168.1.68:59931 CON 0.02 mid=30991 token=47fcb585ce1da936 path=/econode/1019/t2 seq=71 fv=2 bat=100 DUP_SEQ(token anterior dc0302931ccb5769)
+15:35:59.878 192.168.1.68:59931 CON 0.02 mid=30992 token=e0fa1658356a2cae path=/econode/1019/t2 seq=72 fv=2 bat=100 DUP_SEQ(token anterior c5eec31b6f4569b2)
+15:36:00.884 192.168.1.68:59931 CON 0.02 mid=30993 token=878748f56203a3bc path=/econode/1019/t2 seq=73 fv=2 bat=100 DUP_SEQ(token anterior 33f45cfb91b2e7d9)
+15:36:01.908 192.168.1.68:59931 CON 0.02 mid=30994 token=7ec815acdbc61d5c path=/econode/1019/t2 seq=74 fv=2 bat=100 DUP_SEQ(token anterior efcff9287815d67c)
+15:36:02.932 192.168.1.68:59931 CON 0.02 mid=30995 token=8a094aa1b377f342 path=/econode/1019/t2 seq=75 fv=2 bat=100 DUP_SEQ(token anterior 9b7c7566ca74f9a5)
+15:36:03.874 192.168.1.68:59931 CON 0.02 mid=30996 token=4dff881264021e51 path=/econode/1019/t2 seq=76 fv=2 bat=100 DUP_SEQ(token anterior 8dda32c425f16b89)
+15:36:04.880 192.168.1.68:59931 CON 0.02 mid=30997 token=ce5ae4845d679b25 path=/econode/1019/t2 seq=77 fv=2 bat=100 DUP_SEQ(token anterior e037b31fdf6f4b78)
+15:36:05.901 192.168.1.68:59932 CON 0.02 mid=59074 token=44a60428012292e9 path=/econode/1019/telemetry seq=78 fv=2 bat=100 DUP_SEQ(token anterior c26a7e766b967308)
+15:36:06.926 192.168.1.68:59932 CON 0.02 mid=59075 token=1ce3627e9f757a9d path=/econode/1019/telemetry seq=79 fv=2 bat=100 DUP_SEQ(token anterior d145628f10d16d88)
+15:36:07.876 192.168.1.68:59932 CON 0.02 mid=59076 token=694af19b30c8087d path=/econode/1019/telemetry seq=80 fv=2 bat=100 DUP_SEQ(token anterior 450c4400afcef5be)
+15:36:08.879 192.168.1.68:59932 CON 0.02 mid=59077 token=aa47ae64697bd78b path=/econode/1019/telemetry seq=81 fv=2 bat=100 DUP_SEQ(token anterior 17314cc4ed11e074)
+15:36:09.895 192.168.1.68:59932 CON 0.02 mid=59078 token=9d67efd48e13ef23 path=/econode/1019/telemetry seq=82 fv=2 bat=100 DUP_SEQ(token anterior 013744633201c239)
+15:36:10.919 192.168.1.68:59932 CON 0.02 mid=59079 token=6be7c350877d26b3 path=/econode/1019/telemetry seq=83 fv=2 bat=100 DUP_SEQ(token anterior c4cf28da4f04055e)
+15:36:11.875 192.168.1.68:59932 CON 0.02 mid=59080 token=ce356abae3a68e87 path=/econode/1019/telemetry seq=84 fv=2 bat=100 DUP_SEQ(token anterior 69a97ab8775ac152)
+15:36:12.876 192.168.1.68:59932 CON 0.02 mid=59081 token=262c051e2cab04c0 path=/econode/1019/telemetry seq=85 fv=2 bat=100 DUP_SEQ(token anterior 5bb347b5869ae4b6)
+15:36:13.888 192.168.1.68:59932 CON 0.02 mid=59082 token=7d5e012df4b4a8f7 path=/econode/1019/telemetry seq=86 fv=2 bat=100 DUP_SEQ(token anterior 90dbcceb9d096757)
+15:36:14.912 192.168.1.68:59932 CON 0.02 mid=59083 token=bc46070a6bd68bb6 path=/econode/1019/telemetry seq=87 fv=2 bat=100 DUP_SEQ(token anterior 200ae53bf29ce5a1)
+15:36:15.876 192.168.1.68:59933 CON 0.02 mid=2636 token=afbef679c6db1981 path=/econode/1019/telemetry seq=88 fv=2 bat=100 DUP_SEQ(token anterior 96680283a6453118)
+15:36:16.875 192.168.1.68:59933 CON 0.02 mid=2637 token=5b88616776455fae path=/econode/1019/telemetry seq=89 fv=2 bat=100 DUP_SEQ(token anterior f1ebdb148fc3ab58)
+15:36:17.883 192.168.1.68:59933 CON 0.02 mid=2638 token=6d62bebe3c6f82be path=/econode/1019/telemetry seq=90 fv=2 bat=100 DUP_SEQ(token anterior 18750baebbb6e114)
+15:36:18.907 192.168.1.68:59933 CON 0.02 mid=2639 token=6e7c381fcec8b9fc path=/econode/1019/telemetry seq=91 fv=2 bat=100 DUP_SEQ(token anterior 3fc254c526b08203)
+15:36:19.930 192.168.1.68:59933 CON 0.02 mid=2640 token=3b2c2bf3dc93b8e5 path=/econode/1019/telemetry seq=92 fv=2 bat=100 DUP_SEQ(token anterior 845a29aa138ae13d)
+15:36:20.874 192.168.1.68:59933 CON 0.02 mid=2641 token=35553ae52ae70046 path=/econode/1019/telemetry seq=93 fv=2 bat=100 DUP_SEQ(token anterior e6712c54c90fa448)
+15:36:21.876 192.168.1.68:59933 CON 0.02 mid=2642 token=b28237aadca39310 path=/econode/1019/telemetry seq=94 fv=2 bat=100 DUP_SEQ(token anterior 943c7fe80c0fd9b5)
+15:36:22.900 192.168.1.68:59933 CON 0.02 mid=2643 token=1f669b2fe7922263 path=/econode/1019/telemetry seq=95 fv=2 bat=100 DUP_SEQ(token anterior bc3c51cfa78b72d5)
+15:36:23.924 192.168.1.68:59933 CON 0.02 mid=2644 token=e9f9e56c286e7c49 path=/econode/1019/telemetry seq=96 fv=2 bat=100 DUP_SEQ(token anterior 7f3073aeb52e21fb)
+15:36:24.876 192.168.1.68:59933 CON 0.02 mid=2645 token=a76458196acec880 path=/econode/1019/telemetry seq=97 fv=2 bat=100 DUP_SEQ(token anterior 49b8c5f225789c4b)
+15:36:25.877 192.168.1.68:59934 CON 0.02 mid=107 token=438f5573eb63bb3b path=/econode/1019/t2 seq=98 fv=2 bat=100 DUP_SEQ(token anterior b22f9547fe2f30b8)
+15:36:26.894 192.168.1.68:59934 CON 0.02 mid=108 token=22f9310d48e01cb6 path=/econode/1019/t2 seq=99 fv=2 bat=100 DUP_SEQ(token anterior 95e03e426aa1fc3f)
+15:36:27.918 192.168.1.68:59934 CON 0.02 mid=109 token=2db07ba1b0b249c8 path=/econode/1019/t2 seq=100 fv=2 bat=100 DUP_SEQ(token anterior 41accf8e746f7905)
+15:36:28.877 192.168.1.68:59934 CON 0.02 mid=110 token=a69b16090eae003a path=/econode/1019/t2 seq=101 fv=2 bat=100 DUP_SEQ(token anterior 2653bf7a8dba95b2)
+15:36:29.875 192.168.1.68:59934 CON 0.02 mid=111 token=c36145e0e4e36051 path=/econode/1019/t2 seq=102 fv=2 bat=100 DUP_SEQ(token anterior 48688c30d2cf69f1)
+15:36:30.888 192.168.1.68:59934 CON 0.02 mid=112 token=2febcfbb2ee50a1f path=/econode/1019/t2 seq=103 fv=2 bat=100 DUP_SEQ(token anterior f563212bc57a411e)
+15:36:31.911 192.168.1.68:59934 CON 0.02 mid=113 token=3fbf49c753da409b path=/econode/1019/t2 seq=104 fv=2 bat=100 DUP_SEQ(token anterior 65388e1e6fe655c1)
+15:36:32.944 192.168.1.68:59934 CON 0.02 mid=114 token=0f67e31af155f29f path=/econode/1019/t2 seq=105 fv=2 bat=100 DUP_SEQ(token anterior 8e432dd06f62d82b)
+15:36:33.878 192.168.1.68:59935 CON 0.02 mid=45929 token=1a4db0c57cd81464 path=/econode/1019/telemetry seq=106 fv=2 bat=100 DUP_SEQ(token anterior 98529366026ad6be)
+15:36:34.881 192.168.1.68:59935 CON 0.02 mid=45930 token=97e910ff5ee9815f path=/econode/1019/telemetry seq=107 fv=2 bat=100 DUP_SEQ(token anterior b87cedf9318c5902)
+15:36:35.905 192.168.1.68:59935 CON 0.02 mid=45931 token=11be6b8227833ff5 path=/econode/1019/telemetry seq=108 fv=2 bat=100 DUP_SEQ(token anterior fdc3e538b3048375)
+15:36:36.929 192.168.1.68:59935 CON 0.02 mid=45932 token=15bd039f695a5e73 path=/econode/1019/telemetry seq=109 fv=2 bat=100 DUP_SEQ(token anterior 6212e4c0f29941b1)
+15:36:37.875 192.168.1.68:59935 CON 0.02 mid=45933 token=34b9a1b1f4e20d40 path=/econode/1019/telemetry seq=110 fv=2 bat=100 DUP_SEQ(token anterior 4d68a895ad71369b)
+15:36:38.876 192.168.1.68:59935 CON 0.02 mid=45934 token=5c04f7fc446f90e5 path=/econode/1019/telemetry seq=111 fv=2 bat=100 DUP_SEQ(token anterior e26983cf8f202cc1)
+15:36:39.898 192.168.1.68:59935 CON 0.02 mid=45935 token=c44ff38b0b28736a path=/econode/1019/telemetry seq=112 fv=2 bat=100 DUP_SEQ(token anterior 2635b60381fea9f2)
+15:36:40.922 192.168.1.68:59935 CON 0.02 mid=45936 token=34c5d9a875185092 path=/econode/1019/telemetry seq=113 fv=2 bat=100 DUP_SEQ(token anterior 98f19debdaf872bc)
+15:36:41.875 192.168.1.68:59935 CON 0.02 mid=45937 token=13163d4cf54cd9f9 path=/econode/1019/telemetry seq=114 fv=2 bat=100 DUP_SEQ(token anterior e8cb0dbaaa765481)
+15:36:42.877 192.168.1.68:59935 CON 0.02 mid=45938 token=e54ce3c3a607860d path=/econode/1019/telemetry seq=115 fv=2 bat=100 DUP_SEQ(token anterior d4fe5a06004c06ab)
+15:36:43.893 192.168.1.68:59935 CON 0.02 mid=45939 token=2a7e94ca6830ae0a path=/econode/1019/telemetry seq=116 fv=2 bat=100 DUP_SEQ(token anterior f5324e8cd553914e)
+15:36:44.919 192.168.1.68:59935 CON 0.02 mid=45940 token=8b4e821eece77fc7 path=/econode/1019/telemetry seq=117 fv=2 bat=100 DUP_SEQ(token anterior e117e132adc04d92)
+15:38:06.768 ===== FIM DA CAPTURA B2

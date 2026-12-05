@@ -33,7 +33,7 @@ A defesa oral é sem IA e ambos têm de dominar todo o código. Por isso:
 - O repo oficial é `Projeto/econode/` (remoto: `detiuaveiro/dispositivos-conectados-projeto-final-group-34`, branch **`master`**, commits diretos). Só aí vai código e documentação do projeto.
 - **Nunca** fazer commit de: `.claude/`, `CLAUDE.md`, `planeamento/`, `build/`, `sdkconfig`, `managed_components/`, credenciais reais.
 - `planeamento/`, `.claude/` e `CLAUDE.md` vão para o repo pessoal `tiagompita/University` (o repo pai), nunca para o repo do projeto.
-- Não fazer commit sem o utilizador pedir. Quando pedido, o Claude faz **só o commit** (um por módulo/assunto); **o push é sempre do Tiago**, depois de analisar o commit. O commit do log semanal (`log: semana N` + tag `semana-N`) é escrito por eles.
+- O Claude pode fazer commits sem o Tiago pedir, sempre que uma alteração fica feita e com o build a passar (um por módulo/assunto, mensagem no formato do repo, sem co-autor). **O push é sempre do Tiago**, depois de analisar os commits; se algo estiver mal, ele pede para reverter ou alterar. O commit do log semanal (`log: semana N` + tag `semana-N`) é escrito por eles.
 - O `gh` pode estar bloqueado pelo SSO da organização; o `git` direto funciona.
 
 ## Build
