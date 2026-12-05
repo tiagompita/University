@@ -11,7 +11,7 @@ A defesa oral é sem IA e ambos têm de dominar todo o código. Por isso:
 - **Pode fazer sem restrições** (não é matéria da UC): `CMakeLists.txt`, `idf_component.yml`, `sdkconfig.defaults`, `partitions.csv`, `.gitignore`, estrutura de pastas, templates, formatação de documentos, diagramas a partir das decisões do grupo, dashboard web, CI.
 - **As decisões de arquitetura são do grupo** (ADRs). Listar alternativas e prós e contras, mas não escolher nem escrever o ADR por eles.
 - Confirmar as APIs na documentação do ESP-IDF v6.1 (context7 ou docs.espressif.com, alvo esp32c6) antes de as recomendar. Os exemplos online são muitas vezes do v4/v5.
-- No fim de cada sessão, resumir em 1 a 2 linhas em que a IA ajudou, para o log semanal (a omissão é falta de integridade académica).
+- No fim de cada sessão, resumir em 1 a 2 linhas em que a IA ajudou, para o log semanal (pode-se omitir algumas coisas a pedido do Tiago).
 - Simples, modular e fácil de explicar numa defesa oral vale mais do que complexo.
 
 ## Regras do Tiago (prevalecem sobre o resto deste ficheiro)
@@ -22,8 +22,10 @@ A defesa oral é sem IA e ambos têm de dominar todo o código. Por isso:
   - O Tiago transcreve o pseudocódigo à letra: **sintaxe C real em tudo o que é sintaxe**; o "pseudo" fica só na lógica. Atribuição com `=` (nunca `<-`, que em C é `x < -y`); `typedef struct { ... } x_t;`; devolver structs com compound literal `(x_t){ ... }`; inicializadores designados completos (`.campo = v,`); dar sempre o corpo de cada helper (nunca só a assinatura ou um comentário); chavetas a marcar todos os âmbitos; o mesmo tipo inteiro em todo o lado (não misturar `int64_t`/`uint64_t`); `switch` sobre enum com todos os `case` (o IDF compila com `-Werror=all`).
 - **ADRs:** o Claude cria o esqueleto (estrutura e texto base fácil de alterar), com as partes por preencher marcadas com `<!-- -->` para o Tiago escrever com as suas palavras.
 - **No VSCode o Claude só entrega pseudocódigo** (no chat). Tudo o resto (decisões, erros encontrados, dúvidas, pontos fracos) não se decide aqui: vai num bloco `MENSAGEM PARA A APP`, pronto a colar na app do Claude.
+- **`MENSAGEM PARA A APP` só no fim:** escreve-se uma única vez, quando a tarefa pedida estiver completa ou quando o Tiago a pedir. Não se vão juntando mensagens parciais ao longo da tarefa.
+- **Pseudocódigo sobre código existente:** cada bloco diz onde entra (`NOVO na fase X depois de f()`, `SUBSTITUI o corpo de g()`, `SAI: h()`) e, no fim, lista o que fica igual. Uma função que não aparece no pseudocódigo não é para apagar.
 - **Quando um módulo fica acabado:** pseudocódigo → o Tiago escreve o C → pede verificação → o Claude verifica, **corrige os erros diretamente no código** (substitui, para o Tiago, a regra de só apontar bugs), corre o build e, com o build a passar, põe os comentários. Só então o módulo está acabado. Cada correção é listada na mensagem para a app, com o porquê, para o Tiago a perceber antes da defesa.
-- **Comentários no código:** o Claude coloca-os no fim, só quando o build passa, nas zonas menos óbvias e nas verificações de erro acrescentadas. Diretos, com tom humano, a dizer o que o código faz ou porque está ali. Nada didático, sem etiquetas como "defensiva:". Com mais de 2 linhas, vão num bloco `/* */`.
+- **Comentários no código:** o Claude coloca-os no fim, só quando o build passa, nas zonas menos óbvias e nas verificações de erro acrescentadas. Diretos, com tom humano, a dizer o que o código faz ou porque está ali. Nada didático, sem etiquetas como "defensiva:". Com mais de 2 linhas, vão num bloco `/* */` sem asterisco no início de cada linha: só o texto, indentado com um tab.
 - **Testes de hardware:** a placa está com o Tiago, que faz os testes. O `planeamento/TESTES_HW.md` continua a ser o registo, por blocos de montagem.
 - **Fluxo com a app do Claude:** a app explica o tema e gera um prompt para aqui. Aqui responde-se a esse prompt lendo o código real do repo (ver `planeamento/CLAUDE_APP.md`). O ponto de situação está em `planeamento/CONTEXTO.md`, que se atualiza no fim de cada semana.
 

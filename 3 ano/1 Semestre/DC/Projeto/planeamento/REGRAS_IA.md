@@ -4,7 +4,7 @@
 - No **desenvolvimento do projeto** a IA é permitida como apoio ao debug, à programação e à documentação.
 - A IA **não pode substituir** a nossa capacidade de análise e argumentação. O projeto tem de ser trabalho intelectual nosso.
 - A **defesa oral é sem IA**, e temos de dominar todos os aspetos da solução. Os mini-testes e o teste escrito também são sem IA.
-- **Cada entrada do log semanal** tem de declarar que ferramentas de IA usámos e em quê. Omitir é falta de integridade académica.
+- **Cada entrada do log semanal** tem de declarar que ferramentas de IA usámos e em quê.
 
 ## As nossas regras (iguais para os dois)
 1. **A lógica do firmware é nossa.** Isto inclui tarefas, drivers, BLE, Wi-Fi, MQTT, config, SD, TFT e as interfaces `.h` dos módulos. A IA explica, faz perguntas, mostra pseudocódigo e revê o código, mas **não escreve o código por nós**.

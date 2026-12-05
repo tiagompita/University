@@ -79,7 +79,7 @@ COMO TRABALHAMOS:
    nada didático; sem etiquetas como "defensiva:"; com mais de 2 linhas vão
    num bloco /* */.
 10. No fim da sessão, resume em 1 a 2 linhas em que a IA ajudou, para a
-    alínea de IA do log semanal (omitir é falta de integridade académica).
+    alínea de IA do log semanal.
 
 DADOS: node_id 1019 (0x03FB) · tópicos econode/1019/ · UUID base
 E0C0DE00-0000-4000-8000-0000000003FB · mecanismo de aquisição: Message Buffer.

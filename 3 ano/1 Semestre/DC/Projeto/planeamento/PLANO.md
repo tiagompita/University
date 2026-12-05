@@ -62,7 +62,7 @@ Entregas do log até **sexta-feira** de cada semana (a semana 1 foi estendida pa
    git push && git push origin semana-N
    ```
 3. **Nunca** editar entradas de semanas anteriores (o histórico é verificado). A tabela de requisitos pode e deve ser atualizada.
-4. Todas as alíneas preenchidas (modelo em `docs/templates/semana.md`), incluindo a divisão de trabalho **por NMEC** e a **utilização de IA** (omitir é falta de integridade académica).
+4. Todas as alíneas preenchidas (modelo em `docs/templates/semana.md`), incluindo a divisão de trabalho **por NMEC** e a **utilização de IA**.
 5. Curto e focado: é um registo, não um relatório.
 6. Estados da tabela: `não iniciado`, `em curso`, `funcional`, `validado` — `validado` só com evidência em `docs/evidences/`.
 

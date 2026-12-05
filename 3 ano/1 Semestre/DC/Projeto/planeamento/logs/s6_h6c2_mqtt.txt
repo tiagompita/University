@@ -1,0 +1,6 @@
+econode/1019/telemetry {"format_version":1,"sample_version":1,"seq":63,"timestamp_ms":189729,"temperature_c":20.78,"humidity_pct":57.42,"sensor_status":0,"pending":0}
+econode/1019/telemetry {"format_version":1,"sample_version":1,"seq":64,"timestamp_ms":192729,"temperature_c":20.77,"humidity_pct":57.37,"sensor_status":0,"pending":0}
+econode/1019/telemetry {"format_version":1,"sample_version":1,"seq":65,"timestamp_ms":195729,"temperature_c":20.78,"humidity_pct":57.22,"sensor_status":0,"pending":0}
+econode/1019/telemetry {"format_version":1,"sample_version":1,"seq":66,"timestamp_ms":198729,"temperature_c":20.8,"humidity_pct":57.12,"sensor_status":0,"pending":0}
+econode/1019/telemetry {"format_version":1,"sample_version":1,"seq":67,"timestamp_ms":201729,"temperature_c":20.81,"humidity_pct":56.98,"sensor_status":0,"pending":0}
+econode/1019/telemetry {"format_version":1,"sample_version":1,"seq":68,"timestamp_ms":204729,"temperature_c":20.79,"humidity_pct":56.83,"sensor_status":0,"pending":0}

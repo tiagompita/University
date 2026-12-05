@@ -1,0 +1,76 @@
+22:49:27.763 START servidor UDP 5683 (pid 7648)
+22:54:25.228 192.168.1.68:61713 CON 0.02 mid=48591 token=b59c36d05fce574b path=/econode/1019/telemetry seq=13 
+22:54:28.273 192.168.1.68:61713 CON 0.02 mid=48592 token=fcc5f86cd9b2cca1 path=/econode/1019/telemetry seq=14 
+22:54:31.243 192.168.1.68:61713 CON 0.02 mid=48593 token=6f43e248b662602e path=/econode/1019/telemetry seq=15 
+22:54:34.224 192.168.1.68:61713 CON 0.02 mid=48594 token=1825e694aff87493 path=/econode/1019/telemetry seq=16 
+22:54:37.274 192.168.1.68:61713 CON 0.02 mid=48595 token=ae999a456a6f7daa path=/econode/1019/telemetry seq=17 
+22:54:40.254 192.168.1.68:61713 CON 0.02 mid=48596 token=e4a83eeeed41795b path=/econode/1019/telemetry seq=18 
+22:54:42.226 ===== CAPTURA 330 s COM RESET
+22:54:43.223 192.168.1.68:61713 CON 0.02 mid=48597 token=0f72dcd198bf0475 path=/econode/1019/telemetry seq=19 
+22:54:46.223 192.168.1.68:61713 CON 0.02 mid=48598 token=aa11c84f26e24df7 path=/econode/1019/telemetry seq=20 
+22:54:49.265 192.168.1.68:61713 CON 0.02 mid=48599 token=4c7f18a9347292ab path=/econode/1019/telemetry seq=21 
+22:54:52.235 192.168.1.68:61713 CON 0.02 mid=48600 token=b1a9d3ea0db65317 path=/econode/1019/telemetry seq=22 
+22:54:55.225 192.168.1.68:61713 CON 0.02 mid=48601 token=c5a298e2b7ad5611 path=/econode/1019/telemetry seq=23 
+22:54:58.280 192.168.1.68:61713 CON 0.02 mid=48602 token=65884ae26d720f2f path=/econode/1019/telemetry seq=24 
+22:55:01.248 192.168.1.68:61713 CON 0.02 mid=48603 token=5152c02372476bf2 path=/econode/1019/telemetry seq=25 
+22:55:06.067 192.168.1.68:63024 CON 0.02 mid=36550 token=537fd2718d737330 path=/econode/1019/telemetry seq=0 
+22:55:06.079 192.168.1.68:63024 CON 0.02 mid=36551 token=c6f169e1c9b5aede path=/econode/1019/telemetry seq=1 
+22:55:08.555 192.168.1.68:63024 CON 0.02 mid=36552 token=6b7f402f236cb25e path=/econode/1019/telemetry seq=2 
+22:55:11.588 192.168.1.68:63024 CON 0.02 mid=36553 token=d8851367a4242f85 path=/econode/1019/telemetry seq=3 
+22:55:14.558 192.168.1.68:63024 CON 0.02 mid=36554 token=0c00337ba6652d5d path=/econode/1019/telemetry seq=4 
+22:55:17.554 192.168.1.68:63024 CON 0.02 mid=36555 token=d9e84c08537f5215 path=/econode/1019/telemetry seq=5 
+22:55:20.602 192.168.1.68:63024 CON 0.02 mid=36556 token=092176ee34e9e943 path=/econode/1019/telemetry seq=6 
+22:55:23.569 192.168.1.68:63024 CON 0.02 mid=36557 token=fb09999fdcb13537 path=/econode/1019/telemetry seq=7 
+22:55:26.559 192.168.1.68:63024 CON 0.02 mid=36558 token=ff3232f1ef4f46d6 path=/econode/1019/telemetry seq=8 
+22:55:29.552 192.168.1.68:63024 CON 0.02 mid=36559 token=92c0e009c7185c14 path=/econode/1019/telemetry seq=9 
+22:55:32.580 192.168.1.68:63024 CON 0.02 mid=36560 token=b3fdd5b786148a9a path=/econode/1019/telemetry seq=10 
+22:55:35.552 192.168.1.68:63024 CON 0.02 mid=36561 token=9d75e441ed1b84ad path=/econode/1019/telemetry seq=11 
+22:55:38.552 192.168.1.68:63024 CON 0.02 mid=36562 token=a1d7630649e4abb5 path=/econode/1019/telemetry seq=12 
+22:55:41.591 192.168.1.68:63024 CON 0.02 mid=36563 token=887fbf06c4d0d4eb path=/econode/1019/telemetry seq=13 DUP_SEQ(token anterior b59c36d05fce574b)
+22:55:42.337 ===== OBSERVE 40 s
+22:55:44.561 192.168.1.68:63024 CON 0.02 mid=36564 token=0369f65a4e1db921 path=/econode/1019/telemetry seq=14 DUP_SEQ(token anterior fcc5f86cd9b2cca1)
+22:55:47.557 192.168.1.68:63024 CON 0.02 mid=36565 token=580969b8d30153ed path=/econode/1019/telemetry seq=15 DUP_SEQ(token anterior 6f43e248b662602e)
+22:55:50.603 192.168.1.68:63024 CON 0.02 mid=36566 token=c1866ac363e290f5 path=/econode/1019/telemetry seq=16 DUP_SEQ(token anterior 1825e694aff87493)
+22:55:53.573 192.168.1.68:63024 CON 0.02 mid=36567 token=702242febea854b2 path=/econode/1019/telemetry seq=17 DUP_SEQ(token anterior ae999a456a6f7daa)
+22:55:56.561 192.168.1.68:63024 CON 0.02 mid=36568 token=e557874fbb4b5734 path=/econode/1019/telemetry seq=18 DUP_SEQ(token anterior e4a83eeeed41795b)
+22:55:59.555 192.168.1.68:63024 CON 0.02 mid=36569 token=e163eef52df3cbf0 path=/econode/1019/telemetry seq=19 DUP_SEQ(token anterior 0f72dcd198bf0475)
+22:56:02.591 192.168.1.68:63024 CON 0.02 mid=36570 token=f8789e90fe60216d path=/econode/1019/telemetry seq=20 DUP_SEQ(token anterior aa11c84f26e24df7)
+22:56:05.561 192.168.1.68:63024 CON 0.02 mid=36571 token=125e6bdc9e018dc1 path=/econode/1019/telemetry seq=21 DUP_SEQ(token anterior 4c7f18a9347292ab)
+22:56:08.554 192.168.1.68:63024 CON 0.02 mid=36572 token=504726321274da55 path=/econode/1019/telemetry seq=22 DUP_SEQ(token anterior b1a9d3ea0db65317)
+22:56:11.595 192.168.1.68:63024 CON 0.02 mid=36573 token=f6a53f0f37e0e659 path=/econode/1019/telemetry seq=23 DUP_SEQ(token anterior c5a298e2b7ad5611)
+22:56:14.565 192.168.1.68:63024 CON 0.02 mid=36574 token=cfdae7361514bd79 path=/econode/1019/telemetry seq=24 DUP_SEQ(token anterior 65884ae26d720f2f)
+22:56:17.557 192.168.1.68:63024 CON 0.02 mid=36575 token=3ee11c0eef0f8b22 path=/econode/1019/telemetry seq=25 DUP_SEQ(token anterior 5152c02372476bf2)
+22:56:20.608 192.168.1.68:63024 CON 0.02 mid=36576 token=a09b752d17b9f62d path=/econode/1019/telemetry seq=26 
+22:56:23.576 192.168.1.68:63024 CON 0.02 mid=36577 token=eb00a15baee2ee5c path=/econode/1019/telemetry seq=27 
+22:56:26.555 192.168.1.68:63024 CON 0.02 mid=36578 token=55c5fb63f46e2e61 path=/econode/1019/telemetry seq=28 
+22:56:29.554 192.168.1.68:63024 CON 0.02 mid=36579 token=0ea3cbfebd2fa406 path=/econode/1019/telemetry seq=29 
+22:56:32.324 ===== SERVIDOR PARADO
+22:56:32.326 ===== F4: paragem de 15 s
+22:56:47.467 START servidor UDP 5683 (pid 35896)
+22:56:48.388 ===== F4: servidor de volta
+22:56:51.223 192.168.1.68:63024 CON 0.02 mid=36580 token=3499a00d725c8735 path=/econode/1019/telemetry seq=30 
+22:56:51.242 192.168.1.68:63024 CON 0.02 mid=36581 token=3137876a06bf253a path=/econode/1019/telemetry seq=30 DUP_SEQ(token anterior 3499a00d725c8735)
+22:56:51.249 192.168.1.68:63024 CON 0.02 mid=36582 token=ff13511c251f1fac path=/econode/1019/telemetry seq=31 
+22:56:51.255 192.168.1.68:63024 CON 0.02 mid=36583 token=338d521c4651be2a path=/econode/1019/telemetry seq=32 
+22:56:51.263 192.168.1.68:63024 CON 0.02 mid=36584 token=5f35ac2a73d2d881 path=/econode/1019/telemetry seq=33 
+22:56:51.268 192.168.1.68:63024 CON 0.02 mid=36585 token=ec01bebf397078a5 path=/econode/1019/telemetry seq=34 
+22:56:51.328 192.168.1.68:63024 CON 0.02 mid=36586 token=c02882ae91e2d507 path=/econode/1019/telemetry seq=35 
+22:56:51.334 192.168.1.68:63024 CON 0.02 mid=36587 token=c288cfdd98505ebd path=/econode/1019/telemetry seq=36 
+22:56:53.578 192.168.1.68:63024 CON 0.02 mid=36588 token=e12b7242405f432a path=/econode/1019/telemetry seq=37 
+22:56:56.555 192.168.1.68:63024 CON 0.02 mid=36589 token=b22e0a0b1570d64c path=/econode/1019/telemetry seq=38 
+22:56:59.551 192.168.1.68:63024 CON 0.02 mid=36590 token=1ddda7539e3670ac path=/econode/1019/telemetry seq=39 
+22:57:02.590 192.168.1.68:63024 CON 0.02 mid=36591 token=c80f8ad0fbfc5b18 path=/econode/1019/telemetry seq=40 
+22:57:05.560 192.168.1.68:63024 CON 0.02 mid=36592 token=4d3c117e69bed215 path=/econode/1019/telemetry seq=41 
+22:57:08.552 192.168.1.68:63024 CON 0.02 mid=36593 token=89e4b6faf9999f7c path=/econode/1019/telemetry seq=42 
+22:57:11.601 192.168.1.68:63024 CON 0.02 mid=36594 token=5d4cbd0e41a84953 path=/econode/1019/telemetry seq=43 
+22:57:14.571 192.168.1.68:63024 CON 0.02 mid=36595 token=38cbbd384176ba08 path=/econode/1019/telemetry seq=44 
+22:57:17.551 192.168.1.68:63024 CON 0.02 mid=36596 token=2022ba9581d000f3 path=/econode/1019/telemetry seq=45 
+22:57:20.612 192.168.1.68:63024 CON 0.02 mid=36597 token=f79b375bd302ac26 path=/econode/1019/telemetry seq=46 
+22:57:22.340 ===== SERVIDOR PARADO
+22:57:22.343 ===== F1: paragem de 90 s
+22:58:52.453 START servidor UDP 5683 (pid 10076)
+22:58:53.365 ===== F1: servidor de volta
+22:59:01.066 192.168.1.68:63024 CON 0.02 mid=36599 token=a3a34b5f3f909616 path=/econode/1019/telemetry seq=47 
+22:59:01.170 192.168.1.68:63024 CON 0.02 mid=36600 token=af476be221ff5e26 path=/econode/1019/telemetry seq=47 DUP_SEQ(token anterior a3a34b5f3f909616)
+22:59:01.271 192.168.1.68:63024 CON 0.02 mid=36601 token=5231eba51d64140d path=/econode/1019/telemetry seq=47 DUP_SEQ(token anterior af476be221ff5e26)
+23:00:31.607 ===== FIM DA CAPTURA

@@ -1,0 +1,16 @@
+22:55:42.420 GET Observe=0 coap://192.168.1.68:5683/telemetry token=006449ee
+22:55:42.820 ACK 2.05 mid=40704 observe=2 seq=13
+22:55:44.561 NON 2.05 mid=25236 observe=3 seq=14
+22:55:47.552 NON 2.05 mid=25237 observe=4 seq=15
+22:55:50.603 NON 2.05 mid=25238 observe=5 seq=16
+22:55:53.573 NON 2.05 mid=25239 observe=6 seq=17
+22:55:56.552 NON 2.05 mid=25240 observe=7 seq=18
+22:55:59.551 CON 2.05 mid=25241 observe=8 seq=19
+22:56:02.591 NON 2.05 mid=25242 observe=9 seq=20
+22:56:05.554 NON 2.05 mid=25243 observe=10 seq=21
+22:56:08.551 NON 2.05 mid=25244 observe=11 seq=22
+22:56:11.594 NON 2.05 mid=25245 observe=12 seq=23
+22:56:14.565 NON 2.05 mid=25246 observe=13 seq=24
+22:56:17.557 CON 2.05 mid=25247 observe=14 seq=25
+22:56:20.608 NON 2.05 mid=25248 observe=15 seq=26
+22:56:22.620 FIM: 14 mensagens

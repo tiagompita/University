@@ -1,0 +1,5 @@
+I (2233094) TELEMETRY: Amostra seq=744 confirmada (MQTT PUBACK, pendentes=0)
+W (2236034) DIAG: telemetry_task: 4 acordares em 10 s (transport=1)
+I (2236064) TELEMETRY: Amostra seq=745 confirmada (MQTT PUBACK, pendentes=0)
+I (2239044) TELEMETRY: Amostra seq=746 confirmada (MQTT PUBACK, pendentes=0)
+I (2242094) TELEMETRY: Amostra seq=747 confirmada (MQTT PUBACK, pendentes=0)

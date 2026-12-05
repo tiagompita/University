@@ -1,0 +1,422 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x4f (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (23) boot: ESP-IDF v6.1 2nd stage bootloader
+I (24) boot: compile time Nov 26 2026 22:50:32
+I (24) boot: chip revision: v0.2
+I (24) boot: efuse block revision: v0.3
+I (27) boot.esp32c6: SPI Speed      : 80MHz
+I (31) boot.esp32c6: SPI Mode       : DIO
+I (35) boot.esp32c6: SPI Flash Size : 8MB
+I (38) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (45) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00300000
+I (71) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42140020 size=35e10h (220688) map
+I (124) esp_image: segment 1: paddr=00045e38 vaddr=40800000 size=0a1e0h ( 41440) load
+I (134) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=13353ch (1258812) map
+I (374) esp_image: segment 3: paddr=00183564 vaddr=4080a1e0 size=18cf4h (101620) load
+I (397) esp_image: segment 4: paddr=0019c260 vaddr=40822ee0 size=04848h ( 18504) load
+I (401) esp_image: segment 5: paddr=001a0ab0 vaddr=50000000 size=00024h (    36) load
+I (410) boot: Loaded app from partition at offset 0x10000
+I (411) boot: Disabling RNG early entropy source...
+I (422) cpu_start: Unicore app
+I (430) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (431) cpu_start: Pro cpu start user code
+I (431) cpu_start: cpu freq: 160000000 Hz
+I (433) app_init: Application information:
+I (436) app_init: Project name:     econode
+I (440) app_init: App version:      rnf8-ref-8-g0bba3ca-dirty
+I (446) app_init: Compile time:     Dec  4 2026 14:20:42
+I (451) app_init: ELF file SHA256:  558bfef60...
+I (455) app_init: ESP-IDF:          v6.1
+I (459) efuse_init: Min chip rev:     v0.0
+I (463) efuse_init: Max chip rev:     v0.99 
+I (467) efuse_init: Chip rev:         v0.2
+I (471) heap_init: Initializing. RAM available for dynamic allocation:
+I (477) heap_init: At 4082E280 len 0004E390 (312 KiB): RAM
+I (482) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (487) heap_init: At 50000024 len 00003FC4 (15 KiB): RTCRAM
+I (493) spi_flash: detected chip: generic
+I (496) spi_flash: flash io: dio
+I (500) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (505) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (512) coexist: coex firmware version: a830d28
+I (516) coexist: coexist rom version 5b8dcfa
+I (521) main_task: Started on CPU0
+I (541) main_task: Calling app_main()
+I (551) sdspi_transaction: cmd=52, R1 response: command not supported
+I (591) sdspi_transaction: cmd=5, R1 response: command not supported
+I (611) SD_CARD: cartao montado em /sdcard
+Name: 00000
+Type: SDHC
+Speed: 10.00 MHz (limit: 10.00 MHz)
+Size: 29820MB
+CSD: ver=2, sector_size=512, capacity=61071360 read_bl_len=9
+SSR: bus_width=1
+I (611) SD_OPLOG: iniciado
+I (621) DIAG: oplog fopen=0x4087f510 errno=0
+I (621) DIAG: oplog fprintf=30 errno=0 ferror=0
+I (631) DIAG: oplog fclose=0 errno=0 -> ESP_OK
+I (631) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+I (641) pp: pp rom version: 5b8dcfa
+I (641) net80211: net80211 rom version: 5b8dcfa
+I (651) wifi:wifi driver task: 40839f14, prio:23, stack:6656, core=0
+I (651) wifi:wifi firmware version: e12a754
+I (651) wifi:wifi certification version: v7.0
+I (651) wifi:config NVS flash: enabled
+I (661) wifi:config nano formatting: disabled
+I (661) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (671) wifi:Init data frame dynamic rx buffer num: 32
+I (671) wifi:Init static rx mgmt buffer num: 5
+I (681) wifi:Init management short buffer num: 32
+I (681) wifi:Init dynamic tx buffer num: 32
+I (691) wifi:Init static tx FG buffer num: 2
+I (691) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (701) wifi:Init static rx buffer num: 10
+I (701) wifi:Init dynamic rx buffer num: 32
+I (701) wifi_init: rx ba win: 6
+I (711) wifi_init: accept mbox: 6
+I (711) wifi_init: tcpip mbox: 32
+I (711) wifi_init: udp mbox: 6
+I (721) wifi_init: tcp mbox: 6
+I (721) wifi_init: tcp tx win: 5760
+I (721) wifi_init: tcp rx win: 5760
+I (721) wifi_init: tcp mss: 1440
+I (731) wifi_init: WiFi IRAM OP enabled
+I (731) wifi_init: WiFi RX IRAM OP enabled
+I (731) wifi_init: WiFi SLP IRAM OP enabled
+I (741) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (811) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (811) wifi:mode : sta (10:51:db:01:e6:c4)
+I (811) wifi:enable tsf
+I (811) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (821) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=0)
+I (821) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (831) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (831) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (841) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (841) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (851) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (861) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (871) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (881) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (881) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (901) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (901) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (911) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (921) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (931) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (931) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (941) wifi:state: init -> auth (0xb0)
+I (951) SAMPLE_BUS_LOG: Cliente 3 inscrito (overwrite=1)
+I (951) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 4 clientes
+I (961) wifi:state: auth -> assoc (0x0)
+I (981) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (981) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (991) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (991) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (1001) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (1011) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (1011) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (1021) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (1031) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (1041) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (1051) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (1051) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (1071) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (1071) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (1081) wifi:state: assoc -> run (0x10)
+I (1081) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (1091) wifi:(trc)phytype:CBW20-SGI, snr:18, maxRate:172, highestRateIdx:0
+W (1101) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1111) wifi:(trc)band:2G, rate(L-MCS3, rateIdx:5), ampdu(rate:L-MCS3, schedIdx(5, stop:8)), snr:18, ampduState:wait operational
+I (1121) wifi:ifidx:0, rssi:-78, nf:-96, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (1131) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (1141) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (1141) BLE_INIT: ble controller commit:[a651979]
+I (1151) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (1151) wifi:connected with Vodafone-Casa 2GHz, aid = 1, channel 6, BW20, bssid = 94:a4:f9:43:03:9c
+I (1161) wifi:security: WPA2-PSK, phy: ax, rssi: -78, cipher(pairwise:0x3, group:0x3), pmf:0
+I (1171) wifi:pm start, type: 1, twt_start:0
+
+I (1181) wifi:pm start, type:1, aid:0x1, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (1191) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (1191) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (1201) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (1211) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (1221) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (1241) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (1241) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (1251) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (1261) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (1271) DIAG: datalog fopen=0x4084afa4 errno=0
+I (1271) DIAG: datalog fseek=0 errno=0 ftell=4293 errno=0 ferror=0
+I (1281) DIAG: datalog seq=0 fprintf=20 errno=5 ferror=0
+I (1291) DIAG: datalog fclose=0 errno=0
+I (1291) DIAG: datalog write_sample -> ESP_OK
+I (1301) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (1301) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (1311) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (1311) NimBLE: GAP procedure initiated: stop advertising.
+
+I (1311) NimBLE: GAP procedure initiated: advertise; 
+I (1321) NimBLE: disc_mode=2
+I (1321) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (1331) NimBLE: 
+
+I (1331) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+I (1341) main_task: Returned from app_main()
+W (2091) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+W (3341) wifi:<ba-add>idx:1, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (4421) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4421) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4421) TELEMETRY: Cliente de telemetria iniciado com URI: mqtt://192.168.1.207:1883
+I (4451) TELEMETRY: Ligado ao servidor de telemetria
+I (4461) TELEMETRY: Amostra seq=0 confirmada por PUBACK (pendentes=0)
+I (6221) DIAG: datalog fopen=0x4085277c errno=0
+I (6221) DIAG: datalog fseek=0 errno=0 ftell=4313 errno=0 ferror=0
+I (6221) DIAG: datalog seq=1 fprintf=21 errno=5 ferror=0
+I (6231) DIAG: datalog fclose=0 errno=0
+I (6231) DIAG: datalog write_sample -> ESP_OK
+I (6291) TELEMETRY: Amostra seq=1 confirmada por PUBACK (pendentes=0)
+I (11221) DIAG: datalog fopen=0x4085277c errno=0
+I (11221) DIAG: datalog fseek=0 errno=0 ftell=4334 errno=0 ferror=0
+I (11221) DIAG: datalog seq=2 fprintf=22 errno=5 ferror=0
+I (11231) DIAG: datalog fclose=0 errno=0
+I (11231) DIAG: datalog write_sample -> ESP_OK
+I (11311) TELEMETRY: Amostra seq=2 confirmada por PUBACK (pendentes=0)
+E (16221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (16221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (16221) DIAG: datalog fopen=0x4085277c errno=5
+I (16231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (16231) DIAG: datalog seq=3 fprintf=22 errno=5 ferror=0
+I (16241) DIAG: datalog fclose=0 errno=5
+I (16241) DIAG: datalog write_sample -> ESP_OK
+I (16331) TELEMETRY: Amostra seq=3 confirmada por PUBACK (pendentes=0)
+E (21221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (21221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (21221) DIAG: datalog fopen=0x4085277c errno=5
+I (21221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (21231) DIAG: datalog seq=4 fprintf=22 errno=5 ferror=0
+I (21241) DIAG: datalog fclose=0 errno=5
+I (21241) DIAG: datalog write_sample -> ESP_OK
+I (21251) TELEMETRY: Amostra seq=4 confirmada por PUBACK (pendentes=0)
+E (26221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (26221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (26221) DIAG: datalog fopen=0x4085277c errno=5
+I (26221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (26231) DIAG: datalog seq=5 fprintf=22 errno=5 ferror=0
+I (26241) DIAG: datalog fclose=0 errno=5
+I (26241) DIAG: datalog write_sample -> ESP_OK
+I (26261) TELEMETRY: Amostra seq=5 confirmada por PUBACK (pendentes=0)
+E (31221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (31221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (31221) DIAG: datalog fopen=0x4085277c errno=5
+I (31221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (31231) DIAG: datalog seq=6 fprintf=22 errno=5 ferror=0
+I (31241) DIAG: datalog fclose=0 errno=5
+I (31241) DIAG: datalog write_sample -> ESP_OK
+I (31281) TELEMETRY: Amostra seq=6 confirmada por PUBACK (pendentes=0)
+E (36221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (36221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (36221) DIAG: datalog fopen=0x4085277c errno=5
+I (36231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (36231) DIAG: datalog seq=7 fprintf=22 errno=5 ferror=0
+I (36241) DIAG: datalog fclose=0 errno=5
+I (36241) DIAG: datalog write_sample -> ESP_OK
+I (36281) TELEMETRY: Amostra seq=7 confirmada por PUBACK (pendentes=0)
+E (41221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (41221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (41221) DIAG: datalog fopen=0x4085277c errno=5
+I (41221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (41231) DIAG: datalog seq=8 fprintf=22 errno=5 ferror=0
+I (41241) DIAG: datalog fclose=0 errno=5
+I (41241) DIAG: datalog write_sample -> ESP_OK
+I (41311) TELEMETRY: Amostra seq=8 confirmada por PUBACK (pendentes=0)
+E (46221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (46221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (46221) DIAG: datalog fopen=0x4085277c errno=5
+I (46231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (46231) DIAG: datalog seq=9 fprintf=22 errno=5 ferror=0
+I (46241) DIAG: datalog fclose=0 errno=5
+I (46241) DIAG: datalog write_sample -> ESP_OK
+I (46261) TELEMETRY: Amostra seq=9 confirmada por PUBACK (pendentes=0)
+E (51221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (51221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (51221) DIAG: datalog fopen=0x4085277c errno=5
+I (51221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (51231) DIAG: datalog seq=10 fprintf=23 errno=5 ferror=0
+I (51241) DIAG: datalog fclose=0 errno=5
+I (51241) DIAG: datalog write_sample -> ESP_OK
+I (51251) TELEMETRY: Amostra seq=10 confirmada por PUBACK (pendentes=0)
+E (56221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (56221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (56221) DIAG: datalog fopen=0x4085277c errno=5
+I (56231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (56231) DIAG: datalog seq=11 fprintf=23 errno=5 ferror=0
+I (56241) DIAG: datalog fclose=0 errno=5
+I (56241) DIAG: datalog write_sample -> ESP_OK
+I (56261) TELEMETRY: Amostra seq=11 confirmada por PUBACK (pendentes=0)
+E (61221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (61221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (61221) DIAG: datalog fopen=0x4085277c errno=5
+I (61221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (61231) DIAG: datalog seq=12 fprintf=23 errno=5 ferror=0
+I (61241) DIAG: datalog fclose=0 errno=5
+I (61241) DIAG: datalog write_sample -> ESP_OK
+I (61271) TELEMETRY: Amostra seq=12 confirmada por PUBACK (pendentes=0)
+E (66221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (66221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (66221) DIAG: datalog fopen=0x4085277c errno=5
+I (66221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (66231) DIAG: datalog seq=13 fprintf=23 errno=5 ferror=0
+I (66241) DIAG: datalog fclose=0 errno=5
+I (66241) DIAG: datalog write_sample -> ESP_OK
+I (66301) TELEMETRY: Amostra seq=13 confirmada por PUBACK (pendentes=0)
+E (71221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (71221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (71221) DIAG: datalog fopen=0x4085277c errno=5
+I (71221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (71231) DIAG: datalog seq=14 fprintf=23 errno=5 ferror=0
+I (71241) DIAG: datalog fclose=0 errno=5
+I (71241) DIAG: datalog write_sample -> ESP_OK
+I (71311) TELEMETRY: Amostra seq=14 confirmada por PUBACK (pendentes=0)
+E (76221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (76221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (76221) DIAG: datalog fopen=0x4085277c errno=5
+I (76221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (76231) DIAG: datalog seq=15 fprintf=23 errno=5 ferror=0
+I (76241) DIAG: datalog fclose=0 errno=5
+I (76241) DIAG: datalog write_sample -> ESP_OK
+I (76251) TELEMETRY: Amostra seq=15 confirmada por PUBACK (pendentes=0)
+E (81221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (81221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (81221) DIAG: datalog fopen=0x4085277c errno=5
+I (81221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (81231) DIAG: datalog seq=16 fprintf=23 errno=5 ferror=0
+I (81241) DIAG: datalog fclose=0 errno=5
+I (81241) DIAG: datalog write_sample -> ESP_OK
+I (81261) TELEMETRY: Amostra seq=16 confirmada por PUBACK (pendentes=0)
+E (86221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (86221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (86221) DIAG: datalog fopen=0x4085277c errno=5
+I (86221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (86231) DIAG: datalog seq=17 fprintf=23 errno=5 ferror=0
+I (86241) DIAG: datalog fclose=0 errno=5
+I (86241) DIAG: datalog write_sample -> ESP_OK
+I (86271) TELEMETRY: Amostra seq=17 confirmada por PUBACK (pendentes=0)
+E (91221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (91221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (91221) DIAG: datalog fopen=0x4085277c errno=5
+I (91221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (91231) DIAG: datalog seq=18 fprintf=23 errno=5 ferror=0
+I (91241) DIAG: datalog fclose=0 errno=5
+I (91241) DIAG: datalog write_sample -> ESP_OK
+I (91281) TELEMETRY: Amostra seq=18 confirmada por PUBACK (pendentes=0)
+E (96221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (96221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (96221) DIAG: datalog fopen=0x4085277c errno=5
+I (96221) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (96231) DIAG: datalog seq=19 fprintf=23 errno=5 ferror=0
+I (96241) DIAG: datalog fclose=0 errno=5
+I (96241) DIAG: datalog write_sample -> ESP_OK
+I (96301) TELEMETRY: Amostra seq=19 confirmada por PUBACK (pendentes=0)
+E (101221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (101221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (101221) DIAG: datalog fopen=0x4085277c errno=5
+I (101231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (101231) DIAG: datalog seq=20 fprintf=24 errno=5 ferror=0
+I (101241) DIAG: datalog fclose=0 errno=5
+I (101241) DIAG: datalog write_sample -> ESP_OK
+I (101321) TELEMETRY: Amostra seq=20 confirmada por PUBACK (pendentes=0)
+E (106221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (106221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (106221) DIAG: datalog fopen=0x4085277c errno=5
+I (106231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (106231) DIAG: datalog seq=21 fprintf=24 errno=5 ferror=0
+I (106241) DIAG: datalog fclose=0 errno=5
+I (106241) DIAG: datalog write_sample -> ESP_OK
+I (106341) TELEMETRY: Amostra seq=21 confirmada por PUBACK (pendentes=0)
+E (111221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (111221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (111221) DIAG: datalog fopen=0x4085277c errno=5
+I (111231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (111231) DIAG: datalog seq=22 fprintf=24 errno=5 ferror=0
+I (111241) DIAG: datalog fclose=0 errno=5
+I (111241) DIAG: datalog write_sample -> ESP_OK
+I (111361) TELEMETRY: Amostra seq=22 confirmada por PUBACK (pendentes=0)
+E (116221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (116221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (116221) DIAG: datalog fopen=0x4085277c errno=5
+I (116231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (116231) DIAG: datalog seq=23 fprintf=24 errno=5 ferror=0
+I (116241) DIAG: datalog fclose=0 errno=5
+I (116241) DIAG: datalog write_sample -> ESP_OK
+I (116281) TELEMETRY: Amostra seq=23 confirmada por PUBACK (pendentes=0)
+E (121221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (121221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (121221) DIAG: datalog fopen=0x4085277c errno=5
+I (121231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (121231) DIAG: datalog seq=24 fprintf=24 errno=5 ferror=0
+I (121241) DIAG: datalog fclose=0 errno=5
+I (121241) DIAG: datalog write_sample -> ESP_OK
+I (121271) TELEMETRY: Amostra seq=24 confirmada por PUBACK (pendentes=0)
+E (126221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (126221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (126221) DIAG: datalog fopen=0x4085277c errno=5
+I (126231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (126231) DIAG: datalog seq=25 fprintf=24 errno=5 ferror=0
+I (126241) DIAG: datalog fclose=0 errno=5
+I (126241) DIAG: datalog write_sample -> ESP_OK
+I (126311) TELEMETRY: Amostra seq=25 confirmada por PUBACK (pendentes=0)
+E (131221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (131221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (131221) DIAG: datalog fopen=0x4085277c errno=5
+I (131231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (131231) DIAG: datalog seq=26 fprintf=24 errno=5 ferror=0
+I (131241) DIAG: datalog fclose=0 errno=5
+I (131241) DIAG: datalog write_sample -> ESP_OK
+I (131321) TELEMETRY: Amostra seq=26 confirmada por PUBACK (pendentes=0)
+E (136221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (136221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (136221) DIAG: datalog fopen=0x4085277c errno=5
+I (136231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (136231) DIAG: datalog seq=27 fprintf=24 errno=5 ferror=0
+I (136241) DIAG: datalog fclose=0 errno=5
+I (136241) DIAG: datalog write_sample -> ESP_OK
+I (136261) TELEMETRY: Amostra seq=27 confirmada por PUBACK (pendentes=0)
+E (141221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (141221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (141221) DIAG: datalog fopen=0x4085277c errno=5
+I (141231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (141231) DIAG: datalog seq=28 fprintf=24 errno=5 ferror=0
+I (141241) DIAG: datalog fclose=0 errno=5
+I (141241) DIAG: datalog write_sample -> ESP_OK
+I (141261) TELEMETRY: Amostra seq=28 confirmada por PUBACK (pendentes=0)
+E (146221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (146221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (146221) DIAG: datalog fopen=0x4085277c errno=5
+I (146231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (146231) DIAG: datalog seq=29 fprintf=24 errno=5 ferror=0
+I (146241) DIAG: datalog fclose=0 errno=5
+I (146241) DIAG: datalog write_sample -> ESP_OK
+I (146271) TELEMETRY: Amostra seq=29 confirmada por PUBACK (pendentes=0)
+E (151221) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (151221) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+I (151221) DIAG: datalog fopen=0x4085277c errno=5
+I (151231) DIAG: datalog fseek=-1 errno=5 ftell=0 errno=0 ferror=0
+I (151231) DIAG: datalog seq=30 fprintf=24 errno=5 ferror=0
+I (151241) DIAG: datalog fclose=0 errno=5
+I (151241) DIAG: datalog write_sample -> ESP_OK
+I (151291) TELEMETRY: Amostra seq=30 confirmada por PUBACK (pendentes=0)
