@@ -232,7 +232,7 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 **Requer:** `config.c` fases 4 e 5 (máscara `ram_changed` e junção com o `config.json`, UUID contra o `node_id`), `led.c` com os padrões de provisionamento, `display.c` fase 6 ("PROV").
 **Montagem (MJ):** a MI do Bloco I, sem broker (o MQTT a falhar não interessa aqui). Escritas BLE com o nRF Connect na característica do período (`E0C0DE01`, formato `v1|<valor>`). O `config.json` final é verificado pelo Tiago no PC (o Claude não o lê).
 **Captura:** `cap.sh <s> <log> --reset`.
-**Evidência:** `docs/evidences/RF7/juncao_ble/`, `RF7/J.5_uuid_errado.log`, `RF2/J.6_prov_pagina1.jpg`, `RF3/J.7_*.mov`.
+**Evidência:** `docs/evidences/RF7/juncao_ble/`, `RF7/J.5_uuid_errado.log`, `RF2/J.6_prov_pagina1.jpg`, `RF3/J.7_*.mp4`.
 
 | ID | Montagem | Ação | Resultado esperado | Evidência a registar | Resultado | Notas |
 |---|---|---|---|---|---|---|
@@ -242,7 +242,7 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 | J.4 | MJ, sem cartão, `config.json` só com `{` | Arrancar, meter o cartão (B1), tirar, repor o `config.json` bom no PC, meter, `v1\|5` | Com o cartão montado e a RAM nos valores por omissão (B1 desligado), a escrita junta-se ao ficheiro válido em vez de o apagar | Log série + `config.json` no PC | OK (06/12) | B1 aos 16,1 s; o arranque seguinte tem o B1 desligado e "config.json invalido". O cartão volta aos 86,6 s sem reinício ("B1 desligado"). `v1\|5` aos 107,3 s e Wi-Fi ligado aos 111,3 s com o SSID do ficheiro; ficheiro confirmado no PC |
 | J.5 | MJ, `ble_service_uuid` = `...03FC` | Arrancar | Aviso no log e no oplog; usa-se o UUID derivado do `node_id` e a config não é rejeitada | Log série + oplog | OK (06/12) | "ble_service_uuid ...03FC nao bate com o node_id 1019, a usar ...03FB"; Wi-Fi ligado; linha no oplog confirmada pelo Tiago. UUID reposto no fim |
 | J.6 | Durante o J.1 | Fotografar a página 1 em provisionamento | "PROV" em azul claro entre TEMP e HUM, legível | Foto | OK (05/12) | `RF2/J.6_prov_pagina1.jpg` |
-| J.7 | MJ, três arranques | Filmar o LED: sem cartão; `config.json` só com `{`; cartão sem `config.json` | Azul, azul, pausa, vermelho; azul, pausa, vermelho, vermelho; azul, azul, pausa (ciclo de 2,4 s) | Vídeos | OK (06/12) | `J.7_prov_sem_cartao.mov`, `J.7_prov_config_invalida.mov` (commit 09c0afa). `J.7_prov_sem_erro.mov` e `J.7_prov_sem_cartao_v1.mov` foram filmados com a versão anterior (ciclo de 2,0 s, um só padrão de erro); o padrão sem erro é igual |
+| J.7 | MJ, três arranques | Filmar o LED: sem cartão; `config.json` só com `{`; cartão sem `config.json` | Azul, azul, pausa, vermelho; azul, pausa, vermelho, vermelho; azul, azul, pausa (ciclo de 2,4 s) | Vídeos | OK (06/12) | `J.7_prov_sem_cartao.mp4`, `J.7_prov_config_invalida.mp4` (commit 09c0afa). `J.7_prov_sem_erro.mp4` e `J.7_prov_sem_cartao_v1.mp4` foram filmados com a versão anterior (ciclo de 2,0 s, um só padrão de erro); o padrão sem erro é igual |
 
 ---
 
