@@ -1,0 +1,893 @@
+W (219716) TESTE: peek: ESP_ERR_INVALID_STATE
+W (220316) gpio: conflict found for GPIO[18]
+E (220336) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (220336) gpio: conflict found for GPIO[18]
+E (220336) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (222166) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (222166) transport_base: Failed to open a new connection: 32772
+E (222166) mqtt_client: Error transport connect
+W (222176) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (222176) TELEMETRY: Desligado do broker MQTT/WS
+W (222736) TESTE: peek: ESP_ERR_INVALID_STATE
+W (225336) gpio: conflict found for GPIO[18]
+E (225356) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (225356) gpio: conflict found for GPIO[18]
+E (225356) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (225736) TESTE: peek: ESP_ERR_INVALID_STATE
+E (227186) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (227186) transport_base: Failed to open a new connection: 32772
+E (227186) mqtt_client: Error transport connect
+W (227196) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (227196) TELEMETRY: Desligado do broker MQTT/WS
+W (228736) TESTE: peek: ESP_ERR_INVALID_STATE
+W (230356) gpio: conflict found for GPIO[18]
+I (230396) sdspi_transaction: cmd=5, R1 response: command not supported
+I (230416) SD_CARD: cartao remontado
+W (230546) SD_DATALOG: queue.idx em falta ou invalido, a fila recomeca do inicio
+I (230616) SD_DATALOG: fila: 317 por entregar, cursor no byte 72
+W (230626) TESTE: peek seq=0
+W (230706) TESTE: ack seq=0 utc='' up=772 boot=1 ack=ESP_OK 87ms pend=316
+W (230716) TESTE: peek seq=1
+W (230786) TESTE: ack seq=1 utc='' up=5719 boot=1 ack=ESP_OK 78ms pend=315
+W (230796) TESTE: peek seq=100
+W (230846) TESTE: ack seq=100 utc='' up=849 boot=2 ack=ESP_OK 48ms pend=314
+W (230846) TESTE: peek seq=101
+W (230926) TESTE: ack seq=101 utc='' up=5729 boot=2 ack=ESP_OK 77ms pend=313
+W (230926) TESTE: peek seq=102
+W (231006) TESTE: ack seq=102 utc='' up=10729 boot=2 ack=ESP_OK 80ms pend=312
+W (231006) TESTE: peek seq=103
+W (231056) TESTE: ack seq=103 utc='' up=15729 boot=2 ack=ESP_OK 47ms pend=311
+W (231056) TESTE: peek seq=104
+W (231136) TESTE: ack seq=104 utc='' up=20729 boot=2 ack=ESP_OK 78ms pend=310
+W (231136) TESTE: peek seq=200
+W (231216) TESTE: ack seq=200 utc='' up=745 boot=3 ack=ESP_OK 81ms pend=309
+W (231226) TESTE: peek seq=201
+W (231276) TESTE: ack seq=201 utc='' up=5729 boot=3 ack=ESP_OK 50ms pend=308
+W (231286) TESTE: peek seq=202
+W (231366) TESTE: ack seq=202 utc='' up=10729 boot=3 ack=ESP_OK 79ms pend=308
+W (231366) TESTE: peek seq=203
+W (231446) TESTE: ack seq=203 utc='' up=15729 boot=3 ack=ESP_OK 80ms pend=307
+W (231446) TESTE: peek seq=204
+W (231496) TESTE: ack seq=204 utc='' up=20729 boot=3 ack=ESP_OK 49ms pend=306
+W (231496) TESTE: peek seq=300
+W (231576) TESTE: ack seq=300 utc='' up=777 boot=4 ack=ESP_OK 79ms pend=305
+W (231586) TESTE: peek seq=301
+W (231666) TESTE: ack seq=301 utc='' up=5729 boot=4 ack=ESP_OK 79ms pend=304
+W (231666) TESTE: peek seq=302
+W (231716) TESTE: ack seq=302 utc='' up=10729 boot=4 ack=ESP_OK 50ms pend=303
+W (231726) TESTE: peek seq=303
+W (231826) TESTE: ack seq=303 utc='' up=15729 boot=4 ack=ESP_OK 104ms pend=302
+W (231836) TESTE: peek seq=304
+I (231846) DISPLAY: ecra reiniciado depois de repor o cartao
+W (231896) TESTE: ack seq=304 utc='' up=20729 boot=4 ack=ESP_OK 60ms pend=301
+W (231896) TESTE: peek seq=305
+W (231976) TESTE: ack seq=305 utc='' up=25729 boot=4 ack=ESP_OK 78ms pend=300
+W (231976) TESTE: peek seq=306
+W (232066) TESTE: ack seq=306 utc='' up=30729 boot=4 ack=ESP_OK 85ms pend=299
+W (232066) TESTE: peek seq=307
+W (232116) TESTE: ack seq=307 utc='' up=35729 boot=4 ack=ESP_OK 52ms pend=298
+W (232126) TESTE: peek seq=308
+E (232226) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (232236) transport_base: Failed to open a new connection: 32772
+E (232236) mqtt_client: Error transport connect
+W (232236) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (232236) TELEMETRY: Desligado do broker MQTT/WS
+W (232386) TESTE: ack seq=308 utc='' up=40729 boot=4 ack=ESP_OK 265ms pend=297
+W (232386) TESTE: peek seq=309
+W (232676) TESTE: ack seq=309 utc='' up=45729 boot=4 ack=ESP_OK 287ms pend=296
+W (232676) TESTE: peek seq=310
+W (232946) TESTE: ack seq=310 utc='' up=50729 boot=4 ack=ESP_OK 264ms pend=295
+W (232946) TESTE: peek seq=311
+W (233236) TESTE: ack seq=311 utc='' up=55729 boot=4 ack=ESP_OK 286ms pend=294
+W (233236) TESTE: peek seq=312
+W (233566) TESTE: ack seq=312 utc='' up=60729 boot=4 ack=ESP_OK 323ms pend=293
+W (233566) TESTE: peek seq=313
+W (233786) TESTE: ack seq=313 utc='' up=65729 boot=4 ack=ESP_OK 217ms pend=292
+W (233786) TESTE: peek seq=314
+W (233816) TESTE: ack seq=314 utc='' up=70729 boot=4 ack=ESP_OK 32ms pend=291
+W (233816) TESTE: peek seq=315
+W (233856) TESTE: ack seq=315 utc='' up=75729 boot=4 ack=ESP_OK 32ms pend=290
+W (233856) TESTE: peek seq=316
+W (233886) TESTE: ack seq=316 utc='' up=80729 boot=4 ack=ESP_OK 33ms pend=289
+W (233886) TESTE: peek seq=317
+W (233926) TESTE: ack seq=317 utc='' up=85729 boot=4 ack=ESP_OK 32ms pend=288
+W (233926) TESTE: peek seq=318
+W (233966) TESTE: ack seq=318 utc='' up=90729 boot=4 ack=ESP_OK 36ms pend=287
+W (233966) TESTE: peek seq=319
+W (233996) TESTE: ack seq=319 utc='' up=95729 boot=4 ack=ESP_OK 33ms pend=286
+W (234006) TESTE: peek seq=320
+W (234036) TESTE: ack seq=320 utc='' up=100729 boot=4 ack=ESP_OK 33ms pend=285
+W (234036) TESTE: peek seq=321
+W (234076) TESTE: ack seq=321 utc='' up=105729 boot=4 ack=ESP_OK 36ms pend=284
+W (234076) TESTE: peek seq=322
+W (234116) TESTE: ack seq=322 utc='' up=110729 boot=4 ack=ESP_OK 34ms pend=283
+W (234116) TESTE: peek seq=323
+W (234146) TESTE: ack seq=323 utc='' up=115729 boot=4 ack=ESP_OK 33ms pend=282
+W (234156) TESTE: peek seq=324
+W (234186) TESTE: ack seq=324 utc='' up=120729 boot=4 ack=ESP_OK 32ms pend=281
+W (234186) TESTE: peek seq=400
+W (234226) TESTE: ack seq=400 utc='' up=649 boot=6 ack=ESP_OK 33ms pend=280
+W (234226) TESTE: peek seq=401
+W (234256) TESTE: ack seq=401 utc='' up=5649 boot=6 ack=ESP_OK 35ms pend=279
+W (234266) TESTE: peek seq=402
+W (234296) TESTE: ack seq=402 utc='' up=10649 boot=6 ack=ESP_OK 32ms pend=278
+W (234296) TESTE: peek seq=403
+W (234326) TESTE: ack seq=403 utc='' up=15649 boot=6 ack=ESP_OK 32ms pend=277
+W (234336) TESTE: peek seq=404
+W (234366) TESTE: ack seq=404 utc='' up=20649 boot=6 ack=ESP_OK 33ms pend=276
+W (234366) TESTE: peek seq=405
+W (234406) TESTE: ack seq=405 utc='' up=25649 boot=6 ack=ESP_OK 35ms pend=275
+W (234406) TESTE: peek seq=406
+W (234436) TESTE: ack seq=406 utc='2026-12-06T15:00:00Z' up=30649 boot=6 ack=ESP_OK 32ms pend=274
+W (234436) TESTE: peek seq=407
+W (234476) TESTE: ack seq=407 utc='2026-12-06T15:00:05Z' up=35649 boot=6 ack=ESP_OK 33ms pend=273
+W (234476) TESTE: peek seq=408
+W (234516) TESTE: ack seq=408 utc='2026-12-06T15:00:10Z' up=40649 boot=6 ack=ESP_OK 33ms pend=272
+W (234516) TESTE: peek seq=409
+W (234546) TESTE: ack seq=409 utc='2026-12-06T15:00:15Z' up=45649 boot=6 ack=ESP_OK 34ms pend=271
+W (234546) TESTE: peek seq=410
+W (234586) TESTE: ack seq=410 utc='2026-12-06T15:00:20Z' up=50649 boot=6 ack=ESP_OK 33ms pend=270
+W (234586) TESTE: peek seq=411
+W (234626) TESTE: ack seq=411 utc='2026-12-06T15:00:25Z' up=55649 boot=6 ack=ESP_OK 32ms pend=269
+W (234626) TESTE: peek seq=412
+W (234656) TESTE: ack seq=412 utc='2026-12-06T15:00:30Z' up=60649 boot=6 ack=ESP_OK 33ms pend=268
+W (234656) TESTE: peek seq=413
+W (234696) TESTE: ack seq=413 utc='2026-12-06T15:00:35Z' up=65649 boot=6 ack=ESP_OK 35ms pend=267
+W (234696) TESTE: peek seq=414
+W (234736) TESTE: ack seq=414 utc='2026-12-06T15:00:40Z' up=70649 boot=6 ack=ESP_OK 32ms pend=266
+W (234736) TESTE: peek seq=500
+W (234766) TESTE: ack seq=500 utc='' up=649 boot=7 ack=ESP_OK 33ms pend=265
+W (234766) TESTE: peek seq=501
+W (234806) TESTE: ack seq=501 utc='' up=5649 boot=7 ack=ESP_OK 32ms pend=264
+W (234806) TESTE: peek seq=502
+W (234836) TESTE: ack seq=502 utc='' up=10649 boot=7 ack=ESP_OK 35ms pend=263
+W (234846) TESTE: peek seq=503
+W (234876) TESTE: ack seq=503 utc='' up=15649 boot=7 ack=ESP_OK 33ms pend=262
+W (234876) TESTE: peek seq=504
+W (234916) TESTE: ack seq=504 utc='' up=20649 boot=7 ack=ESP_OK 33ms pend=261
+W (234916) TESTE: peek seq=600
+W (234946) TESTE: ack seq=600 utc='' up=788 boot=8 ack=ESP_OK 32ms pend=260
+W (234946) TESTE: peek seq=601
+W (234986) TESTE: ack seq=601 utc='' up=5729 boot=8 ack=ESP_OK 35ms pend=259
+W (234986) TESTE: peek seq=602
+W (235016) TESTE: ack seq=602 utc='' up=10729 boot=8 ack=ESP_OK 32ms pend=258
+W (235026) TESTE: peek seq=603
+W (235056) TESTE: ack seq=603 utc='' up=15729 boot=8 ack=ESP_OK 32ms pend=257
+W (235056) TESTE: peek seq=604
+W (235096) TESTE: ack seq=604 utc='' up=20729 boot=8 ack=ESP_OK 35ms pend=256
+W (235096) TESTE: peek seq=700
+W (235126) TESTE: ack seq=700 utc='' up=802 boot=9 ack=ESP_OK 35ms pend=255
+W (235136) TESTE: peek seq=701
+W (235166) TESTE: ack seq=701 utc='' up=5739 boot=9 ack=ESP_OK 33ms pend=254
+W (235176) TESTE: peek seq=702
+W (235206) TESTE: ack seq=702 utc='' up=10739 boot=9 ack=ESP_OK 33ms pend=253
+W (235206) TESTE: peek seq=703
+W (235246) TESTE: ack seq=703 utc='' up=15739 boot=9 ack=ESP_OK 32ms pend=252
+W (235246) TESTE: peek seq=704
+W (235286) TESTE: ack seq=704 utc='' up=20740 boot=9 ack=ESP_OK 38ms pend=251
+W (235286) TESTE: peek seq=800
+W (235316) TESTE: ack seq=800 utc='' up=762 boot=10 ack=ESP_OK 32ms pend=250
+W (235326) TESTE: peek seq=801
+W (235356) TESTE: ack seq=801 utc='' up=5739 boot=10 ack=ESP_OK 32ms pend=249
+W (235356) TESTE: peek seq=802
+W (235396) TESTE: ack seq=802 utc='' up=10739 boot=10 ack=ESP_OK 36ms pend=248
+W (235396) TESTE: peek seq=803
+W (235436) TESTE: ack seq=803 utc='' up=15739 boot=10 ack=ESP_OK 35ms pend=247
+W (235436) TESTE: peek seq=804
+W (235466) TESTE: ack seq=804 utc='' up=20739 boot=10 ack=ESP_OK 33ms pend=246
+W (235466) TESTE: peek seq=900
+W (235506) TESTE: ack seq=900 utc='' up=649 boot=11 ack=ESP_OK 32ms pend=245
+W (235506) TESTE: peek seq=901
+W (235536) TESTE: ack seq=901 utc='' up=5649 boot=11 ack=ESP_OK 34ms pend=244
+W (235546) TESTE: peek seq=902
+W (235576) TESTE: ack seq=902 utc='' up=10649 boot=11 ack=ESP_OK 35ms pend=243
+W (235576) TESTE: peek seq=903
+W (235616) TESTE: ack seq=903 utc='' up=15649 boot=11 ack=ESP_OK 32ms pend=242
+W (235616) TESTE: peek seq=904
+W (235646) TESTE: ack seq=904 utc='' up=20649 boot=11 ack=ESP_OK 33ms pend=241
+W (235646) TESTE: peek seq=1000
+W (235686) TESTE: ack seq=1000 utc='' up=649 boot=12 ack=ESP_OK 33ms pend=240
+W (235686) TESTE: peek seq=1001
+W (235726) TESTE: ack seq=1001 utc='' up=5649 boot=12 ack=ESP_OK 35ms pend=239
+W (235726) TESTE: peek seq=1002
+W (235756) TESTE: ack seq=1002 utc='' up=10649 boot=12 ack=ESP_OK 32ms pend=238
+W (235756) TESTE: peek seq=1003
+W (235796) TESTE: ack seq=1003 utc='' up=15649 boot=12 ack=ESP_OK 33ms pend=237
+W (235796) TESTE: peek seq=1004
+W (235826) TESTE: ack seq=1004 utc='' up=20649 boot=12 ack=ESP_OK 32ms pend=236
+W (235826) TESTE: peek seq=1100
+W (235866) TESTE: ack seq=1100 utc='' up=798 boot=13 ack=ESP_OK 35ms pend=235
+W (235866) TESTE: peek seq=1101
+W (235906) TESTE: ack seq=1101 utc='' up=5749 boot=13 ack=ESP_OK 34ms pend=234
+W (235906) TESTE: peek seq=1102
+W (235946) TESTE: ack seq=1102 utc='' up=10749 boot=13 ack=ESP_OK 32ms pend=233
+W (235946) TESTE: peek seq=1103
+W (235976) TESTE: ack seq=1103 utc='' up=15749 boot=13 ack=ESP_OK 33ms pend=232
+W (235976) TESTE: peek seq=1104
+W (236016) TESTE: ack seq=1104 utc='' up=20749 boot=13 ack=ESP_OK 34ms pend=231
+W (236016) TESTE: peek seq=1200
+W (236046) TESTE: ack seq=1200 utc='' up=760 boot=14 ack=ESP_OK 32ms pend=230
+W (236056) TESTE: peek seq=1201
+W (236086) TESTE: ack seq=1201 utc='' up=5739 boot=14 ack=ESP_OK 33ms pend=229
+W (236086) TESTE: peek seq=1202
+W (236126) TESTE: ack seq=1202 utc='' up=10739 boot=14 ack=ESP_OK 32ms pend=228
+W (236126) TESTE: peek seq=1203
+W (236156) TESTE: ack seq=1203 utc='' up=15739 boot=14 ack=ESP_OK 35ms pend=227
+W (236166) TESTE: peek seq=1204
+W (236196) TESTE: ack seq=1204 utc='' up=20739 boot=14 ack=ESP_OK 35ms pend=226
+W (236196) TESTE: peek seq=1300
+W (236236) TESTE: ack seq=1300 utc='' up=778 boot=15 ack=ESP_OK 34ms pend=225
+W (236236) TESTE: peek seq=1301
+W (236276) TESTE: ack seq=1301 utc='' up=5729 boot=15 ack=ESP_OK 34ms pend=224
+W (236276) TESTE: peek seq=1302
+W (236316) TESTE: ack seq=1302 utc='' up=10729 boot=15 ack=ESP_OK 36ms pend=224
+W (236316) TESTE: peek seq=1303
+W (236346) TESTE: ack seq=1303 utc='' up=15729 boot=15 ack=ESP_OK 32ms pend=223
+W (236356) TESTE: peek seq=1304
+W (236386) TESTE: ack seq=1304 utc='' up=20729 boot=15 ack=ESP_OK 32ms pend=222
+W (236386) TESTE: peek seq=1400
+W (236426) TESTE: ack seq=1400 utc='' up=808 boot=16 ack=ESP_OK 38ms pend=221
+W (236426) TESTE: peek seq=1401
+W (236466) TESTE: ack seq=1401 utc='' up=5759 boot=16 ack=ESP_OK 34ms pend=220
+W (236466) TESTE: peek seq=1402
+W (236496) TESTE: ack seq=1402 utc='' up=10759 boot=16 ack=ESP_OK 33ms pend=219
+W (236506) TESTE: peek seq=1403
+W (236536) TESTE: ack seq=1403 utc='' up=15759 boot=16 ack=ESP_OK 32ms pend=218
+W (236536) TESTE: peek seq=1404
+W (236576) TESTE: ack seq=1404 utc='' up=20759 boot=16 ack=ESP_OK 33ms pend=217
+W (236576) TESTE: peek seq=1500
+W (236616) TESTE: ack seq=1500 utc='' up=750 boot=17 ack=ESP_OK 35ms pend=216
+W (236616) TESTE: peek seq=1501
+W (236646) TESTE: ack seq=1501 utc='' up=5729 boot=17 ack=ESP_OK 32ms pend=215
+W (236646) TESTE: peek seq=1502
+W (236686) TESTE: ack seq=1502 utc='' up=10729 boot=17 ack=ESP_OK 33ms pend=214
+W (236686) TESTE: peek seq=1503
+W (236716) TESTE: ack seq=1503 utc='' up=15729 boot=17 ack=ESP_OK 33ms pend=213
+W (236726) TESTE: peek seq=1504
+W (236756) TESTE: ack seq=1504 utc='' up=20729 boot=17 ack=ESP_OK 35ms pend=212
+W (236756) TESTE: peek seq=1600
+W (236796) TESTE: ack seq=1600 utc='' up=859 boot=18 ack=ESP_OK 32ms pend=211
+W (236796) TESTE: peek seq=1601
+W (236826) TESTE: ack seq=1601 utc='' up=5859 boot=18 ack=ESP_OK 33ms pend=210
+W (236826) TESTE: peek seq=1602
+W (236866) TESTE: ack seq=1602 utc='' up=10859 boot=18 ack=ESP_OK 32ms pend=209
+W (236866) TESTE: peek seq=1603
+W (236906) TESTE: ack seq=1603 utc='' up=15859 boot=18 ack=ESP_OK 35ms pend=208
+W (236906) TESTE: peek seq=1604
+W (236936) TESTE: ack seq=1604 utc='' up=20859 boot=18 ack=ESP_OK 32ms pend=207
+W (236936) TESTE: peek seq=1700
+W (236976) TESTE: ack seq=1700 utc='' up=869 boot=19 ack=ESP_OK 32ms pend=206
+W (236976) TESTE: peek seq=1701
+W (237006) TESTE: ack seq=1701 utc='' up=5869 boot=19 ack=ESP_OK 33ms pend=205
+W (237016) TESTE: peek seq=1702
+W (237046) TESTE: ack seq=1702 utc='' up=10869 boot=19 ack=ESP_OK 34ms pend=204
+W (237046) TESTE: peek seq=1703
+W (237086) TESTE: ack seq=1703 utc='' up=15869 boot=19 ack=ESP_OK 33ms pend=203
+W (237086) TESTE: peek seq=1704
+W (237116) TESTE: ack seq=1704 utc='' up=20869 boot=19 ack=ESP_OK 35ms pend=202
+W (237126) TESTE: peek seq=1800
+W (237156) TESTE: ack seq=1800 utc='' up=819 boot=20 ack=ESP_OK 33ms pend=201
+W (237156) TESTE: peek seq=1801
+W (237196) TESTE: ack seq=1801 utc='' up=5769 boot=20 ack=ESP_OK 35ms pend=200
+W (237196) TESTE: peek seq=1802
+W (237236) TESTE: ack seq=1802 utc='' up=10769 boot=20 ack=ESP_OK 35ms pend=199
+W (237236) TESTE: peek seq=1803
+W (237276) TESTE: ack seq=1803 utc='' up=15769 boot=20 ack=ESP_OK 34ms pend=198
+W (237276) TESTE: peek seq=1804
+W (237306) TESTE: ack seq=1804 utc='' up=20769 boot=20 ack=ESP_OK 33ms pend=197
+W (237316) TESTE: peek seq=1805
+W (237346) TESTE: ack seq=1805 utc='' up=25769 boot=20 ack=ESP_OK 35ms pend=196
+W (237356) TESTE: peek seq=1806
+W (237386) TESTE: ack seq=1806 utc='2026-12-06T15:00:00Z' up=30769 boot=20 ack=ESP_OK 33ms pend=195
+W (237386) TESTE: peek seq=1807
+W (237426) TESTE: ack seq=1807 utc='2026-12-06T15:00:05Z' up=35769 boot=20 ack=ESP_OK 33ms pend=194
+W (237426) TESTE: peek seq=1808
+W (237456) TESTE: ack seq=1808 utc='2026-12-06T15:00:10Z' up=40769 boot=20 ack=ESP_OK 33ms pend=193
+W (237456) TESTE: peek seq=1809
+W (237496) TESTE: ack seq=1809 utc='2026-12-06T15:00:15Z' up=45769 boot=20 ack=ESP_OK 34ms pend=192
+W (237496) TESTE: peek seq=1810
+W (237526) TESTE: ack seq=1810 utc='2026-12-06T15:00:20Z' up=50769 boot=20 ack=ESP_OK 33ms pend=191
+W (237536) TESTE: peek seq=1811
+W (237566) TESTE: ack seq=1811 utc='2026-12-06T15:00:25Z' up=55769 boot=20 ack=ESP_OK 32ms pend=190
+W (237566) TESTE: peek seq=1812
+W (237606) TESTE: ack seq=1812 utc='2026-12-06T15:00:30Z' up=60769 boot=20 ack=ESP_OK 33ms pend=189
+W (237606) TESTE: peek seq=1813
+W (237636) TESTE: ack seq=1813 utc='2026-12-06T15:00:35Z' up=65769 boot=20 ack=ESP_OK 35ms pend=188
+W (237646) TESTE: peek seq=1814
+W (237676) TESTE: ack seq=1814 utc='2026-12-06T15:00:40Z' up=70769 boot=20 ack=ESP_OK 33ms pend=187
+W (237676) TESTE: peek seq=1815
+W (237716) TESTE: ack seq=1815 utc='2026-12-06T15:00:45Z' up=75769 boot=20 ack=ESP_OK 32ms pend=186
+W (237716) TESTE: peek seq=1816
+W (237746) TESTE: ack seq=1816 utc='2026-12-06T15:00:50Z' up=80769 boot=20 ack=ESP_OK 33ms pend=185
+W (237756) TESTE: peek seq=1817
+W (237786) TESTE: ack seq=1817 utc='2026-12-06T15:00:55Z' up=85769 boot=20 ack=ESP_OK 35ms pend=184
+W (237786) TESTE: peek seq=1818
+W (237826) TESTE: ack seq=1818 utc='2026-12-06T15:01:00Z' up=90769 boot=20 ack=ESP_OK 32ms pend=183
+W (237826) TESTE: peek seq=1819
+W (237856) TESTE: ack seq=1819 utc='2026-12-06T15:01:05Z' up=95769 boot=20 ack=ESP_OK 33ms pend=182
+W (237866) TESTE: peek seq=1820
+W (237896) TESTE: ack seq=1820 utc='2026-12-06T15:01:10Z' up=100769 boot=20 ack=ESP_OK 33ms pend=181
+W (237896) TESTE: peek seq=1821
+W (237936) TESTE: ack seq=1821 utc='2026-12-06T15:01:15Z' up=105769 boot=20 ack=ESP_OK 35ms pend=180
+W (237936) TESTE: peek seq=1822
+W (237966) TESTE: ack seq=1822 utc='2026-12-06T15:01:20Z' up=110769 boot=20 ack=ESP_OK 32ms pend=179
+W (237966) TESTE: peek seq=1823
+W (238006) TESTE: ack seq=1823 utc='2026-12-06T15:01:25Z' up=115769 boot=20 ack=ESP_OK 33ms pend=178
+W (238006) TESTE: peek seq=1824
+W (238046) TESTE: ack seq=1824 utc='2026-12-06T15:01:30Z' up=120769 boot=20 ack=ESP_OK 34ms pend=177
+W (238046) TESTE: peek seq=1825
+W (238076) TESTE: ack seq=1825 utc='2026-12-06T15:01:35Z' up=125769 boot=20 ack=ESP_OK 34ms pend=176
+W (238086) TESTE: peek seq=1826
+W (238116) TESTE: ack seq=1826 utc='2026-12-06T15:01:40Z' up=130769 boot=20 ack=ESP_OK 32ms pend=175
+W (238116) TESTE: peek seq=2000
+W (238156) TESTE: ack seq=2000 utc='' up=782 boot=22 ack=ESP_OK 32ms pend=174
+W (238156) TESTE: peek seq=2001
+W (238186) TESTE: ack seq=2001 utc='' up=5729 boot=22 ack=ESP_OK 33ms pend=173
+W (238186) TESTE: peek seq=2100
+W (238226) TESTE: ack seq=2100 utc='' up=775 boot=23 ack=ESP_OK 34ms pend=172
+W (238226) TESTE: peek seq=2101
+W (238266) TESTE: ack seq=2101 utc='' up=5749 boot=23 ack=ESP_OK 36ms pend=171
+W (238266) TESTE: peek seq=2300
+W (238296) TESTE: ack seq=2300 utc='' up=801 boot=25 ack=ESP_OK 33ms pend=170
+W (238306) TESTE: peek seq=2301
+W (238336) TESTE: ack seq=2301 utc='' up=5749 boot=25 ack=ESP_OK 33ms pend=169
+W (238336) TESTE: peek seq=2400
+W (238376) TESTE: ack seq=2400 utc='' up=869 boot=26 ack=ESP_OK 35ms pend=168
+W (238376) TESTE: peek seq=2401
+W (238406) TESTE: ack seq=2401 utc='' up=5869 boot=26 ack=ESP_OK 33ms pend=167
+W (238416) TESTE: peek seq=2500
+W (238446) TESTE: ack seq=2500 utc='' up=758 boot=27 ack=ESP_OK 34ms pend=166
+W (238446) TESTE: peek seq=2501
+W (238486) TESTE: ack seq=2501 utc='' up=5739 boot=27 ack=ESP_OK 32ms pend=165
+W (238486) TESTE: peek seq=2600
+W (238516) TESTE: ack seq=2600 utc='' up=817 boot=28 ack=ESP_OK 35ms pend=164
+W (238516) TESTE: peek seq=2601
+W (238556) TESTE: ack seq=2601 utc='' up=5769 boot=28 ack=ESP_OK 33ms pend=163
+W (238556) TESTE: peek seq=2700
+W (238596) TESTE: ack seq=2700 utc='' up=879 boot=29 ack=ESP_OK 40ms pend=162
+W (238596) TESTE: peek seq=2701
+W (238636) TESTE: ack seq=2701 utc='' up=5869 boot=29 ack=ESP_OK 33ms pend=161
+W (238636) TESTE: peek seq=2800
+W (238676) TESTE: ack seq=2800 utc='' up=797 boot=30 ack=ESP_OK 35ms pend=160
+W (238676) TESTE: peek seq=2801
+W (238716) TESTE: ack seq=2801 utc='' up=5749 boot=30 ack=ESP_OK 33ms pend=159
+W (238716) TESTE: peek seq=2900
+W (238746) TESTE: ack seq=2900 utc='' up=797 boot=31 ack=ESP_OK 32ms pend=158
+W (238746) TESTE: peek seq=2901
+W (238786) TESTE: ack seq=2901 utc='' up=5749 boot=31 ack=ESP_OK 32ms pend=157
+W (238786) TESTE: peek seq=3000
+W (238816) TESTE: ack seq=3000 utc='' up=859 boot=32 ack=ESP_OK 35ms pend=156
+W (238826) TESTE: peek seq=3001
+W (238856) TESTE: ack seq=3001 utc='' up=5859 boot=32 ack=ESP_OK 32ms pend=155
+W (238856) TESTE: peek seq=3100
+W (238886) TESTE: ack seq=3100 utc='' up=649 boot=33 ack=ESP_OK 33ms pend=154
+W (238896) TESTE: peek seq=3101
+W (238926) TESTE: ack seq=3101 utc='' up=5649 boot=33 ack=ESP_OK 32ms pend=153
+W (238926) TESTE: peek seq=3200
+W (238966) TESTE: ack seq=3200 utc='' up=777 boot=34 ack=ESP_OK 35ms pend=152
+W (238966) TESTE: peek seq=3201
+W (238996) TESTE: ack seq=3201 utc='' up=5739 boot=34 ack=ESP_OK 32ms pend=151
+W (239006) TESTE: peek seq=3300
+W (239036) TESTE: ack seq=3300 utc='' up=785 boot=35 ack=ESP_OK 32ms pend=150
+W (239036) TESTE: peek seq=3301
+W (239066) TESTE: ack seq=3301 utc='' up=5769 boot=35 ack=ESP_OK 34ms pend=149
+W (239076) TESTE: peek seq=3400
+W (239106) TESTE: ack seq=3400 utc='' up=833 boot=36 ack=ESP_OK 34ms pend=148
+W (239106) TESTE: peek seq=3401
+W (239146) TESTE: ack seq=3401 utc='' up=5779 boot=36 ack=ESP_OK 32ms pend=147
+W (239146) TESTE: peek seq=3500
+W (239176) TESTE: ack seq=3500 utc='' up=773 boot=37 ack=ESP_OK 33ms pend=146
+W (239176) TESTE: peek seq=3501
+W (239216) TESTE: ack seq=3501 utc='' up=5749 boot=37 ack=ESP_OK 33ms pend=145
+W (239216) TESTE: peek seq=3600
+W (239246) TESTE: ack seq=3600 utc='' up=800 boot=38 ack=ESP_OK 34ms pend=144
+W (239256) TESTE: peek seq=3601
+W (239286) TESTE: ack seq=3601 utc='' up=5759 boot=38 ack=ESP_OK 35ms pend=143
+W (239296) TESTE: peek seq=3602
+W (239326) TESTE: ack seq=3602 utc='' up=10759 boot=38 ack=ESP_OK 33ms pend=142
+W (239326) TESTE: peek seq=3700
+W (239366) TESTE: ack seq=3700 utc='' up=787 boot=39 ack=ESP_OK 33ms pend=141
+W (239366) TESTE: peek seq=3701
+W (239406) TESTE: ack seq=3701 utc='' up=5739 boot=39 ack=ESP_OK 35ms pend=140
+W (239406) TESTE: peek seq=3800
+W (239436) TESTE: ack seq=3800 utc='' up=755 boot=40 ack=ESP_OK 32ms pend=139
+W (239446) TESTE: peek seq=3801
+W (239476) TESTE: ack seq=3801 utc='' up=5739 boot=40 ack=ESP_OK 36ms pend=138
+W (239476) TESTE: peek seq=3900
+W (239516) TESTE: ack seq=3900 utc='' up=803 boot=41 ack=ESP_OK 32ms pend=137
+W (239516) TESTE: peek seq=3901
+W (239546) TESTE: ack seq=3901 utc='' up=5749 boot=41 ack=ESP_OK 34ms pend=136
+W (239556) TESTE: peek seq=4000
+W (239586) TESTE: ack seq=4000 utc='' up=801 boot=42 ack=ESP_OK 33ms pend=135
+W (239586) TESTE: peek seq=4001
+W (239626) TESTE: ack seq=4001 utc='' up=5739 boot=42 ack=ESP_OK 32ms pend=134
+W (239626) TESTE: peek seq=4100
+W (239656) TESTE: ack seq=4100 utc='' up=792 boot=43 ack=ESP_OK 33ms pend=133
+W (239656) TESTE: peek seq=4101
+W (239696) TESTE: ack seq=4101 utc='' up=5749 boot=43 ack=ESP_OK 35ms pend=132
+W (239696) TESTE: peek seq=4200
+W (239726) TESTE: ack seq=4200 utc='' up=760 boot=44 ack=ESP_OK 32ms pend=131
+W (239736) TESTE: peek seq=4201
+W (239766) TESTE: ack seq=4201 utc='' up=5739 boot=44 ack=ESP_OK 35ms pend=130
+W (239776) TESTE: peek seq=4202
+E (239776) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (239786) transport_base: Failed to open a new connection: 32772
+E (239786) mqtt_client: Error transport connect
+W (239786) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (239786) TELEMETRY: Desligado do broker MQTT/WS
+W (239816) TESTE: ack seq=4202 utc='' up=10739 boot=44 ack=ESP_OK 47ms pend=129
+W (239826) TESTE: peek seq=4300
+W (239856) TESTE: ack seq=4300 utc='' up=781 boot=45 ack=ESP_OK 35ms pend=128
+W (239856) TESTE: peek seq=4301
+W (239896) TESTE: ack seq=4301 utc='' up=5729 boot=45 ack=ESP_OK 33ms pend=127
+W (239896) TESTE: peek seq=4400
+W (239926) TESTE: ack seq=4400 utc='' up=770 boot=46 ack=ESP_OK 33ms pend=126
+W (239936) TESTE: peek seq=4401
+W (239966) TESTE: ack seq=4401 utc='' up=5749 boot=46 ack=ESP_OK 32ms pend=125
+W (239966) TESTE: peek seq=4500
+W (240006) TESTE: ack seq=4500 utc='' up=767 boot=47 ack=ESP_OK 36ms pend=124
+W (240006) TESTE: peek seq=4501
+W (240046) TESTE: ack seq=4501 utc='' up=5749 boot=47 ack=ESP_OK 32ms pend=123
+W (240046) TESTE: peek seq=4600
+W (240076) TESTE: ack seq=4600 utc='' up=787 boot=48 ack=ESP_OK 33ms pend=122
+W (240086) TESTE: peek seq=4601
+W (240116) TESTE: ack seq=4601 utc='' up=5769 boot=48 ack=ESP_OK 34ms pend=121
+W (240126) TESTE: peek seq=4602
+W (240156) TESTE: ack seq=4602 utc='' up=10769 boot=48 ack=ESP_OK 34ms pend=120
+W (240156) TESTE: peek seq=4603
+W (240196) TESTE: ack seq=4603 utc='' up=15769 boot=48 ack=ESP_OK 37ms pend=119
+W (240196) TESTE: peek seq=4604
+W (240236) TESTE: ack seq=4604 utc='' up=20769 boot=48 ack=ESP_OK 33ms pend=118
+W (240236) TESTE: peek seq=4605
+W (240266) TESTE: ack seq=4605 utc='' up=25769 boot=48 ack=ESP_OK 32ms pend=117
+W (240266) TESTE: peek seq=4606
+W (240306) TESTE: ack seq=4606 utc='2026-12-06T15:00:00Z' up=30769 boot=48 ack=ESP_OK 36ms pend=116
+W (240306) TESTE: peek seq=4607
+W (240346) TESTE: ack seq=4607 utc='2026-12-06T15:00:05Z' up=35769 boot=48 ack=ESP_OK 32ms pend=115
+W (240346) TESTE: peek seq=4608
+W (240376) TESTE: ack seq=4608 utc='2026-12-06T15:00:10Z' up=40769 boot=48 ack=ESP_OK 33ms pend=114
+W (240376) TESTE: peek seq=4609
+W (240416) TESTE: ack seq=4609 utc='2026-12-06T15:00:15Z' up=45769 boot=48 ack=ESP_OK 33ms pend=113
+W (240416) TESTE: peek seq=4610
+W (240456) TESTE: ack seq=4610 utc='2026-12-06T15:00:20Z' up=50769 boot=48 ack=ESP_OK 35ms pend=112
+W (240456) TESTE: peek seq=4611
+W (240486) TESTE: ack seq=4611 utc='2026-12-06T15:00:25Z' up=55769 boot=48 ack=ESP_OK 33ms pend=111
+W (240496) TESTE: peek seq=4612
+W (240526) TESTE: ack seq=4612 utc='2026-12-06T15:00:30Z' up=60769 boot=48 ack=ESP_OK 32ms pend=110
+W (240526) TESTE: peek seq=4613
+W (240566) TESTE: ack seq=4613 utc='2026-12-06T15:00:35Z' up=65769 boot=48 ack=ESP_OK 33ms pend=109
+W (240566) TESTE: peek seq=4614
+W (240596) TESTE: ack seq=4614 utc='2026-12-06T15:00:40Z' up=70769 boot=48 ack=ESP_OK 35ms pend=108
+W (240606) TESTE: peek seq=4615
+W (240636) TESTE: ack seq=4615 utc='2026-12-06T15:00:45Z' up=75769 boot=48 ack=ESP_OK 33ms pend=107
+W (240636) TESTE: peek seq=4616
+W (240676) TESTE: ack seq=4616 utc='2026-12-06T15:00:50Z' up=80769 boot=48 ack=ESP_OK 32ms pend=106
+W (240676) TESTE: peek seq=4617
+W (240706) TESTE: ack seq=4617 utc='2026-12-06T15:00:55Z' up=85769 boot=48 ack=ESP_OK 33ms pend=105
+W (240706) TESTE: peek seq=4618
+W (240746) TESTE: ack seq=4618 utc='2026-12-06T15:01:00Z' up=90769 boot=48 ack=ESP_OK 35ms pend=104
+W (240746) TESTE: peek seq=4619
+W (240776) TESTE: ack seq=4619 utc='2026-12-06T15:01:05Z' up=95769 boot=48 ack=ESP_OK 32ms pend=103
+W (240786) TESTE: peek seq=4620
+W (240816) TESTE: ack seq=4620 utc='2026-12-06T15:01:10Z' up=100769 boot=48 ack=ESP_OK 33ms pend=102
+W (240816) TESTE: peek seq=4621
+W (240856) TESTE: ack seq=4621 utc='2026-12-06T15:01:15Z' up=105769 boot=48 ack=ESP_OK 34ms pend=101
+W (240856) TESTE: peek seq=4622
+W (240896) TESTE: ack seq=4622 utc='2026-12-06T15:01:20Z' up=110769 boot=48 ack=ESP_OK 36ms pend=100
+W (240896) TESTE: peek seq=4623
+W (240936) TESTE: ack seq=4623 utc='2026-12-06T15:01:25Z' up=115769 boot=48 ack=ESP_OK 35ms pend=99
+W (240936) TESTE: peek seq=4624
+W (240966) TESTE: ack seq=4624 utc='2026-12-06T15:01:30Z' up=120769 boot=48 ack=ESP_OK 33ms pend=98
+W (240976) TESTE: peek seq=4625
+W (241006) TESTE: ack seq=4625 utc='2026-12-06T15:01:35Z' up=125769 boot=48 ack=ESP_OK 34ms pend=97
+W (241006) TESTE: peek seq=4626
+W (241046) TESTE: ack seq=4626 utc='2026-12-06T15:01:40Z' up=130769 boot=48 ack=ESP_OK 35ms pend=96
+W (241046) TESTE: peek seq=4627
+W (241076) TESTE: ack seq=4627 utc='2026-12-06T15:01:45Z' up=135769 boot=48 ack=ESP_OK 33ms pend=95
+W (241086) TESTE: peek seq=4628
+W (241116) TESTE: ack seq=4628 utc='2026-12-06T15:01:50Z' up=140769 boot=48 ack=ESP_OK 33ms pend=94
+W (241116) TESTE: peek seq=4629
+W (241156) TESTE: ack seq=4629 utc='2026-12-06T15:01:55Z' up=145769 boot=48 ack=ESP_OK 33ms pend=93
+W (241156) TESTE: peek seq=4630
+W (241186) TESTE: ack seq=4630 utc='2026-12-06T15:02:00Z' up=150769 boot=48 ack=ESP_OK 35ms pend=92
+W (241196) TESTE: peek seq=4631
+W (241226) TESTE: ack seq=4631 utc='2026-12-06T15:02:05Z' up=155769 boot=48 ack=ESP_OK 35ms pend=91
+W (241226) TESTE: peek seq=4632
+W (241266) TESTE: ack seq=4632 utc='2026-12-06T15:02:10Z' up=160769 boot=48 ack=ESP_OK 36ms pend=90
+W (241276) TESTE: peek seq=4633
+W (241306) TESTE: ack seq=4633 utc='2026-12-06T15:02:15Z' up=165769 boot=48 ack=ESP_OK 33ms pend=90
+W (241306) TESTE: peek seq=4634
+W (241346) TESTE: ack seq=4634 utc='2026-12-06T15:02:20Z' up=170769 boot=48 ack=ESP_OK 35ms pend=89
+W (241346) TESTE: peek seq=4635
+W (241386) TESTE: ack seq=4635 utc='2026-12-06T15:02:25Z' up=175769 boot=48 ack=ESP_OK 32ms pend=88
+W (241386) TESTE: peek seq=4636
+W (241426) TESTE: ack seq=4636 utc='2026-12-06T15:02:30Z' up=180769 boot=48 ack=ESP_OK 38ms pend=87
+W (241426) TESTE: peek seq=4637
+W (241456) TESTE: ack seq=4637 utc='2026-12-06T15:02:35Z' up=185769 boot=48 ack=ESP_OK 33ms pend=86
+W (241456) TESTE: peek seq=4638
+W (241496) TESTE: ack seq=4638 utc='2026-12-06T15:02:40Z' up=190769 boot=48 ack=ESP_OK 34ms pend=85
+W (241496) TESTE: peek seq=4639
+W (241536) TESTE: ack seq=4639 utc='2026-12-06T15:02:45Z' up=195769 boot=48 ack=ESP_OK 33ms pend=84
+W (241536) TESTE: peek seq=4640
+W (241566) TESTE: ack seq=4640 utc='2026-12-06T15:02:50Z' up=200769 boot=48 ack=ESP_OK 32ms pend=83
+W (241566) TESTE: peek seq=4641
+W (241606) TESTE: ack seq=4641 utc='2026-12-06T15:02:55Z' up=205769 boot=48 ack=ESP_OK 33ms pend=82
+W (241606) TESTE: peek seq=4642
+W (241636) TESTE: ack seq=4642 utc='2026-12-06T15:03:00Z' up=210769 boot=48 ack=ESP_OK 35ms pend=81
+W (241646) TESTE: peek seq=4643
+W (241676) TESTE: ack seq=4643 utc='2026-12-06T15:03:05Z' up=215769 boot=48 ack=ESP_OK 33ms pend=80
+W (241686) TESTE: peek seq=4644
+W (241716) TESTE: ack seq=4644 utc='2026-12-06T15:03:10Z' up=220769 boot=48 ack=ESP_OK 33ms pend=79
+W (241716) TESTE: peek seq=4645
+W (241746) TESTE: ack seq=4645 utc='2026-12-06T15:03:15Z' up=225769 boot=48 ack=ESP_OK 32ms pend=78
+W (241756) TESTE: peek seq=4646
+W (241786) TESTE: ack seq=4646 utc='2026-12-06T15:03:20Z' up=230769 boot=48 ack=ESP_OK 35ms pend=77
+W (241786) TESTE: peek seq=4647
+W (241826) TESTE: ack seq=4647 utc='2026-12-06T15:03:25Z' up=235769 boot=48 ack=ESP_OK 33ms pend=76
+W (241826) TESTE: peek seq=4700
+W (241856) TESTE: ack seq=4700 utc='' up=788 boot=49 ack=ESP_OK 33ms pend=75
+W (241856) TESTE: peek seq=4701
+W (241896) TESTE: ack seq=4701 utc='' up=5739 boot=49 ack=ESP_OK 33ms pend=74
+W (241896) TESTE: peek seq=4702
+W (241936) TESTE: ack seq=4702 utc='' up=10739 boot=49 ack=ESP_OK 37ms pend=73
+W (241936) TESTE: peek seq=4703
+W (241966) TESTE: ack seq=4703 utc='' up=15739 boot=49 ack=ESP_OK 33ms pend=72
+W (241976) TESTE: peek seq=4704
+W (242006) TESTE: ack seq=4704 utc='' up=20739 boot=49 ack=ESP_OK 33ms pend=71
+W (242006) TESTE: peek seq=4714
+W (242046) TESTE: ack seq=4714 utc='2026-12-06T15:00:40Z' up=70739 boot=49 ack=ESP_OK 34ms pend=70
+W (242046) TESTE: peek seq=4715
+W (242076) TESTE: ack seq=4715 utc='2026-12-06T15:00:45Z' up=75739 boot=49 ack=ESP_OK 35ms pend=69
+W (242086) TESTE: peek seq=4716
+W (242116) TESTE: ack seq=4716 utc='2026-12-06T15:00:50Z' up=80739 boot=49 ack=ESP_OK 33ms pend=68
+W (242126) TESTE: peek seq=4717
+W (242156) TESTE: ack seq=4717 utc='2026-12-06T15:00:55Z' up=85739 boot=49 ack=ESP_OK 32ms pend=67
+W (242156) TESTE: peek seq=4718
+W (242196) TESTE: ack seq=4718 utc='2026-12-06T15:01:00Z' up=90739 boot=49 ack=ESP_OK 33ms pend=66
+W (242196) TESTE: peek seq=4719
+W (242226) TESTE: ack seq=4719 utc='2026-12-06T15:01:05Z' up=95739 boot=49 ack=ESP_OK 35ms pend=65
+W (242236) TESTE: peek seq=4720
+W (242266) TESTE: ack seq=4720 utc='2026-12-06T15:01:10Z' up=100739 boot=49 ack=ESP_OK 33ms pend=64
+W (242266) TESTE: peek seq=4721
+W (242296) TESTE: ack seq=4721 utc='2026-12-06T15:01:15Z' up=105739 boot=49 ack=ESP_OK 32ms pend=63
+W (242306) TESTE: peek seq=4722
+W (242336) TESTE: ack seq=4722 utc='2026-12-06T15:01:20Z' up=110739 boot=49 ack=ESP_OK 33ms pend=62
+W (242336) TESTE: peek seq=4723
+W (242376) TESTE: ack seq=4723 utc='2026-12-06T15:01:25Z' up=115739 boot=49 ack=ESP_OK 35ms pend=61
+W (242376) TESTE: peek seq=4724
+W (242406) TESTE: ack seq=4724 utc='2026-12-06T15:01:30Z' up=120739 boot=49 ack=ESP_OK 32ms pend=60
+W (242416) TESTE: peek seq=4725
+W (242446) TESTE: ack seq=4725 utc='2026-12-06T15:01:35Z' up=125739 boot=49 ack=ESP_OK 35ms pend=59
+W (242446) TESTE: peek seq=4726
+W (242486) TESTE: ack seq=4726 utc='2026-12-06T15:01:40Z' up=130739 boot=49 ack=ESP_OK 33ms pend=58
+W (242486) TESTE: peek seq=4727
+W (242526) TESTE: ack seq=4727 utc='2026-12-06T15:01:45Z' up=135739 boot=49 ack=ESP_OK 35ms pend=57
+W (242526) TESTE: peek seq=4728
+W (242556) TESTE: ack seq=4728 utc='2026-12-06T15:01:50Z' up=140739 boot=49 ack=ESP_OK 33ms pend=56
+W (242566) TESTE: peek seq=4729
+W (242596) TESTE: ack seq=4729 utc='2026-12-06T15:01:55Z' up=145739 boot=49 ack=ESP_OK 33ms pend=55
+W (242596) TESTE: peek seq=4730
+W (242636) TESTE: ack seq=4730 utc='2026-12-06T15:02:00Z' up=150739 boot=49 ack=ESP_OK 33ms pend=54
+W (242636) TESTE: peek seq=4800
+W (242666) TESTE: ack seq=4800 utc='' up=835 boot=50 ack=ESP_OK 35ms pend=53
+W (242676) TESTE: peek seq=4801
+W (242706) TESTE: ack seq=4801 utc='' up=5779 boot=50 ack=ESP_OK 33ms pend=52
+W (242706) TESTE: peek seq=4802
+W (242736) TESTE: ack seq=4802 utc='' up=10779 boot=50 ack=ESP_OK 33ms pend=51
+W (242746) TESTE: peek seq=4803
+W (242776) TESTE: ack seq=4803 utc='' up=15779 boot=50 ack=ESP_OK 33ms pend=50
+W (242776) TESTE: peek seq=4900
+W (242816) TESTE: ack seq=4900 utc='' up=797 boot=51 ack=ESP_OK 34ms pend=49
+W (242816) TESTE: peek seq=4901
+W (242846) TESTE: ack seq=4901 utc='' up=5749 boot=51 ack=ESP_OK 33ms pend=48
+W (242856) TESTE: peek seq=4902
+W (242886) TESTE: ack seq=4902 utc='' up=10749 boot=51 ack=ESP_OK 33ms pend=47
+W (242886) TESTE: peek seq=4903
+W (242916) TESTE: ack seq=4903 utc='' up=15749 boot=51 ack=ESP_OK 33ms pend=46
+W (242926) TESTE: peek seq=5000
+W (242956) TESTE: ack seq=5000 utc='' up=649 boot=52 ack=ESP_OK 37ms pend=45
+W (242966) TESTE: peek seq=5001
+W (242996) TESTE: ack seq=5001 utc='' up=5649 boot=52 ack=ESP_OK 32ms pend=44
+W (242996) TESTE: peek seq=5002
+W (243036) TESTE: ack seq=5002 utc='' up=10649 boot=52 ack=ESP_OK 33ms pend=43
+W (243036) TESTE: peek seq=5003
+W (243076) TESTE: ack seq=5003 utc='' up=15649 boot=52 ack=ESP_OK 36ms pend=42
+W (243076) TESTE: peek seq=5100
+W (243116) TESTE: ack seq=5100 utc='' up=779 boot=53 ack=ESP_OK 34ms pend=41
+W (243116) TESTE: peek seq=5101
+W (243146) TESTE: ack seq=5101 utc='' up=5729 boot=53 ack=ESP_OK 32ms pend=40
+W (243156) TESTE: peek seq=5102
+W (243186) TESTE: ack seq=5102 utc='' up=10729 boot=53 ack=ESP_OK 32ms pend=39
+W (243186) TESTE: peek seq=5103
+W (243226) TESTE: ack seq=5103 utc='' up=15729 boot=53 ack=ESP_OK 33ms pend=38
+W (243226) TESTE: peek seq=5104
+W (243256) TESTE: ack seq=5104 utc='' up=20729 boot=53 ack=ESP_OK 36ms pend=37
+W (243266) TESTE: peek seq=5105
+W (243296) TESTE: ack seq=5105 utc='' up=25729 boot=53 ack=ESP_OK 33ms pend=36
+W (243296) TESTE: peek seq=5106
+W (243336) TESTE: ack seq=5106 utc='2026-12-06T15:00:00Z' up=30729 boot=53 ack=ESP_OK 32ms pend=35
+W (243336) TESTE: peek seq=5107
+W (243366) TESTE: ack seq=5107 utc='2026-12-06T15:00:05Z' up=35729 boot=53 ack=ESP_OK 33ms pend=34
+W (243366) TESTE: peek seq=5108
+W (243406) TESTE: ack seq=5108 utc='2026-12-06T15:00:10Z' up=40729 boot=53 ack=ESP_OK 36ms pend=33
+W (243406) TESTE: peek seq=5109
+W (243446) TESTE: ack seq=5109 utc='2026-12-06T15:00:15Z' up=45729 boot=53 ack=ESP_OK 32ms pend=32
+W (243446) TESTE: peek seq=5200
+W (243476) TESTE: ack seq=5200 utc='' up=767 boot=54 ack=ESP_OK 33ms pend=31
+W (243476) TESTE: peek seq=5201
+W (243516) TESTE: ack seq=5201 utc='' up=5729 boot=54 ack=ESP_OK 32ms pend=30
+W (243516) TESTE: peek seq=5202
+W (243546) TESTE: ack seq=5202 utc='' up=10729 boot=54 ack=ESP_OK 34ms pend=29
+W (243556) TESTE: peek seq=5203
+W (243586) TESTE: ack seq=5203 utc='' up=15729 boot=54 ack=ESP_OK 32ms pend=28
+W (243596) TESTE: peek seq=5204
+W (243626) TESTE: ack seq=5204 utc='' up=20729 boot=54 ack=ESP_OK 33ms pend=27
+W (243626) TESTE: peek seq=5205
+W (243666) TESTE: ack seq=5205 utc='' up=25729 boot=54 ack=ESP_OK 32ms pend=26
+W (243666) TESTE: peek seq=5206
+W (243706) TESTE: ack seq=5206 utc='2026-12-06T15:00:00Z' up=30729 boot=54 ack=ESP_OK 35ms pend=25
+W (243706) TESTE: peek seq=5207
+W (243736) TESTE: ack seq=5207 utc='2026-12-06T15:00:05Z' up=35729 boot=54 ack=ESP_OK 33ms pend=24
+W (243736) TESTE: peek seq=5208
+W (243776) TESTE: ack seq=5208 utc='2026-12-06T15:00:10Z' up=40729 boot=54 ack=ESP_OK 32ms pend=23
+W (243776) TESTE: peek seq=5209
+W (243806) TESTE: ack seq=5209 utc='2026-12-06T15:00:15Z' up=45729 boot=54 ack=ESP_OK 33ms pend=22
+W (243806) TESTE: peek seq=5210
+W (243846) TESTE: ack seq=5210 utc='2026-12-06T15:00:20Z' up=50729 boot=54 ack=ESP_OK 34ms pend=21
+W (243846) TESTE: peek seq=5211
+W (243886) TESTE: ack seq=5211 utc='2026-12-06T15:00:25Z' up=55729 boot=54 ack=ESP_OK 33ms pend=20
+W (243886) TESTE: peek seq=5212
+W (243916) TESTE: ack seq=5212 utc='2026-12-06T15:00:30Z' up=60729 boot=54 ack=ESP_OK 32ms pend=19
+W (243916) TESTE: peek seq=5213
+W (243956) TESTE: ack seq=5213 utc='2026-12-06T15:00:35Z' up=65729 boot=54 ack=ESP_OK 33ms pend=18
+W (243956) TESTE: peek seq=5214
+W (243986) TESTE: ack seq=5214 utc='2026-12-06T15:00:40Z' up=70729 boot=54 ack=ESP_OK 36ms pend=17
+W (243996) TESTE: peek seq=5215
+W (244026) TESTE: ack seq=5215 utc='2026-12-06T15:00:45Z' up=75729 boot=54 ack=ESP_OK 33ms pend=16
+W (244036) TESTE: peek seq=5216
+W (244066) TESTE: ack seq=5216 utc='2026-12-06T15:00:50Z' up=80729 boot=54 ack=ESP_OK 32ms pend=15
+W (244066) TESTE: peek seq=5217
+W (244106) TESTE: ack seq=5217 utc='2026-12-06T15:00:55Z' up=85729 boot=54 ack=ESP_OK 33ms pend=14
+W (244106) TESTE: peek seq=5218
+W (244136) TESTE: ack seq=5218 utc='2026-12-06T15:01:00Z' up=90729 boot=54 ack=ESP_OK 35ms pend=13
+W (244146) TESTE: peek seq=5219
+W (244176) TESTE: ack seq=5219 utc='2026-12-06T15:01:05Z' up=95729 boot=54 ack=ESP_OK 32ms pend=12
+W (244176) TESTE: peek seq=5220
+W (244206) TESTE: ack seq=5220 utc='2026-12-06T15:01:10Z' up=100729 boot=54 ack=ESP_OK 32ms pend=11
+W (244216) TESTE: peek seq=5221
+W (244246) TESTE: ack seq=5221 utc='2026-12-06T15:01:15Z' up=105729 boot=54 ack=ESP_OK 32ms pend=10
+W (244246) TESTE: peek seq=5222
+W (244286) TESTE: ack seq=5222 utc='2026-12-06T15:01:20Z' up=110729 boot=54 ack=ESP_OK 38ms pend=9
+W (244286) TESTE: peek seq=5223
+W (244326) TESTE: ack seq=5223 utc='2026-12-06T15:01:25Z' up=115729 boot=54 ack=ESP_OK 32ms pend=8
+W (244326) TESTE: peek seq=5224
+W (244356) TESTE: ack seq=5224 utc='2026-12-06T15:01:30Z' up=120729 boot=54 ack=ESP_OK 32ms pend=7
+W (244366) TESTE: peek seq=5225
+W (244396) TESTE: ack seq=5225 utc='2026-12-06T15:01:35Z' up=125729 boot=54 ack=ESP_OK 34ms pend=6
+W (244406) TESTE: peek seq=5226
+W (244436) TESTE: ack seq=5226 utc='2026-12-06T15:01:40Z' up=130729 boot=54 ack=ESP_OK 35ms pend=5
+W (244436) TESTE: peek seq=5227
+W (244476) TESTE: ack seq=5227 utc='2026-12-06T15:01:45Z' up=135729 boot=54 ack=ESP_OK 33ms pend=4
+W (244476) TESTE: peek seq=5228
+W (244506) TESTE: ack seq=5228 utc='2026-12-06T15:01:50Z' up=140729 boot=54 ack=ESP_OK 34ms pend=3
+W (244516) TESTE: peek seq=5246
+W (244546) TESTE: ack seq=5246 utc='2026-12-06T15:03:20Z' up=230729 boot=54 ack=ESP_OK 32ms pend=2
+W (244546) TESTE: peek seq=5247
+W (244586) TESTE: ack seq=5247 utc='2026-12-06T15:03:25Z' up=235729 boot=54 ack=ESP_OK 35ms pend=1
+W (244586) TESTE: peek seq=5248
+W (244616) TESTE: ack seq=5248 utc='2026-12-06T15:03:30Z' up=240729 boot=54 ack=ESP_OK 32ms pend=0
+E (244796) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (244796) transport_base: Failed to open a new connection: 32772
+E (244806) mqtt_client: Error transport connect
+W (244806) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (244816) TELEMETRY: Desligado do broker MQTT/WS
+W (244916) TESTE: peek: ESP_ERR_NOT_FOUND
+W (246416) TESTE: peek seq=5249
+W (246446) TESTE: ack seq=5249 utc='2026-12-06T15:03:35Z' up=245729 boot=54 ack=ESP_OK 32ms pend=0
+W (246746) TESTE: peek: ESP_ERR_NOT_FOUND
+W (249746) TESTE: peek: ESP_ERR_NOT_FOUND
+W (251546) TESTE: peek seq=5250
+W (251576) TESTE: ack seq=5250 utc='2026-12-06T15:03:40Z' up=250729 boot=54 ack=ESP_OK 33ms pend=0
+W (251876) TESTE: peek: ESP_ERR_NOT_FOUND
+E (252376) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (252376) transport_base: Failed to open a new connection: 32772
+E (252376) mqtt_client: Error transport connect
+W (252376) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (252386) TELEMETRY: Desligado do broker MQTT/WS
+W (254876) TESTE: peek: ESP_ERR_NOT_FOUND
+W (256376) TESTE: peek seq=5251
+W (256416) TESTE: ack seq=5251 utc='2026-12-06T15:03:45Z' up=255729 boot=54 ack=ESP_OK 39ms pend=0
+W (256716) TESTE: peek: ESP_ERR_NOT_FOUND
+W (259716) TESTE: peek: ESP_ERR_NOT_FOUND
+E (259956) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (259956) transport_base: Failed to open a new connection: 32772
+E (259956) mqtt_client: Error transport connect
+W (259956) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (259966) TELEMETRY: Desligado do broker MQTT/WS
+W (261516) TESTE: peek seq=5252
+W (261546) TESTE: ack seq=5252 utc='2026-12-06T15:03:50Z' up=260729 boot=54 ack=ESP_OK 32ms pend=0
+W (261846) TESTE: peek: ESP_ERR_NOT_FOUND
+W (264846) TESTE: peek: ESP_ERR_NOT_FOUND
+W (266346) TESTE: peek seq=5253
+W (266376) TESTE: ack seq=5253 utc='2026-12-06T15:03:55Z' up=265729 boot=54 ack=ESP_OK 33ms pend=0
+W (266676) TESTE: peek: ESP_ERR_NOT_FOUND
+E (267526) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (267526) transport_base: Failed to open a new connection: 32772
+E (267526) mqtt_client: Error transport connect
+W (267536) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (267536) TELEMETRY: Desligado do broker MQTT/WS
+W (269676) TESTE: peek: ESP_ERR_NOT_FOUND
+W (271476) TESTE: peek seq=5254
+W (271506) TESTE: ack seq=5254 utc='2026-12-06T15:04:00Z' up=270729 boot=54 ack=ESP_OK 33ms pend=0
+W (271806) TESTE: peek: ESP_ERR_NOT_FOUND
+E (272546) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (272546) transport_base: Failed to open a new connection: 32772
+E (272546) mqtt_client: Error transport connect
+W (272556) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (272556) TELEMETRY: Desligado do broker MQTT/WS
+W (274806) TESTE: peek: ESP_ERR_NOT_FOUND
+W (276306) TESTE: peek seq=5255
+W (276336) TESTE: ack seq=5255 utc='2026-12-06T15:04:05Z' up=275729 boot=54 ack=ESP_OK 36ms pend=0
+W (276636) TESTE: peek: ESP_ERR_NOT_FOUND
+E (277566) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (277566) transport_base: Failed to open a new connection: 32772
+E (277566) mqtt_client: Error transport connect
+W (277576) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (277576) TELEMETRY: Desligado do broker MQTT/WS
+W (279636) TESTE: peek: ESP_ERR_NOT_FOUND
+W (281436) TESTE: peek seq=5256
+W (281466) TESTE: ack seq=5256 utc='2026-12-06T15:04:10Z' up=280729 boot=54 ack=ESP_OK 36ms pend=0
+W (281776) TESTE: peek: ESP_ERR_NOT_FOUND
+E (282686) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (282686) transport_base: Failed to open a new connection: 32772
+E (282686) mqtt_client: Error transport connect
+W (282696) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (282696) TELEMETRY: Desligado do broker MQTT/WS
+W (284776) TESTE: peek: ESP_ERR_NOT_FOUND
+W (286276) TESTE: peek seq=5257
+W (286306) TESTE: ack seq=5257 utc='2026-12-06T15:04:15Z' up=285729 boot=54 ack=ESP_OK 33ms pend=0
+W (286606) TESTE: peek: ESP_ERR_NOT_FOUND
+E (287706) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (287706) transport_base: Failed to open a new connection: 32772
+E (287706) mqtt_client: Error transport connect
+W (287716) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (287716) TELEMETRY: Desligado do broker MQTT/WS
+W (289606) TESTE: peek: ESP_ERR_NOT_FOUND
+W (291406) TESTE: peek seq=5258
+W (291436) TESTE: ack seq=5258 utc='2026-12-06T15:04:20Z' up=290729 boot=54 ack=ESP_OK 34ms pend=0
+W (291736) TESTE: peek: ESP_ERR_NOT_FOUND
+E (292726) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (292726) transport_base: Failed to open a new connection: 32772
+E (292726) mqtt_client: Error transport connect
+W (292736) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (292736) TELEMETRY: Desligado do broker MQTT/WS
+W (294736) TESTE: peek: ESP_ERR_NOT_FOUND
+W (296536) TESTE: peek seq=5259
+W (296566) TESTE: ack seq=5259 utc='2026-12-06T15:04:25Z' up=295729 boot=54 ack=ESP_OK 35ms pend=0
+W (296866) TESTE: peek: ESP_ERR_NOT_FOUND
+E (297746) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (297746) transport_base: Failed to open a new connection: 32772
+E (297756) mqtt_client: Error transport connect
+W (297756) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (297766) TELEMETRY: Desligado do broker MQTT/WS
+W (299866) TESTE: peek: ESP_ERR_NOT_FOUND
+W (301366) TESTE: peek seq=5260
+W (301406) TESTE: ack seq=5260 utc='2026-12-06T15:04:30Z' up=300729 boot=54 ack=ESP_OK 37ms pend=0
+W (301706) TESTE: peek: ESP_ERR_NOT_FOUND
+W (304706) TESTE: peek: ESP_ERR_NOT_FOUND
+E (305316) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (305316) transport_base: Failed to open a new connection: 32772
+E (305316) mqtt_client: Error transport connect
+W (305326) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (305326) TELEMETRY: Desligado do broker MQTT/WS
+W (306506) TESTE: peek seq=5261
+W (306536) TESTE: ack seq=5261 utc='2026-12-06T15:04:35Z' up=305729 boot=54 ack=ESP_OK 34ms pend=0
+W (306836) TESTE: peek: ESP_ERR_NOT_FOUND
+W (309836) TESTE: peek: ESP_ERR_NOT_FOUND
+E (310336) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (310336) transport_base: Failed to open a new connection: 32772
+E (310336) mqtt_client: Error transport connect
+W (310346) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (310346) TELEMETRY: Desligado do broker MQTT/WS
+W (311336) TESTE: peek seq=5262
+W (311366) TESTE: ack seq=5262 utc='2026-12-06T15:04:40Z' up=310729 boot=54 ack=ESP_OK 35ms pend=0
+W (311666) TESTE: peek: ESP_ERR_NOT_FOUND
+W (314666) TESTE: peek: ESP_ERR_NOT_FOUND
+W (316466) TESTE: peek seq=5263
+W (316496) TESTE: ack seq=5263 utc='2026-12-06T15:04:45Z' up=315729 boot=54 ack=ESP_OK 35ms pend=0
+W (316796) TESTE: peek: ESP_ERR_NOT_FOUND
+E (317926) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (317926) transport_base: Failed to open a new connection: 32772
+E (317926) mqtt_client: Error transport connect
+W (317926) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (317936) TELEMETRY: Desligado do broker MQTT/WS
+W (319796) TESTE: peek: ESP_ERR_NOT_FOUND
+W (321246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (321296) TESTE: peek seq=5264
+W (321326) TESTE: ack seq=5264 utc='2026-12-06T15:04:50Z' up=320729 boot=54 ack=ESP_OK 33ms pend=0
+W (321626) TESTE: peek: ESP_ERR_NOT_FOUND
+W (324626) TESTE: peek: ESP_ERR_NOT_FOUND
+E (325506) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (325506) transport_base: Failed to open a new connection: 32772
+E (325506) mqtt_client: Error transport connect
+W (325506) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (325516) TELEMETRY: Desligado do broker MQTT/WS
+W (326246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (326426) TESTE: peek seq=5265
+W (326456) TESTE: ack seq=5265 utc='2026-12-06T15:04:55Z' up=325729 boot=54 ack=ESP_OK 32ms pend=0
+W (326756) TESTE: peek: ESP_ERR_NOT_FOUND
+W (329756) TESTE: peek: ESP_ERR_NOT_FOUND
+W (331246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (331256) TESTE: peek seq=5266
+W (331286) TESTE: ack seq=5266 utc='2026-12-06T15:05:00Z' up=330729 boot=54 ack=ESP_OK 33ms pend=0
+W (331586) TESTE: peek: ESP_ERR_NOT_FOUND
+E (333066) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (333066) transport_base: Failed to open a new connection: 32772
+E (333066) mqtt_client: Error transport connect
+W (333076) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (333076) TELEMETRY: Desligado do broker MQTT/WS
+W (334586) TESTE: peek: ESP_ERR_NOT_FOUND
+W (336246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (336386) TESTE: peek seq=5267
+W (336426) TESTE: ack seq=5267 utc='2026-12-06T15:05:05Z' up=335729 boot=54 ack=ESP_OK 44ms pend=0
+W (336726) TESTE: peek: ESP_ERR_NOT_FOUND
+E (338086) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (338086) transport_base: Failed to open a new connection: 32772
+E (338086) mqtt_client: Error transport connect
+W (338096) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (338096) TELEMETRY: Desligado do broker MQTT/WS
+W (339726) TESTE: peek: ESP_ERR_NOT_FOUND
+W (341246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (341526) TESTE: peek seq=5268
+W (341556) TESTE: ack seq=5268 utc='2026-12-06T15:05:10Z' up=340729 boot=54 ack=ESP_OK 33ms pend=0
+W (341856) TESTE: peek: ESP_ERR_NOT_FOUND
+E (343106) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (343106) transport_base: Failed to open a new connection: 32772
+E (343106) mqtt_client: Error transport connect
+W (343116) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (343116) TELEMETRY: Desligado do broker MQTT/WS
+W (344856) TESTE: peek: ESP_ERR_NOT_FOUND
+W (346246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (346356) TESTE: peek seq=5269
+W (346386) TESTE: ack seq=5269 utc='2026-12-06T15:05:15Z' up=345729 boot=54 ack=ESP_OK 34ms pend=0
+W (346686) TESTE: peek: ESP_ERR_NOT_FOUND
+E (348126) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (348126) transport_base: Failed to open a new connection: 32772
+E (348126) mqtt_client: Error transport connect
+W (348136) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (348136) TELEMETRY: Desligado do broker MQTT/WS
+W (349686) TESTE: peek: ESP_ERR_NOT_FOUND
+W (351246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (351486) TESTE: peek seq=5270
+W (351516) TESTE: ack seq=5270 utc='2026-12-06T15:05:20Z' up=350729 boot=54 ack=ESP_OK 32ms pend=0
+W (351816) TESTE: peek: ESP_ERR_NOT_FOUND
+E (353146) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (353146) transport_base: Failed to open a new connection: 32772
+E (353156) mqtt_client: Error transport connect
+W (353156) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (353166) TELEMETRY: Desligado do broker MQTT/WS
+W (354816) TESTE: peek: ESP_ERR_NOT_FOUND
+W (356246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (356316) TESTE: peek seq=5271
+W (356346) TESTE: ack seq=5271 utc='2026-12-06T15:05:25Z' up=355729 boot=54 ack=ESP_OK 35ms pend=0
+W (356646) TESTE: peek: ESP_ERR_NOT_FOUND
+W (359646) TESTE: peek: ESP_ERR_NOT_FOUND
+E (360816) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (360816) transport_base: Failed to open a new connection: 32772
+E (360816) mqtt_client: Error transport connect
+W (360816) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (360826) TELEMETRY: Desligado do broker MQTT/WS
+W (361246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (361446) TESTE: peek seq=5272
+W (361476) TESTE: ack seq=5272 utc='2026-12-06T15:05:30Z' up=360729 boot=54 ack=ESP_OK 33ms pend=0
+W (361776) TESTE: peek: ESP_ERR_NOT_FOUND
+W (364776) TESTE: peek: ESP_ERR_NOT_FOUND
+W (366246) TELEMETRY: Fila RAM de pendentes cheia; amostra mais antiga descartada
+W (366276) TESTE: peek seq=5273
+W (366306) TESTE: ack seq=5273 utc='2026-12-06T15:05:35Z' up=365729 boot=54 ack=ESP_OK 34ms pend=0
+W (366606) TESTE: peek: ESP_ERR_NOT_FOUND
+E (368396) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (368396) transport_base: Failed to open a new connection: 32772
+E (368396) mqtt_client: Error transport connect
+W (368406) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (368406) TELEMETRY: Desligado do broker MQTT/WS

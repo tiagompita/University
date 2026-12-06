@@ -1,0 +1,77 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x4d (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875890,len:0x17d4
+load:0x4086b910,len:0xde0
+load:0x4086e610,len:0x3250
+entry 0x4086b91a
+W (19) boot.esp32c6: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+W (25) efuse: [Virtual] Loading virtual efuse blocks from real efuses
+I (43) boot: ESP-IDF v6.1 2nd stage bootloader
+I (43) boot: compile time Dec  6 2026 02:03:05
+I (44) boot: chip revision: v0.2
+I (44) boot: efuse block revision: v0.3
+I (47) boot.esp32c6: SPI Speed      : 80MHz
+I (51) boot.esp32c6: SPI Mode       : DIO
+I (54) boot.esp32c6: SPI Flash Size : 2MB
+I (58) boot: Enabling RNG early entropy source...
+I (63) boot: Partition Table:
+I (65) boot: ## Label            Usage          Type ST Offset   Length
+I (71) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (84) boot:  2 factory          factory app      00 00 00010000 00100000
+I (91) boot: End of partition table
+I (94) esp_image: segment 0: paddr=00010020 vaddr=42030020 size=0d634h ( 54836) map
+I (113) esp_image: segment 1: paddr=0001d65c vaddr=40800000 size=029bch ( 10684) load
+I (116) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=2a104h (172292) map
+I (150) esp_image: segment 3: paddr=0004a12c vaddr=408029bc size=09018h ( 36888) load
+I (161) boot: Loaded app from partition at offset 0x10000
+I (162) boot: Disabling RNG early entropy source...
+I (171) cpu_start: Unicore app
+I (180) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (180) cpu_start: Pro cpu start user code
+I (180) cpu_start: cpu freq: 160000000 Hz
+I (182) app_init: Application information:
+I (186) app_init: Project name:     hmac_test
+I (190) app_init: App version:      1
+I (193) app_init: Compile time:     Dec  6 2026 02:02:53
+I (198) app_init: ELF file SHA256:  5b85c5864...
+I (203) app_init: ESP-IDF:          v6.1
+I (206) efuse_init: Min chip rev:     v0.0
+I (210) efuse_init: Max chip rev:     v0.99 
+I (214) efuse_init: Chip rev:         v0.2
+I (218) heap_init: Initializing. RAM available for dynamic allocation:
+I (224) heap_init: At 4080CE40 len 0006F7D0 (445 KiB): RAM
+I (229) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (235) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM
+I (241) spi_flash: detected chip: generic
+I (244) spi_flash: flash io: dio
+W (247) spi_flash: Detected size(8192k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+W (259) efuse_init: eFuse virtual mode is enabled. If Secure boot or Flash encryption is enabled then it does not provide any security. FOR TESTING ONLY!
+W (272) efuse: [Virtual] Loading virtual efuse blocks from real efuses
+I (279) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (285) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (291) coexist: coex firmware version: a830d28
+I (296) coexist: coexist rom version 5b8dcfa
+I (300) main_task: Started on CPU0
+I (300) main_task: Calling app_main()
+I (300) HMAC_TEST: CONFIG_EFUSE_VIRTUAL=1
+I (310) HMAC_TEST: software: psa=0
+I (310) HMAC_TEST: software  d7a9b95b0417ab480f2922fd8b0552e55764371e23342f3158f118730917bd75
+I (320) HMAC_TEST: bloco livre: 4
+I (320) efuse: Batch mode of writing fields is enabled
+W (320) efuse: Burn:
+0) 00800100 00000001 08000000 00000000 00000000 00000000 
+4) 03020100 07060504 0b0a0908 0f0e0d0c 13121110 17161514 1b1a1918 1f1e1d1c 
+W (340) efuse: Virtual efuses enabled: Not really burning eFuses
+W (340) efuse: Virtual efuses enabled: Not really burning eFuses
+I (350) efuse: Batch mode. Prepared fields are committed
+I (350) HMAC_TEST: esp_efuse_write_key: ESP_OK
+I (360) HMAC_TEST: esp_hmac_calculate(KEY0): ESP_FAIL
+I (360) HMAC_TEST: periferico 0000000000000000000000000000000000000000000000000000000000000000
+I (370) HMAC_TEST: psa opaca: psa=-147
+I (380) HMAC_TEST: psa opaca  2121212121212121212121212121212121212121212121212121212121212121
+W (380) HMAC_TEST: RESULTADO: esp_hmac_calculate DIFERENTE, psa opaca DIFERENTE
+I (390) main_task: Returned from app_main()

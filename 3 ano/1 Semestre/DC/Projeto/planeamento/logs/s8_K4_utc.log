@@ -1,0 +1,307 @@
+stRateIdx:0
+W (1106) wi�ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0xc (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (23) boot: ESP-IDF v6.1 2nd stage bootloader
+I (24) boot: compile time Nov 26 2026 22:50:32
+I (24) boot: chip revision: v0.2
+I (24) boot: efuse block revision: v0.3
+I (27) boot.esp32c6: SPI Speed      : 80MHz
+I (31) boot.esp32c6: SPI Mode       : DIO
+I (34) boot.esp32c6: SPI Flash Size : 8MB
+I (38) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (45) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00300000
+I (71) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42150020 size=397ach (235436) map
+I (127) esp_image: segment 1: paddr=000497d4 vaddr=40800000 size=06844h ( 26692) load
+I (133) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=14f778h (1374072) map
+I (396) esp_image: segment 3: paddr=0019f7a0 vaddr=40806844 size=1c6b4h (116404) load
+I (421) esp_image: segment 4: paddr=001bbe5c vaddr=40822f00 size=04b90h ( 19344) load
+I (426) esp_image: segment 5: paddr=001c09f4 vaddr=50000004 size=00024h (    36) load
+I (435) boot: Loaded app from partition at offset 0x10000
+I (435) boot: Disabling RNG early entropy source...
+I (447) cpu_start: Unicore app
+I (455) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (455) cpu_start: Pro cpu start user code
+I (455) cpu_start: cpu freq: 160000000 Hz
+I (457) app_init: Application information:
+I (461) app_init: Project name:     econode
+I (465) app_init: App version:      rnf8-ref-47-g2ec4d8a-dirty
+I (471) app_init: Compile time:     Dec  6 2026 15:30:33
+I (476) app_init: ELF file SHA256:  bce73012a...
+I (480) app_init: ESP-IDF:          v6.1
+I (484) efuse_init: Min chip rev:     v0.0
+I (487) efuse_init: Max chip rev:     v0.99 
+I (491) efuse_init: Chip rev:         v0.2
+I (495) heap_init: Initializing. RAM available for dynamic allocation:
+I (502) heap_init: At 40831780 len 0004AE90 (299 KiB): RAM
+I (507) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (512) heap_init: At 50000028 len 00003FC0 (15 KiB): RTCRAM
+I (518) spi_flash: detected chip: generic
+I (521) spi_flash: flash io: dio
+I (525) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (530) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (537) coexist: coex firmware version: a830d28
+I (541) coexist: coexist rom version 5b8dcfa
+I (546) main_task: Started on CPU0
+I (566) main_task: Calling app_main()
+I (576) sdspi_transaction: cmd=52, R1 response: command not supported
+I (616) sdspi_transaction: cmd=5, R1 response: command not supported
+I (636) SD_CARD: cartao montado em /sdcard
+I (636) SD_OPLOG: iniciado
+I (656) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+I (656) pp: pp rom version: 5b8dcfa
+I (656) net80211: net80211 rom version: 5b8dcfa
+I (666) wifi:wifi driver task: 4083d6c8, prio:23, stack:6656, core=0
+I (666) wifi:wifi firmware version: e12a754
+I (666) wifi:wifi certification version: v7.0
+I (666) wifi:config NVS flash: enabled
+I (676) wifi:config nano formatting: disabled
+I (676) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (686) wifi:Init data frame dynamic rx buffer num: 32
+I (686) wifi:Init static rx mgmt buffer num: 5
+I (696) wifi:Init management short buffer num: 32
+I (696) wifi:Init dynamic tx buffer num: 32
+I (696) wifi:Init static tx FG buffer num: 2
+I (706) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (706) wifi:Init static rx buffer num: 10
+I (716) wifi:Init dynamic rx buffer num: 32
+I (716) wifi_init: rx ba win: 6
+I (716) wifi_init: accept mbox: 6
+I (726) wifi_init: tcpip mbox: 32
+I (726) SD_DATALOG: fila: 37 por entregar, cursor no byte 72
+I (736) wifi_init: udp mbox: 6
+I (736) wifi_init: tcp mbox: 6
+I (736) wifi_init: tcp tx win: 5760
+I (736) wifi_init: tcp rx win: 5760
+I (746) wifi_init: tcp mss: 1440
+I (746) wifi_init: WiFi IRAM OP enabled
+I (746) wifi_init: WiFi RX IRAM OP enabled
+I (756) wifi_init: WiFi SLP IRAM OP enabled
+I (756) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (826) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (826) wifi:mode : sta (10:51:db:01:e6:c4)
+I (826) wifi:enable tsf
+I (826) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (836) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=0)
+I (836) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (846) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (856) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (856) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (866) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (866) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (876) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (886) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (896) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (906) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (916) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (926) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (926) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (936) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (946) wifi:new:<7,0>, old:<1,0>, ap:<255,255>, sta:<7,0>, prof:1, snd_ch_cfg:0x0
+I (956) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (956) wifi:state: init -> auth (0xb0)
+I (966) SAMPLE_BUS_LOG: Cliente 3 inscrito (overwrite=1)
+I (966) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 4 clientes
+I (1086) SENSOR_LOG: seq comeca em 400
+I (1086) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (1086) BLE_INIT: ble controller commit:[a651979]
+I (1086) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (1096) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (1096) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (1106) NimBLE: GAP procedure initiated: stop advertising.
+
+I (1106) NimBLE: GAP procedure initiated: advertise; 
+I (1106) NimBLE: disc_mode=2
+I (1116) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (1126) NimBLE: 
+
+I (1126) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+I (1126) main_task: Returned from app_main()
+I (1966) wifi:state: auth -> init (0x200)
+I (1976) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (1976) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 5000 ms
+I (6976) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (6986) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (6986) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (6996) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (6996) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (7006) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (7016) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (7026) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (7026) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (7036) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (7046) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (7056) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (7066) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (7076) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (7086) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (7086) wifi:state: init -> auth (0xb0)
+I (7106) wifi:state: auth -> assoc (0x0)
+I (7116) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (7116) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (7126) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (7136) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (7146) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (7146) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (7156) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (7156) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (7166) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (7176) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (7186) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (7196) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (7206) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (7216) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (7216) wifi:state: assoc -> run (0x10)
+I (7226) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (7226) wifi:(trc)phytype:CBW20-SGI, snr:34, maxRate:172, highestRateIdx:0
+W (7236) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (7246) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:34, ampduState:wait operational
+I (7256) wifi:ifidx:0, rssi:-61, nf:-95, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (7266) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (7296) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (7296) wifi:connected with Vodafone-Casa 2GHz, aid = 3, channel 7, BW20, bssid = 94:a4:f9:43:03:9c
+I (7306) wifi:security: WPA2-PSK, phy: ax, rssi: -61, cipher(pairwise:0x3, group:0x3), pmf:0
+I (7316) wifi:pm start, type: 1, twt_start:0
+
+I (7316) wifi:pm start, type:1, aid:0x3, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (7326) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (7336) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (7346) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (7356) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (7366) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+W (7376) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (7436) wifi:<ba-del>idx:0, tid:0
+W (7436) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (7436) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (7446) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (7456) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (7476) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+W (9536) wifi:<ba-add>idx:1, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (10626) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (10626) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (10626) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+E (10656) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (10656) transport_base: Failed to open a new connection: 32772
+E (10656) mqtt_client: Error transport connect
+W (10656) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (10666) TELEMETRY: Desligado do broker MQTT/WS
+E (18166) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (18166) transport_base: Failed to open a new connection: 32772
+E (18166) mqtt_client: Error transport connect
+W (18176) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (18176) TELEMETRY: Desligado do broker MQTT/WS
+W (21126) TESTE: acks a comecar, boot_id=6
+W (21156) TESTE: peek seq=0 utc='' up=772 boot=1 ack=ESP_OK 33ms pend=40
+W (21196) TESTE: peek seq=1 utc='' up=5719 boot=1 ack=ESP_OK 36ms pend=39
+W (21236) TESTE: peek seq=100 utc='' up=849 boot=2 ack=ESP_OK 32ms pend=39
+W (21266) TESTE: peek seq=101 utc='' up=5729 boot=2 ack=ESP_OK 32ms pend=38
+W (21306) TESTE: peek seq=102 utc='' up=10729 boot=2 ack=ESP_OK 34ms pend=37
+W (21346) TESTE: peek seq=103 utc='' up=15729 boot=2 ack=ESP_OK 33ms pend=36
+W (21376) TESTE: peek seq=104 utc='' up=20729 boot=2 ack=ESP_OK 34ms pend=35
+W (21426) TESTE: peek seq=200 utc='' up=745 boot=3 ack=ESP_OK 39ms pend=34
+W (21456) TESTE: peek seq=201 utc='' up=5729 boot=3 ack=ESP_OK 32ms pend=33
+W (21496) TESTE: peek seq=202 utc='' up=10729 boot=3 ack=ESP_OK 33ms pend=32
+W (21526) TESTE: peek seq=203 utc='' up=15729 boot=3 ack=ESP_OK 33ms pend=31
+W (21566) TESTE: peek seq=204 utc='' up=20729 boot=3 ack=ESP_OK 35ms pend=30
+W (21606) TESTE: peek seq=300 utc='' up=777 boot=4 ack=ESP_OK 32ms pend=29
+W (21636) TESTE: peek seq=301 utc='' up=5729 boot=4 ack=ESP_OK 33ms pend=28
+W (21676) TESTE: peek seq=302 utc='' up=10729 boot=4 ack=ESP_OK 33ms pend=27
+W (21716) TESTE: peek seq=303 utc='' up=15729 boot=4 ack=ESP_OK 35ms pend=26
+W (21756) TESTE: peek seq=304 utc='' up=20729 boot=4 ack=ESP_OK 35ms pend=25
+W (21786) TESTE: peek seq=305 utc='' up=25729 boot=4 ack=ESP_OK 32ms pend=24
+W (21826) TESTE: peek seq=306 utc='' up=30729 boot=4 ack=ESP_OK 36ms pend=23
+W (21866) TESTE: peek seq=307 utc='' up=35729 boot=4 ack=ESP_OK 34ms pend=22
+W (21896) TESTE: peek seq=308 utc='' up=40729 boot=4 ack=ESP_OK 32ms pend=21
+W (21946) TESTE: peek seq=309 utc='' up=45729 boot=4 ack=ESP_OK 38ms pend=20
+W (21976) TESTE: peek seq=310 utc='' up=50729 boot=4 ack=ESP_OK 33ms pend=19
+W (22016) TESTE: peek seq=311 utc='' up=55729 boot=4 ack=ESP_OK 33ms pend=18
+W (22046) TESTE: peek seq=312 utc='' up=60729 boot=4 ack=ESP_OK 32ms pend=17
+W (22086) TESTE: peek seq=313 utc='' up=65729 boot=4 ack=ESP_OK 33ms pend=16
+W (22126) TESTE: peek seq=314 utc='' up=70729 boot=4 ack=ESP_OK 36ms pend=15
+W (22156) TESTE: peek seq=315 utc='' up=75729 boot=4 ack=ESP_OK 33ms pend=14
+W (22196) TESTE: peek seq=316 utc='' up=80729 boot=4 ack=ESP_OK 33ms pend=13
+W (22236) TESTE: peek seq=317 utc='' up=85729 boot=4 ack=ESP_OK 34ms pend=12
+W (22276) TESTE: peek seq=318 utc='' up=90729 boot=4 ack=ESP_OK 36ms pend=11
+W (22306) TESTE: peek seq=319 utc='' up=95729 boot=4 ack=ESP_OK 32ms pend=10
+W (22346) TESTE: peek seq=320 utc='' up=100729 boot=4 ack=ESP_OK 36ms pend=9
+W (22386) TESTE: peek seq=321 utc='' up=105729 boot=4 ack=ESP_OK 33ms pend=8
+W (22426) TESTE: peek seq=322 utc='' up=110729 boot=4 ack=ESP_OK 36ms pend=7
+W (22466) TESTE: peek seq=323 utc='' up=115729 boot=4 ack=ESP_OK 33ms pend=6
+W (22496) TESTE: peek seq=324 utc='' up=120729 boot=4 ack=ESP_OK 33ms pend=5
+W (22536) TESTE: peek seq=400 utc='' up=649 boot=6 ack=ESP_OK 37ms pend=4
+W (22576) TESTE: peek seq=401 utc='' up=5649 boot=6 ack=ESP_OK 35ms pend=3
+W (22616) TESTE: peek seq=402 utc='' up=10649 boot=6 ack=ESP_OK 32ms pend=2
+W (22646) TESTE: peek seq=403 utc='' up=15649 boot=6 ack=ESP_OK 35ms pend=1
+W (22686) TESTE: peek seq=404 utc='' up=20649 boot=6 ack=ESP_OK 33ms pend=0
+W (22986) TESTE: peek: ESP_ERR_NOT_FOUND
+E (25706) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (25706) transport_base: Failed to open a new connection: 32772
+E (25706) mqtt_client: Error transport connect
+W (25706) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (25716) TELEMETRY: Desligado do broker MQTT/WS
+W (25986) TESTE: peek: ESP_ERR_NOT_FOUND
+W (26316) TESTE: peek seq=405 utc='' up=25649 boot=6 ack=ESP_OK 36ms pend=0
+W (26616) TESTE: peek: ESP_ERR_NOT_FOUND
+W (29616) TESTE: peek: ESP_ERR_NOT_FOUND
+W (30816) TESTE: relogio acertado
+W (31456) TESTE: peek seq=406 utc='2026-12-06T15:00:00Z' up=30649 boot=6 ack=ESP_OK 39ms pend=0
+W (31756) TESTE: peek: ESP_ERR_NOT_FOUND
+E (33286) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (33286) transport_base: Failed to open a new connection: 32772
+E (33296) mqtt_client: Error transport connect
+W (33296) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (33296) TELEMETRY: Desligado do broker MQTT/WS
+W (34756) TESTE: peek: ESP_ERR_NOT_FOUND
+W (36286) TESTE: peek seq=407 utc='2026-12-06T15:00:05Z' up=35649 boot=6 ack=ESP_OK 32ms pend=0
+W (36586) TESTE: peek: ESP_ERR_NOT_FOUND
+E (38306) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (38306) transport_base: Failed to open a new connection: 32772
+E (38306) mqtt_client: Error transport connect
+W (38316) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (38316) TELEMETRY: Desligado do broker MQTT/WS
+W (39586) TESTE: peek: ESP_ERR_NOT_FOUND
+W (41416) TESTE: peek seq=408 utc='2026-12-06T15:00:10Z' up=40649 boot=6 ack=ESP_OK 32ms pend=0
+W (41716) TESTE: peek: ESP_ERR_NOT_FOUND
+E (43326) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (43326) transport_base: Failed to open a new connection: 32772
+E (43326) mqtt_client: Error transport connect
+W (43336) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (43336) TELEMETRY: Desligado do broker MQTT/WS
+W (44716) TESTE: peek: ESP_ERR_NOT_FOUND
+W (46246) TESTE: peek seq=409 utc='2026-12-06T15:00:15Z' up=45649 boot=6 ack=ESP_OK 35ms pend=0
+W (46546) TESTE: peek: ESP_ERR_NOT_FOUND
+E (48346) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (48346) transport_base: Failed to open a new connection: 32772
+E (48346) mqtt_client: Error transport connect
+W (48356) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (48356) TELEMETRY: Desligado do broker MQTT/WS
+W (49546) TESTE: peek: ESP_ERR_NOT_FOUND
+W (51376) TESTE: peek seq=410 utc='2026-12-06T15:00:20Z' up=50649 boot=6 ack=ESP_OK 33ms pend=0
+W (51676) TESTE: peek: ESP_ERR_NOT_FOUND
+E (53366) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (53366) transport_base: Failed to open a new connection: 32772
+E (53366) mqtt_client: Error transport connect
+W (53376) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (53376) TELEMETRY: Desligado do broker MQTT/WS
+W (54676) TESTE: peek: ESP_ERR_NOT_FOUND
+W (56206) TESTE: peek seq=411 utc='2026-12-06T15:00:25Z' up=55649 boot=6 ack=ESP_OK 33ms pend=0
+W (56506) TESTE: peek: ESP_ERR_NOT_FOUND
+E (58386) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (58386) transport_base: Failed to open a new connection: 32772
+E (58386) mqtt_client: Error transport connect
+W (58396) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (58396) TELEMETRY: Desligado do broker MQTT/WS
+W (59506) TESTE: peek: ESP_ERR_NOT_FOUND

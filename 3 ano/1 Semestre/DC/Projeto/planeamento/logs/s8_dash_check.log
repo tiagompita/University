@@ -1,0 +1,12 @@
+W (1115244) gpio: conflict found for GPIO[18]
+E (1115264) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (1115264) gpio: conflict found for GPIO[18]
+E (1115264) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (1120264) gpio: conflict found for GPIO[18]
+E (1120284) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (1120284) gpio: conflict found for GPIO[18]
+E (1120284) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (1125284) gpio: conflict found for GPIO[18]
+E (1125304) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (1125304) gpio: conflict found for GPIO[18]
+E (1125304) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
