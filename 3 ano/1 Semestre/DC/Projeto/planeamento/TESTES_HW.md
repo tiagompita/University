@@ -267,6 +267,24 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 
 ---
 
+## Bloco L — Configuração: gravação atómica, `config_apply` e janela de 60 s (RF7′, semana 8, executado pelo Tiago)
+**Requer:** `config.c` fases 6 e 7. L.2 a L.4 e L.7 usam um firmware de teste (não vai para o repo): a telemetria chama `config_network_confirmed()` quando liga ao broker, que é a linha que o Dinis ainda tem de pôr, e a reversão regista a stack livre da tarefa do `esp_timer`.
+**Montagem (ML):** a MK, com o broker de teste a correr no PC (`dashboard/mosquitto.conf`). Escritas BLE com o nRF Connect, formato `v1|<valor>`: período, SSID, password. O `config.json` nunca se copia nem se lê; no L.5 e no L.6 só se renomeia ou se cria o `config.tmp`.
+**Captura:** `cap.sh <s> <log> --reset`.
+**Evidência:** `docs/evidences/RF7p/`.
+
+| ID | Montagem | Ação | Resultado esperado | Evidência a registar | Resultado | Notas |
+|---|---|---|---|---|---|---|
+| L.1 | ML | `v1\|10` no período | Aplica e grava logo, sem janela; as amostras passam a sair de 10 em 10 s | Log série | OK (06/12) | `v1\|10` aos 39,9 s, sem janela; as amostras passaram a sair de 10 em 10 s (`L.1_L.2_L.7_periodo_reversao_recusa.log`) |
+| L.2 | ML, depois de "config_network_confirmed chamada" | SSID `v1\|rede_errada` e password `v1\|12345678` | A escrita do SSID não muda nada; a da password abre a janela ("alteracao de rede em teste durante 60 s") e o Wi-Fi desliga; aos 60 s "revertida" e o Wi-Fi volta a ligar à rede anterior. O `config.json` nunca mudou: o arranque seguinte liga com a rede anterior | Log série | OK (06/12) | SSID aos 71,4 s sem efeito; password aos 83,2 s: "alteracao de rede em teste durante 60 s" e o Wi-Fi cai; aos 143,2 s (60 s exatos) "revertida" e o Wi-Fi volta em 3,7 s. Depois da reversão a tarefa do `esp_timer` ficou com 3080 B de stack livres. O `wifi_manager` reinicia a ligação duas vezes (um aviso por SSID e outro por password) |
+| L.3 | ML | SSID e password certos por BLE | Abre a janela, o Wi-Fi e o broker voltam a ligar e sai "alteracao de rede confirmada e gravada" antes dos 60 s | Log série | OK (06/12) | SSID aos 31,9 s fica à espera; password aos 47,9 s abre a janela; Wi-Fi aos 56,6 s, broker aos 58,1 s e "alteracao de rede confirmada e gravada" aos 58,2 s. O arranque seguinte lê a config e liga (`L.4_L.3_reset_na_janela_e_confirmacao.log`) |
+| L.4 | ML | Abrir a janela como no L.2 e fazer reset aos 20 s | Arranca com a configuração anterior e liga; não há reversão a fazer | Log série | OK (06/12) | Janela aberta aos 34,9 s, reset aos 60 s; o nó arranca com a configuração anterior e liga ao Wi-Fi e ao broker em 6 s |
+| L.5 | ML, cartão no PC: `config.json` renomeado para `config.tmp` | Meter o cartão com a placa ligada; depois um reset | "config.json recuperado do config.tmp"; no reset a config é lida e o nó liga | Log série | OK (06/12) | "config.json recuperado do config.tmp" ao montar o cartão; no reset a config é lida e o nó liga (`L.5_config_tmp_valido.log`). A recuperação correu no caminho da remontagem; no `config_init` é a mesma função, mas esse caminho não ficou exercitado |
+| L.6 | ML, cartão no PC: `config.tmp` só com `{` ao lado do `config.json` bom | Meter o cartão com a placa ligada; depois um reset | "config.tmp de uma gravacao interrompida apagado, vale o config.json"; no reset a config é lida e o nó liga | Log série | OK (06/12) | "config.tmp de uma gravacao interrompida apagado, vale o config.json" ao montar o cartão; no reset o nó liga (`L.6_config_tmp_estragado.log`) |
+| L.7 | Durante a janela do L.2 | `v1\|7` no período | Recusado: "Valor rejeitado pelo módulo config (err=ESP_ERR_INVALID_STATE)", o período não muda | Log série | OK (06/12) | `v1\|7` aos 102,5 s, dentro da janela: "Valor rejeitado pelo módulo config (err=ESP_ERR_INVALID_STATE)"; o período ficou em 10 |
+
+---
+
 ## RF16 (Dinis)
 Latência das confirmações, para a comparação entre transportes. Não condiciona o RF3: o amarelo normal sem piscar já está provado pelo E.7.
 **Requer:** a telemetria tem de registar, em cada confirmação, o `msg_id` e a latência envio→PUBACK em ms (guardar o tempo do publish com o `msg_id` e calcular a diferença no `MQTT_EVENT_PUBLISHED`). Hoje só regista "Amostra seq=N confirmada por PUBACK (pendentes=n)".
@@ -280,6 +298,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 06/12 | 8856d31, eb7ba3c, 5ce6ef4 | L | Tiago | Configuração do RF7′ OK: período aplicado e gravado sem janela; rede errada revertida aos 60 s; rede certa confirmada e gravada; reset a meio da janela arranca com a anterior; pedido durante a janela recusado; `config.tmp` válido promovido e `config.tmp` estragado apagado. A confirmação veio de uma linha de teste na telemetria, que o Dinis ainda tem de pôr |
 | 06/12 | fb52a30, 2ec4d8a | K.1 a K.7 | Tiago | Fila persistente no cartão OK: os registos e o cursor sobrevivem a reinícios, o `seq` não se repete, `utc` vazio antes do relógio e ISO 8601 depois, cursor em falta ou corrompido recomeça do início sem perdas, `queue.new` válido adotado, 25 resets a meio dos `ack` sem saltar registos (3 repetidos). K.8 a K.10 à espera da telemetria do Dinis |
 | 06/12 | 9a02baa, 09c0afa | J | Tiago | Junção das alterações por BLE com o `config.json` OK nos quatro cenários (o bug de apagar o SSID está corrigido); UUID errado avisado e substituído; "PROV" no TFT; três padrões do LED. O `wifi_manager` reinicia o Wi-Fi duas vezes quando a junção adota o SSID e a password |
 | 04/12 | 1bae85d + ADR 0007 (sem commit) | H.5 | Tiago | Período 60 s: deteção na escrita seguinte, sem acessos entre escritas; 0x108 com o cartão mal encaixado, recuperado sozinho |
