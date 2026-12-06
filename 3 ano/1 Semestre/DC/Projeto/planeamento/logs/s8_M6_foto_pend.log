@@ -1,0 +1,92 @@
+E (140783) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (140783) transport_base: Failed to open a new connection: 32772
+E (140783) mqtt_client: Error transport connect
+W (140793) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (140793) TELEMETRY: Desligado do broker MQTT/WS
+W (141733) TESTE: datalog acordou: amostra
+W (141733) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+E (145803) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (145803) transport_base: Failed to open a new connection: 32772
+E (145803) mqtt_client: Error transport connect
+W (145813) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (145813) TELEMETRY: Desligado do broker MQTT/WS
+W (146733) TESTE: datalog acordou: amostra
+W (146733) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+E (150823) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (150823) transport_base: Failed to open a new connection: 32772
+E (150823) mqtt_client: Error transport connect
+W (150833) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (150833) TELEMETRY: Desligado do broker MQTT/WS
+W (151733) TESTE: datalog acordou: amostra
+W (151733) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+E (155843) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (155843) transport_base: Failed to open a new connection: 32772
+E (155843) mqtt_client: Error transport connect
+W (155853) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (155853) TELEMETRY: Desligado do broker MQTT/WS
+W (156733) TESTE: datalog acordou: amostra
+W (156743) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+E (160863) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (160863) transport_base: Failed to open a new connection: 32772
+E (160873) mqtt_client: Error transport connect
+W (160873) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (160883) TELEMETRY: Desligado do broker MQTT/WS
+W (161733) TESTE: datalog acordou: amostra
+W (161733) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+W (166733) TESTE: datalog acordou: amostra
+W (166743) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+E (168403) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (168403) transport_base: Failed to open a new connection: 32772
+E (168413) mqtt_client: Error transport connect
+W (168413) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (168423) TELEMETRY: Desligado do broker MQTT/WS
+W (171733) TESTE: datalog acordou: amostra
+W (171743) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+E (175983) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (175983) transport_base: Failed to open a new connection: 32772
+E (175983) mqtt_client: Error transport connect
+W (175993) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (175993) TELEMETRY: Desligado do broker MQTT/WS
+W (176733) TESTE: datalog acordou: amostra
+W (176733) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+E (181003) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (181003) transport_base: Failed to open a new connection: 32772
+E (181003) mqtt_client: Error transport connect
+W (181013) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (181013) TELEMETRY: Desligado do broker MQTT/WS
+W (181733) TESTE: datalog acordou: amostra
+W (181733) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+E (186023) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (186033) transport_base: Failed to open a new connection: 32772
+E (186033) mqtt_client: Error transport connect
+W (186033) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (186043) TELEMETRY: Desligado do broker MQTT/WS
+W (186733) TESTE: datalog acordou: amostra
+W (186743) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+
+===== broker ligado de novo =====
+W (191733) TESTE: datalog acordou: amostra
+W (191733) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+I (193603) TELEMETRY: Ligado ao broker MQTT/WS
+I (193613) TELEMETRY: Amostra seq=12723 confirmada (MQTT PUBACK, pendentes=15)
+I (193613) TELEMETRY: Amostra seq=12724 confirmada (MQTT PUBACK, pendentes=14)
+I (193623) TELEMETRY: Amostra seq=12725 confirmada (MQTT PUBACK, pendentes=13)
+I (193623) TELEMETRY: Amostra seq=12726 confirmada (MQTT PUBACK, pendentes=12)
+I (193643) TELEMETRY: Amostra seq=12727 confirmada (MQTT PUBACK, pendentes=11)
+I (193703) TELEMETRY: Amostra seq=12728 confirmada (MQTT PUBACK, pendentes=10)
+I (193713) TELEMETRY: Amostra seq=12729 confirmada (MQTT PUBACK, pendentes=9)
+I (193713) TELEMETRY: Amostra seq=12730 confirmada (MQTT PUBACK, pendentes=8)
+I (193723) TELEMETRY: Amostra seq=12731 confirmada (MQTT PUBACK, pendentes=7)
+I (193723) TELEMETRY: Amostra seq=12732 confirmada (MQTT PUBACK, pendentes=6)
+I (193733) TELEMETRY: Amostra seq=12733 confirmada (MQTT PUBACK, pendentes=5)
+I (193743) TELEMETRY: Amostra seq=12734 confirmada (MQTT PUBACK, pendentes=4)
+I (193803) TELEMETRY: Amostra seq=12735 confirmada (MQTT PUBACK, pendentes=3)
+I (193813) TELEMETRY: Amostra seq=12736 confirmada (MQTT PUBACK, pendentes=2)
+I (193813) TELEMETRY: Amostra seq=12737 confirmada (MQTT PUBACK, pendentes=1)
+I (193823) TELEMETRY: Amostra seq=12738 confirmada (MQTT PUBACK, pendentes=0)
+W (196733) TESTE: datalog acordou: amostra
+W (196733) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+I (196873) TELEMETRY: Amostra seq=12739 confirmada (MQTT PUBACK, pendentes=0)
+W (201733) TESTE: datalog acordou: amostra
+W (201733) TESTE: stack livre da datalog_task: 2640 B (gravada=1)
+I (201793) TELEMETRY: Amostra seq=12740 confirmada (MQTT PUBACK, pendentes=0)
