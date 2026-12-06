@@ -29,7 +29,7 @@ ZONA FIXA:
 - Estado BLE (RF2): x=80 y=2 escala 1 COLOR_GREY, "BLE" (18x8 px)
 - Estado do cartão (RF4): x=110 y=2 escala 1 COLOR_GREEN, "SD" (12x8 px)
 - Bateria (RF19): x=134 y=2 escala 1 COLOR_WHITE, pior caso "100%" (24x8 px)
-- Leituras pendentes (RF18): x=2 y=71 escala 1 COLOR_YELLOW (0xFFE0), pior caso "Pend 9999" (54x8 px)
+- Leituras pendentes (RF18): x=2 y=71 escala 1 COLOR_YELLOW (0xFFE0), pior caso "Pend 9999" (54x8 px); mostra a fila em RAM da telemetria, "Pend --" enquanto ela não escrever
 - Número de sequência (RF4′): x=71 y=71 escala 1 COLOR_GREY (0x8410), pior caso "#9999999" (48x8 px)
 - node_id: x=134 y=71 escala 1 COLOR_WHITE, "1019" (24x8 px)
 
@@ -47,7 +47,7 @@ PÁGINA 2:
 - Período (RF1): x=4 y=26 escala 1 COLOR_CYAN, pior caso "Periodo 3600 s" (84x8 px)
 - Esquema do URI (RF13): x=4 y=36 escala 1 COLOR_GREEN, pior caso "Telem coaps://" (84x8 px)
 - Endereço IP: x=4 y=46 escala 1 COLOR_CYAN, pior caso "IP 255.255.255.255" (108x8 px)
-- Pendentes no cartão (RF17): x=44 y=56 escala 1 COLOR_WHITE, pior caso "Fila SD 9999" (72x8 px)
+- Perdas do cartão: x=35 y=56 escala 1 COLOR_WHITE, pior caso "Perdas SD 9999+" (90x8 px); leituras não gravadas no cartão desde o arranque
 
 PÁGINA ⚙ (futuro):
 - Ícone GEAR 11x11 em escala 2: x=69 y=15 COLOR_WHITE

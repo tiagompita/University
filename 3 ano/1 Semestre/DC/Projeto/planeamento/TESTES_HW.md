@@ -290,6 +290,25 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 
 ---
 
+## Bloco M — Leituras por confirmar e perdas do cartão no ecrã (RF18, semana 8, executado pelo Tiago)
+**Requer:** `system_status` com os contadores, `sd_datalog.c` fases 7 e 8, `display.c` com o `Pend` e o `Perdas SD`. M.2 usa uma linha temporária na telemetria (não vai para o repo) que escreve a fila em RAM no `system_status`; é a chamada que o Dinis ainda tem de pôr.
+**O que mudou durante os testes (06/12):** a primeira versão mostrava `Pend` = RAM + cartão e `Fila SD N` na página 2. Como a telemetria ainda não confirma as entregas na fila do cartão, esse número só cresce (4060 no M.2), por isso o Tiago decidiu: o `Pend` mostra só a fila em RAM, e a linha da página 2 passa a `Perdas SD N`, as leituras que não ficaram gravadas no cartão desde o arranque.
+**Montagem (MM):** a ML, com o broker de teste a correr no PC. `Pend` está na zona fixa, em baixo à esquerda; `Perdas SD` está na página 2 (um toque no botão BOOT).
+**Captura:** `cap.sh <s> <log> --reset`, mais o que o Tiago vê no ecrã.
+**Evidência:** `docs/evidences/RF18/`.
+
+| ID | Montagem | Ação | Resultado esperado | Evidência a registar | Resultado | Notas |
+|---|---|---|---|---|---|---|
+| M.1 | MM, firmware do repo (1.ª versão) | Arrancar e ver as duas páginas | `Pend --` (a telemetria ainda não escreve a parte dela); `Fila SD N` na página 2, a subir 1 a cada amostra | Ecrã + log série | OK (06/12) | Visto pelo Tiago: `Pend --` e `Fila SD 3557`; o arranque tinha sido com "fila: 3360 por entregar" cerca de 16 min antes (197 amostras a 5 s). A linha `Fila SD` saiu depois |
+| M.2 | MM, linha temporária, broker parado 40 s (1.ª versão) | Ver o `Pend` e voltar a ligar o broker | A fila em RAM sobe 1 a cada amostra com o broker em baixo e volta a 0 quando ele regressa | Ecrã + log série | OK (06/12) | Log: `pending_ram` de 1 a 10 em 46 s, broker de volta aos 47,3 s e as 10 confirmadas em 0,2 s. No ecrã o `Pend` estava nos 4060, por somar a fila do cartão: foi o que levou à mudança (`M.2_broker_parado.log`) |
+| M.3 | MM, linha temporária | Tirar o cartão durante 30 s, na página 2 | `Perdas SD 0` antes; com o cartão fora sobe 1 a cada amostra; o `Pend` não muda por causa do cartão | Ecrã + log série | OK (06/12) | Cartão fora dos 21,2 s aos 51,5 s. `Perdas SD` subiu até 7, visto pelo Tiago; bate com as 7 amostras medidas com o cartão fora (21, 26, 31, 36, 41, 46 e 51 s) (`M.3_M.4_perdas_sd.log`) |
+| M.4 | Depois do M.3 | Voltar a meter o cartão | O `Perdas SD` fica no valor a que chegou; o oplog regista as mesmas N amostras não escritas | Ecrã + log série | OK (06/12) | Com o cartão de volta o `Perdas SD` ficou em 7, visto pelo Tiago. A fila do cartão foi relida 1,06 s depois da remontagem ("fila: 4418 por entregar"), 4 a mais do que no arranque: nenhuma das amostras medidas com o cartão fora foi gravada |
+| M.5 | MM (1.ª versão) | Anotar o `Fila SD`, fazer reset e ver o arranque | A fila do cartão continua do valor anterior (vem do `queue.idx`) | Log série | OK (06/12) | `Fila SD 3557` no ecrã; depois do reset "fila: 3564 por entregar, cursor no byte 13744" (mais 7 amostras em 35 s). Não foi confirmado no ecrã depois do reset |
+| M.6 | MM, linha temporária, versão final | Parar o broker 30 s e voltar a ligar | `Pend 0` com rede; sobe 1 a cada amostra com o broker parado; volta a 0 quando o broker regressa | Ecrã + log série | OK (06/12) | Broker parado: `pending_ram` até 13; broker de volta aos 194,0 s e as 13 confirmadas em 0,2 s. O Tiago viu o `Pend` subir e voltar a 0. A captura começou com a fila já em 6, porque o broker parou cerca de 26 s antes (`M.6_M.7_pend_e_reset.log`) |
+| M.7 | MM, depois do M.3 | Reset | `Perdas SD` volta a 0 (conta desde o arranque) | Ecrã | OK (06/12) | Depois do reset o `Perdas SD` voltou a 0, visto pelo Tiago |
+
+---
+
 ## RF16 (Dinis)
 Latência das confirmações, para a comparação entre transportes. Não condiciona o RF3: o amarelo normal sem piscar já está provado pelo E.7.
 **Requer:** a telemetria tem de registar, em cada confirmação, o `msg_id` e a latência envio→PUBACK em ms (guardar o tempo do publish com o `msg_id` e calcular a diferença no `MQTT_EVENT_PUBLISHED`). Hoje só regista "Amostra seq=N confirmada por PUBACK (pendentes=n)".
@@ -303,6 +322,8 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 06/12 | 001a665 a 5f4010b | M | Tiago | `Pend` com a fila em RAM da telemetria (sobe com o broker parado, volta a 0) e `Perdas SD` com as leituras não gravadas no cartão (7 em 30 s sem cartão, mantém-se ao repor, 0 depois de um reset). A meio mudou-se o que o ecrã mostra: a soma com a fila do cartão dava 4060 e a linha `Fila SD` saiu. O `Pend` precisa de uma linha na telemetria do Dinis; sem ela fica `Pend --` |
+| 06/12 | a49bf61 (build de raiz) | L.2, L.8 | Tiago | Repetidos no binário compilado de raiz: resultados iguais |
 | 06/12 | f396e75, 9c99061 | L.8 a L.12 | Tiago | Recuperação do `config.tmp` no arranque OK nos dois casos; `coaps://` recusado sem PSK e aceite com PSK no pedido; SSID pendente descartado ao desligar o BLE; `config_last_revert` devolve os campos revertidos e limpa. Encontrado: com `coaps://` e o servidor DTLS inacessível a `telemetry_task` dispara o watchdog de tarefas de 5 em 5 s |
 | 06/12 | 8856d31, eb7ba3c, 5ce6ef4 | L | Tiago | Configuração do RF7′ OK: período aplicado e gravado sem janela; rede errada revertida aos 60 s; rede certa confirmada e gravada; reset a meio da janela arranca com a anterior; pedido durante a janela recusado; `config.tmp` válido promovido e `config.tmp` estragado apagado. A confirmação veio de uma linha de teste na telemetria, que o Dinis ainda tem de pôr |
 | 06/12 | fb52a30, 2ec4d8a | K.1 a K.7 | Tiago | Fila persistente no cartão OK: os registos e o cursor sobrevivem a reinícios, o `seq` não se repete, `utc` vazio antes do relógio e ISO 8601 depois, cursor em falta ou corrompido recomeça do início sem perdas, `queue.new` válido adotado, 25 resets a meio dos `ack` sem saltar registos (3 repetidos). K.8 a K.10 à espera da telemetria do Dinis |
