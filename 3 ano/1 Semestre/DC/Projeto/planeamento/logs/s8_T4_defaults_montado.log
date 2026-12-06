@@ -1,0 +1,500 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x4c (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (23) boot: ESP-IDF v6.1 2nd stage bootloader
+I (24) boot: compile time Nov 26 2026 22:50:32
+I (24) boot: chip revision: v0.2
+I (24) boot: efuse block revision: v0.3
+I (27) boot.esp32c6: SPI Speed      : 80MHz
+I (31) boot.esp32c6: SPI Mode       : DIO
+I (35) boot.esp32c6: SPI Flash Size : 8MB
+I (38) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (45) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00300000
+I (71) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42150020 size=3936ch (234348) map
+I (127) esp_image: segment 1: paddr=00049394 vaddr=40800000 size=06c84h ( 27780) load
+I (133) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=14e3c8h (1369032) map
+I (395) esp_image: segment 3: paddr=0019e3f0 vaddr=40806c84 size=1c274h (115316) load
+I (420) esp_image: segment 4: paddr=001ba66c vaddr=40822f00 size=04b90h ( 19344) load
+I (425) esp_image: segment 5: paddr=001bf204 vaddr=50000004 size=00024h (    36) load
+I (434) boot: Loaded app from partition at offset 0x10000
+I (434) boot: Disabling RNG early entropy source...
+I (446) cpu_start: Unicore app
+I (454) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (454) cpu_start: Pro cpu start user code
+I (454) cpu_start: cpu freq: 160000000 Hz
+I (456) app_init: Application information:
+I (460) app_init: Project name:     econode
+I (464) app_init: App version:      rnf8-ref-38-g9a02baa
+I (469) app_init: Compile time:     Dec  5 2026 23:45:33
+I (474) app_init: ELF file SHA256:  6155199d3...
+I (478) app_init: ESP-IDF:          v6.1
+I (482) efuse_init: Min chip rev:     v0.0
+I (486) efuse_init: Max chip rev:     v0.99 
+I (490) efuse_init: Chip rev:         v0.2
+I (494) heap_init: Initializing. RAM available for dynamic allocation:
+I (500) heap_init: At 408316D0 len 0004AF40 (299 KiB): RAM
+I (505) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (510) heap_init: At 50000028 len 00003FC0 (15 KiB): RTCRAM
+I (517) spi_flash: detected chip: generic
+I (519) spi_flash: flash io: dio
+I (523) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (529) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (535) coexist: coex firmware version: a830d28
+I (540) coexist: coexist rom version 5b8dcfa
+I (544) main_task: Started on CPU0
+I (564) main_task: Calling app_main()
+E (594) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (594) gpio: conflict found for GPIO[18]
+E (594) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (594) SD_CARD: sem cartao: ESP_ERR_TIMEOUT
+I (594) SD_OPLOG: iniciado
+W (604) CONFIG: sem cartao... A usar valores por omissao
+I (604) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+I (614) pp: pp rom version: 5b8dcfa
+I (614) net80211: net80211 rom version: 5b8dcfa
+I (624) wifi:wifi driver task: 4083c188, prio:23, stack:6656, core=0
+I (634) wifi:wifi firmware version: e12a754
+I (634) wifi:wifi certification version: v7.0
+I (634) wifi:config NVS flash: enabled
+I (634) wifi:config nano formatting: disabled
+I (644) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (644) wifi:Init data frame dynamic rx buffer num: 32
+I (654) wifi:Init static rx mgmt buffer num: 5
+I (654) wifi:Init management short buffer num: 32
+I (654) wifi:Init dynamic tx buffer num: 32
+I (664) wifi:Init static tx FG buffer num: 2
+I (664) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (674) wifi:Init static rx buffer num: 10
+I (674) wifi:Init dynamic rx buffer num: 32
+I (684) wifi_init: rx ba win: 6
+I (684) wifi_init: accept mbox: 6
+I (684) wifi_init: tcpip mbox: 32
+I (694) wifi_init: udp mbox: 6
+I (694) wifi_init: tcp mbox: 6
+I (694) wifi_init: tcp tx win: 5760
+I (694) wifi_init: tcp rx win: 5760
+I (704) wifi_init: tcp mss: 1440
+I (704) wifi_init: WiFi IRAM OP enabled
+I (704) wifi_init: WiFi RX IRAM OP enabled
+I (714) wifi_init: WiFi SLP IRAM OP enabled
+I (714) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (784) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (784) wifi:mode : sta (10:51:db:01:e6:c4)
+I (784) wifi:enable tsf
+W (784) WIFI_MGR: SSID não configurado; a aguardar provisionamento BLE (RF10)
+I (794) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=0)
+I (794) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (804) SAMPLE_BUS_LOG: Cliente 3 inscrito (overwrite=1)
+I (804) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 4 clientes
+I (914) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (914) BLE_INIT: ble controller commit:[a651979]
+I (914) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (924) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (924) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (934) NimBLE: GAP procedure initiated: stop advertising.
+
+I (934) NimBLE: GAP procedure initiated: advertise; 
+I (934) NimBLE: disc_mode=2
+I (934) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (944) NimBLE: 
+
+I (944) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+W (954) gpio: conflict found for GPIO[18]
+I (954) main_task: Returned from app_main()
+E (974) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (974) gpio: conflict found for GPIO[18]
+E (974) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (5974) gpio: conflict found for GPIO[18]
+E (5994) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (5994) gpio: conflict found for GPIO[18]
+E (5994) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (10994) gpio: conflict found for GPIO[18]
+E (11014) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (11014) gpio: conflict found for GPIO[18]
+E (11014) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (16014) gpio: conflict found for GPIO[18]
+I (16054) sdspi_transaction: cmd=5, R1 response: command not supported
+I (16074) SD_CARD: cartao remontado
+W (16074) CONFIG: B1: config.json encontrado, a reiniciar
+I (16574) wifi:flush txq
+I (16574) wifi:stop sw txq
+I (16574) wifi:lmac stop hw txq
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0xc (SW_CPU),boot:0x4c (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4001975a
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (27) boot: ESP-IDF v6.1 2nd stage bootloader
+I (27) boot: compile time Nov 26 2026 22:50:32
+I (28) boot: chip revision: v0.2
+I (29) boot: efuse block revision: v0.3
+I (30) boot.esp32c6: SPI Speed      : 80MHz
+I (34) boot.esp32c6: SPI Mode       : DIO
+I (38) boot.esp32c6: SPI Flash Size : 8MB
+I (42) boot: Enabling RNG early entropy source...
+I (46) boot: Partition Table:
+I (49) boot: ## Label            Usage          Type ST Offset   Length
+I (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (68) boot:  2 factory          factory app      00 00 00010000 00300000
+I (75) boot: End of partition table
+I (78) esp_image: segment 0: paddr=00010020 vaddr=42150020 size=3936ch (234348) map
+I (174) esp_image: segment 1: paddr=00049394 vaddr=40800000 size=06c84h ( 27780) load
+I (187) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=14e3c8h (1369032) map
+I (702) esp_image: segment 3: paddr=0019e3f0 vaddr=40806c84 size=1c274h (115316) load
+I (752) esp_image: segment 4: paddr=001ba66c vaddr=40822f00 size=04b90h ( 19344) load
+I (761) esp_image: segment 5: paddr=001bf204 vaddr=50000004 size=00024h (    36) load
+I (779) boot: Loaded app from partition at offset 0x10000
+I (780) boot: Disabling RNG early entropy source...
+I (790) cpu_start: Unicore app
+I (799) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (799) cpu_start: Pro cpu start user code
+I (800) cpu_start: cpu freq: 160000000 Hz
+I (801) app_init: Application information:
+I (805) app_init: Project name:     econode
+I (809) app_init: App version:      rnf8-ref-38-g9a02baa
+I (814) app_init: Compile time:     Dec  5 2026 23:45:33
+I (819) app_init: ELF file SHA256:  6155199d3...
+I (824) app_init: ESP-IDF:          v6.1
+I (827) efuse_init: Min chip rev:     v0.0
+I (831) efuse_init: Max chip rev:     v0.99 
+I (835) efuse_init: Chip rev:         v0.2
+I (839) heap_init: Initializing. RAM available for dynamic allocation:
+I (845) heap_init: At 408316D0 len 0004AF40 (299 KiB): RAM
+I (850) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (855) heap_init: At 50000028 len 00003FC0 (15 KiB): RTCRAM
+I (862) spi_flash: detected chip: generic
+I (865) spi_flash: flash io: dio
+I (868) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (874) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (880) coexist: coex firmware version: a830d28
+I (885) coexist: coexist rom version 5b8dcfa
+I (889) main_task: Started on CPU0
+I (909) main_task: Calling app_main()
+I (919) sdspi_transaction: cmd=52, R1 response: command not supported
+I (959) sdspi_transaction: cmd=5, R1 response: command not supported
+I (979) SD_CARD: cartao montado em /sdcard
+I (979) SD_OPLOG: iniciado
+W (979) CONFIG: arranque depois de um B1: B1 desligado ate ao proximo ciclo de energia
+E (989) CONFIG: config.json invalido... A usar valores por omissao
+I (989) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+I (999) pp: pp rom version: 5b8dcfa
+I (999) net80211: net80211 rom version: 5b8dcfa
+I (1009) wifi:wifi driver task: 4083d3e8, prio:23, stack:6656, core=0
+I (1009) wifi:wifi firmware version: e12a754
+I (1009) wifi:wifi certification version: v7.0
+I (1009) wifi:config NVS flash: enabled
+I (1019) wifi:config nano formatting: disabled
+I (1019) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (1029) wifi:Init data frame dynamic rx buffer num: 32
+I (1029) wifi:Init static rx mgmt buffer num: 5
+I (1039) wifi:Init management short buffer num: 32
+I (1039) wifi:Init dynamic tx buffer num: 32
+I (1049) wifi:Init static tx FG buffer num: 2
+I (1049) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (1059) wifi:Init static rx buffer num: 10
+I (1059) wifi:Init dynamic rx buffer num: 32
+I (1059) wifi_init: rx ba win: 6
+I (1069) wifi_init: accept mbox: 6
+I (1069) wifi_init: tcpip mbox: 32
+I (1069) wifi_init: udp mbox: 6
+I (1079) wifi_init: tcp mbox: 6
+I (1079) wifi_init: tcp tx win: 5760
+I (1079) wifi_init: tcp rx win: 5760
+I (1089) wifi_init: tcp mss: 1440
+I (1089) wifi_init: WiFi IRAM OP enabled
+I (1089) wifi_init: WiFi RX IRAM OP enabled
+I (1099) wifi_init: WiFi SLP IRAM OP enabled
+I (1099) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (1169) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (1169) wifi:mode : sta (10:51:db:01:e6:c4)
+I (1169) wifi:enable tsf
+W (1169) WIFI_MGR: SSID não configurado; a aguardar provisionamento BLE (RF10)
+I (1179) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=0)
+I (1179) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (1189) SAMPLE_BUS_LOG: Cliente 3 inscrito (overwrite=1)
+I (1189) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 4 clientes
+I (1299) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (1299) BLE_INIT: ble controller commit:[a651979]
+I (1299) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (1309) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (1309) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (1319) NimBLE: GAP procedure initiated: stop advertising.
+
+I (1319) NimBLE: GAP procedure initiated: advertise; 
+I (1319) NimBLE: disc_mode=2
+I (1319) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (1329) NimBLE: 
+
+I (1339) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+I (1339) main_task: Returned from app_main()
+E (61379) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (61379) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+E (61379) SD_DATALOG: escrita falhou (cartao removido?)
+W (61389) gpio: conflict found for GPIO[18]
+W (61389) SD_CARD: cartao em falta
+W (61389) gpio: conflict found for GPIO[18]
+E (61419) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (61419) gpio: conflict found for GPIO[18]
+E (61419) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (66419) gpio: conflict found for GPIO[18]
+E (66439) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (66439) gpio: conflict found for GPIO[18]
+E (66439) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (71439) gpio: conflict found for GPIO[18]
+E (71459) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (71459) gpio: conflict found for GPIO[18]
+E (71459) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (76459) gpio: conflict found for GPIO[18]
+E (76479) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (76479) gpio: conflict found for GPIO[18]
+E (76479) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (81479) gpio: conflict found for GPIO[18]
+E (81499) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (81499) gpio: conflict found for GPIO[18]
+E (81499) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (86499) gpio: conflict found for GPIO[18]
+I (86539) sdspi_transaction: cmd=5, R1 response: command not supported
+I (86559) SD_CARD: cartao remontado
+W (86559) CONFIG: B1 desligado: este arranque ja veio de um B1
+I (87579) DISPLAY: ecra reiniciado depois de repor o cartao
+I (99209) BLE_SERVICE: Cliente BLE ligado (handle=0)
+I (107279) BLE_SERVICE: Parâmetro 1 recebido via BLE: 5
+I (107329) WIFI_MGR: Atualização de credenciais detetada: a reiniciar ligação Wi-Fi
+I (107329) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (107339) WIFI_MGR: Atualização de credenciais detetada: a reiniciar ligação Wi-Fi
+I (107339) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (107339) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (107359) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (107359) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (107369) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (107379) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (107389) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (107389) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (107399) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (107409) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (107419) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (107429) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (107439) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (107449) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (107459) wifi:new:<4,0>, old:<1,0>, ap:<255,255>, sta:<4,0>, prof:1, snd_ch_cfg:0x0
+I (107459) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (107469) wifi:state: init -> auth (0xb0)
+E (107469) wifi:sta is connecting, cannot set config
+ESP_ERROR_CHECK_WITHOUT_ABORT failed: esp_err_t 0x3006 (ESP_ERR_WIFI_STATE) at 0x42063616I (107479) wifi:state: auth -> assoc (0x0)
+
+file: "./components/wifi_manager/wifi_manager.c" line 47
+func: wifi_apply_config_and_connect
+expression: esp_wifi_seI (107499) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (107509) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (107519) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (107529) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (107529) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (107539) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (107539) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (107549) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (107559) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (107569) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (107579) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (107579) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (107599) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (107609) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (107609) wifi:state: assoc -> run (0x10)
+I (107619) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (107619) wifi:(trc)phytype:CBW20-SGI, snr:30, maxRate:172, highestRateIdx:0
+W (107629) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (107639) wifi:(trc)band:2G, rate(L-MCS6, rateIdx:2), ampdu(rate:L-MCS6, schedIdx(2, stop:8)), snr:30, ampduState:wait operational
+I (107649) wifi:ifidx:0, rssi:-66, nf:-96, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (107659) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+t_config(WIFI_IF_STA, &wifi_cfg)
+E (107669) wifi:sta is connecting, return error
+I (107689) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (107689) wifi:connected with Vodafone-Casa 2GHz, aid = 1, channel 4, BW20, bssid = 94:a4:f9:43:03:9c
+I (107689) wifi:security: WPA2-PSK, phy: ax, rssi: -66, cipher(pairwise:0x3, group:0x3), pmf:0
+I (107699) wifi:pm start, type: 1, twt_start:0
+
+I (107709) wifi:pm start, type:1, aid:0x1, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (107719) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (107729) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (107739) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (107749) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (107759) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (107829) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (107829) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (107829) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+W (108039) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (109169) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (111299) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (111299) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (111299) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (111319) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:4, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+E (111319) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+I (111319) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+E (111339) transport_base: Failed to open a new connection: 32772
+E (111339) mqtt_client: Error transport connect
+W (111349) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (111349) TELEMETRY: Desligado do broker MQTT/WS
+E (116359) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (116359) transport_base: Failed to open a new connection: 32772
+E (116359) mqtt_client: Error transport connect
+W (116369) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (116369) TELEMETRY: Desligado do broker MQTT/WS
+E (121389) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (121389) transport_base: Failed to open a new connection: 32772
+E (121389) mqtt_client: Error transport connect
+W (121389) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (121399) TELEMETRY: Desligado do broker MQTT/WS
+E (128919) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (128919) transport_base: Failed to open a new connection: 32772
+E (128919) mqtt_client: Error transport connect
+W (128929) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (128929) TELEMETRY: Desligado do broker MQTT/WS
+E (134049) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (134049) transport_base: Failed to open a new connection: 32772
+E (134049) mqtt_client: Error transport connect
+W (134049) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (134059) TELEMETRY: Desligado do broker MQTT/WS
+E (141629) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (141629) transport_base: Failed to open a new connection: 32772
+E (141629) mqtt_client: Error transport connect
+W (141629) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (141639) TELEMETRY: Desligado do broker MQTT/WS
+E (149199) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (149199) transport_base: Failed to open a new connection: 32772
+E (149199) mqtt_client: Error transport connect
+W (149199) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (149209) TELEMETRY: Desligado do broker MQTT/WS
+E (156379) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (156379) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+E (156379) SD_DATALOG: escrita falhou (cartao removido?)
+W (156389) gpio: conflict found for GPIO[18]
+W (156389) SD_CARD: cartao em falta
+W (156389) gpio: conflict found for GPIO[18]
+E (156419) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (156419) gpio: conflict found for GPIO[18]
+E (156419) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (156709) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (156709) transport_base: Failed to open a new connection: 32772
+E (156709) mqtt_client: Error transport connect
+W (156719) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (156719) TELEMETRY: Desligado do broker MQTT/WS
+W (161419) gpio: conflict found for GPIO[18]
+E (161439) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (161439) gpio: conflict found for GPIO[18]
+E (161439) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (161789) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (161789) transport_base: Failed to open a new connection: 32772
+E (161789) mqtt_client: Error transport connect
+W (161799) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (161799) TELEMETRY: Desligado do broker MQTT/WS
+W (166439) gpio: conflict found for GPIO[18]
+E (166459) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (166459) gpio: conflict found for GPIO[18]
+E (166459) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (166809) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (166809) transport_base: Failed to open a new connection: 32772
+E (166809) mqtt_client: Error transport connect
+W (166819) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (166819) TELEMETRY: Desligado do broker MQTT/WS
+W (171459) gpio: conflict found for GPIO[18]
+E (171479) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (171479) gpio: conflict found for GPIO[18]
+E (171479) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (171829) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (171839) transport_base: Failed to open a new connection: 32772
+E (171839) mqtt_client: Error transport connect
+W (171839) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (171849) TELEMETRY: Desligado do broker MQTT/WS
+W (176479) gpio: conflict found for GPIO[18]
+E (176499) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (176499) gpio: conflict found for GPIO[18]
+E (176499) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (179409) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (179409) transport_base: Failed to open a new connection: 32772
+E (179409) mqtt_client: Error transport connect
+W (179419) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (179419) TELEMETRY: Desligado do broker MQTT/WS
+W (181499) gpio: conflict found for GPIO[18]
+E (181519) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (181519) gpio: conflict found for GPIO[18]
+E (181519) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (184429) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (184429) transport_base: Failed to open a new connection: 32772
+E (184429) mqtt_client: Error transport connect
+W (184439) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (184439) TELEMETRY: Desligado do broker MQTT/WS
+W (186519) gpio: conflict found for GPIO[18]
+E (186539) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (186539) gpio: conflict found for GPIO[18]
+E (186539) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (189459) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (189459) transport_base: Failed to open a new connection: 32772
+E (189459) mqtt_client: Error transport connect
+W (189459) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (189469) TELEMETRY: Desligado do broker MQTT/WS
+W (191539) gpio: conflict found for GPIO[18]
+E (191559) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (191559) gpio: conflict found for GPIO[18]
+E (191559) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (196559) gpio: conflict found for GPIO[18]
+E (196579) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (196579) gpio: conflict found for GPIO[18]
+E (196579) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (197019) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (197019) transport_base: Failed to open a new connection: 32772
+E (197019) mqtt_client: Error transport connect
+W (197019) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (197029) TELEMETRY: Desligado do broker MQTT/WS
+W (201579) gpio: conflict found for GPIO[18]
+E (201599) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (201599) gpio: conflict found for GPIO[18]
+E (201599) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (204529) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (204529) transport_base: Failed to open a new connection: 32772
+E (204529) mqtt_client: Error transport connect
+W (204539) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (204539) TELEMETRY: Desligado do broker MQTT/WS
+W (206599) gpio: conflict found for GPIO[18]
+E (206619) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (206619) gpio: conflict found for GPIO[18]
+E (206619) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (209549) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (209559) transport_base: Failed to open a new connection: 32772
+E (209559) mqtt_client: Error transport connect
+W (209559) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (209569) TELEMETRY: Desligado do broker MQTT/WS
+W (211619) gpio: conflict found for GPIO[18]
+E (211639) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (211639) gpio: conflict found for GPIO[18]
+E (211639) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (216639) gpio: conflict found for GPIO[18]
+E (216659) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (216659) gpio: conflict found for GPIO[18]
+E (216659) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+E (217099) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (217099) transport_base: Failed to open a new connection: 32772
+E (217099) mqtt_client: Error transport connect
+W (217099) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (217109) TELEMETRY: Desligado do broker MQTT/WS
+W (221659) gpio: conflict found for GPIO[18]
+E (221679) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (221679) gpio: conflict found for GPIO[18]
+E (221679) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).

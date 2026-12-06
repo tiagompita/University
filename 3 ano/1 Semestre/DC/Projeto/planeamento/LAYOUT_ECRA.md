@@ -36,6 +36,7 @@ ZONA FIXA:
 PÁGINA 1:
 - Rótulo TEMP (RF2): x=28 y=17 escala 1 COLOR_CYAN, "TEMP" (24x8 px)
 - Rótulo HUM (RF2): x=111 y=17 escala 1 COLOR_CYAN, "HUM" (18x8 px)
+- Provisionamento (RF10): x=70 y=17 escala 1 COLOR_LIGHT_BLUE (0x3D5F), "PROV" (24x8 px), vazio fora do modo de provisionamento; cabe entre o TEMP (28–52) e o HUM (111–129)
 - Temperatura (RF2): x=4 y=31 escala 2 COLOR_WHITE, pior caso "-40.0C" (72x16 px)
 - Humidade (RF2): x=84 y=31 escala 2 COLOR_BLUE, pior caso "100.0%" (72x16 px)
 - Hora UTC (RF4′): x=25 y=55 escala 1 COLOR_GREY, "14:32" (30x8 px)

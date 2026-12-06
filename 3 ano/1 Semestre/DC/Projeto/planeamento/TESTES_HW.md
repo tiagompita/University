@@ -228,6 +228,24 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 
 ---
 
+## Bloco J — Alterações por BLE sem cartão, UUID e provisionamento no LED e no TFT (RF2, RF3, RF7, RF10, semana 8, executado pelo Tiago)
+**Requer:** `config.c` fases 4 e 5 (máscara `ram_changed` e junção com o `config.json`, UUID contra o `node_id`), `led.c` com os padrões de provisionamento, `display.c` fase 6 ("PROV").
+**Montagem (MJ):** a MI do Bloco I, sem broker (o MQTT a falhar não interessa aqui). Escritas BLE com o nRF Connect na característica do período (`E0C0DE01`, formato `v1|<valor>`). O `config.json` final é verificado pelo Tiago no PC (o Claude não o lê).
+**Captura:** `cap.sh <s> <log> --reset`.
+**Evidência:** `docs/evidences/RF7/juncao_ble/`, `RF7/J.5_uuid_errado.log`, `RF2/J.6_prov_pagina1.jpg`, `RF3/J.7_*.mov`.
+
+| ID | Montagem | Ação | Resultado esperado | Evidência a registar | Resultado | Notas |
+|---|---|---|---|---|---|---|
+| J.1 | MJ, sem cartão | Arrancar sem cartão, `v1\|10`, meter o cartão, `v1\|5` | É o cenário do bug: o ficheiro fica com o período em 5 e o SSID e a password intactos; o Wi-Fi liga ao meter o cartão | Log série + `config.json` no PC | OK (05/12) | `v1\|10` sem cartão fica só em RAM. Ao meter o cartão: "alteracoes feitas sem cartao gravadas no config.json", SSID e password adotados do ficheiro, Wi-Fi ligado 3,7 s depois. `v1\|5` gravado. Ficheiro confirmado no PC. O `wifi_manager` reinicia a ligação duas vezes (um aviso por SSID e outro por password): dois "sta is connecting, cannot set config", sem efeito. Commit 9a02baa |
+| J.2 | MJ, cartão sem `config.json` | Arrancar, `v1\|5` | Sem ficheiro válido grava-se a RAM inteira: `config.json` novo, período 5, SSID vazio | Log série + `config.json` no PC | OK (05/12) | "config.json em falta", `v1\|5` gravado; ficheiro novo com o período em 5 e sem SSID nem password (confirmado no PC). O log tem dois arranques (o 1.º sem o cartão metido) |
+| J.3 | MJ, cartão com `config.json` | Arrancar, `v1\|10`, `v1\|5` | Caso normal: as duas escritas gravadas, SSID e password intactos | Log série + `config.json` no PC | OK (05/12) | Config lida no arranque, Wi-Fi ligado, as duas escritas sem aviso de falha; ficheiro confirmado no PC |
+| J.4 | MJ, sem cartão, `config.json` só com `{` | Arrancar, meter o cartão (B1), tirar, repor o `config.json` bom no PC, meter, `v1\|5` | Com o cartão montado e a RAM nos valores por omissão (B1 desligado), a escrita junta-se ao ficheiro válido em vez de o apagar | Log série + `config.json` no PC | OK (06/12) | B1 aos 16,1 s; o arranque seguinte tem o B1 desligado e "config.json invalido". O cartão volta aos 86,6 s sem reinício ("B1 desligado"). `v1\|5` aos 107,3 s e Wi-Fi ligado aos 111,3 s com o SSID do ficheiro; ficheiro confirmado no PC |
+| J.5 | MJ, `ble_service_uuid` = `...03FC` | Arrancar | Aviso no log e no oplog; usa-se o UUID derivado do `node_id` e a config não é rejeitada | Log série + oplog | OK (06/12) | "ble_service_uuid ...03FC nao bate com o node_id 1019, a usar ...03FB"; Wi-Fi ligado; linha no oplog confirmada pelo Tiago. UUID reposto no fim |
+| J.6 | Durante o J.1 | Fotografar a página 1 em provisionamento | "PROV" em azul claro entre TEMP e HUM, legível | Foto | OK (05/12) | `RF2/J.6_prov_pagina1.jpg` |
+| J.7 | MJ, três arranques | Filmar o LED: sem cartão; `config.json` só com `{`; cartão sem `config.json` | Azul, azul, pausa, vermelho; azul, pausa, vermelho, vermelho; azul, azul, pausa (ciclo de 2,4 s) | Vídeos | OK (06/12) | `J.7_prov_sem_cartao.mov`, `J.7_prov_config_invalida.mov` (commit 09c0afa). `J.7_prov_sem_erro.mov` e `J.7_prov_sem_cartao_v1.mov` foram filmados com a versão anterior (ciclo de 2,0 s, um só padrão de erro); o padrão sem erro é igual |
+
+---
+
 ## RF16 (Dinis)
 Latência das confirmações, para a comparação entre transportes. Não condiciona o RF3: o amarelo normal sem piscar já está provado pelo E.7.
 **Requer:** a telemetria tem de registar, em cada confirmação, o `msg_id` e a latência envio→PUBACK em ms (guardar o tempo do publish com o `msg_id` e calcular a diferença no `MQTT_EVENT_PUBLISHED`). Hoje só regista "Amostra seq=N confirmada por PUBACK (pendentes=n)".
@@ -241,6 +259,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 06/12 | 9a02baa, 09c0afa | J | Tiago | Junção das alterações por BLE com o `config.json` OK nos quatro cenários (o bug de apagar o SSID está corrigido); UUID errado avisado e substituído; "PROV" no TFT; três padrões do LED. O `wifi_manager` reinicia o Wi-Fi duas vezes quando a junção adota o SSID e a password |
 | 04/12 | 1bae85d + ADR 0007 (sem commit) | H.5 | Tiago | Período 60 s: deteção na escrita seguinte, sem acessos entre escritas; 0x108 com o cartão mal encaixado, recuperado sozinho |
 | 04/12 | 1bae85d + ADR 0007 (sem commit) | H.7 | Tiago | 18 ciclos OK nos critérios 2, 4 e 5; sem 0x108 nem reboots |
 | 04/12 | 1bae85d + ADR 0007 (sem commit) | H.4 | Tiago | Deteção e remontagem OK (6/6); N das amostras não escritas igual às linhas em falta |
