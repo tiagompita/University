@@ -1,0 +1,51 @@
+﻿ciclo 1: fsync (corte pedido aos 17.1 ms da gravacao, saida aberta aos 14.9 ms); arranque->1.a gravacao 2.17 s
+ciclo 2: fsync (corte pedido aos 24.3 ms da gravacao, saida aberta aos 16.0 ms); arranque->1.a gravacao 2.18 s
+ciclo 3: rename (corte pedido aos 40.8 ms da gravacao, saida aberta aos 36.6 ms); arranque->1.a gravacao 2.18 s
+ciclo 4: remove (corte pedido aos 26.8 ms da gravacao, saida aberta aos 16.3 ms); arranque->1.a gravacao 2.19 s
+ciclo 5: entre gravacoes (a anterior ficou completa) (corte pedido aos 59.3 ms da gravacao, saida aberta aos 48.7 ms); arranque->1.a gravacao 2.19 s
+ciclo 6: entre gravacoes (a anterior ficou completa) (corte pedido aos 48.9 ms da gravacao, saida aberta aos 37.8 ms); arranque->1.a gravacao 2.17 s
+ciclo 7: fsync (corte pedido aos 18.5 ms da gravacao, saida aberta aos 7.3 ms); arranque->1.a gravacao 2.17 s
+ciclo 8: rename (corte pedido aos 29.0 ms da gravacao, saida aberta aos 26.2 ms); arranque->1.a gravacao 2.18 s
+ciclo 9: fsync (corte pedido aos 25.1 ms da gravacao, saida aberta aos 16.2 ms); arranque->1.a gravacao 2.19 s
+ciclo 10: escrita do tmp (corte pedido aos 10.3 ms da gravacao, saida aberta aos 5.8 ms); arranque->1.a gravacao 2.18 s
+ciclo 11: escrita do tmp (corte pedido aos 10.7 ms da gravacao, saida aberta aos 5.8 ms); arranque->1.a gravacao 2.18 s
+ciclo 12: escrita do tmp (corte pedido aos 15.1 ms da gravacao, saida aberta aos 5.5 ms); arranque->1.a gravacao 2.17 s
+ciclo 13: fsync (corte pedido aos 21.1 ms da gravacao, saida aberta aos 16.0 ms); arranque->1.a gravacao 2.18 s
+ciclo 14: remove (corte pedido aos 37.3 ms da gravacao, saida aberta aos 26.0 ms); arranque->1.a gravacao 2.18 s
+ciclo 15: remove (corte pedido aos 27.7 ms da gravacao, saida aberta aos 18.1 ms); arranque->1.a gravacao 2.19 s
+ciclo 16: escrita do tmp (corte pedido aos 13.2 ms da gravacao, saida aberta aos 6.1 ms); arranque->1.a gravacao 2.19 s
+ciclo 17: fsync (corte pedido aos 23.6 ms da gravacao, saida aberta aos 16.2 ms); arranque->1.a gravacao 2.18 s
+ciclo 18: rename (corte pedido aos 29.7 ms da gravacao, saida aberta aos 26.5 ms); arranque->1.a gravacao 2.19 s
+ciclo 19: remove (corte pedido aos 30.8 ms da gravacao, saida aberta aos 26.7 ms); arranque->1.a gravacao 2.19 s
+ciclo 20: fsync (corte pedido aos 26.1 ms da gravacao, saida aberta aos 15.9 ms); arranque->1.a gravacao 2.19 s
+ciclo 21: entre gravacoes (a anterior ficou completa) (corte pedido aos 52.5 ms da gravacao, saida aberta aos 46.6 ms); arranque->1.a gravacao 2.18 s
+ciclo 22: remove (corte pedido aos 32.1 ms da gravacao, saida aberta aos 25.9 ms); arranque->1.a gravacao 2.17 s
+ciclo 23: rename (corte pedido aos 44.5 ms da gravacao, saida aberta aos 36.6 ms); arranque->1.a gravacao 2.19 s
+ciclo 24: entre gravacoes (a anterior ficou completa); arranque->1.a gravacao 2.17 s
+ciclo 25: remove (corte pedido aos 27.4 ms da gravacao, saida aberta aos 17.5 ms); arranque->1.a gravacao 2.24 s
+ciclo 26: fsync (corte pedido aos 21.4 ms da gravacao, saida aberta aos 15.8 ms); arranque->1.a gravacao 2.18 s
+ciclo 27: remove (corte pedido aos 37.0 ms da gravacao, saida aberta aos 26.3 ms); arranque->1.a gravacao 2.18 s
+ciclo 28: remove (corte pedido aos 28.2 ms da gravacao, saida aberta aos 17.8 ms); arranque->1.a gravacao 2.19 s
+ciclo 29: rename (corte pedido aos 44.5 ms da gravacao, saida aberta aos 36.5 ms); arranque->1.a gravacao 2.18 s
+ciclo 30: entre gravacoes (a anterior ficou completa); arranque->1.a gravacao 2.19 s
+ciclo 31: entre gravacoes (a anterior ficou completa); arranque->1.a gravacao 2.17 s
+ciclo 32: fsync (corte pedido aos 18.6 ms da gravacao, saida aberta aos 7.0 ms); arranque->1.a gravacao 2.17 s
+ciclo 33: escrita do tmp (corte pedido aos 14.3 ms da gravacao, saida aberta aos 5.8 ms); arranque->1.a gravacao 2.18 s
+ciclo 34: entre gravacoes (a anterior ficou completa) (corte pedido aos 50.9 ms da gravacao, saida aberta aos 46.6 ms); arranque->1.a gravacao 2.18 s
+ciclo 35: remove (corte pedido aos 30.4 ms da gravacao, saida aberta aos 25.7 ms); arranque->1.a gravacao 2.17 s
+ciclo 36: rename (corte pedido aos 41.8 ms da gravacao, saida aberta aos 36.6 ms); arranque->1.a gravacao 2.19 s
+ciclo 37: escrita do tmp (corte pedido aos 12.6 ms da gravacao, saida aberta aos 5.9 ms); arranque->1.a gravacao 2.19 s
+ciclo 38: remove (corte pedido aos 28.8 ms da gravacao, saida aberta aos 17.6 ms); arranque->1.a gravacao 2.18 s
+ciclo 39: escrita do tmp (corte pedido aos 13.5 ms da gravacao, saida aberta aos 5.8 ms); arranque->1.a gravacao 2.19 s
+ciclo 40: remove (corte pedido aos 34.0 ms da gravacao, saida aberta aos 26.0 ms); arranque->1.a gravacao 2.18 s
+ciclo 41: escrita do tmp (corte pedido aos 15.5 ms da gravacao, saida aberta aos 6.3 ms); arranque->1.a gravacao 2.19 s
+ciclo 42: remove (corte pedido aos 35.8 ms da gravacao, saida aberta aos 26.1 ms); arranque->1.a gravacao 2.18 s
+ciclo 43: escrita do tmp (corte pedido aos 15.9 ms da gravacao, saida aberta aos 6.0 ms); arranque->1.a gravacao 2.19 s
+ciclo 44: rename (corte pedido aos 36.5 ms da gravacao, saida aberta aos 26.3 ms); arranque->1.a gravacao 2.18 s
+ciclo 45: rename (corte pedido aos 42.5 ms da gravacao, saida aberta aos 36.6 ms); arranque->1.a gravacao 2.19 s
+ciclo 46: fsync (corte pedido aos 18.3 ms da gravacao, saida aberta aos 7.8 ms); arranque->1.a gravacao 2.19 s
+ciclo 47: fsync (corte pedido aos 23.6 ms da gravacao, saida aberta aos 15.9 ms); arranque->1.a gravacao 2.18 s
+ciclo 48: entre gravacoes (a anterior ficou completa) (corte pedido aos 40.1 ms da gravacao, saida aberta aos 36.6 ms); arranque->1.a gravacao 2.18 s
+ciclo 49: rename (corte pedido aos 45.8 ms da gravacao, saida aberta aos 36.2 ms); arranque->1.a gravacao 2.17 s
+ciclo 50: entre gravacoes (a anterior ficou completa); arranque->1.a gravacao 2.17 s
+feito; ultimo arranque de 6 s para o resultado do ultimo corte ficar no oplog, saida desligada

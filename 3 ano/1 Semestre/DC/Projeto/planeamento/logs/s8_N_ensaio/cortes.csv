@@ -1,0 +1,7 @@
+ciclo,atraso_sorteado_ms,corte_pedido_ms_desde_o_inicio_da_gravacao,saida_do_PPK2_aberta_ms_desde_o_inicio_da_gravacao,passos_feitos,fase_em_que_caiu,arranque_ate_1a_gravacao_s
+1,2.9,12.0,4.6,0,escrita do tmp,2.17
+2,-4.9,,,,entre gravacoes (a anterior ficou completa),2.18
+3,17.8,19.0,15.8,1,fsync,2.17
+4,-8.5,,,,entre gravacoes (a anterior ficou completa),2.18
+5,12.6,,,,entre gravacoes (a anterior ficou completa),2.17
+6,4.8,13.8,5.3,0,escrita do tmp,2.17

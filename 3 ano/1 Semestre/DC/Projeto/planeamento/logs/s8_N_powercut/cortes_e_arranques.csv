@@ -1,0 +1,51 @@
+ciclo,fase_em_que_caiu,saida_aberta_ms,o_que_o_arranque_seguinte_encontrou,periodo_s,config_valida
+1,fsync,14.9,tmp apagado,7,sim
+2,fsync,16.0,tmp apagado,11,sim
+3,rename,36.6,tmp promovido,11,sim
+4,remove,16.3,tmp apagado,7,sim
+5,entre gravacoes (a anterior ficou completa),48.7,config.json intacto,7,sim
+6,entre gravacoes (a anterior ficou completa),37.8,config.json intacto,7,sim
+7,fsync,7.3,tmp apagado,11,sim
+8,rename,26.2,tmp promovido,11,sim
+9,fsync,16.2,tmp apagado,7,sim
+10,escrita do tmp,5.8,tmp apagado,11,sim
+11,escrita do tmp,5.8,config.json intacto,7,sim
+12,escrita do tmp,5.5,tmp apagado,11,sim
+13,fsync,16.0,tmp apagado,7,sim
+14,remove,26.0,tmp promovido,7,sim
+15,remove,18.1,tmp apagado,11,sim
+16,escrita do tmp,6.1,tmp apagado,7,sim
+17,fsync,16.2,tmp apagado,11,sim
+18,rename,26.5,tmp promovido,11,sim
+19,remove,26.7,tmp promovido,11,sim
+20,fsync,15.9,tmp apagado,7,sim
+21,entre gravacoes (a anterior ficou completa),46.6,config.json intacto,7,sim
+22,remove,25.9,tmp promovido,7,sim
+23,rename,36.6,config.json intacto,7,sim
+24,entre gravacoes (a anterior ficou completa),,config.json intacto,11,sim
+25,remove,17.5,tmp apagado,7,sim
+26,fsync,15.8,tmp apagado,11,sim
+27,remove,26.3,tmp promovido,11,sim
+28,remove,17.8,tmp apagado,7,sim
+29,rename,36.5,tmp promovido,7,sim
+30,entre gravacoes (a anterior ficou completa),,config.json intacto,11,sim
+31,entre gravacoes (a anterior ficou completa),,config.json intacto,7,sim
+32,fsync,7.0,tmp apagado,11,sim
+33,escrita do tmp,5.8,tmp apagado,7,sim
+34,entre gravacoes (a anterior ficou completa),46.6,config.json intacto,7,sim
+35,remove,25.7,tmp promovido,7,sim
+36,rename,36.6,tmp promovido,7,sim
+37,escrita do tmp,5.9,tmp apagado,11,sim
+38,remove,17.6,tmp apagado,7,sim
+39,escrita do tmp,5.8,tmp apagado,11,sim
+40,remove,26.0,tmp promovido,11,sim
+41,escrita do tmp,6.3,tmp apagado,7,sim
+42,remove,26.1,tmp promovido,7,sim
+43,escrita do tmp,6.0,tmp apagado,11,sim
+44,rename,26.3,tmp promovido,11,sim
+45,rename,36.6,tmp promovido,11,sim
+46,fsync,7.8,tmp apagado,7,sim
+47,fsync,15.9,tmp apagado,11,sim
+48,entre gravacoes (a anterior ficou completa),36.6,config.json intacto,11,sim
+49,rename,36.2,config.json intacto,11,sim
+50,entre gravacoes (a anterior ficou completa),,config.json intacto,7,sim

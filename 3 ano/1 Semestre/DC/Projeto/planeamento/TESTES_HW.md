@@ -307,7 +307,40 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 | M.6 | MM, linha temporária, versão final | Parar o broker 30 s e voltar a ligar | `Pend 0` com rede; sobe 1 a cada amostra com o broker parado; volta a 0 quando o broker regressa | Ecrã + log série | OK (06/12) | Broker parado: `pending_ram` até 13; broker de volta aos 194,0 s e as 13 confirmadas em 0,2 s. O Tiago viu o `Pend` subir e voltar a 0. A captura começou com a fila já em 6, porque o broker parou cerca de 26 s antes (`M.6_M.7_pend_e_reset.log`). Repetido para a foto `M.6_pend_broker_parado.jpg`: `Pend 4` com o `seq` #12726 e o MQTT a cinzento; no log a amostra mais antiga por confirmar era a 12723, por isso as 4 pendentes são da 12723 à 12726 (`M.6_foto_pend_broker_parado.log`) |
 | M.7 | MM, depois do M.3 | Reset | `Perdas SD` volta a 0 (conta desde o arranque) | Ecrã | OK (06/12) | Depois do reset o `Perdas SD` voltou a 0, visto pelo Tiago |
 | M.8 | MM, firmware final com linhas temporárias (cada acordar da tarefa do `sd_datalog` e a folga da stack) | Tirar o cartão 20 s e voltar a meter | A fila do cartão é relida logo a seguir a "cartao remontado" (medir o intervalo); a tarefa só acorda por amostra ou pelo aviso do cartão, sem acordares periódicos; folga da stack acima de 512 B | Log série | OK (06/12) | Cartão fora dos 21,7 s aos 41,9 s. A tarefa acordou pelo aviso no mesmo milissegundo de "cartao remontado" (41,903 s) e a fila ficou lida aos 42,243 s: 340 ms. Em 62 s acordou 13 vezes por amostra (de 5 em 5 s) e 1 vez pelo aviso, mais nada. Stack livre: 2716 B, e 2640 B no mínimo depois de reler a fila (de 4096); não é preciso aumentar. O reset da captura apanhou a falha intermitente do cartão no arranque (`ESP_ERR_TIMEOUT`); o nó remontou aos 21 s e reiniciou sozinho (B1), por isso o log tem dois arranques e o teste correu no segundo (`M.8_M.9_aviso_do_cartao_e_stack.log`) |
-| M.9 | Na mesma captura do M.8 | Ver o `Perdas SD` na página 2 antes, durante e depois | Repetição do M.3 e do M.4 com o firmware final: sobe 1 por amostra com o cartão fora e mantém-se ao voltar | Foto + log série | OK (06/12) | `Perdas SD 5`, visto pelo Tiago, igual às 5 amostras não gravadas (21, 26, 31, 36 e 41 s); manteve-se com o cartão de volta. A fila passou de 4869 para 4873. Foto `M.9_perdas_sd_cartao_fora.jpg`: mostra `Perdas SD 7` e o `seq` #12545, por isso foi tirada num outro tirar de cartão, no arranque anterior ao da captura, já com o firmware final |
+| M.9 | Na mesma captura do M.8 | Ver o `Perdas SD` na página 2 antes, durante e depois | Repetição do M.3 e do M.4 com o firmware final: sobe 1 por amostra com o cartão fora e mantém-se ao voltar | Foto + log série | OK (06/12) | `Perdas SD 5`, visto pelo Tiago, igual às 5 amostras não gravadas (21, 26, 31, 36 e 41 s); manteve-se com o cartão de volta. A fila passou de 4869 para 4873. Foto `perdas_sd_cartao_fora.jpg`: mostra `Perdas SD 7` e o `seq` #12545, por isso foi tirada num outro tirar de cartão, no arranque anterior ao da captura, já com o firmware final |
+
+---
+
+## Bloco N — Corte de energia a meio da gravação do `config.json` (RF7′, semana 8, executado pelo Tiago)
+**Requer:** firmware de teste, compilado com `CONFIG_ECONODE_TEST_POWERCUT=y` (`sdkconfig.powercut`) numa pasta de build à parte: grava o `config.json` em ciclo (período a alternar entre 7 e 11 s, uma gravação a cada 400 ms, a primeira 1,5 s depois do arranque), marca cada gravação em dois GPIO e regista o resultado do `config_init` em cada arranque. Script `tools/powercut.py` com o `ppk2-api`, a correr no Windows.
+**Montagem (MN):** a MM, com o **USB da placa desligado** durante os cortes (senão alimenta a placa). PPK2 em modo source meter a 5,0 V, com os dois cabos USB ligados ao PC; o cabo de dados tem de ser direto (com um adaptador USB-C só chegavam 32 000 amostras por segundo). O GND de potência é o que fica ao lado do VOUT.
+
+| PPK2 | Placa |
+|---|---|
+| VOUT | pino 5V |
+| GND | GND |
+| Porta lógica VCC | 3V3 |
+| Porta lógica GND | GND |
+| D0 | GPIO2 ("a gravar": a 1 do `fopen` do `config.tmp` ao fim do `rename`) |
+| D1 | GPIO1 ("fase": troca de nível em cada passo: fsync, fclose, remove, rename, fim) |
+
+**Passos:**
+1. Cartão no PC: cópia dos ficheiros (o `config.json` é copiado pelo Tiago, nunca pelo Claude). Cartão de volta à placa.
+2. Gravar o firmware de teste por USB e confirmar no log série que grava em ciclo. Desligar o USB da placa.
+3. `powercut.py calibrar --saves 5`: mede quanto dura uma gravação e cada passo.
+4. `powercut.py cortar --cycles 50 --lead-ms -6`: em cada ciclo liga a saída, usa a primeira gravação para acertar o relógio e corta na seguinte, com um atraso sorteado que cobre a gravação toda; espera 1 s e volta a ligar. O script vê os dados com cerca de 50 ms de atraso, por isso não consegue cortar dentro da gravação que acabou de ver.
+5. Cartão no PC: ler o oplog (uma linha "POWERCUT arranque: ..." por arranque), cruzar com o `cortes.csv` e correr a verificação do sistema de ficheiros só em leitura.
+6. Repor o firmware do repo e o período em 5 s.
+
+**Critério:** nos arranques que se seguem aos cortes, nenhum com "SEM CONFIG VALIDA"; todos com o período 7 ou 11. Contam-se à parte os `config.tmp` promovidos, os apagados e as falhas de montagem do cartão no arranque.
+**Evidência:** `docs/evidences/RF7p/powercut/`.
+
+| ID | Montagem | Ação | Resultado esperado | Evidência a registar | Resultado | Notas |
+|---|---|---|---|---|---|---|
+| N.1 | MN | Calibração: 5 gravações sem corte | Duração de uma gravação e de cada passo; o D1 troca 5 vezes por gravação | `calibracao.json` | OK (07/12) | 6 gravações sem corte: 37,9 ms cada, uma a cada 430 ms; escrita do tmp 8,2 ms, fsync 9,6 ms, fclose 0,1 ms, remove 9,1 ms, rename 10,2 ms; o D1 trocou 5 vezes em todas. Arranque a frio até à primeira gravação: 2,16 s |
+| N.2 | MN | 50 cortes com atraso sorteado | Cortes espalhados pelos passos da gravação; a placa desliga em todos | `cortes.csv`, três traços | OK (07/12) | 50 cortes: 41 a meio de uma gravação (9 escrita do tmp, 11 fsync, 12 remove, 9 rename) e 9 entre gravações. O cartão montou em todos os arranques a frio (2,17 a 2,24 s). Além dos 50 houve 7 cortes de ensaio e 2 de diagnóstico. Traços dos ciclos 1 e 25 |
+| N.3 | Cartão no PC | Ler o oplog e cruzar com o `cortes.csv` | 0 arranques sem config válida; período sempre 7 ou 11 | Resumo do oplog | OK (07/12) | Nos 50 arranques seguintes: config sempre válida, período 7 (26) ou 11 (24), 0 "SEM CONFIG VALIDA". Por fase: escrita do tmp → tmp apagado 8, intacto 1; fsync → tmp apagado 11; remove → tmp apagado 5, tmp promovido 7; rename → tmp promovido 7, intacto 2; entre gravações → intacto 9. No total o firmware de teste arrancou 152 vezes neste cartão, todas com config válida (28 tmp apagado, 14 tmp promovido) |
+| N.4 | Cartão no PC | Verificação do sistema de ficheiros, só em leitura | Sem ficheiros cruzados; registar os clusters perdidos, se houver | Saída da verificação | OK (07/12) | `chkdsk I:` sem corrigir. Antes: 2 cadeias perdidas (64 KB), de testes anteriores. Depois: 4 cadeias perdidas (128 KB). Sem ficheiros cruzados |
 
 ---
 
@@ -324,6 +357,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 07/12 | b0df6c6 (firmware de teste) | N | Tiago | 50 cortes de energia reais com o PPK2 a meio da gravação do `config.json`: 0 configurações corrompidas, 2 cadeias perdidas a mais no cartão. A montagem custou três tentativas: GND do PPK2 mal ligado (corrente a zero), cabo de dados com adaptador (só 32 000 amostras por segundo) e o script a reagir tarde demais (passou a cortar na gravação seguinte, por previsão) |
 | 06/12 | 9db7b2a, 9fed744 | M.8, M.9 | Tiago | A fila do cartão é relida 340 ms depois do evento de montagem, por um aviso do `sd_card`, e a tarefa deixou de acordar de segundo a segundo; stack da tarefa com 2640 B livres no pior caso; `Perdas SD` repetido com o firmware final; duas fotos do ecrã |
 | 06/12 | 001a665 a 5f4010b | M | Tiago | `Pend` com a fila em RAM da telemetria (sobe com o broker parado, volta a 0) e `Perdas SD` com as leituras não gravadas no cartão (7 em 30 s sem cartão, mantém-se ao repor, 0 depois de um reset). A meio mudou-se o que o ecrã mostra: a soma com a fila do cartão dava 4060 e a linha `Fila SD` saiu. O `Pend` precisa de uma linha na telemetria do Dinis; sem ela fica `Pend --` |
 | 06/12 | a49bf61 (build de raiz) | L.2, L.8 | Tiago | Repetidos no binário compilado de raiz: resultados iguais |

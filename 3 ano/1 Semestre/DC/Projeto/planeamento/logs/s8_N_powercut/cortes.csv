@@ -1,0 +1,51 @@
+ciclo,atraso_sorteado_ms,corte_pedido_ms_desde_o_inicio_da_gravacao,saida_do_PPK2_aberta_ms_desde_o_inicio_da_gravacao,passos_feitos,fase_em_que_caiu,arranque_ate_1a_gravacao_s
+1,3.8,17.1,14.9,1,fsync,2.17
+2,11.9,24.3,16.0,1,fsync,2.18
+3,37.5,40.8,36.6,4,rename,2.18
+4,22.5,26.8,16.3,3,remove,2.19
+5,47.0,59.3,48.7,,entre gravacoes (a anterior ficou completa),2.19
+6,47.3,48.9,37.8,,entre gravacoes (a anterior ficou completa),2.17
+7,12.6,18.5,7.3,1,fsync,2.17
+8,38.2,29.0,26.2,4,rename,2.18
+9,15.6,25.1,16.2,1,fsync,2.19
+10,19.3,10.3,5.8,0,escrita do tmp,2.18
+11,15.2,10.7,5.8,0,escrita do tmp,2.18
+12,12.5,15.1,5.5,0,escrita do tmp,2.17
+13,6.9,21.1,16.0,1,fsync,2.18
+14,31.9,37.3,26.0,3,remove,2.18
+15,20.8,27.7,18.1,3,remove,2.19
+16,10.6,13.2,6.1,0,escrita do tmp,2.19
+17,22.4,23.6,16.2,1,fsync,2.18
+18,39.0,29.7,26.5,4,rename,2.19
+19,31.9,30.8,26.7,3,remove,2.19
+20,23.7,26.1,15.9,1,fsync,2.19
+21,40.2,52.5,46.6,,entre gravacoes (a anterior ficou completa),2.18
+22,24.7,32.1,25.9,3,remove,2.17
+23,29.6,44.5,36.6,4,rename,2.19
+24,10.8,,,,entre gravacoes (a anterior ficou completa),2.17
+25,26.2,27.4,17.5,3,remove,2.24
+26,20.3,21.4,15.8,1,fsync,2.18
+27,24.8,37.0,26.3,3,remove,2.18
+28,22.1,28.2,17.8,3,remove,2.19
+29,42.4,44.5,36.5,4,rename,2.18
+30,6.8,,,,entre gravacoes (a anterior ficou completa),2.19
+31,15.5,,,,entre gravacoes (a anterior ficou completa),2.17
+32,6.9,18.6,7.0,1,fsync,2.17
+33,19.6,14.3,5.8,0,escrita do tmp,2.18
+34,39.8,50.9,46.6,,entre gravacoes (a anterior ficou completa),2.18
+35,25.2,30.4,25.7,3,remove,2.17
+36,33.2,41.8,36.6,4,rename,2.19
+37,7.1,12.6,5.9,0,escrita do tmp,2.19
+38,36.2,28.8,17.6,3,remove,2.18
+39,10.2,13.5,5.8,0,escrita do tmp,2.19
+40,21.3,34.0,26.0,3,remove,2.18
+41,15.3,15.5,6.3,0,escrita do tmp,2.19
+42,23.3,35.8,26.1,3,remove,2.18
+43,22.2,15.9,6.0,0,escrita do tmp,2.19
+44,28.2,36.5,26.3,4,rename,2.18
+45,40.9,42.5,36.6,4,rename,2.19
+46,25.0,18.3,7.8,1,fsync,2.19
+47,7.8,23.6,15.9,1,fsync,2.18
+48,39.6,40.1,36.6,,entre gravacoes (a anterior ficou completa),2.18
+49,37.5,45.8,36.2,4,rename,2.17
+50,9.0,,,,entre gravacoes (a anterior ficou completa),2.17
