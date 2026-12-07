@@ -1,0 +1,24 @@
+﻿placa ligada; a espera da primeira mensagem de telemetria...
+telemetria a chegar 104.6 s depois de ligar; aquecimento de 120 s
+medicao de 1800 s a comecar
+5 min: media 82.89 mA, 5 mensagens
+10 min: media 82.84 mA, 10 mensagens
+15 min: media 82.30 mA, 15 mensagens
+20 min: media 82.40 mA, 20 mensagens
+25 min: media 82.38 mA, 25 mensagens
+30 min: media 82.41 mA, 30 mensagens
+{
+  "media_mA": 82.41424627870197,
+  "potencia_media_mW": 412.07123139350983,
+  "minimo_mA": 57.144390625,
+  "maximo_mA": 437.62371875,
+  "tensao_V": 5.0,
+  "amostras": 180000767,
+  "duracao_pelas_amostras_s": 1800.00767,
+  "duracao_pelo_relogio_s": 1800.0103499999968,
+  "aquecimento_s": 120.0,
+  "mensagens_mqtt": 30,
+  "janelas_100khz": 3,
+  "meta_v2_20_por_cento_mA": 16.482849255740394,
+  "inicio_unix": 1796612170.9305177
+}

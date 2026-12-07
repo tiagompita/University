@@ -344,6 +344,42 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 
 ---
 
+## Bloco O — Consumo de referência para o RNF8 (semana 8, executado pelo Tiago)
+**Para quê:** o RNF8 pede a corrente média com o período de 60 s e um perfil de consumo com os patamares e o estado do sistema em cada um. Mede-se primeiro a referência (tag `rnf8-ref`, commit d0dc0d0) e repete-se na v2.0 **nas mesmas condições**; a meta da v2.0 é 20 % da média da referência.
+**Montagem (MO):** a MN do bloco N. PPK2 em modo source meter a 5,0 V no pino 5V, GND ao lado do VOUT, **USB da placa desligado**, cabo de dados do PPK2 direto (sem adaptador). Os fios da porta lógica ficam ligados como no bloco N (VCC → 3V3, GND, D0 → GPIO2, D1 → GPIO1), tanto na referência como na v2.0, para a carga ser a mesma.
+
+**Condições (têm de ser as mesmas nas duas medições):**
+
+| Condição | Valor |
+|---|---|
+| Tensão | 5,0 V no pino 5V (PPK2, modo fonte) |
+| Transporte | `mqtt://192.168.1.207:1883`, broker do PC a responder |
+| Período de amostragem | 60 s |
+| Rede Wi-Fi | a de casa, a do `config.json` |
+| Posição | placa no mesmo sítio, à mesma distância do router |
+| Potenciómetro | no máximo, encostado ao fim |
+| Cartão | inserido |
+| BLE | a anunciar, sem cliente ligado |
+| Duração | 2 min de aquecimento depois da primeira mensagem de telemetria, 30 min medidos |
+
+**Passos:**
+1. Com o firmware da v2: `v1|60` por BLE. Cartão no PC: copiar tudo para uma pasta **fora dos repos** (`C:\Users\tiago\Documents\econode_cartao_v2`); o Claude compara por tamanho e hash e deixa no cartão só o `config.json` (a v1.0 escreve o `datalog.csv` no formato antigo e estragava a fila da v2). Na medição da v2.0 este passo não é preciso.
+2. Cartão na placa, USB ligado: cópia da partição NVS (`esptool read_flash 0x9000 0x6000`; apagar a cópia no fim, porque guarda as credenciais do Wi-Fi), gravar o firmware a medir **sem apagar a flash** e confirmar no log série que liga ao broker e publica de 60 em 60 s.
+3. Desligar o USB da placa, potenciómetro no máximo, sem cliente BLE.
+4. `rnf8_measure.py medir --port COM3 --out <pasta>`: liga a placa, espera pela primeira mensagem, aquece 2 min e mede 30 min. Não mexer na placa nem no router.
+5. `rnf8_measure.py analisar`: resumo, patamares e gráficos para `docs/evidences/RNF8/<versão>/`.
+6. Repor o firmware do master (sem apagar a flash) e os ficheiros do cartão; confirmar os hashes e que o `seq` continua acima do último de antes.
+
+**Evidência:** `docs/evidences/RNF8/v1/` (o reduzido); os ficheiros grandes ficam em `planeamento/logs/s8_O_rnf8/`.
+
+| ID | Montagem | Ação | Resultado esperado | Evidência a registar | Resultado | Notas |
+|---|---|---|---|---|---|---|
+| O.1 | MO, tag `rnf8-ref` | Medição de 30 min | Corrente média, mínimo, máximo e os patamares identificados | `resumo.json`, gráficos, tabela de patamares | OK (07/12) | **82,41 mA** de média em 30 min (180 000 767 amostras, sem perdas), 412 mW a 5,0 V, mínimo 57,1 mA, máximo 437,6 mA, 30 mensagens de telemetria. Meta da v2.0: **16,48 mA**. Patamares: base 74,2 mA (79 % do tempo, 90 % da média); rádio Wi-Fi à escuta a 106 mA, 30 a 50 ms de 102,4 em 102,4 ms (7,8 mA); anúncios BLE com picos de 263 mA de 65,8 em 65,8 ms (0,5 mA); amostra de 60 em 60 s (0,83 mA). Arranque a frio pelo PPK2: a primeira mensagem só chegou aos 104,6 s e a primeira leitura do sensor falhou, as duas fora da janela medida. O sítio da placa e a distância ao router ficam por registar pelo Tiago |
+| O.2 | Depois do O.1 | Repor a v2 e o cartão | Hashes do `config.json`, do `datalog.csv` e do `queue.idx` iguais aos de antes; NVS intacta; `seq` acima de 21042 | Log série + hashes | OK (07/12) | Os cinco ficheiros do cartão iguais aos de antes por tamanho e sha256. Master gravado sem apagar a flash (binário de 1 773 456 B): "seq comeca em 21200" (o último de antes era 21042), "fila: 6522 por entregar, cursor no byte 13744", Wi-Fi e broker ligados. A NVS manteve as chaves do `econode`; a v1.0 só mexeu nas entradas do Wi-Fi e do BLE. As cópias da NVS foram apagadas no fim, porque guardam as credenciais do Wi-Fi |
+| O.3 | MO, v2.0 | Repetir o O.1 nas mesmas condições | Média até 20 % da do O.1 | `resumo.json`, gráficos | pendente | Só quando a v2.0 estiver fechada |
+
+---
+
 ## RF16 (Dinis)
 Latência das confirmações, para a comparação entre transportes. Não condiciona o RF3: o amarelo normal sem piscar já está provado pelo E.7.
 **Requer:** a telemetria tem de registar, em cada confirmação, o `msg_id` e a latência envio→PUBACK em ms (guardar o tempo do publish com o `msg_id` e calcular a diferença no `MQTT_EVENT_PUBLISHED`). Hoje só regista "Amostra seq=N confirmada por PUBACK (pendentes=n)".
@@ -357,6 +393,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 07/12 | tag `rnf8-ref` (d0dc0d0) | O.1, O.2 | Tiago | Consumo de referência do RNF8: 82,41 mA de média em 30 min com o período de 60 s; meta da v2.0 16,48 mA. A v2 e o cartão foram repostos e verificados |
 | 07/12 | b0df6c6 (firmware de teste) | N | Tiago | 50 cortes de energia reais com o PPK2 a meio da gravação do `config.json`: 0 configurações corrompidas, 2 cadeias perdidas a mais no cartão. A montagem custou três tentativas: GND do PPK2 mal ligado (corrente a zero), cabo de dados com adaptador (só 32 000 amostras por segundo) e o script a reagir tarde demais (passou a cortar na gravação seguinte, por previsão) |
 | 06/12 | 9db7b2a, 9fed744 | M.8, M.9 | Tiago | A fila do cartão é relida 340 ms depois do evento de montagem, por um aviso do `sd_card`, e a tarefa deixou de acordar de segundo a segundo; stack da tarefa com 2640 B livres no pior caso; `Perdas SD` repetido com o firmware final; duas fotos do ecrã |
 | 06/12 | 001a665 a 5f4010b | M | Tiago | `Pend` com a fila em RAM da telemetria (sobe com o broker parado, volta a 0) e `Perdas SD` com as leituras não gravadas no cartão (7 em 30 s sem cartão, mantém-se ao repor, 0 depois de um reset). A meio mudou-se o que o ecrã mostra: a soma com a fila do cartão dava 4060 e a linha `Fila SD` saiu. O `Pend` precisa de uma linha na telemetria do Dinis; sem ela fica `Pend --` |
