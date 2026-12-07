@@ -476,7 +476,7 @@ Resultado do `config_apply` → `result` do eco **[V nos códigos de `config.h:9
 |---|---|
 | `ESP_OK` e `config_window_active() == true` | `pending`; guardar o `counter` para o `ok`/`reverted` |
 | `ESP_OK` sem janela | `ok` |
-| `CONFIG_ERR_NOT_SAVED` | Não há código no contrato (aplicado em RAM, não gravado). **Decidir**: `ok` ou um código novo |
+| `CONFIG_ERR_NOT_SAVED` | **DECIDIDO (07/12):** `ok` com `"saved": false` no `config/status` (lote 3) |
 | `ESP_ERR_INVALID_ARG` | `err_validation`. O `config_apply` não diz **qual** campo falhou, por isso o `field` do contrato fica vazio, a menos que a API do `config` mude |
 | `ESP_ERR_INVALID_STATE` | `err_busy` |
 

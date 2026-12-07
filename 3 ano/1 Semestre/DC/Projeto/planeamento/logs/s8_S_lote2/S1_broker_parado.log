@@ -1,0 +1,859 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0xf (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (23) boot: ESP-IDF v6.1 2nd stage bootloader
+I (24) boot: compile time Dec  6 2026 20:29:28
+I (24) boot: chip revision: v0.2
+I (24) boot: efuse block revision: v0.3
+I (27) boot.esp32c6: SPI Speed      : 80MHz
+I (31) boot.esp32c6: SPI Mode       : DIO
+I (34) boot.esp32c6: SPI Flash Size : 8MB
+I (38) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (45) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00300000
+I (71) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42160020 size=39f74h (237428) map
+I (127) esp_image: segment 1: paddr=00049f9c vaddr=40800000 size=0607ch ( 24700) load
+I (133) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=1514b0h (1381552) map
+I (397) esp_image: segment 3: paddr=001a14d8 vaddr=4080607c size=1ce7ch (118396) load
+I (423) esp_image: segment 4: paddr=001be35c vaddr=40822f00 size=04ba8h ( 19368) load
+I (428) esp_image: segment 5: paddr=001c2f0c vaddr=50000004 size=00024h (    36) load
+I (437) boot: Loaded app from partition at offset 0x10000
+I (437) boot: Disabling RNG early entropy source...
+I (449) cpu_start: Unicore app
+I (457) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (457) cpu_start: Pro cpu start user code
+I (457) cpu_start: cpu freq: 160000000 Hz
+I (459) app_init: Application information:
+I (463) app_init: Project name:     econode
+I (467) app_init: App version:      rnf8-ref-116-gf04fc9b
+I (472) app_init: Compile time:     Dec  7 2026 17:46:18
+I (477) app_init: ELF file SHA256:  d2695a7b5...
+I (481) app_init: ESP-IDF:          v6.1
+I (485) efuse_init: Min chip rev:     v0.0
+I (489) efuse_init: Max chip rev:     v0.99 
+I (493) efuse_init: Chip rev:         v0.2
+I (497) heap_init: Initializing. RAM available for dynamic allocation:
+I (503) heap_init: At 40831A30 len 0004ABE0 (298 KiB): RAM
+I (508) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (513) heap_init: At 50000028 len 00003FC0 (15 KiB): RTCRAM
+I (520) spi_flash: detected chip: generic
+I (522) spi_flash: flash io: dio
+I (526) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (532) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (538) coexist: coex firmware version: a830d28
+I (543) coexist: coexist rom version 5b8dcfa
+I (547) main_task: Started on CPU0
+I (567) main_task: Calling app_main()
+W (567) MAIN: reset: POWERON
+I (577) sdspi_transaction: cmd=52, R1 response: command not supported
+I (617) sdspi_transaction: cmd=5, R1 response: command not supported
+I (637) SD_CARD: cartao montado em /sdcard
+I (637) SD_OPLOG: iniciado
+I (667) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+W (667) MAIN: arranque 7583: reset POWERON, cartao ESP_OK, config lido
+I (667) pp: pp rom version: 5b8dcfa
+I (667) net80211: net80211 rom version: 5b8dcfa
+I (687) wifi:wifi driver task: 4083d99c, prio:23, stack:6656, core=0
+I (687) wifi:wifi firmware version: e12a754
+I (687) wifi:wifi certification version: v7.0
+I (687) wifi:config NVS flash: enabled
+I (687) wifi:config nano formatting: disabled
+I (697) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (707) wifi:Init data frame dynamic rx buffer num: 32
+I (707) wifi:Init static rx mgmt buffer num: 5
+I (707) wifi:Init management short buffer num: 32
+I (717) wifi:Init dynamic tx buffer num: 32
+I (717) wifi:Init static tx FG buffer num: 2
+I (727) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (727) wifi:Init static rx buffer num: 10
+I (737) wifi:Init dynamic rx buffer num: 32
+I (737) wifi_init: rx ba win: 6
+I (737) wifi_init: accept mbox: 6
+I (737) SD_DATALOG: fila: 0 por entregar, cursor no byte 237723
+I (747) wifi_init: tcpip mbox: 32
+I (747) wifi_init: udp mbox: 6
+I (757) wifi_init: tcp mbox: 6
+I (757) wifi_init: tcp tx win: 5760
+I (757) wifi_init: tcp rx win: 5760
+I (767) wifi_init: tcp mss: 1440
+I (767) wifi_init: WiFi IRAM OP enabled
+I (767) wifi_init: WiFi RX IRAM OP enabled
+I (777) wifi_init: WiFi SLP IRAM OP enabled
+I (777) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (847) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (847) wifi:mode : sta (10:51:db:01:e6:c4)
+I (847) wifi:enable tsf
+I (847) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (857) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=1)
+I (857) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (857) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (867) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (877) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (877) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (887) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (897) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (907) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (917) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (917) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (937) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (937) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (947) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (957) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (967) wifi:new:<11,0>, old:<1,0>, ap:<255,255>, sta:<11,0>, prof:1, snd_ch_cfg:0x0
+I (967) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (977) wifi:state: init -> auth (0xb0)
+I (987) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 3 clientes
+I (1007) wifi:state: auth -> assoc (0x0)
+I (1027) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (1027) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (1037) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (1037) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (1047) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (1047) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (1057) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (1067) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (1077) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (1077) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (1087) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (1097) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (1107) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (1117) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (1127) wifi:state: assoc -> run (0x10)
+I (1127) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (1137) wifi:(trc)phytype:CBW20-SGI, snr:35, maxRate:172, highestRateIdx:0
+W (1147) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1147) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:35, ampduState:wait operational
+I (1167) wifi:ifidx:0, rssi:-61, nf:-96, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (1177) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (1197) SENSOR_LOG: seq comeca em 32200
+I (1197) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (1197) BLE_INIT: ble controller commit:[a651979]
+I (1197) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (1207) wifi:connected with Vodafone-Casa 2GHz, aid = 2, channel 11, BW20, bssid = 94:a4:f9:43:03:9c
+I (1217) wifi:security: WPA2-PSK, phy: ax, rssi: -61, cipher(pairwise:0x3, group:0x3), pmf:0
+I (1227) wifi:pm start, type: 1, twt_start:0
+
+I (1227) wifi:pm start, type:1, aid:0x2, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (1237) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (1247) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (1257) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (1267) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (1277) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (1287) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+W (1297) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1307) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (1307) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (1317) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (1347) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (1357) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (1357) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (1367) NimBLE: GAP procedure initiated: stop advertising.
+
+I (1367) NimBLE: GAP procedure initiated: advertise; 
+I (1367) NimBLE: disc_mode=2
+I (1367) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (1377) NimBLE: 
+
+I (1387) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+I (1387) main_task: Returned from app_main()
+W (3517) wifi:<ba-add>idx:1, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (4547) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4547) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4547) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (4567) TELEMETRY: Ligado ao broker MQTT/WS
+I (4717) TELEMETRY: Amostra seq=32200 confirmada (MQTT PUBACK, cartao, pendentes=3)
+I (4797) TELEMETRY: Amostra seq=32201 confirmada (MQTT PUBACK, cartao, pendentes=2)
+I (4887) TELEMETRY: Amostra seq=32202 confirmada (MQTT PUBACK, cartao, pendentes=1)
+I (5037) TELEMETRY: Amostra seq=32203 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (5407) TELEMETRY: Amostra seq=32204 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (6357) TELEMETRY: Amostra seq=32205 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (7387) TELEMETRY: Amostra seq=32206 confirmada (MQTT PUBACK, cartao, pendentes=0)
+E (8017) transport_base: tcp_read error, errno=Connection reset by peer
+E (8017) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=5
+W (8017) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+E (8017) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2
+W (8027) TELEMETRY: Desligado do broker MQTT/WS
+E (13037) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (13037) transport_base: Failed to open a new connection: 32772
+E (13047) mqtt_client: Error transport connect
+W (13047) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (13047) TELEMETRY: Desligado do broker MQTT/WS
+E (18057) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (18057) transport_base: Failed to open a new connection: 32772
+E (18057) mqtt_client: Error transport connect
+W (18067) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (18067) TELEMETRY: Desligado do broker MQTT/WS
+E (23077) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (23077) transport_base: Failed to open a new connection: 32772
+E (23077) mqtt_client: Error transport connect
+W (23077) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (23087) TELEMETRY: Desligado do broker MQTT/WS
+E (30647) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (30647) transport_base: Failed to open a new connection: 32772
+E (30647) mqtt_client: Error transport connect
+W (30657) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (30657) TELEMETRY: Desligado do broker MQTT/WS
+E (35667) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (35667) transport_base: Failed to open a new connection: 32772
+E (35667) mqtt_client: Error transport connect
+W (35677) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (35677) TELEMETRY: Desligado do broker MQTT/WS
+E (40687) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (40687) transport_base: Failed to open a new connection: 32772
+E (40687) mqtt_client: Error transport connect
+W (40697) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (40697) TELEMETRY: Desligado do broker MQTT/WS
+E (45707) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (45707) transport_base: Failed to open a new connection: 32772
+E (45707) mqtt_client: Error transport connect
+W (45717) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (45717) TELEMETRY: Desligado do broker MQTT/WS
+E (50727) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (50727) transport_base: Failed to open a new connection: 32772
+E (50727) mqtt_client: Error transport connect
+W (50737) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (50737) TELEMETRY: Desligado do broker MQTT/WS
+E (55747) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (55747) transport_base: Failed to open a new connection: 32772
+E (55747) mqtt_client: Error transport connect
+W (55757) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (55757) TELEMETRY: Desligado do broker MQTT/WS
+E (60767) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (60767) transport_base: Failed to open a new connection: 32772
+E (60767) mqtt_client: Error transport connect
+W (60777) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (60777) TELEMETRY: Desligado do broker MQTT/WS
+E (65787) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (65787) transport_base: Failed to open a new connection: 32772
+E (65787) mqtt_client: Error transport connect
+W (65797) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (65797) TELEMETRY: Desligado do broker MQTT/WS
+E (70807) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (70817) transport_base: Failed to open a new connection: 32772
+E (70817) mqtt_client: Error transport connect
+W (70817) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (70827) TELEMETRY: Desligado do broker MQTT/WS
+E (78357) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (78357) transport_base: Failed to open a new connection: 32772
+E (78357) mqtt_client: Error transport connect
+W (78367) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (78367) TELEMETRY: Desligado do broker MQTT/WS
+E (83397) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (83397) transport_base: Failed to open a new connection: 32772
+E (83397) mqtt_client: Error transport connect
+W (83407) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (83407) TELEMETRY: Desligado do broker MQTT/WS
+E (88417) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (88417) transport_base: Failed to open a new connection: 32772
+E (88417) mqtt_client: Error transport connect
+W (88427) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (88427) TELEMETRY: Desligado do broker MQTT/WS
+E (93437) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (93447) transport_base: Failed to open a new connection: 32772
+E (93447) mqtt_client: Error transport connect
+W (93447) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (93457) TELEMETRY: Desligado do broker MQTT/WS
+E (100997) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (100997) transport_base: Failed to open a new connection: 32772
+E (100997) mqtt_client: Error transport connect
+W (101007) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (101007) TELEMETRY: Desligado do broker MQTT/WS
+E (106017) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (106017) transport_base: Failed to open a new connection: 32772
+E (106017) mqtt_client: Error transport connect
+W (106027) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (106027) TELEMETRY: Desligado do broker MQTT/WS
+E (111037) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (111037) transport_base: Failed to open a new connection: 32772
+E (111037) mqtt_client: Error transport connect
+W (111047) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (111047) TELEMETRY: Desligado do broker MQTT/WS
+E (116067) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (116067) transport_base: Failed to open a new connection: 32772
+E (116067) mqtt_client: Error transport connect
+W (116067) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (116077) TELEMETRY: Desligado do broker MQTT/WS
+E (123627) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (123627) transport_base: Failed to open a new connection: 32772
+E (123627) mqtt_client: Error transport connect
+W (123637) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (123637) TELEMETRY: Desligado do broker MQTT/WS
+E (128647) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (128647) transport_base: Failed to open a new connection: 32772
+E (128647) mqtt_client: Error transport connect
+W (128657) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (128657) TELEMETRY: Desligado do broker MQTT/WS
+E (133667) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (133667) transport_base: Failed to open a new connection: 32772
+E (133667) mqtt_client: Error transport connect
+W (133677) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (133677) TELEMETRY: Desligado do broker MQTT/WS
+E (138687) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (138687) transport_base: Failed to open a new connection: 32772
+E (138687) mqtt_client: Error transport connect
+W (138697) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (138697) TELEMETRY: Desligado do broker MQTT/WS
+E (143707) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (143707) transport_base: Failed to open a new connection: 32772
+E (143717) mqtt_client: Error transport connect
+W (143717) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (143717) TELEMETRY: Desligado do broker MQTT/WS
+E (151277) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (151277) transport_base: Failed to open a new connection: 32772
+E (151277) mqtt_client: Error transport connect
+W (151287) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (151287) TELEMETRY: Desligado do broker MQTT/WS
+E (156297) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (156297) transport_base: Failed to open a new connection: 32772
+E (156307) mqtt_client: Error transport connect
+W (156307) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (156307) TELEMETRY: Desligado do broker MQTT/WS
+E (161317) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (161317) transport_base: Failed to open a new connection: 32772
+E (161317) mqtt_client: Error transport connect
+W (161327) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (161327) TELEMETRY: Desligado do broker MQTT/WS
+E (166337) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (166337) transport_base: Failed to open a new connection: 32772
+E (166337) mqtt_client: Error transport connect
+W (166347) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (166347) TELEMETRY: Desligado do broker MQTT/WS
+E (171367) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (171367) transport_base: Failed to open a new connection: 32772
+E (171367) mqtt_client: Error transport connect
+W (171367) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (171377) TELEMETRY: Desligado do broker MQTT/WS
+E (178917) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (178917) transport_base: Failed to open a new connection: 32772
+E (178917) mqtt_client: Error transport connect
+W (178927) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (178927) TELEMETRY: Desligado do broker MQTT/WS
+E (183937) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (183937) transport_base: Failed to open a new connection: 32772
+E (183947) mqtt_client: Error transport connect
+W (183947) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (183947) TELEMETRY: Desligado do broker MQTT/WS
+E (188957) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (188957) transport_base: Failed to open a new connection: 32772
+E (188967) mqtt_client: Error transport connect
+W (188967) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (188977) TELEMETRY: Desligado do broker MQTT/WS
+E (196537) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (196537) transport_base: Failed to open a new connection: 32772
+E (196547) mqtt_client: Error transport connect
+W (196547) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (196557) TELEMETRY: Desligado do broker MQTT/WS
+E (204107) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (204107) transport_base: Failed to open a new connection: 32772
+E (204107) mqtt_client: Error transport connect
+W (204117) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (204117) TELEMETRY: Desligado do broker MQTT/WS
+E (209137) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (209137) transport_base: Failed to open a new connection: 32772
+E (209137) mqtt_client: Error transport connect
+W (209137) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (209147) TELEMETRY: Desligado do broker MQTT/WS
+E (216707) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (216717) transport_base: Failed to open a new connection: 32772
+E (216717) mqtt_client: Error transport connect
+W (216717) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (216727) TELEMETRY: Desligado do broker MQTT/WS
+E (224287) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (224287) transport_base: Failed to open a new connection: 32772
+E (224287) mqtt_client: Error transport connect
+W (224297) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (224297) TELEMETRY: Desligado do broker MQTT/WS
+E (229307) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (229307) transport_base: Failed to open a new connection: 32772
+E (229307) mqtt_client: Error transport connect
+W (229317) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (229317) TELEMETRY: Desligado do broker MQTT/WS
+E (234327) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (234327) transport_base: Failed to open a new connection: 32772
+E (234327) mqtt_client: Error transport connect
+W (234337) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (234337) TELEMETRY: Desligado do broker MQTT/WS
+E (239347) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (239347) transport_base: Failed to open a new connection: 32772
+E (239347) mqtt_client: Error transport connect
+W (239357) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (239357) TELEMETRY: Desligado do broker MQTT/WS
+E (244377) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (244377) transport_base: Failed to open a new connection: 32772
+E (244377) mqtt_client: Error transport connect
+W (244377) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (244387) TELEMETRY: Desligado do broker MQTT/WS
+E (251937) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (251937) transport_base: Failed to open a new connection: 32772
+E (251937) mqtt_client: Error transport connect
+W (251947) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (251947) TELEMETRY: Desligado do broker MQTT/WS
+E (256977) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (256977) transport_base: Failed to open a new connection: 32772
+E (256977) mqtt_client: Error transport connect
+W (256987) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (256987) TELEMETRY: Desligado do broker MQTT/WS
+E (261997) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (261997) transport_base: Failed to open a new connection: 32772
+E (261997) mqtt_client: Error transport connect
+W (262007) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (262007) TELEMETRY: Desligado do broker MQTT/WS
+E (267027) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (267027) transport_base: Failed to open a new connection: 32772
+E (267027) mqtt_client: Error transport connect
+W (267027) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (267037) TELEMETRY: Desligado do broker MQTT/WS
+E (274567) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (274567) transport_base: Failed to open a new connection: 32772
+E (274567) mqtt_client: Error transport connect
+W (274577) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (274577) TELEMETRY: Desligado do broker MQTT/WS
+E (279587) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (279587) transport_base: Failed to open a new connection: 32772
+E (279597) mqtt_client: Error transport connect
+W (279597) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (279607) TELEMETRY: Desligado do broker MQTT/WS
+E (287157) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (287157) transport_base: Failed to open a new connection: 32772
+E (287167) mqtt_client: Error transport connect
+W (287167) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (287167) TELEMETRY: Desligado do broker MQTT/WS
+E (294737) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (294737) transport_base: Failed to open a new connection: 32772
+E (294737) mqtt_client: Error transport connect
+W (294747) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (294747) TELEMETRY: Desligado do broker MQTT/WS
+E (299757) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (299757) transport_base: Failed to open a new connection: 32772
+E (299757) mqtt_client: Error transport connect
+W (299767) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (299767) TELEMETRY: Desligado do broker MQTT/WS
+E (304777) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (304787) transport_base: Failed to open a new connection: 32772
+E (304787) mqtt_client: Error transport connect
+W (304787) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (304797) TELEMETRY: Desligado do broker MQTT/WS
+I (312357) TELEMETRY: Ligado ao broker MQTT/WS
+I (312417) TELEMETRY: Amostra seq=32207 confirmada (MQTT PUBACK, cartao, pendentes=304)
+I (312487) TELEMETRY: Amostra seq=32208 confirmada (MQTT PUBACK, cartao, pendentes=303)
+I (312597) TELEMETRY: Amostra seq=32209 confirmada (MQTT PUBACK, cartao, pendentes=302)
+I (312697) TELEMETRY: Amostra seq=32210 confirmada (MQTT PUBACK, cartao, pendentes=301)
+I (312787) TELEMETRY: Amostra seq=32211 confirmada (MQTT PUBACK, cartao, pendentes=300)
+I (312897) TELEMETRY: Amostra seq=32212 confirmada (MQTT PUBACK, cartao, pendentes=299)
+I (313007) TELEMETRY: Amostra seq=32213 confirmada (MQTT PUBACK, cartao, pendentes=298)
+I (313117) TELEMETRY: Amostra seq=32214 confirmada (MQTT PUBACK, cartao, pendentes=297)
+I (313207) TELEMETRY: Amostra seq=32215 confirmada (MQTT PUBACK, cartao, pendentes=296)
+I (313307) TELEMETRY: Amostra seq=32216 confirmada (MQTT PUBACK, cartao, pendentes=295)
+I (313417) TELEMETRY: Amostra seq=32217 confirmada (MQTT PUBACK, cartao, pendentes=295)
+I (313517) TELEMETRY: Amostra seq=32218 confirmada (MQTT PUBACK, cartao, pendentes=294)
+I (313617) TELEMETRY: Amostra seq=32219 confirmada (MQTT PUBACK, cartao, pendentes=293)
+I (313717) TELEMETRY: Amostra seq=32220 confirmada (MQTT PUBACK, cartao, pendentes=292)
+I (313837) TELEMETRY: Amostra seq=32221 confirmada (MQTT PUBACK, cartao, pendentes=291)
+I (313917) TELEMETRY: Amostra seq=32222 confirmada (MQTT PUBACK, cartao, pendentes=290)
+I (314017) TELEMETRY: Amostra seq=32223 confirmada (MQTT PUBACK, cartao, pendentes=289)
+I (314127) TELEMETRY: Amostra seq=32224 confirmada (MQTT PUBACK, cartao, pendentes=288)
+I (314227) TELEMETRY: Amostra seq=32225 confirmada (MQTT PUBACK, cartao, pendentes=287)
+I (314327) TELEMETRY: Amostra seq=32226 confirmada (MQTT PUBACK, cartao, pendentes=287)
+I (314437) TELEMETRY: Amostra seq=32227 confirmada (MQTT PUBACK, cartao, pendentes=286)
+I (314547) TELEMETRY: Amostra seq=32228 confirmada (MQTT PUBACK, cartao, pendentes=285)
+I (314647) TELEMETRY: Amostra seq=32229 confirmada (MQTT PUBACK, cartao, pendentes=284)
+I (314737) TELEMETRY: Amostra seq=32230 confirmada (MQTT PUBACK, cartao, pendentes=283)
+I (314847) TELEMETRY: Amostra seq=32231 confirmada (MQTT PUBACK, cartao, pendentes=282)
+I (314957) TELEMETRY: Amostra seq=32232 confirmada (MQTT PUBACK, cartao, pendentes=281)
+I (315047) TELEMETRY: Amostra seq=32233 confirmada (MQTT PUBACK, cartao, pendentes=280)
+I (315157) TELEMETRY: Amostra seq=32234 confirmada (MQTT PUBACK, cartao, pendentes=279)
+I (315247) TELEMETRY: Amostra seq=32235 confirmada (MQTT PUBACK, cartao, pendentes=278)
+I (315357) TELEMETRY: Amostra seq=32236 confirmada (MQTT PUBACK, cartao, pendentes=278)
+I (315467) TELEMETRY: Amostra seq=32237 confirmada (MQTT PUBACK, cartao, pendentes=277)
+I (315557) TELEMETRY: Amostra seq=32238 confirmada (MQTT PUBACK, cartao, pendentes=276)
+I (315677) TELEMETRY: Amostra seq=32239 confirmada (MQTT PUBACK, cartao, pendentes=275)
+I (315767) TELEMETRY: Amostra seq=32240 confirmada (MQTT PUBACK, cartao, pendentes=274)
+I (315867) TELEMETRY: Amostra seq=32241 confirmada (MQTT PUBACK, cartao, pendentes=273)
+I (315977) TELEMETRY: Amostra seq=32242 confirmada (MQTT PUBACK, cartao, pendentes=272)
+I (316077) TELEMETRY: Amostra seq=32243 confirmada (MQTT PUBACK, cartao, pendentes=271)
+I (316177) TELEMETRY: Amostra seq=32244 confirmada (MQTT PUBACK, cartao, pendentes=270)
+I (316287) TELEMETRY: Amostra seq=32245 confirmada (MQTT PUBACK, cartao, pendentes=269)
+I (316377) TELEMETRY: Amostra seq=32246 confirmada (MQTT PUBACK, cartao, pendentes=269)
+I (316477) TELEMETRY: Amostra seq=32247 confirmada (MQTT PUBACK, cartao, pendentes=268)
+I (316577) TELEMETRY: Amostra seq=32248 confirmada (MQTT PUBACK, cartao, pendentes=267)
+I (316687) TELEMETRY: Amostra seq=32249 confirmada (MQTT PUBACK, cartao, pendentes=266)
+I (316787) TELEMETRY: Amostra seq=32250 confirmada (MQTT PUBACK, cartao, pendentes=265)
+I (316897) TELEMETRY: Amostra seq=32251 confirmada (MQTT PUBACK, cartao, pendentes=264)
+I (316997) TELEMETRY: Amostra seq=32252 confirmada (MQTT PUBACK, cartao, pendentes=263)
+I (317097) TELEMETRY: Amostra seq=32253 confirmada (MQTT PUBACK, cartao, pendentes=262)
+I (317197) TELEMETRY: Amostra seq=32254 confirmada (MQTT PUBACK, cartao, pendentes=261)
+I (317307) TELEMETRY: Amostra seq=32255 confirmada (MQTT PUBACK, cartao, pendentes=260)
+I (317397) TELEMETRY: Amostra seq=32256 confirmada (MQTT PUBACK, cartao, pendentes=260)
+I (317507) TELEMETRY: Amostra seq=32257 confirmada (MQTT PUBACK, cartao, pendentes=259)
+I (317607) TELEMETRY: Amostra seq=32258 confirmada (MQTT PUBACK, cartao, pendentes=258)
+I (317717) TELEMETRY: Amostra seq=32259 confirmada (MQTT PUBACK, cartao, pendentes=257)
+I (317817) TELEMETRY: Amostra seq=32260 confirmada (MQTT PUBACK, cartao, pendentes=256)
+I (317917) TELEMETRY: Amostra seq=32261 confirmada (MQTT PUBACK, cartao, pendentes=255)
+I (318037) TELEMETRY: Amostra seq=32262 confirmada (MQTT PUBACK, cartao, pendentes=254)
+I (318127) TELEMETRY: Amostra seq=32263 confirmada (MQTT PUBACK, cartao, pendentes=253)
+I (318227) TELEMETRY: Amostra seq=32264 confirmada (MQTT PUBACK, cartao, pendentes=252)
+I (318327) TELEMETRY: Amostra seq=32265 confirmada (MQTT PUBACK, cartao, pendentes=252)
+I (318437) TELEMETRY: Amostra seq=32266 confirmada (MQTT PUBACK, cartao, pendentes=251)
+I (318527) TELEMETRY: Amostra seq=32267 confirmada (MQTT PUBACK, cartao, pendentes=250)
+I (318627) TELEMETRY: Amostra seq=32268 confirmada (MQTT PUBACK, cartao, pendentes=249)
+I (318737) TELEMETRY: Amostra seq=32269 confirmada (MQTT PUBACK, cartao, pendentes=248)
+I (318837) TELEMETRY: Amostra seq=32270 confirmada (MQTT PUBACK, cartao, pendentes=247)
+I (318947) TELEMETRY: Amostra seq=32271 confirmada (MQTT PUBACK, cartao, pendentes=246)
+I (319037) TELEMETRY: Amostra seq=32272 confirmada (MQTT PUBACK, cartao, pendentes=245)
+I (319147) TELEMETRY: Amostra seq=32273 confirmada (MQTT PUBACK, cartao, pendentes=244)
+I (319257) TELEMETRY: Amostra seq=32274 confirmada (MQTT PUBACK, cartao, pendentes=243)
+I (319357) TELEMETRY: Amostra seq=32275 confirmada (MQTT PUBACK, cartao, pendentes=243)
+I (319447) TELEMETRY: Amostra seq=32276 confirmada (MQTT PUBACK, cartao, pendentes=242)
+I (319557) TELEMETRY: Amostra seq=32277 confirmada (MQTT PUBACK, cartao, pendentes=241)
+I (319657) TELEMETRY: Amostra seq=32278 confirmada (MQTT PUBACK, cartao, pendentes=240)
+I (319767) TELEMETRY: Amostra seq=32279 confirmada (MQTT PUBACK, cartao, pendentes=239)
+I (319867) TELEMETRY: Amostra seq=32280 confirmada (MQTT PUBACK, cartao, pendentes=238)
+I (319967) TELEMETRY: Amostra seq=32281 confirmada (MQTT PUBACK, cartao, pendentes=237)
+I (320067) TELEMETRY: Amostra seq=32282 confirmada (MQTT PUBACK, cartao, pendentes=236)
+I (320177) TELEMETRY: Amostra seq=32283 confirmada (MQTT PUBACK, cartao, pendentes=235)
+I (320267) TELEMETRY: Amostra seq=32284 confirmada (MQTT PUBACK, cartao, pendentes=234)
+I (320377) TELEMETRY: Amostra seq=32285 confirmada (MQTT PUBACK, cartao, pendentes=234)
+I (320467) TELEMETRY: Amostra seq=32286 confirmada (MQTT PUBACK, cartao, pendentes=233)
+I (320587) TELEMETRY: Amostra seq=32287 confirmada (MQTT PUBACK, cartao, pendentes=232)
+I (320677) TELEMETRY: Amostra seq=32288 confirmada (MQTT PUBACK, cartao, pendentes=231)
+I (320787) TELEMETRY: Amostra seq=32289 confirmada (MQTT PUBACK, cartao, pendentes=230)
+I (320887) TELEMETRY: Amostra seq=32290 confirmada (MQTT PUBACK, cartao, pendentes=229)
+I (320987) TELEMETRY: Amostra seq=32291 confirmada (MQTT PUBACK, cartao, pendentes=228)
+I (321087) TELEMETRY: Amostra seq=32292 confirmada (MQTT PUBACK, cartao, pendentes=227)
+I (321187) TELEMETRY: Amostra seq=32293 confirmada (MQTT PUBACK, cartao, pendentes=226)
+I (321297) TELEMETRY: Amostra seq=32294 confirmada (MQTT PUBACK, cartao, pendentes=225)
+I (321397) TELEMETRY: Amostra seq=32295 confirmada (MQTT PUBACK, cartao, pendentes=225)
+I (321497) TELEMETRY: Amostra seq=32296 confirmada (MQTT PUBACK, cartao, pendentes=224)
+I (321607) TELEMETRY: Amostra seq=32297 confirmada (MQTT PUBACK, cartao, pendentes=223)
+I (321717) TELEMETRY: Amostra seq=32298 confirmada (MQTT PUBACK, cartao, pendentes=222)
+I (321817) TELEMETRY: Amostra seq=32299 confirmada (MQTT PUBACK, cartao, pendentes=221)
+I (321917) TELEMETRY: Amostra seq=32300 confirmada (MQTT PUBACK, cartao, pendentes=220)
+I (322007) TELEMETRY: Amostra seq=32301 confirmada (MQTT PUBACK, cartao, pendentes=219)
+I (322107) TELEMETRY: Amostra seq=32302 confirmada (MQTT PUBACK, cartao, pendentes=218)
+I (322217) TELEMETRY: Amostra seq=32303 confirmada (MQTT PUBACK, cartao, pendentes=217)
+I (322327) TELEMETRY: Amostra seq=32304 confirmada (MQTT PUBACK, cartao, pendentes=217)
+I (322427) TELEMETRY: Amostra seq=32305 confirmada (MQTT PUBACK, cartao, pendentes=216)
+I (322527) TELEMETRY: Amostra seq=32306 confirmada (MQTT PUBACK, cartao, pendentes=215)
+I (322627) TELEMETRY: Amostra seq=32307 confirmada (MQTT PUBACK, cartao, pendentes=214)
+I (322737) TELEMETRY: Amostra seq=32308 confirmada (MQTT PUBACK, cartao, pendentes=213)
+I (322827) TELEMETRY: Amostra seq=32309 confirmada (MQTT PUBACK, cartao, pendentes=212)
+I (322937) TELEMETRY: Amostra seq=32310 confirmada (MQTT PUBACK, cartao, pendentes=211)
+I (323037) TELEMETRY: Amostra seq=32311 confirmada (MQTT PUBACK, cartao, pendentes=210)
+I (323137) TELEMETRY: Amostra seq=32312 confirmada (MQTT PUBACK, cartao, pendentes=209)
+I (323247) TELEMETRY: Amostra seq=32313 confirmada (MQTT PUBACK, cartao, pendentes=208)
+I (323337) TELEMETRY: Amostra seq=32314 confirmada (MQTT PUBACK, cartao, pendentes=208)
+I (323477) TELEMETRY: Amostra seq=32315 confirmada (MQTT PUBACK, cartao, pendentes=207)
+I (323547) TELEMETRY: Amostra seq=32316 confirmada (MQTT PUBACK, cartao, pendentes=206)
+I (323647) TELEMETRY: Amostra seq=32317 confirmada (MQTT PUBACK, cartao, pendentes=205)
+I (323757) TELEMETRY: Amostra seq=32318 confirmada (MQTT PUBACK, cartao, pendentes=204)
+I (323857) TELEMETRY: Amostra seq=32319 confirmada (MQTT PUBACK, cartao, pendentes=203)
+I (323957) TELEMETRY: Amostra seq=32320 confirmada (MQTT PUBACK, cartao, pendentes=202)
+I (324077) TELEMETRY: Amostra seq=32321 confirmada (MQTT PUBACK, cartao, pendentes=201)
+I (324167) TELEMETRY: Amostra seq=32322 confirmada (MQTT PUBACK, cartao, pendentes=200)
+I (324257) TELEMETRY: Amostra seq=32323 confirmada (MQTT PUBACK, cartao, pendentes=199)
+I (324367) TELEMETRY: Amostra seq=32324 confirmada (MQTT PUBACK, cartao, pendentes=199)
+I (324467) TELEMETRY: Amostra seq=32325 confirmada (MQTT PUBACK, cartao, pendentes=198)
+I (324577) TELEMETRY: Amostra seq=32326 confirmada (MQTT PUBACK, cartao, pendentes=197)
+I (324687) TELEMETRY: Amostra seq=32327 confirmada (MQTT PUBACK, cartao, pendentes=196)
+I (324787) TELEMETRY: Amostra seq=32328 confirmada (MQTT PUBACK, cartao, pendentes=195)
+I (324877) TELEMETRY: Amostra seq=32329 confirmada (MQTT PUBACK, cartao, pendentes=194)
+I (324987) TELEMETRY: Amostra seq=32330 confirmada (MQTT PUBACK, cartao, pendentes=193)
+I (325087) TELEMETRY: Amostra seq=32331 confirmada (MQTT PUBACK, cartao, pendentes=192)
+I (325187) TELEMETRY: Amostra seq=32332 confirmada (MQTT PUBACK, cartao, pendentes=191)
+I (325297) TELEMETRY: Amostra seq=32333 confirmada (MQTT PUBACK, cartao, pendentes=190)
+I (325397) TELEMETRY: Amostra seq=32334 confirmada (MQTT PUBACK, cartao, pendentes=190)
+I (325487) TELEMETRY: Amostra seq=32335 confirmada (MQTT PUBACK, cartao, pendentes=189)
+I (325597) TELEMETRY: Amostra seq=32336 confirmada (MQTT PUBACK, cartao, pendentes=188)
+I (325697) TELEMETRY: Amostra seq=32337 confirmada (MQTT PUBACK, cartao, pendentes=187)
+I (325797) TELEMETRY: Amostra seq=32338 confirmada (MQTT PUBACK, cartao, pendentes=186)
+I (325897) TELEMETRY: Amostra seq=32339 confirmada (MQTT PUBACK, cartao, pendentes=185)
+I (325997) TELEMETRY: Amostra seq=32340 confirmada (MQTT PUBACK, cartao, pendentes=184)
+I (326107) TELEMETRY: Amostra seq=32341 confirmada (MQTT PUBACK, cartao, pendentes=183)
+I (326207) TELEMETRY: Amostra seq=32342 confirmada (MQTT PUBACK, cartao, pendentes=182)
+I (326307) TELEMETRY: Amostra seq=32343 confirmada (MQTT PUBACK, cartao, pendentes=181)
+I (326417) TELEMETRY: Amostra seq=32344 confirmada (MQTT PUBACK, cartao, pendentes=181)
+I (326527) TELEMETRY: Amostra seq=32345 confirmada (MQTT PUBACK, cartao, pendentes=180)
+I (326617) TELEMETRY: Amostra seq=32346 confirmada (MQTT PUBACK, cartao, pendentes=179)
+I (326717) TELEMETRY: Amostra seq=32347 confirmada (MQTT PUBACK, cartao, pendentes=178)
+I (326827) TELEMETRY: Amostra seq=32348 confirmada (MQTT PUBACK, cartao, pendentes=177)
+I (326937) TELEMETRY: Amostra seq=32349 confirmada (MQTT PUBACK, cartao, pendentes=176)
+I (327037) TELEMETRY: Amostra seq=32350 confirmada (MQTT PUBACK, cartao, pendentes=175)
+I (327127) TELEMETRY: Amostra seq=32351 confirmada (MQTT PUBACK, cartao, pendentes=174)
+I (327227) TELEMETRY: Amostra seq=32352 confirmada (MQTT PUBACK, cartao, pendentes=173)
+I (327347) TELEMETRY: Amostra seq=32353 confirmada (MQTT PUBACK, cartao, pendentes=173)
+I (327437) TELEMETRY: Amostra seq=32354 confirmada (MQTT PUBACK, cartao, pendentes=172)
+I (327537) TELEMETRY: Amostra seq=32355 confirmada (MQTT PUBACK, cartao, pendentes=171)
+I (327637) TELEMETRY: Amostra seq=32356 confirmada (MQTT PUBACK, cartao, pendentes=170)
+I (327747) TELEMETRY: Amostra seq=32357 confirmada (MQTT PUBACK, cartao, pendentes=169)
+I (327847) TELEMETRY: Amostra seq=32358 confirmada (MQTT PUBACK, cartao, pendentes=168)
+I (327947) TELEMETRY: Amostra seq=32359 confirmada (MQTT PUBACK, cartao, pendentes=167)
+I (328057) TELEMETRY: Amostra seq=32360 confirmada (MQTT PUBACK, cartao, pendentes=166)
+I (328167) TELEMETRY: Amostra seq=32361 confirmada (MQTT PUBACK, cartao, pendentes=165)
+I (328257) TELEMETRY: Amostra seq=32362 confirmada (MQTT PUBACK, cartao, pendentes=164)
+I (328357) TELEMETRY: Amostra seq=32363 confirmada (MQTT PUBACK, cartao, pendentes=164)
+I (328457) TELEMETRY: Amostra seq=32364 confirmada (MQTT PUBACK, cartao, pendentes=163)
+I (328577) TELEMETRY: Amostra seq=32365 confirmada (MQTT PUBACK, cartao, pendentes=162)
+I (328667) TELEMETRY: Amostra seq=32366 confirmada (MQTT PUBACK, cartao, pendentes=161)
+I (328777) TELEMETRY: Amostra seq=32367 confirmada (MQTT PUBACK, cartao, pendentes=160)
+I (328867) TELEMETRY: Amostra seq=32368 confirmada (MQTT PUBACK, cartao, pendentes=159)
+I (328977) TELEMETRY: Amostra seq=32369 confirmada (MQTT PUBACK, cartao, pendentes=158)
+I (329077) TELEMETRY: Amostra seq=32370 confirmada (MQTT PUBACK, cartao, pendentes=157)
+I (329177) TELEMETRY: Amostra seq=32371 confirmada (MQTT PUBACK, cartao, pendentes=156)
+I (329277) TELEMETRY: Amostra seq=32372 confirmada (MQTT PUBACK, cartao, pendentes=155)
+I (329377) TELEMETRY: Amostra seq=32373 confirmada (MQTT PUBACK, cartao, pendentes=155)
+I (329487) TELEMETRY: Amostra seq=32374 confirmada (MQTT PUBACK, cartao, pendentes=154)
+I (329587) TELEMETRY: Amostra seq=32375 confirmada (MQTT PUBACK, cartao, pendentes=153)
+I (329697) TELEMETRY: Amostra seq=32376 confirmada (MQTT PUBACK, cartao, pendentes=152)
+I (329797) TELEMETRY: Amostra seq=32377 confirmada (MQTT PUBACK, cartao, pendentes=151)
+I (329897) TELEMETRY: Amostra seq=32378 confirmada (MQTT PUBACK, cartao, pendentes=150)
+I (330007) TELEMETRY: Amostra seq=32379 confirmada (MQTT PUBACK, cartao, pendentes=149)
+I (330107) TELEMETRY: Amostra seq=32380 confirmada (MQTT PUBACK, cartao, pendentes=148)
+I (330197) TELEMETRY: Amostra seq=32381 confirmada (MQTT PUBACK, cartao, pendentes=147)
+I (330317) TELEMETRY: Amostra seq=32382 confirmada (MQTT PUBACK, cartao, pendentes=146)
+I (330417) TELEMETRY: Amostra seq=32383 confirmada (MQTT PUBACK, cartao, pendentes=146)
+I (330517) TELEMETRY: Amostra seq=32384 confirmada (MQTT PUBACK, cartao, pendentes=145)
+I (330617) TELEMETRY: Amostra seq=32385 confirmada (MQTT PUBACK, cartao, pendentes=144)
+I (330707) TELEMETRY: Amostra seq=32386 confirmada (MQTT PUBACK, cartao, pendentes=143)
+I (330827) TELEMETRY: Amostra seq=32387 confirmada (MQTT PUBACK, cartao, pendentes=142)
+I (330927) TELEMETRY: Amostra seq=32388 confirmada (MQTT PUBACK, cartao, pendentes=141)
+I (331017) TELEMETRY: Amostra seq=32389 confirmada (MQTT PUBACK, cartao, pendentes=140)
+I (331117) TELEMETRY: Amostra seq=32390 confirmada (MQTT PUBACK, cartao, pendentes=139)
+I (331237) TELEMETRY: Amostra seq=32391 confirmada (MQTT PUBACK, cartao, pendentes=138)
+I (331327) TELEMETRY: Amostra seq=32392 confirmada (MQTT PUBACK, cartao, pendentes=138)
+I (331437) TELEMETRY: Amostra seq=32393 confirmada (MQTT PUBACK, cartao, pendentes=137)
+I (331537) TELEMETRY: Amostra seq=32394 confirmada (MQTT PUBACK, cartao, pendentes=136)
+I (331637) TELEMETRY: Amostra seq=32395 confirmada (MQTT PUBACK, cartao, pendentes=135)
+I (331737) TELEMETRY: Amostra seq=32396 confirmada (MQTT PUBACK, cartao, pendentes=134)
+I (331847) TELEMETRY: Amostra seq=32397 confirmada (MQTT PUBACK, cartao, pendentes=133)
+I (331937) TELEMETRY: Amostra seq=32398 confirmada (MQTT PUBACK, cartao, pendentes=132)
+I (332057) TELEMETRY: Amostra seq=32399 confirmada (MQTT PUBACK, cartao, pendentes=131)
+I (332147) TELEMETRY: Amostra seq=32400 confirmada (MQTT PUBACK, cartao, pendentes=130)
+I (332247) TELEMETRY: Amostra seq=32401 confirmada (MQTT PUBACK, cartao, pendentes=129)
+I (332357) TELEMETRY: Amostra seq=32402 confirmada (MQTT PUBACK, cartao, pendentes=129)
+I (332457) TELEMETRY: Amostra seq=32403 confirmada (MQTT PUBACK, cartao, pendentes=128)
+I (332577) TELEMETRY: Amostra seq=32404 confirmada (MQTT PUBACK, cartao, pendentes=127)
+I (332657) TELEMETRY: Amostra seq=32405 confirmada (MQTT PUBACK, cartao, pendentes=126)
+I (332767) TELEMETRY: Amostra seq=32406 confirmada (MQTT PUBACK, cartao, pendentes=125)
+I (332867) TELEMETRY: Amostra seq=32407 confirmada (MQTT PUBACK, cartao, pendentes=124)
+I (332967) TELEMETRY: Amostra seq=32408 confirmada (MQTT PUBACK, cartao, pendentes=123)
+I (333067) TELEMETRY: Amostra seq=32409 confirmada (MQTT PUBACK, cartao, pendentes=122)
+I (333177) TELEMETRY: Amostra seq=32410 confirmada (MQTT PUBACK, cartao, pendentes=121)
+I (333277) TELEMETRY: Amostra seq=32411 confirmada (MQTT PUBACK, cartao, pendentes=120)
+I (333377) TELEMETRY: Amostra seq=32412 confirmada (MQTT PUBACK, cartao, pendentes=120)
+I (333477) TELEMETRY: Amostra seq=32413 confirmada (MQTT PUBACK, cartao, pendentes=119)
+I (333587) TELEMETRY: Amostra seq=32414 confirmada (MQTT PUBACK, cartao, pendentes=118)
+I (333687) TELEMETRY: Amostra seq=32415 confirmada (MQTT PUBACK, cartao, pendentes=117)
+I (333787) TELEMETRY: Amostra seq=32416 confirmada (MQTT PUBACK, cartao, pendentes=116)
+I (333897) TELEMETRY: Amostra seq=32417 confirmada (MQTT PUBACK, cartao, pendentes=115)
+I (333987) TELEMETRY: Amostra seq=32418 confirmada (MQTT PUBACK, cartao, pendentes=114)
+I (334097) TELEMETRY: Amostra seq=32419 confirmada (MQTT PUBACK, cartao, pendentes=113)
+I (334197) TELEMETRY: Amostra seq=32420 confirmada (MQTT PUBACK, cartao, pendentes=112)
+I (334307) TELEMETRY: Amostra seq=32421 confirmada (MQTT PUBACK, cartao, pendentes=111)
+I (334407) TELEMETRY: Amostra seq=32422 confirmada (MQTT PUBACK, cartao, pendentes=111)
+I (334497) TELEMETRY: Amostra seq=32423 confirmada (MQTT PUBACK, cartao, pendentes=110)
+I (334607) TELEMETRY: Amostra seq=32424 confirmada (MQTT PUBACK, cartao, pendentes=109)
+I (334707) TELEMETRY: Amostra seq=32425 confirmada (MQTT PUBACK, cartao, pendentes=108)
+I (334807) TELEMETRY: Amostra seq=32426 confirmada (MQTT PUBACK, cartao, pendentes=107)
+I (334917) TELEMETRY: Amostra seq=32427 confirmada (MQTT PUBACK, cartao, pendentes=106)
+I (335007) TELEMETRY: Amostra seq=32428 confirmada (MQTT PUBACK, cartao, pendentes=105)
+I (335117) TELEMETRY: Amostra seq=32429 confirmada (MQTT PUBACK, cartao, pendentes=104)
+I (335217) TELEMETRY: Amostra seq=32430 confirmada (MQTT PUBACK, cartao, pendentes=103)
+I (335327) TELEMETRY: Amostra seq=32431 confirmada (MQTT PUBACK, cartao, pendentes=103)
+I (335427) TELEMETRY: Amostra seq=32432 confirmada (MQTT PUBACK, cartao, pendentes=102)
+I (335527) TELEMETRY: Amostra seq=32433 confirmada (MQTT PUBACK, cartao, pendentes=101)
+I (335627) TELEMETRY: Amostra seq=32434 confirmada (MQTT PUBACK, cartao, pendentes=100)
+I (335727) TELEMETRY: Amostra seq=32435 confirmada (MQTT PUBACK, cartao, pendentes=99)
+I (335847) TELEMETRY: Amostra seq=32436 confirmada (MQTT PUBACK, cartao, pendentes=98)
+I (335947) TELEMETRY: Amostra seq=32437 confirmada (MQTT PUBACK, cartao, pendentes=97)
+I (336037) TELEMETRY: Amostra seq=32438 confirmada (MQTT PUBACK, cartao, pendentes=96)
+I (336137) TELEMETRY: Amostra seq=32439 confirmada (MQTT PUBACK, cartao, pendentes=95)
+I (336247) TELEMETRY: Amostra seq=32440 confirmada (MQTT PUBACK, cartao, pendentes=94)
+I (336347) TELEMETRY: Amostra seq=32441 confirmada (MQTT PUBACK, cartao, pendentes=94)
+I (336457) TELEMETRY: Amostra seq=32442 confirmada (MQTT PUBACK, cartao, pendentes=93)
+I (336547) TELEMETRY: Amostra seq=32443 confirmada (MQTT PUBACK, cartao, pendentes=92)
+I (336657) TELEMETRY: Amostra seq=32444 confirmada (MQTT PUBACK, cartao, pendentes=91)
+I (336767) TELEMETRY: Amostra seq=32445 confirmada (MQTT PUBACK, cartao, pendentes=90)
+I (336857) TELEMETRY: Amostra seq=32446 confirmada (MQTT PUBACK, cartao, pendentes=89)
+I (336967) TELEMETRY: Amostra seq=32447 confirmada (MQTT PUBACK, cartao, pendentes=88)
+I (337067) TELEMETRY: Amostra seq=32448 confirmada (MQTT PUBACK, cartao, pendentes=87)
+I (337167) TELEMETRY: Amostra seq=32449 confirmada (MQTT PUBACK, cartao, pendentes=86)
+I (337267) TELEMETRY: Amostra seq=32450 confirmada (MQTT PUBACK, cartao, pendentes=85)
+I (337377) TELEMETRY: Amostra seq=32451 confirmada (MQTT PUBACK, cartao, pendentes=85)
+I (337477) TELEMETRY: Amostra seq=32452 confirmada (MQTT PUBACK, cartao, pendentes=84)
+I (337587) TELEMETRY: Amostra seq=32453 confirmada (MQTT PUBACK, cartao, pendentes=83)
+I (337677) TELEMETRY: Amostra seq=32454 confirmada (MQTT PUBACK, cartao, pendentes=82)
+I (337777) TELEMETRY: Amostra seq=32455 confirmada (MQTT PUBACK, cartao, pendentes=81)
+I (337887) TELEMETRY: Amostra seq=32456 confirmada (MQTT PUBACK, cartao, pendentes=80)
+I (337987) TELEMETRY: Amostra seq=32457 confirmada (MQTT PUBACK, cartao, pendentes=79)
+I (338097) TELEMETRY: Amostra seq=32458 confirmada (MQTT PUBACK, cartao, pendentes=78)
+I (338187) TELEMETRY: Amostra seq=32459 confirmada (MQTT PUBACK, cartao, pendentes=77)
+I (338287) TELEMETRY: Amostra seq=32460 confirmada (MQTT PUBACK, cartao, pendentes=76)
+I (338407) TELEMETRY: Amostra seq=32461 confirmada (MQTT PUBACK, cartao, pendentes=76)
+I (338507) TELEMETRY: Amostra seq=32462 confirmada (MQTT PUBACK, cartao, pendentes=75)
+I (338597) TELEMETRY: Amostra seq=32463 confirmada (MQTT PUBACK, cartao, pendentes=74)
+I (338697) TELEMETRY: Amostra seq=32464 confirmada (MQTT PUBACK, cartao, pendentes=73)
+I (338817) TELEMETRY: Amostra seq=32465 confirmada (MQTT PUBACK, cartao, pendentes=72)
+I (338907) TELEMETRY: Amostra seq=32466 confirmada (MQTT PUBACK, cartao, pendentes=71)
+I (339017) TELEMETRY: Amostra seq=32467 confirmada (MQTT PUBACK, cartao, pendentes=70)
+I (339107) TELEMETRY: Amostra seq=32468 confirmada (MQTT PUBACK, cartao, pendentes=69)
+I (339217) TELEMETRY: Amostra seq=32469 confirmada (MQTT PUBACK, cartao, pendentes=68)
+I (339327) TELEMETRY: Amostra seq=32470 confirmada (MQTT PUBACK, cartao, pendentes=68)
+I (339417) TELEMETRY: Amostra seq=32471 confirmada (MQTT PUBACK, cartao, pendentes=67)
+I (339517) TELEMETRY: Amostra seq=32472 confirmada (MQTT PUBACK, cartao, pendentes=66)
+I (339617) TELEMETRY: Amostra seq=32473 confirmada (MQTT PUBACK, cartao, pendentes=65)
+I (339727) TELEMETRY: Amostra seq=32474 confirmada (MQTT PUBACK, cartao, pendentes=64)
+I (339837) TELEMETRY: Amostra seq=32475 confirmada (MQTT PUBACK, cartao, pendentes=63)
+I (339937) TELEMETRY: Amostra seq=32476 confirmada (MQTT PUBACK, cartao, pendentes=62)
+I (340027) TELEMETRY: Amostra seq=32477 confirmada (MQTT PUBACK, cartao, pendentes=61)
+I (340137) TELEMETRY: Amostra seq=32478 confirmada (MQTT PUBACK, cartao, pendentes=60)
+I (340237) TELEMETRY: Amostra seq=32479 confirmada (MQTT PUBACK, cartao, pendentes=59)
+I (340347) TELEMETRY: Amostra seq=32480 confirmada (MQTT PUBACK, cartao, pendentes=59)
+I (340447) TELEMETRY: Amostra seq=32481 confirmada (MQTT PUBACK, cartao, pendentes=58)
+I (340557) TELEMETRY: Amostra seq=32482 confirmada (MQTT PUBACK, cartao, pendentes=57)
+I (340657) TELEMETRY: Amostra seq=32483 confirmada (MQTT PUBACK, cartao, pendentes=56)
+I (340757) TELEMETRY: Amostra seq=32484 confirmada (MQTT PUBACK, cartao, pendentes=55)
+I (340857) TELEMETRY: Amostra seq=32485 confirmada (MQTT PUBACK, cartao, pendentes=54)
+I (340957) TELEMETRY: Amostra seq=32486 confirmada (MQTT PUBACK, cartao, pendentes=53)
+I (341067) TELEMETRY: Amostra seq=32487 confirmada (MQTT PUBACK, cartao, pendentes=52)
+I (341157) TELEMETRY: Amostra seq=32488 confirmada (MQTT PUBACK, cartao, pendentes=51)
+I (341257) TELEMETRY: Amostra seq=32489 confirmada (MQTT PUBACK, cartao, pendentes=50)
+I (341377) TELEMETRY: Amostra seq=32490 confirmada (MQTT PUBACK, cartao, pendentes=50)
+I (341467) TELEMETRY: Amostra seq=32491 confirmada (MQTT PUBACK, cartao, pendentes=49)
+I (341567) TELEMETRY: Amostra seq=32492 confirmada (MQTT PUBACK, cartao, pendentes=48)
+I (341667) TELEMETRY: Amostra seq=32493 confirmada (MQTT PUBACK, cartao, pendentes=47)
+I (341777) TELEMETRY: Amostra seq=32494 confirmada (MQTT PUBACK, cartao, pendentes=46)
+I (341877) TELEMETRY: Amostra seq=32495 confirmada (MQTT PUBACK, cartao, pendentes=45)
+I (341987) TELEMETRY: Amostra seq=32496 confirmada (MQTT PUBACK, cartao, pendentes=44)
+I (342087) TELEMETRY: Amostra seq=32497 confirmada (MQTT PUBACK, cartao, pendentes=43)
+I (342177) TELEMETRY: Amostra seq=32498 confirmada (MQTT PUBACK, cartao, pendentes=42)
+I (342287) TELEMETRY: Amostra seq=32499 confirmada (MQTT PUBACK, cartao, pendentes=41)
+I (342387) TELEMETRY: Amostra seq=32500 confirmada (MQTT PUBACK, cartao, pendentes=41)
+I (342487) TELEMETRY: Amostra seq=32501 confirmada (MQTT PUBACK, cartao, pendentes=40)
+I (342597) TELEMETRY: Amostra seq=32502 confirmada (MQTT PUBACK, cartao, pendentes=39)
+I (342707) TELEMETRY: Amostra seq=32503 confirmada (MQTT PUBACK, cartao, pendentes=38)
+I (342807) TELEMETRY: Amostra seq=32504 confirmada (MQTT PUBACK, cartao, pendentes=37)
+I (342897) TELEMETRY: Amostra seq=32505 confirmada (MQTT PUBACK, cartao, pendentes=36)
+I (342997) TELEMETRY: Amostra seq=32506 confirmada (MQTT PUBACK, cartao, pendentes=35)
+I (343117) TELEMETRY: Amostra seq=32507 confirmada (MQTT PUBACK, cartao, pendentes=34)
+I (343207) TELEMETRY: Amostra seq=32508 confirmada (MQTT PUBACK, cartao, pendentes=33)
+I (343317) TELEMETRY: Amostra seq=32509 confirmada (MQTT PUBACK, cartao, pendentes=32)
+I (343407) TELEMETRY: Amostra seq=32510 confirmada (MQTT PUBACK, cartao, pendentes=32)
+I (343517) TELEMETRY: Amostra seq=32511 confirmada (MQTT PUBACK, cartao, pendentes=31)
+I (343617) TELEMETRY: Amostra seq=32512 confirmada (MQTT PUBACK, cartao, pendentes=30)
+I (343717) TELEMETRY: Amostra seq=32513 confirmada (MQTT PUBACK, cartao, pendentes=29)
+I (343827) TELEMETRY: Amostra seq=32514 confirmada (MQTT PUBACK, cartao, pendentes=28)
+I (343917) TELEMETRY: Amostra seq=32515 confirmada (MQTT PUBACK, cartao, pendentes=27)
+I (344027) TELEMETRY: Amostra seq=32516 confirmada (MQTT PUBACK, cartao, pendentes=26)
+I (344127) TELEMETRY: Amostra seq=32517 confirmada (MQTT PUBACK, cartao, pendentes=25)
+I (344227) TELEMETRY: Amostra seq=32518 confirmada (MQTT PUBACK, cartao, pendentes=24)
+I (344347) TELEMETRY: Amostra seq=32519 confirmada (MQTT PUBACK, cartao, pendentes=24)
+I (344447) TELEMETRY: Amostra seq=32520 confirmada (MQTT PUBACK, cartao, pendentes=23)
+I (344547) TELEMETRY: Amostra seq=32521 confirmada (MQTT PUBACK, cartao, pendentes=22)
+I (344647) TELEMETRY: Amostra seq=32522 confirmada (MQTT PUBACK, cartao, pendentes=21)
+I (344747) TELEMETRY: Amostra seq=32523 confirmada (MQTT PUBACK, cartao, pendentes=20)
+I (344857) TELEMETRY: Amostra seq=32524 confirmada (MQTT PUBACK, cartao, pendentes=19)
+I (344947) TELEMETRY: Amostra seq=32525 confirmada (MQTT PUBACK, cartao, pendentes=18)
+I (345057) TELEMETRY: Amostra seq=32526 confirmada (MQTT PUBACK, cartao, pendentes=17)
+I (345157) TELEMETRY: Amostra seq=32527 confirmada (MQTT PUBACK, cartao, pendentes=16)
+I (345257) TELEMETRY: Amostra seq=32528 confirmada (MQTT PUBACK, cartao, pendentes=15)
+I (345367) TELEMETRY: Amostra seq=32529 confirmada (MQTT PUBACK, cartao, pendentes=15)
+I (345467) TELEMETRY: Amostra seq=32530 confirmada (MQTT PUBACK, cartao, pendentes=14)
+I (345557) TELEMETRY: Amostra seq=32531 confirmada (MQTT PUBACK, cartao, pendentes=13)
+I (345657) TELEMETRY: Amostra seq=32532 confirmada (MQTT PUBACK, cartao, pendentes=12)
+I (345777) TELEMETRY: Amostra seq=32533 confirmada (MQTT PUBACK, cartao, pendentes=11)
+I (345867) TELEMETRY: Amostra seq=32534 confirmada (MQTT PUBACK, cartao, pendentes=10)
+I (345977) TELEMETRY: Amostra seq=32535 confirmada (MQTT PUBACK, cartao, pendentes=9)
+I (346067) TELEMETRY: Amostra seq=32536 confirmada (MQTT PUBACK, cartao, pendentes=8)
+I (346187) TELEMETRY: Amostra seq=32537 confirmada (MQTT PUBACK, cartao, pendentes=7)
+I (346287) TELEMETRY: Amostra seq=32538 confirmada (MQTT PUBACK, cartao, pendentes=6)
+I (346387) TELEMETRY: Amostra seq=32539 confirmada (MQTT PUBACK, cartao, pendentes=6)
+I (346487) TELEMETRY: Amostra seq=32540 confirmada (MQTT PUBACK, cartao, pendentes=5)
+I (346597) TELEMETRY: Amostra seq=32541 confirmada (MQTT PUBACK, cartao, pendentes=4)
+I (346687) TELEMETRY: Amostra seq=32542 confirmada (MQTT PUBACK, cartao, pendentes=3)
+I (346787) TELEMETRY: Amostra seq=32543 confirmada (MQTT PUBACK, cartao, pendentes=2)
+I (346897) TELEMETRY: Amostra seq=32544 confirmada (MQTT PUBACK, cartao, pendentes=1)
+I (346997) TELEMETRY: Amostra seq=32545 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (347337) TELEMETRY: Amostra seq=32546 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (348337) TELEMETRY: Amostra seq=32547 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (349357) TELEMETRY: Amostra seq=32548 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (350387) TELEMETRY: Amostra seq=32549 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (351407) TELEMETRY: Amostra seq=32550 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (352337) TELEMETRY: Amostra seq=32551 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (353347) TELEMETRY: Amostra seq=32552 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (354377) TELEMETRY: Amostra seq=32553 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (355397) TELEMETRY: Amostra seq=32554 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (356337) TELEMETRY: Amostra seq=32555 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (357347) TELEMETRY: Amostra seq=32556 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (358367) TELEMETRY: Amostra seq=32557 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (359387) TELEMETRY: Amostra seq=32558 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (360347) TELEMETRY: Amostra seq=32559 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (361337) TELEMETRY: Amostra seq=32560 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (362357) TELEMETRY: Amostra seq=32561 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (363397) TELEMETRY: Amostra seq=32562 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (364337) TELEMETRY: Amostra seq=32563 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (365337) TELEMETRY: Amostra seq=32564 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (366357) TELEMETRY: Amostra seq=32565 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (367377) TELEMETRY: Amostra seq=32566 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (368407) TELEMETRY: Amostra seq=32567 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (369337) TELEMETRY: Amostra seq=32568 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (370347) TELEMETRY: Amostra seq=32569 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (371367) TELEMETRY: Amostra seq=32570 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (372397) TELEMETRY: Amostra seq=32571 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (373337) TELEMETRY: Amostra seq=32572 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (374337) TELEMETRY: Amostra seq=32573 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (375367) TELEMETRY: Amostra seq=32574 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (376397) TELEMETRY: Amostra seq=32575 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (377337) TELEMETRY: Amostra seq=32576 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (378337) TELEMETRY: Amostra seq=32577 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (379367) TELEMETRY: Amostra seq=32578 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (380387) TELEMETRY: Amostra seq=32579 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (381407) TELEMETRY: Amostra seq=32580 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (382337) TELEMETRY: Amostra seq=32581 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (383357) TELEMETRY: Amostra seq=32582 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (384377) TELEMETRY: Amostra seq=32583 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (385407) TELEMETRY: Amostra seq=32584 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (386347) TELEMETRY: Amostra seq=32585 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (387337) TELEMETRY: Amostra seq=32586 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (388377) TELEMETRY: Amostra seq=32587 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (389397) TELEMETRY: Amostra seq=32588 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (390347) TELEMETRY: Amostra seq=32589 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (391337) TELEMETRY: Amostra seq=32590 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (392367) TELEMETRY: Amostra seq=32591 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (393387) TELEMETRY: Amostra seq=32592 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (394337) TELEMETRY: Amostra seq=32593 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (395357) TELEMETRY: Amostra seq=32594 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (396367) TELEMETRY: Amostra seq=32595 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (397377) TELEMETRY: Amostra seq=32596 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (398407) TELEMETRY: Amostra seq=32597 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (399337) TELEMETRY: Amostra seq=32598 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (400347) TELEMETRY: Amostra seq=32599 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (401407) TELEMETRY: Amostra seq=32600 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (402407) TELEMETRY: Amostra seq=32601 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (403337) TELEMETRY: Amostra seq=32602 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (404357) TELEMETRY: Amostra seq=32603 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (405377) TELEMETRY: Amostra seq=32604 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (406397) TELEMETRY: Amostra seq=32605 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (407337) TELEMETRY: Amostra seq=32606 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (408337) TELEMETRY: Amostra seq=32607 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (409367) TELEMETRY: Amostra seq=32608 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (410377) TELEMETRY: Amostra seq=32609 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (411337) TELEMETRY: Amostra seq=32610 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (412337) TELEMETRY: Amostra seq=32611 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (413347) TELEMETRY: Amostra seq=32612 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (414387) TELEMETRY: Amostra seq=32613 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (415337) TELEMETRY: Amostra seq=32614 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (416337) TELEMETRY: Amostra seq=32615 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (417347) TELEMETRY: Amostra seq=32616 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (418397) TELEMETRY: Amostra seq=32617 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (419507) TELEMETRY: Amostra seq=32618 confirmada (MQTT PUBACK, cartao, pendentes=0)

@@ -1,0 +1,23 @@
+{"format_version":2,"sample_version":1,"seq":33353,"timestamp_ms":353759,"boot_id":7585,"utc":"2026-12-07T18:20:57Z","temperature_c":19.17,"humidity_pct":61.82,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33354,"timestamp_ms":354759,"boot_id":7585,"utc":"2026-12-07T18:20:58Z","temperature_c":19.19,"humidity_pct":61.83,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33355,"timestamp_ms":355759,"boot_id":7585,"utc":"2026-12-07T18:20:59Z","temperature_c":19.18,"humidity_pct":61.85,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33356,"timestamp_ms":356759,"boot_id":7585,"utc":"2026-12-07T18:21:00Z","temperature_c":19.18,"humidity_pct":61.86,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33357,"timestamp_ms":357759,"boot_id":7585,"utc":"2026-12-07T18:21:01Z","temperature_c":19.17,"humidity_pct":61.83,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33358,"timestamp_ms":358759,"boot_id":7585,"utc":"2026-12-07T18:21:02Z","temperature_c":19.18,"humidity_pct":61.81,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33359,"timestamp_ms":359759,"boot_id":7585,"utc":"2026-12-07T18:21:03Z","temperature_c":19.17,"humidity_pct":61.84,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33360,"timestamp_ms":360759,"boot_id":7585,"utc":"2026-12-07T18:21:04Z","temperature_c":19.18,"humidity_pct":61.81,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33361,"timestamp_ms":361759,"boot_id":7585,"utc":"2026-12-07T18:21:05Z","temperature_c":19.16,"humidity_pct":61.83,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33362,"timestamp_ms":362759,"boot_id":7585,"utc":"2026-12-07T18:21:06Z","temperature_c":19.18,"humidity_pct":61.82,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33363,"timestamp_ms":363759,"boot_id":7585,"utc":"2026-12-07T18:21:07Z","temperature_c":19.18,"humidity_pct":61.84,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33364,"timestamp_ms":364759,"boot_id":7585,"utc":"2026-12-07T18:21:08Z","temperature_c":19.16,"humidity_pct":61.87,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33365,"timestamp_ms":365759,"boot_id":7585,"utc":"2026-12-07T18:21:09Z","temperature_c":19.17,"humidity_pct":61.86,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33366,"timestamp_ms":366759,"boot_id":7585,"utc":"2026-12-07T18:21:10Z","temperature_c":19.18,"humidity_pct":61.84,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33367,"timestamp_ms":367759,"boot_id":7585,"utc":"2026-12-07T18:21:11Z","temperature_c":19.19,"humidity_pct":61.86,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33368,"timestamp_ms":368759,"boot_id":7585,"utc":"2026-12-07T18:21:12Z","temperature_c":19.18,"humidity_pct":61.85,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33369,"timestamp_ms":369759,"boot_id":7585,"utc":"2026-12-07T18:21:13Z","temperature_c":19.21,"humidity_pct":61.81,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33370,"timestamp_ms":370759,"boot_id":7585,"utc":"2026-12-07T18:21:14Z","temperature_c":19.17,"humidity_pct":61.82,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33371,"timestamp_ms":371759,"boot_id":7585,"utc":"2026-12-07T18:21:15Z","temperature_c":19.18,"humidity_pct":61.83,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33372,"timestamp_ms":372759,"boot_id":7585,"utc":"2026-12-07T18:21:16Z","temperature_c":19.2,"humidity_pct":61.81,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33373,"timestamp_ms":373759,"boot_id":7585,"utc":"2026-12-07T18:21:17Z","temperature_c":19.19,"humidity_pct":61.82,"battery_pct":100,"sensor_status":0,"pending":1}
+{"format_version":2,"sample_version":1,"seq":33374,"timestamp_ms":374759,"boot_id":7585,"utc":"2026-12-07T18:21:18Z","temperature_c":19.2,"humidity_pct":61.79,"battery_pct":100,"sensor_status":0,"pending":1}
+Timed out

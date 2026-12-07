@@ -383,7 +383,7 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 ## Bloco P — Noite sem supervisão: arranques a frio, consumo da v2 e resistência (semana 8, executado pelo Tiago)
 **Para quê:** ver o nó a trabalhar sozinho, alimentado pelo PPK2: quanto demora a publicar depois de um arranque a frio, quanto gasta a v2 antes da gestão de energia e se aguenta horas sem reiniciar nem perder amostras.
 **Montagem (MP):** a MO do bloco O. PPK2 em modo source meter a 5,0 V no pino 5V, **USB da placa desligado** (com o USB ligado o corte do PPK2 não desliga a placa: a primeira tentativa da noite foi anulada por isso), firmware do master (f03e2c1, sem `ECONODE_TEST_POWERCUT`), período de 60 s, broker do PC em 192.168.1.207:1883.
-**Montagem com condensadores (07/12, tarde):** a MP com 4 × 100 µF eletrolíticos e 3 × 10 µF em paralelo entre o 5V e o GND da placa, cerca de 430 µF no total. Resultado no Q.8.
+**Montagem com condensadores (07/12, tarde):** a MP com 4 × 100 µF eletrolíticos e 3 × 10 µF em paralelo entre o 5V e o GND da placa, cerca de 430 µF no total. Resultado no Q.8. **Depois do Q.8 o Tiago tirou todos os condensadores (eletrolíticos e cerâmicos): a montagem do PPK2 voltou à da referência v1 (MP sem nada no 5V).**
 
 **Passos:** `night_test.py tudo --port COM3 --out <pasta>` num processo solto da sessão. Corre as três fases de seguida; a fase 3 pára quando existir o ficheiro `PARAR` na pasta. De manhã: cartão no PC e cruzar o `oplog.txt` e o `datalog.csv` com os registos.
 
@@ -434,7 +434,27 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 | R.3 | MR, binário do commit | SSID e password certos | Janela, religa e "alteracao de rede confirmada e gravada" antes dos 60 s | `R3_rede_certa.log` | OK (07/12) | Janela aos 48,9 s; Wi-Fi aos 57,6 s; broker aos 59,1 s; confirmada e gravada aos 59,2 s |
 | R.4 | MR, firmware de teste (uma tarefa temporária chama `config_set_dtls_psk`; o BLE não tem característica para a PSK) | PSK de teste aos 30 s com o URI em `mqtt://`; PSK original reposta aos 75 s | A janela abre, o transporte religa, confirma e não reverte | `R4_dtls_psk.log` | OK (07/12) | Janela aos 31,387 s; cliente MQTT reiniciado aos 31,447 s; ligado aos 31,457 s; confirmada e gravada aos 31,507 s. Igual ao repor a PSK (76,387 s → 76,447 s). A placa ficou com a PSK original e o firmware do commit |
 
-Por testar: os erros ATT 0x80 e 0x81 no nRF Connect; a confirmação em CoAP (primeira resposta 2.xx).
+Por testar: nada. Os erros ATT e a confirmação em CoAP passaram para o bloco S (S.6 e S.5).
+
+---
+
+## Bloco S — Lote 2 da telemetria: fila do cartão (RF17), `pending` (RF18) e robustez do envio (semana 8, executado pelo Tiago)
+**Requer:** commits 284f967 (sd_card), 29197c2 (sd_datalog) e f04fc9b (telemetria e ecrã).
+**Montagem (MS):** a MR. O broker de teste é parado e arrancado pelo script; servidores CoAP de teste no PC (`tools/coap_tool.py`). Logs em `logs/s8_S_lote2/`.
+
+| ID | Montagem | Ação | Esperado | Como se mede | Estado | Resultado |
+|---|---|---|---|---|---|---|
+| S.0 | MS | Primeiro arranque com o firmware novo | (não previsto) | `S0_*` | OK (07/12) | O cartão tinha 7109 registos que a versão anterior nunca confirmou. Saíram todos em 12 min 12 s (9,7 por segundo), por ordem e sem repetidos; `pending` de 7109 a 0. Só 44 com `utc` (os antigos foram gravados sem hora e são de outros arranques) |
+| S.1 | MS, período 1 s | Broker parado 5 min | Ao voltar chegam todas, por ordem, sem buracos; `Pend` e `pending` descem juntos até 0 | `S1_*`, ecrã | OK (07/12) | 305 pendentes; saíram em 34,6 s. `seq` 32200 a 32617 seguidos no nó. `pending` de 305 a 0. O Tiago viu o `Pend` subir até cerca de 300 e descer a 0. No registo do `mosquitto_sub` faltam o 32205 e o 32206, confirmados pelo nó nos 2 s entre dois arranques do subscritor |
+| S.2 | MS, período 1 s | Reset com o broker parado | Depois do arranque a fila sai toda, por ordem | `S2_*` | OK (07/12) | 82 registos do arranque 7583 saíram primeiro, depois os do 7584. O único salto é o do bloco no reinício (32712 → 32800) |
+| S.3 | MS, período 1 s | Broker parado; cartão fora dos 39 aos 69 s; broker ligado aos 110 s | Entrega por ordem de `seq`: cartão antigo, RAM, cartão novo | `S3_*` | OK (07/12) | Cartão (32974 a 33037) → RAM (33038 a 33068) → cartão (33069 em diante). 185 amostras, sem buracos. No ecrã o `Pend` caiu para a contagem da RAM ao tirar o cartão e voltou a somar ao repô-lo (é o decidido; ver pergunta em aberto) |
+| S.4 | MS, período 1 s, broker parado | URI para `coap://` com 86 pendentes | Nenhum se perde | `S4_*` | OK (07/12) | Saíram todos por CoAP, por ordem. 329 confirmadas no nó, `seq` 33400 a 33728 seguidos; 0 retransmissões e 0 `seq` repetidos nos servidores. A escrita foi gravada sem janela: o broker foi parado antes de o nó ligar neste arranque |
+| S.5 | MS | URI para outro `coap://` válido; depois para um host inexistente; depois de volta a `mqtt://` | Confirma; reverte aos 60 s; confirma | `S4_uri_coap.log` | OK (07/12) | Confirmada em 190 ms (primeira resposta 2.xx); revertida aos 60 s exatos (200,797 → 260,797 s); `mqtt://` confirmada em 2 s. A amostra 33609 chegou por CoAP e por MQTT (estava em voo na troca). Sem avisos do watchdog |
+| S.6 | MS | `v1\|0` no período; `v1\|5` no período durante uma janela | 0x80 e 0x81 no cliente | `S6_erros_ble.log`, log do nRF Connect | PARCIAL (07/12) | O nó recusou as duas (`ESP_ERR_INVALID_ARG` e `ESP_ERR_INVALID_STATE`) e o período não mudou (lido a seguir: `v1\|1`). O log do nRF Connect do iPhone mostra "Wrote" nas duas e não mostra código de erro: o que o cliente recebe ficou por verificar |
+| S.7 | MS, período 10 s | Broker parado; tirar o cartão; broker ligado; repor o cartão | A fila do cartão sai logo ao remontar, sem esperar pela amostra seguinte | `S8_cartao_volta.log` | OK (07/12) | Remontado aos 61,587 s; os 4 registos do cartão confirmados dos 61,727 aos 62,037 s; a amostra seguinte só aos 71,4 s. Primeira tentativa (`S7_*`) sem efeito: o cartão saiu com o broker já ligado |
+| S.8 | código | O dashboard descarta duplicados pelo `seq` | Sim | `dashboard/app.js:63` | OK (leitura) | Descarta dentro do mesmo `boot_id`. Um duplicado de um arranque antigo que chegue depois de amostras de um arranque novo conta como reinício |
+
+Por testar: PUBACK sem resposta mais de 35 s com a ligação de pé (prazo novo); fila em RAM cheia sem cartão (linhas no oplog); o código ATT visto por um cliente que o mostre.
 
 ---
 
@@ -451,6 +471,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 07/12 | 284f967, 29197c2, f04fc9b | S | Tiago | Lote 2 da telemetria: envio pela fila do cartão por ordem de `seq` (7109 registos antigos escoados sem perdas; broker parado 5 min; reset; cartão fora e de volta), `Pend` e `pending` como soma, troca para `coap://` com 86 pendentes sem perdas, janela de 60 s em CoAP a confirmar e a reverter. O código ATT no cliente ficou por verificar |
 | 07/12 | 1f52e21, 9f42961 | R | Tiago | Lote 1 da telemetria: `utc` no payload só depois do SNTP, `boot_id` igual ao do arranque, janela de 60 s a reverter com rede errada e a confirmar com rede certa (sem linhas temporárias), e alteração só da `dtls_psk` com `mqtt://` a confirmar em 120 ms |
 | 07/12 | 24df84c | Q | Tiago | Ciclo de reinícios no arranque a frio: é brownout na primeira emissão do rádio, pela alimentação do PPK2 (30 em 30 a falhar pelo PPK2, 7 em 7 bons pelo USB, 6 em 6 a falhar de novo pelo PPK2). Não depende da tensão (4,8 a 5,2 V) nem da porta USB que alimenta o PPK2. Com 3 × 10 µF no 5V falham 6 em 22 em vez de 42 em 42: ajuda, não corrige |
 | 07/12 | f03e2c1 | P | Tiago | Noite sem supervisão com o PPK2: resistência de 4 h 54 min sem reinícios nem amostras perdidas; v2 a 82,80 mA, igual à referência; arranque a frio em 4,6 s de mediana nos ciclos 6 a 30, mas nos ciclos 1 a 5 a placa esteve em ciclo de reinícios (1236 arranques sem amostra), causa por identificar |
