@@ -1,0 +1,4 @@
+pedido: counter 1796670400217 campos ['sample_period_s']
+eco: {"counter":0,"result":"err_auth"}
+pedido: counter 1796670404363 campos ['sample_period_s']
+eco: {"counter":0,"result":"err_auth"}

@@ -1,0 +1,21 @@
+== 1 replay do pedido valido anterior
+eco: {"counter":1796680589526,"result":"err_replay"}
+== 2 periodo invalido (0)
+pedido: counter 1796680624285 campos ['sample_period_s']
+eco: {"counter":1796680624285,"result":"err_validation","config":{"sample_period_s":15,"wifi_ssid":"Vodafone-Casa 2GHz","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":""}}
+== 3 HMAC errado
+pedido: counter 1796680629403 campos ['sample_period_s']
+eco: {"counter":0,"result":"err_auth"}
+== 4 URI certa (ws no mesmo broker)
+pedido: counter 1796680634531 campos ['telemetry_uri']
+eco: {"counter":1796680634531,"result":"pending","config":{"sample_period_s":15,"wifi_ssid":"Vodafone-Casa 2GHz","telemetry_uri":"ws://192.168.1.207:9001","dtls_psk_id":""}}
+eco: {"counter":1796680634531,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"Vodafone-Casa 2GHz","telemetry_uri":"ws://192.168.1.207:9001","dtls_psk_id":""}}
+== 5 host inexistente
+pedido: counter 1796680659654 campos ['telemetry_uri']
+eco: {"counter":1796680659654,"result":"pending","config":{"sample_period_s":15,"wifi_ssid":"Vodafone-Casa 2GHz","telemetry_uri":"mqtt://192.168.1.250:1883","dtls_psk_id":""}}
+== 6 pedido durante a janela
+pedido: counter 1796680665770 campos ['sample_period_s']
+eco: (nenhum em 6 s)
+== 7 espera pela reversao
+eco: {"counter":0,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"Vodafone-Casa 2GHz","telemetry_uri":"ws://192.168.1.207:9001","dtls_psk_id":""}}
+eco: {"counter":1796680659654,"result":"reverted","fields":["telemetry_uri"],"config":{"sample_period_s":15,"wifi_ssid":"Vodafone-Casa 2GHz","telemetry_uri":"ws://192.168.1.207:9001","dtls_psk_id":""}}

@@ -536,3 +536,8 @@ Limitações que isto traz, todas **[V]**:
 10. CoAP: como atender pedidos ao nó enquanto a tarefa dorme sem observadores (afeta o RF7′ por CoAP e o registo do Observe).
 11. Ciclo 28: a causa do atraso do PUBACK fica por provar sem horas de chegada das 10 cópias.
 12. O deadlock do B2 e o bloqueio do B1 nunca foram vistos em placa; saem da leitura do código e do esp-mqtt 1.1.0.
+
+## Backlog (não implementar agora)
+
+- **Gravar no cartão, quando ele volta, as amostras tiradas sem cartão.** Hoje essas amostras só existem na fila em RAM da telemetria e nunca chegam ao `datalog.csv`. Ideia: o `sd_datalog` guarda as que não conseguiu escrever e escreve-as ao montar; a telemetria deixa de as enviar pela RAM e passa a recebê-las só pela fila do cartão. Mexe no ADR 0009 (ponto 3) e na ordem de entrega.
+- **Estado da configuração ao abrir o dashboard.** O eco de `config/status` não é retido (ADR 0008), por isso o dashboard aberto depois de o nó ligar mostra "--" até ao eco seguinte. Hipótese barata: um pedido com `"set": {}` a servir de "pede o estado".

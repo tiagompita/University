@@ -261,3 +261,10 @@ I (141457) TELEMETRY: Amostra seq=34414 confirmada (MQTT PUBACK, cartao, pendent
 I (151457) TELEMETRY: Amostra seq=34415 confirmada (MQTT PUBACK, cartao, pendentes=0)
 I (161487) TELEMETRY: Amostra seq=34416 confirmada (MQTT PUBACK, cartao, pendentes=0)
 I (171437) TELEMETRY: Amostra seq=34417 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (181467) TELEMETRY: Amostra seq=34418 confirmada (MQTT PUBACK, cartao, pendentes=0)
+W (191247) wifi:<ba-add>idx:2, ifx:0, tid:6, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:2, win:64, cur_ssn:2), CONF:0xc0006005
+I (191497) TELEMETRY: Amostra seq=34419 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (201437) TELEMETRY: Amostra seq=34420 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (211507) TELEMETRY: Amostra seq=34421 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (221437) TELEMETRY: Amostra seq=34422 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (232357) TELEMETRY: Amostra seq=34423 confirmada (MQTT PUBACK, cartao, pendentes=0)

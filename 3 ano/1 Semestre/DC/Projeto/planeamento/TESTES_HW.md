@@ -458,6 +458,31 @@ Por testar: PUBACK sem resposta mais de 35 s com a ligação de pé (prazo novo)
 
 ---
 
+## Bloco T — Lote 3 da telemetria: configuração remota por MQTT, HMAC e `Pend` com o cartão fora (semana 8, executado pelo Tiago)
+**Requer:** commits 0e78569 (sd_datalog), 895c50d (config/set e config/status) e daf9638 (HMAC, contador e importação da chave).
+**Montagem (MT):** a MR. Pedidos assinados com `tools/cfgset.py` e a chave de teste de `segredos/hmac_key_teste.txt` (fora do git), posta pelo Tiago no `config.json` do cartão. Período 10 s. Logs em `logs/s8_T_lote3/`.
+
+| ID | Montagem | Ação | Esperado | Como se mede | Estado | Resultado |
+|---|---|---|---|---|---|---|
+| T.0 | MT, sem chave na NVS | Dois pedidos assinados | `err_auth`; aviso uma só vez | `T0_*` | OK (07/12) | `{"counter":0,"result":"err_auth"}` nos dois; uma linha "config/set recusado: nao ha chave HMAC na NVS" |
+| T.1 | MT, `hmac_key` no `config.json` | Reset | Chave importada; o campo sai do ficheiro; a chave em nenhum log nem eco | `T1_importacao.log`, `T3_segundo_arranque.log` | OK (07/12) | "chave HMAC importada do config.json" aos 659 ms no arranque 7592; nos arranques 7593 e 7594 não há importação; o Tiago abriu o ficheiro no PC e a linha não existe. 0 ocorrências da chave nos logs T1 a T4 e nos ecos |
+| T.2 | MT | Período 15 s | `ok`, gravado | `T2_ecos.txt` (início), `T2_pedido_valido.json` | OK (07/12) | `ok` com `sample_period_s` 15; amostras de 15 em 15 s a seguir |
+| T.3 | MT | O mesmo pedido outra vez | `err_replay` | `T2_ecos.txt` 1 | OK (07/12) | `err_replay` com o mesmo `counter`, sem `config` |
+| T.4 | MT | Período 0 | `err_validation` | `T2_ecos.txt` 2 | OK (07/12) | `err_validation`, período continua 15 |
+| T.5 | MT | Pedido assinado com chave errada | `err_auth` | `T2_ecos.txt` 3 | OK (07/12) | `{"counter":0,"result":"err_auth"}` |
+| T.6 | MT | URI para `ws://192.168.1.207:9001` | `pending` e depois `ok` | `T2_ecos.txt` 4, `T2_serie.log` | OK (07/12) | Janela aos 128,749 s; ligado aos 128,929 s; confirmada e gravada aos 128,979 s (230 ms) |
+| T.7 | MT | URI para `mqtt://192.168.1.250:1883` (não existe) | `pending`; `reverted` aos 60 s com os campos certos | `T2_ecos.txt` 5 e 7, `T2_serie.log` | OK (07/12) | Janela 153,829 → 213,829 s (60,0 s); religa ao `ws://` em 0,3 s; ecos: estado (`counter` 0) e depois `reverted` com `"fields":["telemetry_uri"]`. As 4 amostras da janela saíram do cartão a seguir |
+| T.8 | MT | Pedido durante a janela do T.7; e dois pedidos seguidos (URI + período) | `err_busy` | `T2_ecos.txt` 6 | NÃO PROVOCÁVEL por MQTT | Sem eco: durante a janela o nó não está ligado ao broker. Nos dois pedidos seguidos o segundo perde-se (o nó desliga para mudar de servidor). O `err_busy` só se alcança por BLE (S.6) e pelo recurso CoAP (lote 5) |
+| T.9 | MT | Reset; pedido antigo (T.2) e pedido novo (período 10 s) | `err_replay`; `ok` | `T3_ecos.txt` | OK (07/12) | `err_replay` e `ok`: o contador ficou na NVS |
+| T.10 | MT, broker parado | Tirar o cartão com registos na fila; repor; ligar o broker | O `Pend` mantém o número do cartão e soma a RAM | ecrã, `T4_pend_cartao_fora.log` | OK (07/12), valores do ecrã incompletos | Cartão fora dos 21 aos 127 s, com 5 na fila. O Tiago viu `Pend` 4 antes e 7 pouco depois (não foi a 0); não anotou os três valores pedidos. Com o broker: 21 amostras por ordem de `seq` (5 cartão, 11 RAM, 5 cartão), `pendentes` de 20 a 0 |
+| T.11 | MT, dashboard em `localhost:8093` | Período 12 s pelo diálogo, com a chave de teste | `ok` | `T5_dashboard_mqtt.txt` | OK (07/12) | Pedido e eco `ok` no broker. Antes do pedido a coluna do estado está vazia: o eco não é retido e o dashboard abriu depois de o nó ligar |
+
+Por testar: `pending`/`ok` de uma alteração do Wi-Fi por MQTT (o `pending` não sai, a rede cai dentro do `config_apply`); `"saved": false` (cartão fora no momento do pedido); o `err_busy` pelo canal de telemetria.
+
+Estado da placa no fim: URI `mqtt://192.168.1.207:1883`, período 10 s, chave de teste na NVS.
+
+---
+
 ## RF16 (Dinis)
 Latência das confirmações, para a comparação entre transportes. Não condiciona o RF3: o amarelo normal sem piscar já está provado pelo E.7.
 **Requer:** a telemetria tem de registar, em cada confirmação, o `msg_id` e a latência envio→PUBACK em ms (guardar o tempo do publish com o `msg_id` e calcular a diferença no `MQTT_EVENT_PUBLISHED`). Hoje só regista "Amostra seq=N confirmada por PUBACK (pendentes=n)".
@@ -471,6 +496,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 07/12 | 0e78569, 895c50d, daf9638 | T | Tiago | Lote 3 da telemetria: `config/set` por MQTT com HMAC e contador (ok, err_validation, err_auth, err_replay, pending → ok, pending → reverted aos 60 s), chave importada do `config.json` e apagada do ficheiro, contador a sobreviver a um reset, pedido pelo dashboard, `Pend` a manter-se com o cartão fora. O `err_busy` não é provocável por MQTT |
 | 07/12 | 284f967, 29197c2, f04fc9b | S | Tiago | Lote 2 da telemetria: envio pela fila do cartão por ordem de `seq` (7109 registos antigos escoados sem perdas; broker parado 5 min; reset; cartão fora e de volta), `Pend` e `pending` como soma, troca para `coap://` com 86 pendentes sem perdas, janela de 60 s em CoAP a confirmar e a reverter. O código ATT no cliente ficou por verificar |
 | 07/12 | 1f52e21, 9f42961 | R | Tiago | Lote 1 da telemetria: `utc` no payload só depois do SNTP, `boot_id` igual ao do arranque, janela de 60 s a reverter com rede errada e a confirmar com rede certa (sem linhas temporárias), e alteração só da `dtls_psk` com `mqtt://` a confirmar em 120 ms |
 | 07/12 | 24df84c | Q | Tiago | Ciclo de reinícios no arranque a frio: é brownout na primeira emissão do rádio, pela alimentação do PPK2 (30 em 30 a falhar pelo PPK2, 7 em 7 bons pelo USB, 6 em 6 a falhar de novo pelo PPK2). Não depende da tensão (4,8 a 5,2 V) nem da porta USB que alimenta o PPK2. Com 3 × 10 µF no 5V falham 6 em 22 em vez de 42 em 42: ajuda, não corrige |

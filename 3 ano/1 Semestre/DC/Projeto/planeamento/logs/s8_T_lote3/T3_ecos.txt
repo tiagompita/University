@@ -1,0 +1,5 @@
+== depois do reset: replay de um pedido antigo
+eco: {"counter":1796680589526,"result":"err_replay"}
+== depois do reset: pedido novo
+pedido: counter 1796680899668 campos ['sample_period_s']
+eco: {"counter":1796680899668,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"Vodafone-Casa 2GHz","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":""}}

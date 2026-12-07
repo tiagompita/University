@@ -1,0 +1,4 @@
+econode/1019/config/set {"cmd":"{\"counter\":1796682506639,\"set\":{\"sample_period_s\":12}}","hmac":"649d33d4cc41cee9ff5b5991cd91ff773238b42f8ba9957456a75125fa0d8a8a"}
+econode/1019/config/status {"counter":1796682506639,"result":"ok","config":{"sample_period_s":12,"wifi_ssid":"Vodafone-Casa 2GHz","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":""}}
+econode/1019/config/set {"cmd": "{\"counter\":1796682599380,\"set\":{\"sample_period_s\":10}}", "hmac": "96652fb51f96a34fd69ae2ea12b59acf0a1a9c82ca596374c3f232e864a67c38"}
+econode/1019/config/status {"counter":1796682599380,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"Vodafone-Casa 2GHz","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":""}}

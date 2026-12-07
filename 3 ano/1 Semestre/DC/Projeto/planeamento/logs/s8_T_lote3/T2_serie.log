@@ -1,0 +1,46 @@
+W (128749) CONFIG: alteracao de rede em teste durante 60 s
+I (128829) TELEMETRY: Cliente MQTT/WS iniciado: ws://192.168.1.207:9001
+I (128929) TELEMETRY: Ligado ao broker MQTT/WS
+I (128979) CONFIG: alteracao de rede confirmada e gravada
+I (136559) TELEMETRY: Amostra seq=35812 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (151499) TELEMETRY: Amostra seq=35813 confirmada (MQTT PUBACK, cartao, pendentes=0)
+W (153829) CONFIG: alteracao de rede em teste durante 60 s
+I (153919) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.250:1883
+E (163929) esp-tls: [sock=54] select() timeout
+E (163929) transport_base: Failed to open a new connection: 32774
+E (163929) mqtt_client: Error transport connect
+W (163929) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (163929) TELEMETRY: Desligado do broker MQTT/WS
+E (178949) esp-tls: [sock=54] select() timeout
+E (178949) transport_base: Failed to open a new connection: 32774
+E (178949) mqtt_client: Error transport connect
+W (178949) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (178949) TELEMETRY: Desligado do broker MQTT/WS
+E (193969) esp-tls: [sock=54] select() timeout
+E (193969) transport_base: Failed to open a new connection: 32774
+E (193969) mqtt_client: Error transport connect
+W (193969) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (193969) TELEMETRY: Desligado do broker MQTT/WS
+E (208989) esp-tls: [sock=54] select() timeout
+E (208989) transport_base: Failed to open a new connection: 32774
+E (208989) mqtt_client: Error transport connect
+W (208989) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (208989) TELEMETRY: Desligado do broker MQTT/WS
+W (213829) CONFIG: alteracao de rede sem ligacao em 60 s, revertida
+I (213999) TELEMETRY: Cliente MQTT/WS iniciado: ws://192.168.1.207:9001
+I (214129) TELEMETRY: Ligado ao broker MQTT/WS
+I (214289) TELEMETRY: Amostra seq=35814 confirmada (MQTT PUBACK, cartao, pendentes=3)
+I (214469) TELEMETRY: Amostra seq=35815 confirmada (MQTT PUBACK, cartao, pendentes=2)
+I (214679) TELEMETRY: Amostra seq=35816 confirmada (MQTT PUBACK, cartao, pendentes=1)
+I (214879) TELEMETRY: Amostra seq=35817 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (226559) TELEMETRY: Amostra seq=35818 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (241509) TELEMETRY: Amostra seq=35819 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (256549) TELEMETRY: Amostra seq=35820 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (271509) TELEMETRY: Amostra seq=35821 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (286499) TELEMETRY: Amostra seq=35822 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (301509) TELEMETRY: Amostra seq=35823 confirmada (MQTT PUBACK, cartao, pendentes=0)
+W (313689) CONFIG: alteracao de rede em teste durante 60 s
+I (313759) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (313769) TELEMETRY: Ligado ao broker MQTT/WS
+I (313819) CONFIG: alteracao de rede confirmada e gravada
+I (316459) TELEMETRY: Amostra seq=35824 confirmada (MQTT PUBACK, cartao, pendentes=0)
