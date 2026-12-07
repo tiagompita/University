@@ -410,12 +410,13 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 | Q.2 | MQ sem condensadores | 30 arranques de 20 s a 4,8 V, 5,0 V e 5,2 V, intercalados | Ver se a tensão do PPK2 muda o resultado | `tensoes.csv` | OK (07/12) | 30 em 30 em ciclo de reinícios, 10 a cada tensão. A tensão não pesa |
 | Q.3 | MQ, **USB ligado** | 7 resets pelo pino EN, com captura série | Se arrancar bem, a causa é a alimentação | `usb_com_falha.log`, `usb_reset_1..6.log` | OK (07/12) | 7 em 7 bons, sem brownout, `boot_id` 7087 a 7093 seguidos. Em 6 associou-se ao Wi-Fi em 1,1 s; no quinto não associou nos 8 s da captura, mas não reiniciou |
 | Q.4 | MQ sem condensadores, USB desligado | 6 arranques de 20 s a 5,0 V | A falha continua ativa pelo PPK2 | `ppk2_depois_do_usb/tensoes.csv` | OK (07/12) | 6 em 6 em ciclo de reinícios. Fecha o A-B-A: **a causa é a alimentação pelo PPK2** |
-| Q.5 | MQ com 3 × 10 µF | 6 arranques de 20 s a 5,0 V | Arranques bons | `ppk2_com_30uF/tensoes.csv` | OK (07/12) | 6 em 6 bons |
-| Q.6 | MQ com 3 × 10 µF | Os 30 arranques a frio do P.1 | 30 em 30 com um arranque por ciclo | `depois/fase1_arranques.csv`, cartão | pendente | |
-| Q.7 | MQ | Tirar os condensadores e correr 6 arranques; voltar a pô-los e correr mais 6 | Sem condensadores a falha volta; com eles fica bom | `tensoes.csv` dos dois | pendente | Para separar o efeito dos condensadores do de mexer na placa |
+| Q.5 | MQ com 3 × 10 µF | 6 arranques de 20 s a 5,0 V | Arranques bons | `ppk2_com_30uF/tensoes.csv` | OK (07/12) | 6 em 6 bons. Amostra curta: ver o Q.6 e o Q.7 |
+| Q.6 | MQ com 3 × 10 µF | Os 30 arranques a frio do P.1 | 30 em 30 com um arranque por ciclo | `depois/fase1_arranques.csv` | **falhou** (07/12), interrompido ao ciclo 10 | 8 normais e 2 em ciclo de reinícios (primeira mensagem aos 38,3 e aos 80,5 s). Com os condensadores cada arranque do ciclo dura cerca de 1 s e chega a reservar o bloco de `seq`. No ciclo 3 o broker recebeu 4 vezes o `seq` 29400. Interrompido para o Q.7 |
+| Q.7 | MQ, **PPK2 alimentado por um carregador de telemóvel** (POWER ONLY) em vez da porta da frente do PC | Sem condensadores: 6 arranques. Com condensadores: mais 6 | Sem condensadores a falha volta; com eles fica bom | `ppk2_no_carregador_sem_condensadores/`, `ppk2_no_carregador_com_30uF/` | **falhou em parte** (07/12) | Sem condensadores: 6 em 6 em ciclo de reinícios (a entrada USB do PPK2 não é a causa). Com condensadores: 2 bons e 4 em ciclo. Total da tarde: 42 em 42 a falhar sem condensadores, 6 em 22 com eles. **Os 30 µF ajudam mas não corrigem** |
 
-**Decisões (07/12):** sem proteção no firmware contra brownouts seguidos, fica documentado como limitação; sem nova tentativa imediata da montagem do cartão no arranque; a referência do RNF8 mede-se outra vez com os condensadores.
-**Por explicar:** porque é que pelo PPK2 a placa umas vezes arranca bem durante horas e outras falha sempre; porque é que a linha de arranque não fica no `oplog.txt` nos arranques em ciclo.
+**Decisões (07/12):** sem proteção no firmware contra brownouts seguidos, fica documentado como limitação; sem nova tentativa imediata da montagem do cartão no arranque; a referência do RNF8 **mantém-se** (medida sem condensadores, como a v2 preliminar): o problema só afeta o arranque e os condensadores não o resolvem.
+**Por explicar:** o que na saída do PPK2 ou nos fios faz a tensão cair (a tensão no 5V e no 3V3 não foi medida); porque é que a mesma montagem arranca bem de noite (25 em 30) e falha sempre à tarde; porque é que a linha de arranque não fica no `oplog.txt` nos arranques em ciclo.
+**A tentar a seguir:** 470 µF ou mais no 5V, ou o PPK2 em modo amperímetro com uma fonte de 5 V externa (cabo USB cortado).
 
 
 ---
@@ -433,7 +434,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
-| 07/12 | 24df84c | Q.1 a Q.5 | Tiago | Ciclo de reinícios no arranque a frio: é brownout na primeira emissão do rádio, pela alimentação do PPK2 (30 em 30 a falhar pelo PPK2, 7 em 7 bons pelo USB, 6 em 6 a falhar de novo pelo PPK2). Com 3 × 10 µF no 5V, 6 em 6 bons |
+| 07/12 | 24df84c | Q | Tiago | Ciclo de reinícios no arranque a frio: é brownout na primeira emissão do rádio, pela alimentação do PPK2 (30 em 30 a falhar pelo PPK2, 7 em 7 bons pelo USB, 6 em 6 a falhar de novo pelo PPK2). Não depende da tensão (4,8 a 5,2 V) nem da porta USB que alimenta o PPK2. Com 3 × 10 µF no 5V falham 6 em 22 em vez de 42 em 42: ajuda, não corrige |
 | 07/12 | f03e2c1 | P | Tiago | Noite sem supervisão com o PPK2: resistência de 4 h 54 min sem reinícios nem amostras perdidas; v2 a 82,80 mA, igual à referência; arranque a frio em 4,6 s de mediana nos ciclos 6 a 30, mas nos ciclos 1 a 5 a placa esteve em ciclo de reinícios (1236 arranques sem amostra), causa por identificar |
 | 07/12 | tag `rnf8-ref` (d0dc0d0) | O.1, O.2 | Tiago | Consumo de referência do RNF8: 82,41 mA de média em 30 min com o período de 60 s; meta da v2.0 16,48 mA. A v2 e o cartão foram repostos e verificados |
 | 07/12 | b0df6c6 (firmware de teste) | N | Tiago | 50 cortes de energia reais com o PPK2 a meio da gravação do `config.json`: 0 configurações corrompidas, 2 cadeias perdidas a mais no cartão. A montagem custou três tentativas: GND do PPK2 mal ligado (corrente a zero), cabo de dados com adaptador (só 32 000 amostras por segundo) e o script a reagir tarde demais (passou a cortar na gravação seguinte, por previsão) |

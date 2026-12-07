@@ -1,0 +1,11 @@
+2026-12-07 14:19:58  fase 1: a comecar no ciclo 1 de 30
+2026-12-07 14:23:08  ciclo 1: primeira mensagem aos 5.0 s, seq 29000, timestamp_ms 659, sensor_status 0, media do 1.o minuto 82.7 mA, 3 mensagens
+2026-12-07 14:26:18  ciclo 2: primeira mensagem aos 5.7 s, seq 29100, timestamp_ms 781, sensor_status 0, media do 1.o minuto 83.1 mA, 3 mensagens
+2026-12-07 14:29:28  ciclo 3: primeira mensagem aos 38.3 s, seq 29400, timestamp_ms 729, sensor_status 0, media do 1.o minuto 90.0 mA, 6 mensagens
+2026-12-07 14:32:38  ciclo 4: primeira mensagem aos 80.5 s, seq 29900, timestamp_ms 659, sensor_status 0, media do 1.o minuto 98.9 mA, 2 mensagens
+2026-12-07 14:35:48  ciclo 5: primeira mensagem aos 4.6 s, seq 30000, timestamp_ms 801, sensor_status 0, media do 1.o minuto 83.5 mA, 3 mensagens
+2026-12-07 14:38:58  ciclo 6: primeira mensagem aos 4.5 s, seq 30100, timestamp_ms 813, sensor_status 0, media do 1.o minuto 84.0 mA, 3 mensagens
+2026-12-07 14:42:08  ciclo 7: primeira mensagem aos 5.0 s, seq 30200, timestamp_ms 789, sensor_status 0, media do 1.o minuto 82.2 mA, 3 mensagens
+2026-12-07 14:45:18  ciclo 8: primeira mensagem aos 4.7 s, seq 30300, timestamp_ms 816, sensor_status 0, media do 1.o minuto 88.7 mA, 3 mensagens
+2026-12-07 14:48:28  ciclo 9: primeira mensagem aos 4.6 s, seq 30400, timestamp_ms 909, sensor_status 0, media do 1.o minuto 82.5 mA, 3 mensagens
+2026-12-07 14:51:38  ciclo 10: primeira mensagem aos 4.6 s, seq 30500, timestamp_ms 817, sensor_status 0, media do 1.o minuto 85.5 mA, 3 mensagens
