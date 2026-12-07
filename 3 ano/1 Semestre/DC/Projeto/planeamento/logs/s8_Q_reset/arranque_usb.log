@@ -1,0 +1,197 @@
+1106) wifi:(opr)len:7, ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0xe (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (23) boot: ESP-IDF v6.1 2nd stage bootloader
+I (24) boot: compile time Dec  6 2026 20:29:28
+I (24) boot: chip revision: v0.2
+I (24) boot: efuse block revision: v0.3
+I (27) boot.esp32c6: SPI Speed      : 80MHz
+I (31) boot.esp32c6: SPI Mode       : DIO
+I (34) boot.esp32c6: SPI Flash Size : 8MB
+I (38) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (45) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00300000
+I (71) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42160020 size=39a5ch (236124) map
+I (127) esp_image: segment 1: paddr=00049a84 vaddr=40800000 size=06594h ( 26004) load
+I (133) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=14ffech (1376236) map
+I (396) esp_image: segment 3: paddr=001a0014 vaddr=40806594 size=1c964h (117092) load
+I (422) esp_image: segment 4: paddr=001bc980 vaddr=40822f00 size=04ba0h ( 19360) load
+I (427) esp_image: segment 5: paddr=001c1528 vaddr=50000004 size=00024h (    36) load
+I (436) boot: Loaded app from partition at offset 0x10000
+I (436) boot: Disabling RNG early entropy source...
+I (447) cpu_start: Unicore app
+I (456) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (456) cpu_start: Pro cpu start user code
+I (456) cpu_start: cpu freq: 160000000 Hz
+I (458) app_init: Application information:
+I (462) app_init: Project name:     econode
+I (466) app_init: App version:      rnf8-ref-97-g24df84c
+I (471) app_init: Compile time:     Dec  7 2026 11:35:13
+I (476) app_init: ELF file SHA256:  a0c830ed2...
+I (480) app_init: ESP-IDF:          v6.1
+I (484) efuse_init: Min chip rev:     v0.0
+I (487) efuse_init: Max chip rev:     v0.99 
+I (491) efuse_init: Chip rev:         v0.2
+I (495) heap_init: Initializing. RAM available for dynamic allocation:
+I (502) heap_init: At 408319B0 len 0004AC60 (299 KiB): RAM
+I (507) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (512) heap_init: At 50000028 len 00003FC0 (15 KiB): RTCRAM
+I (518) spi_flash: detected chip: generic
+I (521) spi_flash: flash io: dio
+I (525) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (530) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (537) coexist: coex firmware version: a830d28
+I (541) coexist: coexist rom version 5b8dcfa
+I (546) main_task: Started on CPU0
+I (566) main_task: Calling app_main()
+W (566) MAIN: reset: POWERON
+I (576) sdspi_transaction: cmd=52, R1 response: command not supported
+I (616) sdspi_transaction: cmd=5, R1 response: command not supported
+I (636) SD_CARD: cartao montado em /sdcard
+I (636) SD_OPLOG: iniciado
+I (666) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+W (666) MAIN: arranque 1593: reset POWERON, cartao ESP_OK, config lido
+I (666) pp: pp rom version: 5b8dcfa
+I (666) net80211: net80211 rom version: 5b8dcfa
+I (686) wifi:wifi driver task: 4083d894, prio:23, stack:6656, core=0
+I (686) wifi:wifi firmware version: e12a754
+I (686) wifi:wifi certification version: v7.0
+I (686) wifi:config NVS flash: enabled
+I (686) wifi:config nano formatting: disabled
+I (696) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (706) wifi:Init data frame dynamic rx buffer num: 32
+I (706) wifi:Init static rx mgmt buffer num: 5
+I (706) wifi:Init management short buffer num: 32
+I (716) wifi:Init dynamic tx buffer num: 32
+I (716) wifi:Init static tx FG buffer num: 2
+I (726) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (726) wifi:Init static rx buffer num: 10
+I (736) wifi:Init dynamic rx buffer num: 32
+I (736) wifi_init: rx ba win: 6
+I (736) wifi_init: accept mbox: 6
+I (746) wifi_init: tcpip mbox: 32
+I (746) wifi_init: udp mbox: 6
+I (746) wifi_init: tcp mbox: 6
+I (746) wifi_init: tcp tx win: 5760
+I (756) wifi_init: tcp rx win: 5760
+I (756) wifi_init: tcp mss: 1440
+I (756) wifi_init: WiFi IRAM OP enabled
+I (766) wifi_init: WiFi RX IRAM OP enabled
+I (766) wifi_init: WiFi SLP IRAM OP enabled
+I (776) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (836) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (836) wifi:mode : sta (10:51:db:01:e6:c4)
+I (836) wifi:enable tsf
+I (846) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (846) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=0)
+I (856) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (856) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (866) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (866) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (876) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (886) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (896) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (896) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (906) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (916) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (926) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (936) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (946) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (946) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (956) wifi:new:<5,0>, old:<1,0>, ap:<255,255>, sta:<5,0>, prof:1, snd_ch_cfg:0x0
+I (966) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (966) wifi:state: init -> auth (0xb0)
+I (976) SAMPLE_BUS_LOG: Cliente 3 inscrito (overwrite=1)
+I (986) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 4 clientes
+I (1096) SENSOR_LOG: seq comeca em 24700
+I (1096) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (1096) BLE_INIT: ble controller commit:[a651979]
+I (1106) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (1126) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (1126) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (1136) NimBLE: GAP procedure initiated: stop advertising.
+
+I (1136) NimBLE: GAP procedure initiated: advertise; 
+I (1136) NimBLE: disc_mode=2
+I (1136) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (1146) NimBLE: 
+
+I (1146) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+I (1156) main_task: Returned from app_main()
+I (1406) SD_DATALOG: fila: 6966 por entregar, cursor no byte 13744
+I (1976) wifi:state: auth -> init (0x200)
+I (1986) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (1986) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 5000 ms
+I (6986) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (6986) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (6986) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (6996) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (6996) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (7006) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (7016) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (7026) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (7036) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (7036) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (7046) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (7056) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (7066) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (7076) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (7086) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (7086) wifi:state: init -> auth (0xb0)
+I (8106) wifi:state: auth -> init (0x200)
+I (8116) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (8116) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 5000 ms
+I (13116) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (13266) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (13266) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (13276) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (13276) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (13286) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (13296) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (13306) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (13316) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (13316) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (13336) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (13336) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (13346) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (13356) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (13366) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (13366) wifi:state: init -> auth (0xb0)
+I (14386) wifi:state: auth -> init (0x200)
+I (14396) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (14396) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 5000 ms
+I (19396) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (19396) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (19396) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (19406) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (19406) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (19416) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (19426) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (19436) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (19446) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (19446) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (19466) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (19466) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (19476) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (19486) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (19496) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (19496) wifi:state: init -> auth (0xb0)
+I (19526) wifi:state: auth -> assoc (0x0)
+I (20526) wifi:state: assoc -> init (0x400)
+I (20536) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (20536) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 5000 ms

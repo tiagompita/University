@@ -111,6 +111,19 @@ class Ppk:
 
 # ------------------------------------------------------------------ fase 1
 
+BOOT_TRACE_S = 10.0
+
+
+def save_boot_trace(path, chunks):
+    """Guarda o arranque reduzido a 10 kHz: media e maximo de cada 0,1 ms, em decimas de mA."""
+    if not chunks:
+        return
+    raw = np.concatenate(chunks)[: int(BOOT_TRACE_S * 100_000)]
+    k = (len(raw) // 10) * 10
+    b = raw[:k].reshape(-1, 10) / 100.0
+    np.savez_compressed(path, media_dmA=np.clip(b.mean(axis=1), 0, 32767).astype(np.int16),
+                        maximo_dmA=np.clip(b.max(axis=1), 0, 32767).astype(np.int16))
+
 def phase1(args):
     keep_awake()
     os.makedirs(args.out, exist_ok=True)
@@ -138,9 +151,14 @@ def phase1(args):
         total = 0.0
         count = 0
         first = None
+        boot = []           # os primeiros BOOT_TRACE_S a 100 kHz, para ver o arranque do radio
+        boot_len = 0
         while True:
             chunk = ppk.read()
             el = time.monotonic() - t_on
+            if boot_len < int(BOOT_TRACE_S * 100_000) and len(chunk):
+                boot.append(chunk)
+                boot_len += len(chunk)
             if el <= 60.0 and len(chunk):
                 total += float(chunk.sum(dtype=np.float64))
                 count += len(chunk)
@@ -151,6 +169,7 @@ def phase1(args):
                 break
             if first is None and el >= args.timeout_s:
                 break
+        save_boot_trace(os.path.join(args.out, f"arranque_ciclo_{n:02d}.npz"), boot)
         msgs = mqtt.events[first_event:]
         seqs = [m[2].get("seq") for m in msgs]
         if first is None:

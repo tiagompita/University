@@ -390,9 +390,33 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 
 | ID | Montagem | Ação | Resultado esperado | Evidência a registar | Resultado | Notas |
 |---|---|---|---|---|---|---|
-| P.1 | MP | 30 arranques a frio: saída desligada 10 s, ligar, 3 min ligado | Primeira mensagem em poucos segundos nos 30 ciclos; sensor bom à primeira | `fase1_arranques.csv`, `datalog.csv` e `oplog.txt` do cartão | **falhou em parte** (07/12) | Ciclos 6 a 30: mínimo 4,50 s, mediana 4,59 s, máximo 16,3 s, um arranque por ciclo, sensor bom à primeira. **Ciclos 1 a 5: 65,5 s, três sem telemetria em 5 min, 172,3 s.** O cartão mostra a placa em ciclo de reinícios: o `boot_id` salta de 326 para 1563 (1236 arranques sem nenhuma amostra, um a cada 0,9 s), com 1304 linhas "cartao montado" aos 120 ms no oplog e mais nada; reinicia depois de montar o cartão e antes da primeira leitura. Corrente do 1.º minuto 94,5 mA em vez de 83,4. Causa por identificar (sem porta série; o oplog não regista o motivo do reset); hipótese: queda de tensão no arranque do rádio com a alimentação pelo PPK2. No O.1 a primeira mensagem também demorou 104,6 s. Ciclo 28: a amostra 23900 chegou 10 vezes ao broker (telemetria do Dinis) |
+| P.1 | MP | 30 arranques a frio: saída desligada 10 s, ligar, 3 min ligado | Primeira mensagem em poucos segundos nos 30 ciclos; sensor bom à primeira | `fase1_arranques.csv`, `datalog.csv` e `oplog.txt` do cartão | **falhou em parte** (07/12) | Ciclos 6 a 30: mínimo 4,50 s, mediana 4,59 s, máximo 16,3 s, um arranque por ciclo, sensor bom à primeira. **Ciclos 1 a 5: 65,5 s, três sem telemetria em 5 min, 172,3 s.** O cartão mostra a placa em ciclo de reinícios: o `boot_id` salta de 326 para 1563 (1236 arranques sem nenhuma amostra, um a cada 0,9 s), com 1304 linhas "cartao montado" aos 120 ms no oplog e mais nada; reinicia depois de montar o cartão e antes da primeira leitura. Corrente do 1.º minuto 94,5 mA em vez de 83,4. Causa por identificar (sem porta série; o oplog não regista o motivo do reset); hipótese: queda de tensão no arranque do rádio com a alimentação pelo PPK2. No O.1 a primeira mensagem também demorou 104,6 s. Ciclo 28: a amostra 23900 chegou 10 vezes ao broker (telemetria do Dinis) **Causa identificada no bloco Q:** brownout na primeira emissão do rádio, pela alimentação do PPK2 |
 | P.2 | MP | Consumo da v2 com o protocolo do O.1 (2 min + 30 min) | Igual à referência, por ainda não haver gestão de energia | `resumo.json`, `analise.json`, gráficos | OK (07/12) | **82,80 mA** (referência 82,41), 414 mW, mínimo 57,7 e máximo 447,2 mA, 180 000 767 amostras sem perdas, 30 mensagens. Base 74,69 mA (74,20 na referência), acima da base fora da amostra 7,22 mA (7,38), amostra 0,89 mA (0,83). Está 5,0 vezes acima da meta de 16,48 mA. Não substitui o O.3 |
 | P.3 | MP | Resistência, sem desligar, até de manhã | 0 reinícios, 0 amostras perdidas, `pending` a 0 | `fase3_mensagens.csv`, `fase3_horas.csv`, cartão | OK (07/12) | 4 h 54 min (06:21 a 11:15; menos do que as 7 h previstas porque o teste só arrancou às 04:07). 295 mensagens, `seq` 24300 a 24594 seguido, um só `boot_id` (1590), 295 linhas no `datalog.csv`, `pending` sempre 0, sensor sempre bom, 49 ms de atraso acumulado. Corrente por hora entre 82,73 e 83,09 mA. No oplog só a linha da montagem: sem falhas de montagem, do sensor nem do watchdog. O broker nunca falhou, por isso a fila de pendentes não foi exercitada |
+
+---
+
+## Bloco Q — Ciclo de reinícios no arranque a frio: causa e correção (semana 8, executado pelo Tiago)
+**Para quê:** perceber porque é que no P.1 a placa reiniciou 1236 vezes sem chegar à primeira amostra, e corrigir.
+**Montagem (MQ):** a MP. Firmware 24df84c, que escreve o motivo do reset (`esp_reset_reason()`) e o `boot_id` na série e no `oplog.txt`. Do Q.5 em diante, **3 condensadores eletrolíticos de 10 µF em paralelo entre o pino 5V e o GND**.
+
+**Passos:** `night_test.py fase1` para os ciclos de 3 min (guarda o traço dos primeiros 10 s de cada ciclo); `vsweep.py` para os arranques de 20 s, que conta as calibrações do rádio em 10 s (1 = arranque bom, 9 a 11 = ciclo de reinícios); `cap.sh ... --reset` para os arranques pelo USB.
+
+**Evidência:** `docs/evidences/arranque-frio/`; os traços todos e a cópia do cartão em `planeamento/logs/s8_Q_reset/`.
+
+| ID | Montagem | Ação | Resultado esperado | Evidência a registar | Resultado | Notas |
+|---|---|---|---|---|---|---|
+| Q.1 | MQ sem condensadores | Repetir os 30 arranques a frio do P.1 | Reproduzir a falha e ler o motivo do reset no cartão | `fase1_arranques.csv`, `oplog.txt`, traços | OK, reproduzido (07/12) | 13 ciclos sem telemetria (6 a 17 e 19), 3 lentos (82, 100 e 125 s), 14 normais. `boot_id` de 1593 para 6403. Os 4 arranques que saíram de um ciclo de reinícios registaram `reset BROWNOUT, cartao ESP_OK, config lido`. O reset cai aos 0,87 s, na primeira emissão do rádio a seguir à calibração (menos de 1 ms a cerca de 390 mA), e repete de 0,868 em 0,868 s. **Não é a montagem do cartão nem o B1** |
+| Q.2 | MQ sem condensadores | 30 arranques de 20 s a 4,8 V, 5,0 V e 5,2 V, intercalados | Ver se a tensão do PPK2 muda o resultado | `tensoes.csv` | OK (07/12) | 30 em 30 em ciclo de reinícios, 10 a cada tensão. A tensão não pesa |
+| Q.3 | MQ, **USB ligado** | 7 resets pelo pino EN, com captura série | Se arrancar bem, a causa é a alimentação | `usb_com_falha.log`, `usb_reset_1..6.log` | OK (07/12) | 7 em 7 bons, sem brownout, `boot_id` 7087 a 7093 seguidos. Em 6 associou-se ao Wi-Fi em 1,1 s; no quinto não associou nos 8 s da captura, mas não reiniciou |
+| Q.4 | MQ sem condensadores, USB desligado | 6 arranques de 20 s a 5,0 V | A falha continua ativa pelo PPK2 | `ppk2_depois_do_usb/tensoes.csv` | OK (07/12) | 6 em 6 em ciclo de reinícios. Fecha o A-B-A: **a causa é a alimentação pelo PPK2** |
+| Q.5 | MQ com 3 × 10 µF | 6 arranques de 20 s a 5,0 V | Arranques bons | `ppk2_com_30uF/tensoes.csv` | OK (07/12) | 6 em 6 bons |
+| Q.6 | MQ com 3 × 10 µF | Os 30 arranques a frio do P.1 | 30 em 30 com um arranque por ciclo | `depois/fase1_arranques.csv`, cartão | pendente | |
+| Q.7 | MQ | Tirar os condensadores e correr 6 arranques; voltar a pô-los e correr mais 6 | Sem condensadores a falha volta; com eles fica bom | `tensoes.csv` dos dois | pendente | Para separar o efeito dos condensadores do de mexer na placa |
+
+**Decisões (07/12):** sem proteção no firmware contra brownouts seguidos, fica documentado como limitação; sem nova tentativa imediata da montagem do cartão no arranque; a referência do RNF8 mede-se outra vez com os condensadores.
+**Por explicar:** porque é que pelo PPK2 a placa umas vezes arranca bem durante horas e outras falha sempre; porque é que a linha de arranque não fica no `oplog.txt` nos arranques em ciclo.
+
 
 ---
 
@@ -409,6 +433,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 07/12 | 24df84c | Q.1 a Q.5 | Tiago | Ciclo de reinícios no arranque a frio: é brownout na primeira emissão do rádio, pela alimentação do PPK2 (30 em 30 a falhar pelo PPK2, 7 em 7 bons pelo USB, 6 em 6 a falhar de novo pelo PPK2). Com 3 × 10 µF no 5V, 6 em 6 bons |
 | 07/12 | f03e2c1 | P | Tiago | Noite sem supervisão com o PPK2: resistência de 4 h 54 min sem reinícios nem amostras perdidas; v2 a 82,80 mA, igual à referência; arranque a frio em 4,6 s de mediana nos ciclos 6 a 30, mas nos ciclos 1 a 5 a placa esteve em ciclo de reinícios (1236 arranques sem amostra), causa por identificar |
 | 07/12 | tag `rnf8-ref` (d0dc0d0) | O.1, O.2 | Tiago | Consumo de referência do RNF8: 82,41 mA de média em 30 min com o período de 60 s; meta da v2.0 16,48 mA. A v2 e o cartão foram repostos e verificados |
 | 07/12 | b0df6c6 (firmware de teste) | N | Tiago | 50 cortes de energia reais com o PPK2 a meio da gravação do `config.json`: 0 configurações corrompidas, 2 cadeias perdidas a mais no cartão. A montagem custou três tentativas: GND do PPK2 mal ligado (corrente a zero), cabo de dados com adaptador (só 32 000 amostras por segundo) e o script a reagir tarde demais (passou a cortar na gravação seguinte, por previsão) |

@@ -1,0 +1,7 @@
+arranque,hora,tensao_mV,calibracoes_do_radio_em_10s,resultado,corrente_media_10s_mA,corrente_media_1.0_a_1.3s_mA
+1,2026-12-07 14:06:35,5000,11,ciclo de reinicios,91.8,74.0
+2,2026-12-07 14:07:05,5000,11,ciclo de reinicios,91.1,74.4
+3,2026-12-07 14:07:35,5000,11,ciclo de reinicios,91.7,74.5
+4,2026-12-07 14:08:05,5000,11,ciclo de reinicios,91.3,75.6
+5,2026-12-07 14:08:35,5000,11,ciclo de reinicios,91.5,75.1
+6,2026-12-07 14:09:05,5000,11,ciclo de reinicios,92.6,75.5
