@@ -1,0 +1,15 @@
+{
+  "media_mA": 82.7987371152112,
+  "potencia_media_mW": 413.99368557605595,
+  "minimo_mA": 57.69446875,
+  "maximo_mA": 447.22621875,
+  "tensao_V": 5.0,
+  "amostras": 180000767,
+  "duracao_pelas_amostras_s": 1800.00767,
+  "duracao_pelo_relogio_s": 1800.024590000001,
+  "aquecimento_s": 120.0,
+  "mensagens_mqtt": 30,
+  "janelas_100khz": 3,
+  "meta_v2_20_por_cento_mA": 16.55974742304224,
+  "inicio_unix": 1796622673.7324204
+}

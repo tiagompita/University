@@ -116,7 +116,7 @@ def measure(args):
                 seen_events = len(events)
                 state = "aquecer"
                 print(f"telemetria a chegar {t_connected - t_on:.1f} s depois de ligar; aquecimento de {args.warmup:.0f} s", flush=True)
-            elif now - t_on > CONNECT_TIMEOUT_S:
+            elif now - t_on > args.connect_timeout:
                 ppk.toggle_DUT_power("OFF")
                 ppk.stop_measuring()
                 sys.exit("nenhuma mensagem de telemetria: ver o broker, a rede e o config.json")
@@ -225,6 +225,8 @@ def main():
     p.add_argument("--broker-port", type=int, default=1883)
     p.add_argument("--topic", default="econode/1019/telemetry")
     p.add_argument("--mosquitto-sub", default=r"C:\Program Files\mosquitto\mosquitto_sub.exe")
+    p.add_argument("--connect-timeout", type=float, default=CONNECT_TIMEOUT_S,
+                   help="quanto se espera pela primeira mensagem de telemetria depois de ligar")
     p.add_argument("--evid", default=None)
     p.add_argument("--label", default="")
     args = p.parse_args()

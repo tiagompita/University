@@ -380,6 +380,22 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 
 ---
 
+## Bloco P — Noite sem supervisão: arranques a frio, consumo da v2 e resistência (semana 8, executado pelo Tiago)
+**Para quê:** ver o nó a trabalhar sozinho, alimentado pelo PPK2: quanto demora a publicar depois de um arranque a frio, quanto gasta a v2 antes da gestão de energia e se aguenta horas sem reiniciar nem perder amostras.
+**Montagem (MP):** a MO do bloco O. PPK2 em modo source meter a 5,0 V no pino 5V, **USB da placa desligado** (com o USB ligado o corte do PPK2 não desliga a placa: a primeira tentativa da noite foi anulada por isso), firmware do master (f03e2c1, sem `ECONODE_TEST_POWERCUT`), período de 60 s, broker do PC em 192.168.1.207:1883.
+
+**Passos:** `night_test.py tudo --port COM3 --out <pasta>` num processo solto da sessão. Corre as três fases de seguida; a fase 3 pára quando existir o ficheiro `PARAR` na pasta. De manhã: cartão no PC e cruzar o `oplog.txt` e o `datalog.csv` com os registos.
+
+**Evidência:** `docs/evidences/arranque-frio/`, `docs/evidences/RNF8/v2-preliminar/` (não é a medição final do RNF8) e `docs/evidences/resistencia/`; os ficheiros grandes e a cópia do cartão ficam em `planeamento/logs/s8_P_noite/`.
+
+| ID | Montagem | Ação | Resultado esperado | Evidência a registar | Resultado | Notas |
+|---|---|---|---|---|---|---|
+| P.1 | MP | 30 arranques a frio: saída desligada 10 s, ligar, 3 min ligado | Primeira mensagem em poucos segundos nos 30 ciclos; sensor bom à primeira | `fase1_arranques.csv`, `datalog.csv` e `oplog.txt` do cartão | **falhou em parte** (07/12) | Ciclos 6 a 30: mínimo 4,50 s, mediana 4,59 s, máximo 16,3 s, um arranque por ciclo, sensor bom à primeira. **Ciclos 1 a 5: 65,5 s, três sem telemetria em 5 min, 172,3 s.** O cartão mostra a placa em ciclo de reinícios: o `boot_id` salta de 326 para 1563 (1236 arranques sem nenhuma amostra, um a cada 0,9 s), com 1304 linhas "cartao montado" aos 120 ms no oplog e mais nada; reinicia depois de montar o cartão e antes da primeira leitura. Corrente do 1.º minuto 94,5 mA em vez de 83,4. Causa por identificar (sem porta série; o oplog não regista o motivo do reset); hipótese: queda de tensão no arranque do rádio com a alimentação pelo PPK2. No O.1 a primeira mensagem também demorou 104,6 s. Ciclo 28: a amostra 23900 chegou 10 vezes ao broker (telemetria do Dinis) |
+| P.2 | MP | Consumo da v2 com o protocolo do O.1 (2 min + 30 min) | Igual à referência, por ainda não haver gestão de energia | `resumo.json`, `analise.json`, gráficos | OK (07/12) | **82,80 mA** (referência 82,41), 414 mW, mínimo 57,7 e máximo 447,2 mA, 180 000 767 amostras sem perdas, 30 mensagens. Base 74,69 mA (74,20 na referência), acima da base fora da amostra 7,22 mA (7,38), amostra 0,89 mA (0,83). Está 5,0 vezes acima da meta de 16,48 mA. Não substitui o O.3 |
+| P.3 | MP | Resistência, sem desligar, até de manhã | 0 reinícios, 0 amostras perdidas, `pending` a 0 | `fase3_mensagens.csv`, `fase3_horas.csv`, cartão | OK (07/12) | 4 h 54 min (06:21 a 11:15; menos do que as 7 h previstas porque o teste só arrancou às 04:07). 295 mensagens, `seq` 24300 a 24594 seguido, um só `boot_id` (1590), 295 linhas no `datalog.csv`, `pending` sempre 0, sensor sempre bom, 49 ms de atraso acumulado. Corrente por hora entre 82,73 e 83,09 mA. No oplog só a linha da montagem: sem falhas de montagem, do sensor nem do watchdog. O broker nunca falhou, por isso a fila de pendentes não foi exercitada |
+
+---
+
 ## RF16 (Dinis)
 Latência das confirmações, para a comparação entre transportes. Não condiciona o RF3: o amarelo normal sem piscar já está provado pelo E.7.
 **Requer:** a telemetria tem de registar, em cada confirmação, o `msg_id` e a latência envio→PUBACK em ms (guardar o tempo do publish com o `msg_id` e calcular a diferença no `MQTT_EVENT_PUBLISHED`). Hoje só regista "Amostra seq=N confirmada por PUBACK (pendentes=n)".
@@ -393,6 +409,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 07/12 | f03e2c1 | P | Tiago | Noite sem supervisão com o PPK2: resistência de 4 h 54 min sem reinícios nem amostras perdidas; v2 a 82,80 mA, igual à referência; arranque a frio em 4,6 s de mediana nos ciclos 6 a 30, mas nos ciclos 1 a 5 a placa esteve em ciclo de reinícios (1236 arranques sem amostra), causa por identificar |
 | 07/12 | tag `rnf8-ref` (d0dc0d0) | O.1, O.2 | Tiago | Consumo de referência do RNF8: 82,41 mA de média em 30 min com o período de 60 s; meta da v2.0 16,48 mA. A v2 e o cartão foram repostos e verificados |
 | 07/12 | b0df6c6 (firmware de teste) | N | Tiago | 50 cortes de energia reais com o PPK2 a meio da gravação do `config.json`: 0 configurações corrompidas, 2 cadeias perdidas a mais no cartão. A montagem custou três tentativas: GND do PPK2 mal ligado (corrente a zero), cabo de dados com adaptador (só 32 000 amostras por segundo) e o script a reagir tarde demais (passou a cortar na gravação seguinte, por previsão) |
 | 06/12 | 9db7b2a, 9fed744 | M.8, M.9 | Tiago | A fila do cartão é relida 340 ms depois do evento de montagem, por um aviso do `sd_card`, e a tarefa deixou de acordar de segundo a segundo; stack da tarefa com 2640 B livres no pior caso; `Perdas SD` repetido com o firmware final; duas fotos do ecrã |

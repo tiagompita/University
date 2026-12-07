@@ -1,0 +1,2 @@
+t_s_desde_o_inicio,hora_unix,mensagem
+55.022,1796616098.436,"{""format_version"":2,""sample_version"":1,""seq"":21225,""timestamp_ms"":1500739,""temperature_c"":18.55,""humidity_pct"":62.99,""battery_pct"":100,""sensor_status"":0,""pending"":0}"

@@ -1,0 +1,7 @@
+2026-12-07 06:21:29  fase 3: placa ligada, a registar ate existir o ficheiro PARAR
+2026-12-07 07:21:29  hora: media 82.73 mA, 60 mensagens de 60 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 08:21:29  hora: media 83.09 mA, 60 mensagens de 60 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 09:21:29  hora: media 82.73 mA, 60 mensagens de 60 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 10:21:29  hora: media 82.82 mA, 60 mensagens de 60 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 11:15:56  hora: media 83.07 mA, 55 mensagens de 54 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 11:15:56  fase 3: fim (a placa fica ligada ate o processo sair)

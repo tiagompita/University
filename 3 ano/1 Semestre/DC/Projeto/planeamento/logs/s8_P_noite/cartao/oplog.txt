@@ -1,0 +1,1988 @@
+25622 INFO SD_DATALOG: cartao remontado, ausente desde 62 ms
+129 INFO MAIN: cartao montado
+40582 INFO SD_DATALOG: cartao remontado, ausente desde 35518 ms
+60582 INFO SD_DATALOG: cartao remontado, ausente desde 50518 ms
+75582 INFO SD_DATALOG: cartao remontado, ausente desde 70519 ms
+90582 INFO SD_DATALOG: cartao remontado, ausente desde 85518 ms
+105582 INFO SD_DATALOG: cartao remontado, ausente desde 100518 ms
+120583 INFO SD_DATALOG: cartao remontado, ausente desde 115518 ms
+135582 INFO SD_DATALOG: cartao remontado, ausente desde 130518 ms
+150583 INFO SD_DATALOG: cartao remontado, ausente desde 145518 ms
+165582 INFO SD_DATALOG: cartao remontado, ausente desde 160518 ms
+185582 INFO SD_DATALOG: cartao remontado, ausente desde 175518 ms
+200583 INFO SD_DATALOG: cartao remontado, ausente desde 195518 ms
+215582 INFO SD_DATALOG: cartao remontado, ausente desde 210518 ms
+230582 INFO SD_DATALOG: cartao remontado, ausente desde 225518 ms
+245582 INFO SD_DATALOG: cartao remontado, ausente desde 240519 ms
+280582 INFO SD_DATALOG: cartao remontado, ausente desde 260518 ms
+300584 INFO SD_DATALOG: cartao remontado, ausente desde 290518 ms
+320582 INFO SD_DATALOG: cartao remontado, ausente desde 310518 ms
+335582 INFO SD_DATALOG: cartao remontado, ausente desde 330518 ms
+350583 INFO SD_DATALOG: cartao remontado, ausente desde 345518 ms
+360582 INFO SD_DATALOG: cartao remontado, ausente desde 360518 ms
+375582 INFO SD_DATALOG: cartao remontado, ausente desde 370518 ms
+395582 INFO SD_DATALOG: cartao remontado, ausente desde 390518 ms
+435582 INFO SD_DATALOG: cartao remontado, ausente desde 405518 ms
+129 INFO MAIN: cartao montado
+129 INFO MAIN: cartao montado
+20784 INFO SD_DATALOG: cartao remontado, ausente desde 15719 ms
+35782 INFO SD_DATALOG: cartao remontado, ausente desde 30718 ms
+50782 INFO SD_DATALOG: cartao remontado, ausente desde 45718 ms
+65782 INFO SD_DATALOG: cartao remontado, ausente desde 60718 ms
+80782 INFO SD_DATALOG: cartao remontado, ausente desde 75718 ms
+95782 INFO SD_DATALOG: cartao remontado, ausente desde 85729 ms
+110782 INFO SD_DATALOG: cartao remontado, ausente desde 105718 ms
+125782 INFO SD_DATALOG: cartao remontado, ausente desde 120718 ms
+155782 INFO SD_DATALOG: cartao remontado, ausente desde 135718 ms
+170782 INFO SD_DATALOG: cartao remontado, ausente desde 165718 ms
+185783 INFO SD_DATALOG: cartao remontado, ausente desde 180718 ms
+200782 INFO SD_DATALOG: cartao remontado, ausente desde 195718 ms
+215782 INFO SD_DATALOG: cartao remontado, ausente desde 210718 ms
+230782 INFO SD_DATALOG: cartao remontado, ausente desde 225718 ms
+245782 INFO SD_DATALOG: cartao remontado, ausente desde 240718 ms
+260784 INFO SD_DATALOG: cartao remontado, ausente desde 255718 ms
+275783 INFO SD_DATALOG: cartao remontado, ausente desde 270718 ms
+290782 INFO SD_DATALOG: cartao remontado, ausente desde 285718 ms
+65462 INFO SD_DATALOG: cartao remontado, ausente desde 63 ms
+129 INFO MAIN: cartao montado
+131 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+335972 WARN SD_DATALOG: 18 amostras nao escritas no cartao entre 250549 e 335549 ms
+120 INFO MAIN: cartao montado
+45872 WARN SD_DATALOG: 4 amostras nao escritas no cartao entre 30729 e 45729 ms
+75872 WARN SD_DATALOG: 4 amostras nao escritas no cartao entre 60729 e 75729 ms
+105872 WARN SD_DATALOG: 4 amostras nao escritas no cartao entre 90729 e 105729 ms
+135872 WARN SD_DATALOG: 4 amostras nao escritas no cartao entre 120729 e 135729 ms
+160872 WARN SD_DATALOG: 4 amostras nao escritas no cartao entre 145729 e 160729 ms
+185852 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 175729 e 185729 ms
+802732 WARN SD_DATALOG: 97 amostras nao escritas no cartao entre 320729 e 800648 ms
+120 INFO MAIN: cartao montado
+30832 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 20699 e 30699 ms
+55822 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 45699 e 55699 ms
+75823 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 65699 e 75699 ms
+90802 WARN SD_DATALOG: 2 amostras nao escritas no cartao entre 85699 e 90699 ms
+100783 WARN SD_DATALOG: 1 amostras nao escritas no cartao entre 100699 e 100699 ms
+115822 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 105699 e 115699 ms
+125804 WARN SD_DATALOG: 2 amostras nao escritas no cartao entre 120699 e 125700 ms
+145802 WARN SD_DATALOG: 2 amostras nao escritas no cartao entre 140699 e 145699 ms
+165812 WARN SD_DATALOG: 2 amostras nao escritas no cartao entre 160699 e 165699 ms
+180822 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 170699 e 180699 ms
+200822 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 190699 e 200699 ms
+215802 WARN SD_DATALOG: 2 amostras nao escritas no cartao entre 210699 e 215699 ms
+235822 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 225699 e 235699 ms
+250802 WARN SD_DATALOG: 2 amostras nao escritas no cartao entre 245699 e 250699 ms
+270803 WARN SD_DATALOG: 2 amostras nao escritas no cartao entre 265699 e 270699 ms
+280804 WARN SD_DATALOG: 2 amostras nao escritas no cartao entre 275699 e 280699 ms
+290802 WARN SD_DATALOG: 2 amostras nao escritas no cartao entre 285699 e 290699 ms
+310843 WARN SD_DATALOG: 4 amostras nao escritas no cartao entre 295699 e 310699 ms
+671662 WARN SD_DATALOG: 45 amostras nao escritas no cartao entre 450699 e 670699 ms
+120 INFO MAIN: cartao montado
+135862 WARN SD_DATALOG: 1 amostras nao escritas no cartao entre 120719 e 120719 ms
+265903 WARN SD_DATALOG: 1 amostras nao escritas no cartao entre 240719 e 240719 ms
+381001 WARN SD_DATALOG: 1 amostras nao escritas no cartao entre 360719 e 360719 ms
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+40674 WARN SD_OPLOG: 3 entradas descartadas sem cartao
+40674 WARN CONFIG: B1: config.json encontrado, a reiniciar
+120 INFO MAIN: cartao montado
+123 WARN CONFIG: arranque depois de um B1, B1 desligado
+25604 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+25604 WARN CONFIG: B1: config.json encontrado, a reiniciar
+120 INFO MAIN: cartao montado
+123 WARN CONFIG: arranque depois de um B1, B1 desligado
+134 WARN MAIN: config.json invalido, defaults
+90863 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+90863 WARN CONFIG: B1: config.json encontrado, a reiniciar
+120 INFO MAIN: cartao montado
+123 WARN CONFIG: arranque depois de um B1, B1 desligado
+48872 WARN SD_DATALOG: 6 amostras nao escritas no cartao entre 33729 e 48729 ms
+60742 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+60742 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 479 e 60479 ms
+489 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+482 WARN CONFIG: B1: config.json encontrado, a reiniciar
+513 WARN SD_OPLOG: 3 entradas descartadas sem cartao
+502 WARN CONFIG: B1 desligado ate ao proximo ciclo de energia
+502 INFO SD_DATALOG: cartao remontado, sem amostras perdidas
+150914 WARN CONFIG: B1 desligado ate ao proximo ciclo de energia
+150914 WARN SD_DATALOG: 4 amostras nao escritas no cartao entre 60469 e 150469 ms
+499 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+492 WARN CONFIG: B1: config.json encontrado, a reiniciar
+503 WARN SD_OPLOG: 3 entradas descartadas sem cartao
+492 WARN CONFIG: B1 desligado ate ao proximo ciclo de energia
+492 INFO SD_DATALOG: cartao remontado, sem amostras perdidas
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+266572 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+266572 WARN SD_DATALOG: 9 amostras nao escritas no cartao entre 489 e 240489 ms
+120 INFO MAIN: cartao montado
+180832 WARN SD_DATALOG: 3 amostras nao escritas no cartao entre 120509 e 180509 ms
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+80908 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+80904 INFO CONFIG: alteracoes feitas sem cartao gravadas no config.json
+81083 WARN SD_DATALOG: 5 amostras nao escritas no cartao entre 479 e 80479 ms
+122 INFO MAIN: cartao montado
+131 WARN MAIN: config em falta, defaults
+216092 WARN SD_DATALOG: 26 amostras nao escritas no cartao entre 90509 e 215509 ms
+120 INFO MAIN: cartao montado
+15565 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+15565 WARN CONFIG: B1: config.json encontrado, a reiniciar
+120 INFO MAIN: cartao montado
+123 WARN CONFIG: arranque depois de um B1, B1 desligado
+135 WARN MAIN: config.json invalido, defaults
+85706 WARN CONFIG: B1 desligado ate ao proximo ciclo de energia
+85706 WARN SD_DATALOG: 1 amostras nao escritas no cartao entre 60519 e 60519 ms
+256002 WARN SD_DATALOG: 21 amostras nao escritas no cartao entre 155519 e 255519 ms
+120 INFO MAIN: cartao montado
+129 WARN MAIN: config.json invalido, defaults
+395854 WARN CONFIG: B1: config.json encontrado, a reiniciar
+120 INFO MAIN: cartao montado
+123 WARN CONFIG: arranque depois de um B1, B1 desligado
+135 WARN CONFIG: ble_service_uuid nao bate com o node_id, a usar o derivado
+120 INFO MAIN: cartao montado
+130 WARN CONFIG: ble_service_uuid nao bate com o node_id, a usar o derivado
+120 INFO MAIN: cartao montado
+130 WARN CONFIG: ble_service_uuid nao bate com o node_id, a usar o derivado
+122 INFO MAIN: cartao montado
+131 WARN MAIN: config.json invalido, defaults
+122 INFO MAIN: cartao montado
+131 WARN MAIN: config em falta, defaults
+1215196 WARN CONFIG: B1: config.json encontrado, a reiniciar
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+152 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+150 WARN SD_DATALOG: datalog.csv de outro formato, guardado como datalog_v1.csv
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+5545 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+5545 WARN CONFIG: B1: config.json encontrado, a reiniciar
+120 INFO MAIN: cartao montado
+123 WARN CONFIG: arranque depois de um B1, B1 desligado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+67153 WARN SD_DATALOG: 9 amostras nao escritas no cartao entre 25739 e 65739 ms
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+217 WARN SD_DATALOG: queue.idx em falta ou invalido, a fila recomeca do inicio do datalog
+120 INFO MAIN: cartao montado
+229902 WARN SD_DATALOG: 17 amostras nao escritas no cartao entre 145729 e 225729 ms
+230030 WARN SD_DATALOG: queue.idx em falta ou invalido, a fila recomeca do inicio do datalog
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120912 WARN SD_DATALOG: 13 amostras nao escritas no cartao entre 60549 e 120549 ms
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+82658 INFO CONFIG: alteracao de rede em teste durante 60 s
+142657 WARN CONFIG: alteracao de rede sem ligacao em 60 s, revertida
+120 INFO MAIN: cartao montado
+34371 INFO CONFIG: alteracao de rede em teste durante 60 s
+120 INFO MAIN: cartao montado
+47432 INFO CONFIG: alteracao de rede em teste durante 60 s
+57674 INFO CONFIG: alteracao de rede confirmada e gravada
+120 INFO MAIN: cartao montado
+130 INFO MAIN: cartao montado
+121244 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+121244 WARN SD_DATALOG: 14 amostras nao escritas no cartao entre 55869 e 120869 ms
+120 INFO MAIN: cartao montado
+141118 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+141118 WARN SD_DATALOG: 15 amostras nao escritas no cartao entre 70739 e 140739 ms
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+30344 INFO CONFIG: alteracao de rede em teste durante 60 s
+90339 WARN CONFIG: alteracao de rede sem ligacao em 60 s, revertida
+120 INFO MAIN: cartao montado
+30334 INFO CONFIG: alteracao de rede em teste durante 60 s
+90329 WARN CONFIG: alteracao de rede sem ligacao em 60 s, revertida
+201084 WARN CONFIG: SSID escrito por BLE descartado: o cliente desligou sem escrever a password
+120 INFO MAIN: cartao montado
+30344 INFO CONFIG: alteracao de rede em teste durante 60 s
+90339 WARN CONFIG: alteracao de rede sem ligacao em 60 s, revertida
+120 INFO MAIN: cartao montado
+30354 INFO CONFIG: alteracao de rede em teste durante 60 s
+90349 WARN CONFIG: alteracao de rede sem ligacao em 60 s, revertida
+127118 INFO CONFIG: alteracao de rede em teste durante 60 s
+187117 WARN CONFIG: alteracao de rede sem ligacao em 60 s, revertida
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+158 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+54927 INFO CONFIG: alteracao de rede em teste durante 60 s
+114926 WARN CONFIG: alteracao de rede sem ligacao em 60 s, revertida
+120 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+158 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+130 INFO MAIN: cartao montado
+1546644 WARN SD_DATALOG: 1 amostras nao escritas no cartao entre 1545559 e 1545559 ms
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+50966 WARN SD_DATALOG: 7 amostras nao escritas no cartao entre 20729 e 50729 ms
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+20608 WARN SD_OPLOG: 2 entradas descartadas sem cartao
+20608 WARN CONFIG: B1: config.json encontrado, a reiniciar
+120 INFO MAIN: cartao montado
+123 WARN CONFIG: arranque depois de um B1, B1 desligado
+41046 WARN SD_DATALOG: 5 amostras nao escritas no cartao entre 20869 e 40869 ms
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+3653076 WARN SD_DATALOG: 114 amostras nao escritas no cartao entre 3085729 e 3650729 ms
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 5 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 5 s
+122 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+140 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+136 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+140 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+134 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+134 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+134 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+134 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+120 INFO MAIN: cartao montado
+133 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+471 WARN SENSOR_LOG: DHT20 sem resposta no arranque
+559 INFO SENSOR_LOG: sensor recuperado
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+139 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+138 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+146 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+138 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+140 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+146 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+147 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+139 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+154 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+146 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+138 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+137 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+139 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+146 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+154 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+139 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+148 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+138 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+147 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+145 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+130 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+140 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+145 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+146 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+146 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+139 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+138 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+146 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+154 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+139 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+138 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+147 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+139 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+138 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+145 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+138 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+144 WARN CONFIG: config.json recuperado do config.tmp (gravacao interrompida)
+152 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+131 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+138 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+137 WARN CONFIG: config.tmp de uma gravacao interrompida apagado, vale o config.json
+146 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 7 s
+122 INFO MAIN: cartao montado
+135 INFO POWERCUT: arranque: config.json valido, periodo 11 s
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+130 INFO MAIN: cartao montado
+128 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+152 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+152 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+120 INFO MAIN: cartao montado
+132 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado
+122 INFO MAIN: cartao montado

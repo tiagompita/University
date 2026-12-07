@@ -1,0 +1,71 @@
+2026-12-07 04:07:50  teste da noite: inicio
+2026-12-07 04:07:50  fase 1 (arranques a frio): a arrancar (tentativa 1)
+2026-12-07 04:07:51  fase 1: a comecar no ciclo 1 de 30
+2026-12-07 04:11:01  ciclo 1: primeira mensagem aos 65.5 s, seq 21400, timestamp_ms 757, sensor_status 0, media do 1.o minuto 95.7 mA, 2 mensagens
+2026-12-07 04:16:11  ciclo 2: SEM TELEMETRIA em 300 s
+2026-12-07 04:21:21  ciclo 3: SEM TELEMETRIA em 300 s
+2026-12-07 04:26:31  ciclo 4: SEM TELEMETRIA em 300 s
+2026-12-07 04:29:41  ciclo 5: primeira mensagem aos 172.3 s, seq 21600, timestamp_ms 801, sensor_status 0, media do 1.o minuto 94.1 mA, 1 mensagens
+2026-12-07 04:32:51  ciclo 6: primeira mensagem aos 4.6 s, seq 21700, timestamp_ms 870, sensor_status 0, media do 1.o minuto 82.6 mA, 3 mensagens
+2026-12-07 04:36:01  ciclo 7: primeira mensagem aos 4.5 s, seq 21800, timestamp_ms 849, sensor_status 0, media do 1.o minuto 83.3 mA, 3 mensagens
+2026-12-07 04:39:11  ciclo 8: primeira mensagem aos 4.6 s, seq 21900, timestamp_ms 818, sensor_status 0, media do 1.o minuto 82.6 mA, 3 mensagens
+2026-12-07 04:42:21  ciclo 9: primeira mensagem aos 4.6 s, seq 22000, timestamp_ms 796, sensor_status 0, media do 1.o minuto 82.9 mA, 3 mensagens
+2026-12-07 04:45:31  ciclo 10: primeira mensagem aos 4.5 s, seq 22100, timestamp_ms 776, sensor_status 0, media do 1.o minuto 82.4 mA, 3 mensagens
+2026-12-07 04:48:41  ciclo 11: primeira mensagem aos 4.6 s, seq 22200, timestamp_ms 801, sensor_status 0, media do 1.o minuto 82.0 mA, 3 mensagens
+2026-12-07 04:51:51  ciclo 12: primeira mensagem aos 4.5 s, seq 22300, timestamp_ms 839, sensor_status 0, media do 1.o minuto 84.5 mA, 3 mensagens
+2026-12-07 04:55:01  ciclo 13: primeira mensagem aos 4.6 s, seq 22400, timestamp_ms 919, sensor_status 0, media do 1.o minuto 82.7 mA, 3 mensagens
+2026-12-07 04:58:11  ciclo 14: primeira mensagem aos 4.6 s, seq 22500, timestamp_ms 790, sensor_status 0, media do 1.o minuto 88.5 mA, 3 mensagens
+2026-12-07 05:01:21  ciclo 15: primeira mensagem aos 4.5 s, seq 22600, timestamp_ms 889, sensor_status 0, media do 1.o minuto 82.4 mA, 3 mensagens
+2026-12-07 05:04:31  ciclo 16: primeira mensagem aos 4.6 s, seq 22700, timestamp_ms 774, sensor_status 0, media do 1.o minuto 84.6 mA, 3 mensagens
+2026-12-07 05:07:41  ciclo 17: primeira mensagem aos 4.6 s, seq 22800, timestamp_ms 869, sensor_status 0, media do 1.o minuto 83.0 mA, 3 mensagens
+2026-12-07 05:10:51  ciclo 18: primeira mensagem aos 4.6 s, seq 22900, timestamp_ms 859, sensor_status 0, media do 1.o minuto 82.5 mA, 3 mensagens
+2026-12-07 05:14:01  ciclo 19: primeira mensagem aos 4.7 s, seq 23000, timestamp_ms 798, sensor_status 0, media do 1.o minuto 82.0 mA, 3 mensagens
+2026-12-07 05:17:11  ciclo 20: primeira mensagem aos 4.6 s, seq 23100, timestamp_ms 889, sensor_status 0, media do 1.o minuto 83.1 mA, 3 mensagens
+2026-12-07 05:20:21  ciclo 21: primeira mensagem aos 4.6 s, seq 23200, timestamp_ms 869, sensor_status 0, media do 1.o minuto 82.7 mA, 3 mensagens
+2026-12-07 05:23:31  ciclo 22: primeira mensagem aos 6.0 s, seq 23300, timestamp_ms 869, sensor_status 0, media do 1.o minuto 83.6 mA, 3 mensagens
+2026-12-07 05:26:41  ciclo 23: primeira mensagem aos 4.6 s, seq 23400, timestamp_ms 774, sensor_status 0, media do 1.o minuto 85.6 mA, 3 mensagens
+2026-12-07 05:29:51  ciclo 24: primeira mensagem aos 4.5 s, seq 23500, timestamp_ms 869, sensor_status 0, media do 1.o minuto 82.2 mA, 3 mensagens
+2026-12-07 05:33:01  ciclo 25: primeira mensagem aos 4.5 s, seq 23600, timestamp_ms 859, sensor_status 0, media do 1.o minuto 87.8 mA, 3 mensagens
+2026-12-07 05:36:11  ciclo 26: primeira mensagem aos 4.5 s, seq 23700, timestamp_ms 869, sensor_status 0, media do 1.o minuto 82.7 mA, 3 mensagens
+2026-12-07 05:39:21  ciclo 27: primeira mensagem aos 5.8 s, seq 23800, timestamp_ms 859, sensor_status 0, media do 1.o minuto 83.5 mA, 3 mensagens
+2026-12-07 05:42:31  ciclo 28: primeira mensagem aos 16.3 s, seq 23900, timestamp_ms 879, sensor_status 0, media do 1.o minuto 82.9 mA, 12 mensagens
+2026-12-07 05:45:41  ciclo 29: primeira mensagem aos 4.6 s, seq 24000, timestamp_ms 859, sensor_status 0, media do 1.o minuto 82.6 mA, 3 mensagens
+2026-12-07 05:48:51  ciclo 30: primeira mensagem aos 5.0 s, seq 24100, timestamp_ms 739, sensor_status 0, media do 1.o minuto 82.7 mA, 3 mensagens
+2026-12-07 05:48:51  fase 1: fim
+2026-12-07 05:48:51  fase 1 (arranques a frio): terminou com 0
+2026-12-07 05:49:06  fase 2 (consumo da v2, protocolo do bloco O): a arrancar (tentativa 1)
+placa ligada; a espera da primeira mensagem de telemetria...
+telemetria a chegar 4.5 s depois de ligar; aquecimento de 120 s
+medicao de 1800 s a comecar
+5 min: media 82.98 mA, 5 mensagens
+10 min: media 82.97 mA, 10 mensagens
+15 min: media 83.00 mA, 15 mensagens
+20 min: media 82.66 mA, 20 mensagens
+25 min: media 82.75 mA, 25 mensagens
+30 min: media 82.80 mA, 30 mensagens
+{
+  "media_mA": 82.7987371152112,
+  "potencia_media_mW": 413.99368557605595,
+  "minimo_mA": 57.69446875,
+  "maximo_mA": 447.22621875,
+  "tensao_V": 5.0,
+  "amostras": 180000767,
+  "duracao_pelas_amostras_s": 1800.00767,
+  "duracao_pelo_relogio_s": 1800.024590000001,
+  "aquecimento_s": 120.0,
+  "mensagens_mqtt": 30,
+  "janelas_100khz": 3,
+  "meta_v2_20_por_cento_mA": 16.55974742304224,
+  "inicio_unix": 1796622673.7324204
+}
+2026-12-07 06:21:13  fase 2 (consumo da v2, protocolo do bloco O): terminou com 0
+2026-12-07 06:21:28  fase 3 (resistencia): a arrancar (tentativa 1)
+2026-12-07 06:21:29  fase 3: placa ligada, a registar ate existir o ficheiro PARAR
+2026-12-07 07:21:29  hora: media 82.73 mA, 60 mensagens de 60 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 08:21:29  hora: media 83.09 mA, 60 mensagens de 60 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 09:21:29  hora: media 82.73 mA, 60 mensagens de 60 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 10:21:29  hora: media 82.82 mA, 60 mensagens de 60 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 11:15:56  hora: media 83.07 mA, 55 mensagens de 54 esperadas, 0 em falta no seq, 0 reinicios, pending maximo 0, 0 com o sensor em erro
+2026-12-07 11:15:56  fase 3: fim (a placa fica ligada ate o processo sair)
+2026-12-07 11:15:56  fase 3 (resistencia): terminou com 0
+2026-12-07 11:15:56  teste da noite: fim
