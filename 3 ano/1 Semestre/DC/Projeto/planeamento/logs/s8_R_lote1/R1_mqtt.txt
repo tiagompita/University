@@ -1,0 +1,4 @@
+econode/1019/telemetry {"format_version":2,"sample_version":1,"seq":31100,"timestamp_ms":860,"boot_id":7571,"temperature_c":19.19,"humidity_pct":60.88,"battery_pct":100,"sensor_status":0,"pending":0}
+econode/1019/telemetry {"format_version":2,"sample_version":1,"seq":31101,"timestamp_ms":60859,"boot_id":7571,"utc":"2026-12-07T17:08:43Z","temperature_c":19.17,"humidity_pct":60.9,"battery_pct":100,"sensor_status":0,"pending":0}
+econode/1019/telemetry {"format_version":2,"sample_version":1,"seq":31102,"timestamp_ms":120859,"boot_id":7571,"utc":"2026-12-07T17:09:43Z","temperature_c":19.16,"humidity_pct":60.94,"battery_pct":100,"sensor_status":0,"pending":0}
+Timed out

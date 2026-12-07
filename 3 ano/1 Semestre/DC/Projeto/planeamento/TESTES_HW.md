@@ -383,6 +383,7 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 ## Bloco P — Noite sem supervisão: arranques a frio, consumo da v2 e resistência (semana 8, executado pelo Tiago)
 **Para quê:** ver o nó a trabalhar sozinho, alimentado pelo PPK2: quanto demora a publicar depois de um arranque a frio, quanto gasta a v2 antes da gestão de energia e se aguenta horas sem reiniciar nem perder amostras.
 **Montagem (MP):** a MO do bloco O. PPK2 em modo source meter a 5,0 V no pino 5V, **USB da placa desligado** (com o USB ligado o corte do PPK2 não desliga a placa: a primeira tentativa da noite foi anulada por isso), firmware do master (f03e2c1, sem `ECONODE_TEST_POWERCUT`), período de 60 s, broker do PC em 192.168.1.207:1883.
+**Montagem com condensadores (07/12, tarde):** a MP com 4 × 100 µF eletrolíticos e 3 × 10 µF em paralelo entre o 5V e o GND da placa, cerca de 430 µF no total. Resultado no Q.8.
 
 **Passos:** `night_test.py tudo --port COM3 --out <pasta>` num processo solto da sessão. Corre as três fases de seguida; a fase 3 pára quando existir o ficheiro `PARAR` na pasta. De manhã: cartão no PC e cruzar o `oplog.txt` e o `datalog.csv` com os registos.
 
@@ -413,11 +414,27 @@ Decisão do Tiago (04/12): o H.3 fica com 18 ciclos e a incerteza fica documenta
 | Q.5 | MQ com 3 × 10 µF | 6 arranques de 20 s a 5,0 V | Arranques bons | `ppk2_com_30uF/tensoes.csv` | OK (07/12) | 6 em 6 bons. Amostra curta: ver o Q.6 e o Q.7 |
 | Q.6 | MQ com 3 × 10 µF | Os 30 arranques a frio do P.1 | 30 em 30 com um arranque por ciclo | `depois/fase1_arranques.csv` | **falhou** (07/12), interrompido ao ciclo 10 | 8 normais e 2 em ciclo de reinícios (primeira mensagem aos 38,3 e aos 80,5 s). Com os condensadores cada arranque do ciclo dura cerca de 1 s e chega a reservar o bloco de `seq`. No ciclo 3 o broker recebeu 4 vezes o `seq` 29400. Interrompido para o Q.7 |
 | Q.7 | MQ, **PPK2 alimentado por um carregador de telemóvel** (POWER ONLY) em vez da porta da frente do PC | Sem condensadores: 6 arranques. Com condensadores: mais 6 | Sem condensadores a falha volta; com eles fica bom | `ppk2_no_carregador_sem_condensadores/`, `ppk2_no_carregador_com_30uF/` | **falhou em parte** (07/12) | Sem condensadores: 6 em 6 em ciclo de reinícios (a entrada USB do PPK2 não é a causa). Com condensadores: 2 bons e 4 em ciclo. Total da tarde: 42 em 42 a falhar sem condensadores, 6 em 22 com eles. **Os 30 µF ajudam mas não corrigem** |
+| Q.8 | MQ com cerca de 430 µF no 5V (4 × 100 µF + 3 × 10 µF), firmware 9f42961 | 6 arranques a frio de 30 s pelo PPK2 | 6 em 6 bons | `logs/s8_Q_reset/ppk2_com_430uF*/` | NÃO FEITO (07/12) | Só 1 arranque válido: bom, primeira mensagem aos 4,6 s. Ao ligar a saída para o segundo, o PPK2 saiu do USB (erro na COM3). Em mais três tentativas, uma delas depois de religar o USB do PPK2, caiu logo ao ligar a saída. Hipótese, não medida: o pico de carga dos 430 µF reinicia o PPK2. Com esta capacidade não se conseguem fazer arranques a frio pelo PPK2 |
 
 **Decisões (07/12):** sem proteção no firmware contra brownouts seguidos, fica documentado como limitação; sem nova tentativa imediata da montagem do cartão no arranque; a referência do RNF8 **mantém-se** (medida sem condensadores, como a v2 preliminar): o problema só afeta o arranque e os condensadores não o resolvem.
 **Por explicar:** o que na saída do PPK2 ou nos fios faz a tensão cair (a tensão no 5V e no 3V3 não foi medida); porque é que a mesma montagem arranca bem de noite (25 em 30) e falha sempre à tarde; porque é que a linha de arranque não fica no `oplog.txt` nos arranques em ciclo.
 **A tentar a seguir:** 470 µF ou mais no 5V, ou o PPK2 em modo amperímetro com uma fonte de 5 V externa (cabo USB cortado).
 
+
+---
+
+## Bloco R — Lote 1 da telemetria: SNTP, `utc` e `boot_id` no payload, confirmação da rede (semana 8, executado pelo Tiago)
+**Requer:** commits 1f52e21 (telemetria) e 9f42961 (ble_service).
+**Montagem (MR):** placa por USB (PPK2 com a saída desligada), broker de teste no PC, nRF Connect para as escritas BLE (`v1|<valor>`). Logs em `logs/s8_R_lote1/`.
+
+| ID | Montagem | Ação | Esperado | Como se mede | Estado | Resultado |
+|---|---|---|---|---|---|---|
+| R.1 | MR | Reset e 130 s de captura, com o `mosquitto_sub` a ouvir | A primeira amostra sem `utc`; as seguintes com `utc`; `boot_id` igual ao da linha de arranque | `R1_mqtt.txt`, `R1_arranque.log` | OK (07/12) | seq 31100 aos 5,8 s sem `utc`; 31101 e 31102 com `2026-12-07T17:08:43Z` e `17:09:43Z`; `boot_id` 7571 nos três e em "arranque 7571" |
+| R.2 | MR, binário do commit (sem linhas temporárias) | SSID `v1\|rede_errada` e password `v1\|12345678` | A password abre a janela; aos 60 s reverte e volta a ligar | `R2_rede_errada.log` | OK (07/12) | Janela aos 43,097 s; "revertida" aos 103,097 s (60 s exatos); Wi-Fi aos 106,8 s e broker aos 108,3 s. Na reversão o `wifi_manager` recebe dois avisos e o segundo `esp_wifi_set_config` falha ("sta is connecting, cannot set config"); recupera sozinho |
+| R.3 | MR, binário do commit | SSID e password certos | Janela, religa e "alteracao de rede confirmada e gravada" antes dos 60 s | `R3_rede_certa.log` | OK (07/12) | Janela aos 48,9 s; Wi-Fi aos 57,6 s; broker aos 59,1 s; confirmada e gravada aos 59,2 s |
+| R.4 | MR, firmware de teste (uma tarefa temporária chama `config_set_dtls_psk`; o BLE não tem característica para a PSK) | PSK de teste aos 30 s com o URI em `mqtt://`; PSK original reposta aos 75 s | A janela abre, o transporte religa, confirma e não reverte | `R4_dtls_psk.log` | OK (07/12) | Janela aos 31,387 s; cliente MQTT reiniciado aos 31,447 s; ligado aos 31,457 s; confirmada e gravada aos 31,507 s. Igual ao repor a PSK (76,387 s → 76,447 s). A placa ficou com a PSK original e o firmware do commit |
+
+Por testar: os erros ATT 0x80 e 0x81 no nRF Connect; a confirmação em CoAP (primeira resposta 2.xx).
 
 ---
 
@@ -434,6 +451,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 07/12 | 1f52e21, 9f42961 | R | Tiago | Lote 1 da telemetria: `utc` no payload só depois do SNTP, `boot_id` igual ao do arranque, janela de 60 s a reverter com rede errada e a confirmar com rede certa (sem linhas temporárias), e alteração só da `dtls_psk` com `mqtt://` a confirmar em 120 ms |
 | 07/12 | 24df84c | Q | Tiago | Ciclo de reinícios no arranque a frio: é brownout na primeira emissão do rádio, pela alimentação do PPK2 (30 em 30 a falhar pelo PPK2, 7 em 7 bons pelo USB, 6 em 6 a falhar de novo pelo PPK2). Não depende da tensão (4,8 a 5,2 V) nem da porta USB que alimenta o PPK2. Com 3 × 10 µF no 5V falham 6 em 22 em vez de 42 em 42: ajuda, não corrige |
 | 07/12 | f03e2c1 | P | Tiago | Noite sem supervisão com o PPK2: resistência de 4 h 54 min sem reinícios nem amostras perdidas; v2 a 82,80 mA, igual à referência; arranque a frio em 4,6 s de mediana nos ciclos 6 a 30, mas nos ciclos 1 a 5 a placa esteve em ciclo de reinícios (1236 arranques sem amostra), causa por identificar |
 | 07/12 | tag `rnf8-ref` (d0dc0d0) | O.1, O.2 | Tiago | Consumo de referência do RNF8: 82,41 mA de média em 30 min com o período de 60 s; meta da v2.0 16,48 mA. A v2 e o cartão foram repostos e verificados |

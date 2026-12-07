@@ -157,6 +157,8 @@ Se o Wi-Fi estiver em baixo quando a flag é lida, a flag é limpa, o transporte
 
 ### 3.4 Escolha da origem
 
+> **DECIDIDO (07/12, na app):** envia-se sempre o menor `seq` entre a cabeça do cartão (peek) e a da RAM (regra B). Com o cartão fora envia-se a RAM (a falha do cartão não é falta de rede); quem recebe ordena pelo `seq`. O texto "RAM primeiro, depois o cartão" abaixo fica só como histórico.
+
 O pedido é: RAM só sem cartão, e despejar a RAM antes do cartão quando ele volta. O ADR 0009 (ponto 3) só diz que a RAM se usa com o cartão em falta; **não define a ordem quando o cartão volta**.
 
 Há um caso em que "RAM primeiro" troca a ordem de aquisição que o RF17 pede: rede em baixo, ficam registos por entregar no cartão; o cartão sai; as amostras seguintes vão para a RAM; o cartão volta. Os registos do cartão são **mais antigos** do que os da RAM. Como o `seq` é único e crescente entre arranques (NVS, `sensor.c:25-83`), comparar os dois `seq` resolve todos os casos com a mesma quantidade de código.
