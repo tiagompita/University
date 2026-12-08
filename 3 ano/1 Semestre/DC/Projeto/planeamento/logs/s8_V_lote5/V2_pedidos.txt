@@ -1,0 +1,22 @@
+01:33:50 == GET /config
+  resposta 2.05  '{"counter":1796693617868,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+01:33:54 == POST periodo 15 (valido)
+  resposta 2.04  '{"counter":1796693630033,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+01:33:58 == POST periodo 0 (invalido)
+  resposta 4.00  '{"counter":1796693630170,"result":"err_validation","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+01:34:00 == POST com HMAC errado
+  resposta 4.01  '{"counter":0,"result":"err_auth"}'
+01:34:03 == POST repetido (o mesmo pedido valido)
+  resposta 4.03  '{"counter":1796693630033,"result":"err_replay"}'
+01:34:06 == POST URI para um host que nao existe
+  resposta 2.04  '{"counter":1796693630451,"result":"pending","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.250:5683/x","dtls_psk_id":"econode-1019"}}'
+01:34:10 == POST durante a janela
+  resposta 5.03  '{"counter":1796693630592,"result":"err_busy","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.250:5683/x","dtls_psk_id":"econode-1019"}}'
+01:35:20 == GET /config depois dos 60 s
+  resposta 2.05  '{"counter":0,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+01:35:21 == POST periodo 11
+  resposta 2.04  '{"counter":1796693630735,"result":"ok","config":{"sample_period_s":11,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+01:35:25 == POST periodo 10
+  resposta 2.04  '{"counter":1796693630890,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+01:35:57 == POST URI de volta a mqtt://
+  resposta 2.04  '{"counter":1796693631036,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}'

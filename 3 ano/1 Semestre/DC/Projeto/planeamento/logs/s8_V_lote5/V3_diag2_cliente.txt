@@ -1,0 +1,76 @@
+03:22:15.484 == MQTT: URI para o servidor coap:// do PC
+pedido: counter 1796700135856 campos ['telemetry_uri']
+eco: (nenhum em 5 s)
+03:22:27.743 == POST periodo 15
+Dec 08 03:22:27.892 DEBG ***172.27.142.189:49440 <-> 192.168.1.68:5683 UDP : session 0x5b628f97c860: created outgoing session
+Dec 08 03:22:27.892 DEBG ***172.27.142.189:49440 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:22:27.892 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:6701 {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0xac5a8e95 ] :: '{"cmd": "{\"counter\":1796700147995,\"set\":{\"sample_period_s\":15}}", "hmac": "12b051d4c
+Dec 08 03:22:27.892 DEBG ** 172.27.142.189:49440 <-> 192.168.1.68:5683 UDP : mid=0x6701: added to retransmit queue (2938ms)
+v:1 t:ACK c:2.04 i:6701 {01} [ Content-Format:application/json ] :: '{"counter":1796700147995,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:56
+Dec 08 03:22:28.925 DEBG ** 172.27.142.189:49440 <-> 192.168.1.68:5683 UDP : mid=0x6701: removed (1)
+Dec 08 03:22:28.925 DEBG ** process incoming 2.04 response:
+{"counter":1796700147995,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}Dec 08 03:22
+03:22:28.930 -- fim do cliente
+03:22:29.934 == POST URI para um IP que nao responde
+Dec 08 03:22:30.045 DEBG ***172.27.142.189:46856 <-> 192.168.1.68:5683 UDP : session 0x55665b35d880: created outgoing session
+Dec 08 03:22:30.045 DEBG ***172.27.142.189:46856 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:22:30.045 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:ae43 {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0xf2b0d1db ] :: '{"cmd": "{\"counter\":1796700150209,\"set\":{\"telemetry_uri\":\"coap://192.168.1.250:5683
+Dec 08 03:22:30.045 DEBG ** 172.27.142.189:46856 <-> 192.168.1.68:5683 UDP : mid=0xae43: added to retransmit queue (2750ms)
+v:1 t:ACK c:2.04 i:ae43 {01} [ Content-Format:application/json ] :: '{"counter":1796700150209,"result":"pending","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.2
+Dec 08 03:22:30.902 DEBG ** 172.27.142.189:46856 <-> 192.168.1.68:5683 UDP : mid=0xae43: removed (1)
+Dec 08 03:22:30.902 DEBG ** process incoming 2.04 response:
+{"counter":1796700150209,"result":"pending","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.250:5683/x","dtls_psk_id":"econode-1019"}}Dec 08 03:22:30.902 DEBG ***
+03:22:30.907 -- fim do cliente
+03:22:32.927 == POST durante a janela
+Dec 08 03:22:33.045 DEBG ***172.27.142.189:36221 <-> 192.168.1.68:5683 UDP : session 0x6351c7061860: created outgoing session
+Dec 08 03:22:33.045 DEBG ***172.27.142.189:36221 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:22:33.045 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:d2ab {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0x4ed8b693 ] :: '{"cmd": "{\"counter\":1796700153266,\"set\":{\"sample_period_s\":11}}", "hmac": "39cf3aff0
+Dec 08 03:22:33.045 DEBG ** 172.27.142.189:36221 <-> 192.168.1.68:5683 UDP : mid=0xd2ab: added to retransmit queue (2719ms)
+v:1 t:ACK c:5.03 i:d2ab {01} [ Content-Format:application/json ] :: '{"counter":1796700153266,"result":"err_busy","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.
+Dec 08 03:22:33.231 DEBG ** 172.27.142.189:36221 <-> 192.168.1.68:5683 UDP : mid=0xd2ab: removed (1)
+Dec 08 03:22:33.231 DEBG ** process incoming 5.03 response:
+Dec 08 03:22:33.231 DEBG ***172.27.142.189:36221 <-> 192.168.1.68:5683 UDP : session 0x6351c7061860: closed
+03:22:33.235 -- fim do cliente
+03:22:45.851 == POST durante a janela, com uma amostra em voo
+Dec 08 03:22:45.967 DEBG ***172.27.142.189:39811 <-> 192.168.1.68:5683 UDP : session 0x5cee483f9860: created outgoing session
+Dec 08 03:22:45.967 DEBG ***172.27.142.189:39811 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:22:45.967 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:528a {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0xe9ca01d6 ] :: '{"cmd": "{\"counter\":1796700166119,\"set\":{\"sample_period_s\":12}}", "hmac": "145df5570
+Dec 08 03:22:45.967 DEBG ** 172.27.142.189:39811 <-> 192.168.1.68:5683 UDP : mid=0x528a: added to retransmit queue (2313ms)
+v:1 t:ACK c:5.03 i:528a {01} [ Content-Format:application/json ] :: '{"counter":1796700166119,"result":"err_busy","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.
+Dec 08 03:22:46.087 DEBG ** 172.27.142.189:39811 <-> 192.168.1.68:5683 UDP : mid=0x528a: removed (1)
+Dec 08 03:22:46.087 DEBG ** process incoming 5.03 response:
+Dec 08 03:22:46.087 DEBG ***172.27.142.189:39811 <-> 192.168.1.68:5683 UDP : session 0x5cee483f9860: closed
+03:22:46.091 -- fim do cliente
+03:23:36.706 == POST periodo 10 (depois da reversao)
+Dec 08 03:23:36.818 DEBG ***172.27.142.189:51118 <-> 192.168.1.68:5683 UDP : session 0x655298d49860: created outgoing session
+Dec 08 03:23:36.818 DEBG ***172.27.142.189:51118 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:23:36.818 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:67da {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0xe35dfab2 ] :: '{"cmd": "{\"counter\":1796700217011,\"set\":{\"sample_period_s\":10}}", "hmac": "6e0da617d
+Dec 08 03:23:36.818 DEBG ** 172.27.142.189:51118 <-> 192.168.1.68:5683 UDP : mid=0x67da: added to retransmit queue (2031ms)
+v:1 t:ACK c:2.04 i:67da {01} [ Content-Format:application/json ] :: '{"counter":1796700217011,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:56
+Dec 08 03:23:37.810 DEBG ** 172.27.142.189:51118 <-> 192.168.1.68:5683 UDP : mid=0x67da: removed (1)
+Dec 08 03:23:37.810 DEBG ** process incoming 2.04 response:
+{"counter":1796700217011,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}Dec 08 03:23
+03:23:37.814 -- fim do cliente
+03:23:39.830 == POST URI de volta a mqtt://
+03:23:41.002 OBS   
+G ***172.27.142.189:59001 <-> 192.168.1.68:5683 UDP : session 0x5fc755dee880: created outgoing session
+Dec 08 03:23:39.950 DEBG ***172.27.142.189:59001 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:23:39.950 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:269d {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0xb482d6a7 ] :: '{"cmd": "{\"counter\":1796700220107,\"set\":{\"telemetry_uri\":\"mqtt://192.168.1.207:1883
+Dec 08 03:23:39.950 DEBG ** 172.27.142.189:59001 <-> 192.168.1.68:5683 UDP : mid=0x269d: added to retransmit queue (2063ms)
+v:1 t:ACK c:2.04 i:269d {01} [ Content-Format:application/json ] :: '{"counter":1796700220107,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.2
+Dec 08 03:23:41.000 DEBG ** 172.27.142.189:59001 <-> 192.168.1.68:5683 UDP : mid=0x269d: removed (1)
+Dec 08 03:23:41.000 DEBG ** process incoming 2.04 response:
+{"counter":1796700220107,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}Dec 08 03:23:41.000 DEBG ***17
+03:23:41.005 OBS   
+cliente
+03:23:41.008 OBS   
+03:23:41.011 OBS   
+03:23:41.015 OBS   
+03:23:41.018 OBS   
+03:23:41.021 OBS {"counter":1796700220107,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}v:1 t:NON c:4.04 i:9699 {01} [ ]

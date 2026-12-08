@@ -1,0 +1,6 @@
+v:1 t:CON c:GET i:d2b0 {01} [ Observe:, Uri-Path:config ]
+v:1 t:ACK c:2.05 i:d2b0 {01} [ Observe:2, Content-Format:application/json ] :: '{"counter":1796698080822,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://nome-que-nao-existe.invalid:5683/x","dtls_psk_id":"econode-1019"}}'
+{"counter":1796698080822,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://nome-que-nao-existe.invalid:5683/x","dtls_psk_id":"econode-1019"}}v:1 t:NON c:2.05 i:d923 {01} [ Observe:3, Content-Format:application/json ] :: '{"counter":1796698080822,"result":"reverted","fields":["telemetry_uri"],"config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}'
+{"counter":1796698080822,"result":"reverted","fields":["telemetry_uri"],"config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}4.04
+v:1 t:NON c:4.04 i:d924 {01} [ ]
+

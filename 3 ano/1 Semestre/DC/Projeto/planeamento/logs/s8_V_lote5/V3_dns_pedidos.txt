@@ -1,0 +1,6 @@
+02:48:00 == MQTT: telemetry_uri para um nome que o DNS nao resolve
+pedido: counter 1796698080822 campos ['telemetry_uri']
+eco: {"counter":1796698080822,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://nome-que-nao-existe.invalid:5683/x","dtls_psk_id":"econode-1019"}}
+02:48:10 == GET /config ao no, durante a janela
+v:1 t:ACK c:2.05 i:6a5d {01} [ Content-Format:application/json ] :: '{"counter":1796698080822,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://nome-que-nao-existe.invalid:5683/x","dtls_psk_id":"econode-1019"}}'
+{"counter":1796698080822,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://nome-que-nao-existe.invalid:5683/x","dtls_psk_id":"econode-1019"}}

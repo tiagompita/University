@@ -1,0 +1,58 @@
+03:18:48.077 == MQTT: URI para o servidor coap:// do PC
+pedido: counter 1796699927775 campos ['telemetry_uri']
+eco: {"counter":1796699927775,"result":"pending","config":{"sample_period_s":10,"wifi_ssid
+03:18:58.001 == POST periodo 15
+Dec 08 03:18:58.171 DEBG ***172.27.142.189:50205 <-> 192.168.1.68:5683 UDP : session 0x5dbf45a1e860: created outgoing session
+Dec 08 03:18:58.171 DEBG ***172.27.142.189:50205 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:18:58.171 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:daeb {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0x4793727e ] :: '{"cmd": "{\"counter\":1796699938431,\"set\":{\"sample_period_s\":15}}", "hmac": "3eeff564d
+Dec 08 03:18:58.171 DEBG ** 172.27.142.189:50205 <-> 192.168.1.68:5683 UDP : mid=0xdaeb: added to retransmit queue (2781ms)
+v:1 t:ACK c:2.04 i:daeb {01} [ Content-Format:application/json ] :: '{"counter":1796699938431,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:56
+Dec 08 03:18:58.396 DEBG ** 172.27.142.189:50205 <-> 192.168.1.68:5683 UDP : mid=0xdaeb: removed (1)
+Dec 08 03:18:58.396 DEBG ** process incoming 2.04 response:
+{"counter":1796699938431,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}Dec 08 03:18
+03:18:58.402 -- fim do cliente
+03:19:00.407 == POST URI para um IP que nao responde
+Dec 08 03:19:00.531 DEBG ***172.27.142.189:57843 <-> 192.168.1.68:5683 UDP : session 0x5f41c1506880: created outgoing session
+Dec 08 03:19:00.531 DEBG ***172.27.142.189:57843 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:19:00.531 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:60cd {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0x98882f53 ] :: '{"cmd": "{\"counter\":1796699940791,\"set\":{\"telemetry_uri\":\"coap://192.168.1.250:5683
+Dec 08 03:19:00.531 DEBG ** 172.27.142.189:57843 <-> 192.168.1.68:5683 UDP : mid=0x60cd: added to retransmit queue (2125ms)
+v:1 t:ACK c:2.04 i:60cd {01} [ Content-Format:application/json ] :: '{"counter":1796699940791,"result":"pending","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.2
+Dec 08 03:19:01.558 DEBG ** 172.27.142.189:57843 <-> 192.168.1.68:5683 UDP : mid=0x60cd: removed (1)
+Dec 08 03:19:01.558 DEBG ** process incoming 2.04 response:
+{"counter":1796699940791,"result":"pending","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.250:5683/x","dtls_psk_id":"econode-1019"}}Dec 08 03:19:01.558 DEBG ***
+03:19:01.563 -- fim do cliente
+03:19:03.568 == POST durante a janela
+Dec 08 03:19:03.678 DEBG ***172.27.142.189:39547 <-> 192.168.1.68:5683 UDP : session 0x61144f744860: created outgoing session
+Dec 08 03:19:03.678 DEBG ***172.27.142.189:39547 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:19:03.678 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:5194 {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0xdd96dbb9 ] :: '{"cmd": "{\"counter\":1796699943797,\"set\":{\"sample_period_s\":11}}", "hmac": "577b17e93
+Dec 08 03:19:03.678 DEBG ** 172.27.142.189:39547 <-> 192.168.1.68:5683 UDP : mid=0x5194: added to retransmit queue (2844ms)
+v:1 t:ACK c:5.03 i:5194 {01} [ Content-Format:application/json ] :: '{"counter":1796699943797,"result":"err_busy","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.
+Dec 08 03:19:03.783 DEBG ** 172.27.142.189:39547 <-> 192.168.1.68:5683 UDP : mid=0x5194: removed (1)
+Dec 08 03:19:03.783 DEBG ** process incoming 5.03 response:
+Dec 08 03:19:03.783 DEBG ***172.27.142.189:39547 <-> 192.168.1.68:5683 UDP : session 0x61144f744860: closed
+03:19:03.794 -- fim do cliente
+03:19:55.014 == POST periodo 10 (depois da reversao)
+Dec 08 03:19:55.124 DEBG ***172.27.142.189:60156 <-> 192.168.1.68:5683 UDP : session 0x62ef72a18860: created outgoing session
+Dec 08 03:19:55.124 DEBG ***172.27.142.189:60156 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:19:55.124 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:f044 {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0x7699a6bb ] :: '{"cmd": "{\"counter\":1796699994730,\"set\":{\"sample_period_s\":10}}", "hmac": "f225cfea2
+Dec 08 03:19:55.124 DEBG ** 172.27.142.189:60156 <-> 192.168.1.68:5683 UDP : mid=0xf044: added to retransmit queue (2438ms)
+v:1 t:ACK c:5.03 i:f044 {01} [ Content-Format:application/json ] :: '{"counter":1796699994730,"result":"err_busy","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.
+Dec 08 03:19:55.315 DEBG ** 172.27.142.189:60156 <-> 192.168.1.68:5683 UDP : mid=0xf044: removed (1)
+Dec 08 03:19:55.315 DEBG ** process incoming 5.03 response:
+Dec 08 03:19:55.315 DEBG ***172.27.142.189:60156 <-> 192.168.1.68:5683 UDP : session 0x62ef72a18860: closed
+03:19:55.319 -- fim do cliente
+03:19:57.323 == POST URI de volta a mqtt://
+Dec 08 03:19:57.426 DEBG ***172.27.142.189:47227 <-> 192.168.1.68:5683 UDP : session 0x57e5b1e29880: created outgoing session
+Dec 08 03:19:57.426 DEBG ***172.27.142.189:47227 <-> 192.168.1.68:5683 UDP : session connected
+Dec 08 03:19:57.426 DEBG timeout is set to 14 seconds
+v:1 t:CON c:POST i:7225 {01} [ Uri-Path:config, Content-Format:application/json, Request-Tag:0xb5826d16 ] :: '{"cmd": "{\"counter\":1796699997113,\"set\":{\"telemetry_uri\":\"mqtt://192.168.1.207:1883
+Dec 08 03:19:57.426 DEBG ** 172.27.142.189:47227 <-> 192.168.1.68:5683 UDP : mid=0x7225: added to retransmit queue (2031ms)
+v:1 t:ACK c:5.03 i:7225 {01} [ Content-Format:application/json ] :: '{"counter":1796699997113,"result":"err_busy","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.
+Dec 08 03:19:57.489 DEBG ** 172.27.142.189:47227 <-> 192.168.1.68:5683 UDP : mid=0x7225: removed (1)
+Dec 08 03:19:57.489 DEBG ** process incoming 5.03 response:
+Dec 08 03:19:57.490 DEBG ***172.27.142.189:47227 <-> 192.168.1.68:5683 UDP : session 0x57e5b1e29880: closed
+03:19:57.499 -- fim do cliente

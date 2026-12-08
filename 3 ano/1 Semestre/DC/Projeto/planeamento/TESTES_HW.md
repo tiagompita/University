@@ -509,6 +509,36 @@ Estado da placa no fim: URI `mqtt://192.168.1.207:1883`, período 10 s, `dtls_ps
 
 ---
 
+## Bloco V — Lote 5 da telemetria: `/config` em CoAP, URI sem Wi-Fi e arranque do servidor do nó (semana 8, executado pelo Tiago)
+**Requer:** commits cb28cfe, 0b459b2, aad9ee6 (lote 5) e e226173, 4d45bca, 971e8f5, 5c5a27e (correções D1, D2, D3, D5).
+**Montagem (MV):** a MU, sem o servidor DTLS. Servidor CoAP de teste no PC (`tools/coap_tool.py`); cliente `coap-client-notls` no WSL; pedidos assinados com `tools/cfgset.py` (`--no-send --save-cmd` para os enviar por CoAP); escrita BLE com o nRF Connect no telemóvel emparelhado. Logs em `logs/s8_V_lote5/`.
+
+| ID | Montagem | Ação | Esperado | Como se mede | Estado | Resultado |
+|---|---|---|---|---|---|---|
+| V.1 | MV, nó em `coap://` | `GET /config` | 2.05 com o último eco | `V3_config_coap_pedidos.txt` | OK (08/12) | 2.05 `ok` |
+| V.2 | MV | `POST` período 15; o mesmo outra vez; período 0; HMAC errado | 2.04, 4.03, 4.00, 4.01 | `V3_config_coap_pedidos.txt` | OK (08/12) | 2.04 `ok`, 4.03 `err_replay`, 4.00 `err_validation`, 4.01 `err_auth` |
+| V.3 | MV, observador no `/config` | `POST` do URI para um IP que não responde | 2.04 `pending`; o observador recebe `reverted` aos 60 s | `V3_diag2_cliente.txt`, `V3_config_coap_observador.txt` | OK (08/12) | `pending`; `reverted` com `fields:["telemetry_uri"]` 60 s depois; 1 s depois um `ok` com counter 0 |
+| V.4 | MV | `POST` durante a janela, sem e com uma amostra em envio | 5.03 | `V3_diag_cliente.txt`, `V3_diag2_cliente.txt` | OK (08/12) | 5.03 `err_busy` nas quatro vezes |
+| V.5 | MV, nó em `mqtt://` | `config/set`: URI para `coap://nome-que-nao-existe.invalid` | Servidor do nó a responder; espera crescente; `reverted` para o observador | `V3_dns_*` | OK (08/12) | "Servidor CoAP do no" antes da falha de DNS; tentativas aos 2, 4, 8, 16, 32 s; `GET` 2.05 `pending` na janela; observador recebe `reverted` antes do regresso ao MQTT |
+| V.6 | MV, nó em `mqtt://` | `config/set`: `mqtt://IP:1883` → `mqtt://IP` → de volta | Liga logo, sem espera | `V3_mqtt_*` | OK (08/12) | Ligado ao broker 20 ms depois do cliente, nas duas mudanças; `pending` e `ok` no eco |
+| V.7 | MV, nó em `coap://` | Servidor `coap://` parado 5 min; o Tiago observa | Relógio e LED a atualizar, 0 `task_wdt`, fila sai no fim | `V4_*` | OK (08/12) | Parado 305 s. Relógio sem saltos, LED amarelo a piscar, `Pend` +1 a cada 10 s. 4 tentativas (69 a 91 s cada), esperas 2, 4, 8, 16 s. Retoma 62 s depois de o servidor voltar; 37 em atraso em 13 s; `seq` 39900 a 39944 seguidos |
+| V.8 | MV, nó em `mqtt://`, telemóvel emparelhado | AP sem Wi-Fi; BLE: URI `v1\|coap://...`; Wi-Fi de volta em menos de 60 s | O transporte novo arranca quando a rede volta | `V5b_*` | OK (08/12), à segunda | Wi-Fi fora 60,7 s; escrita 69,2 s; Wi-Fi 89,0 s; cliente CoAP 90,8 s; confirmada 90,96 s; amostras seguidas |
+| V.9 | MV | NACK de uma sessão cliente antiga | Ignorado, com aviso | `V3_config_coap_serie.log` | OK (08/12) | "NACK CoAP de outra sessao (reason=0, ...): ignorado" depois de cada reversão |
+
+Notas:
+- V.8, primeira tentativa (`V5_*`): a escrita foi recusada ("Formato inválido ... esperado 'v1|<valor>'") porque o valor foi enviado sem o prefixo. O nó ficou em MQTT, como devia.
+- V.3/V.4, primeira corrida (`V3_config_coap_pedidos.txt`): o `POST` do URI ficou 12 s sem resposta no cliente (o nó aplicou-o) e o `POST` seguinte recebeu 4.03 em vez de 5.03. Não se repetiu em duas corridas (`V3_diag_*`, `V3_diag2_*`). Causa por identificar; o efeito é o da limitação já documentada (resposta perdida → `err_replay` na retransmissão).
+- Os testes do `/config` feitos com o firmware do aad9ee6 (`V2_*`, 08/12 01:33) deram os mesmos códigos.
+- A primeira tentativa das regressões V.5/V.6 não arrancou por um erro no script de espera (20 min perdidos, sem efeito na placa).
+
+Por testar: `/config` com a telemetria em `coaps://`; um corte de Wi-Fi com mais de 60 s depois da escrita por BLE (deve reverter); pedido com 768 bytes ou mais (4.13); oplog lido do cartão.
+
+Evidências no repo: `docs/evidences/RF7p/coap/` e `docs/evidences/RF14/servidor-parado-5min/` (sem IDs locais nos nomes).
+
+Estado da placa no fim: firmware do 5c5a27e, URI `mqtt://192.168.1.207:1883`, período 10 s, chave HMAC e `dtls_psk` de TESTE.
+
+---
+
 ## RF16 (Dinis)
 Latência das confirmações, para a comparação entre transportes. Não condiciona o RF3: o amarelo normal sem piscar já está provado pelo E.7.
 **Requer:** a telemetria tem de registar, em cada confirmação, o `msg_id` e a latência envio→PUBACK em ms (guardar o tempo do publish com o `msg_id` e calcular a diferença no `MQTT_EVENT_PUBLISHED`). Hoje só regista "Amostra seq=N confirmada por PUBACK (pendentes=n)".

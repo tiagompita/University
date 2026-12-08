@@ -1,0 +1,22 @@
+03:13:52 == MQTT: telemetry_uri para o servidor coap:// do PC
+pedido: counter 1796699631708 campos ['telemetry_uri']
+eco: {"counter":1796699631708,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}
+03:14:04 == GET /config
+v:1 t:ACK c:2.05 i:1ec6 {01} [ Content-Format:application/json ] :: '{"counter":1796699631708,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+03:14:05 == POST periodo 15 (valido)
+v:1 t:ACK c:2.04 i:5506 {01} [ Content-Format:application/json ] :: '{"counter":1796699645366,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+03:14:06 == POST repetido (o mesmo pedido valido)
+v:1 t:ACK c:4.03 i:9760 {01} [ Content-Format:application/json ] :: '{"counter":1796699645366,"result":"err_replay"}'
+03:14:07 == POST periodo 0 (invalido)
+v:1 t:ACK c:4.00 i:23d5 {01} [ Content-Format:application/json ] :: '{"counter":1796699647474,"result":"err_validation","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+03:14:08 == POST com HMAC errado
+v:1 t:ACK c:4.01 i:4aba {01} [ Content-Format:application/json ] :: '{"counter":0,"result":"err_auth"}'
+03:14:09 == POST URI para um IP que nao responde
+03:14:24 == POST durante a janela
+v:1 t:ACK c:4.03 i:65e8 {01} [ Content-Format:application/json ] :: '{"counter":1796699664448,"result":"err_replay"}'
+03:15:32 == GET /config depois dos 60 s
+v:1 t:ACK c:2.05 i:c4cd {01} [ Content-Format:application/json ] :: '{"counter":0,"result":"ok","config":{"sample_period_s":15,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+03:15:32 == POST periodo 10
+v:1 t:ACK c:2.04 i:6f0c {01} [ Content-Format:application/json ] :: '{"counter":1796699732358,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}'
+03:15:37 == POST URI de volta a mqtt://
+v:1 t:ACK c:2.04 i:1fcb {01} [ Content-Format:application/json ] :: '{"counter":1796699737742,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}'

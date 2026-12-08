@@ -1,0 +1,8 @@
+03:11:56 == MQTT: telemetry_uri para outro mqtt:// valido (o mesmo broker, sem a porta)
+pedido: counter 1796699516907 campos ['telemetry_uri']
+eco: {"counter":1796699516907,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207","dtls_psk_id":"econode-1019"}}
+eco: {"counter":1796699516907,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207","dtls_psk_id":"econode-1019"}}
+03:12:15 == MQTT: telemetry_uri de volta ao original
+pedido: counter 1796699535119 campos ['telemetry_uri']
+eco: {"counter":1796699535119,"result":"pending","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}
+eco: {"counter":1796699535119,"result":"ok","config":{"sample_period_s":10,"wifi_ssid":"<rede>","telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}

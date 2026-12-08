@@ -6,6 +6,7 @@ Envia um pedido assinado para econode/<id>/config/set e mostra os ecos de config
   --bad-hmac        assina com uma chave errada
   --counter N       usa este contador em vez da hora
   --save-cmd F      guarda o pedido em F;  --replay F  reenvia o pedido guardado em F
+  --no-send         nao publica por MQTT: o pedido guardado envia-se por CoAP (POST /config)
 
 Precisa do mosquitto_pub e do mosquitto_sub. Nunca escreve a chave no ecra.
 """
@@ -24,6 +25,7 @@ def main():
     p.add_argument("--counter", type=int, default=0)
     p.add_argument("--save-cmd")
     p.add_argument("--replay")
+    p.add_argument("--no-send", action="store_true", help="so gera o pedido (com --save-cmd), para enviar por CoAP")
     a = p.parse_args()
 
     if a.replay:
@@ -39,6 +41,8 @@ def main():
         print("pedido: counter", counter, "campos", sorted(json.loads(a.set).keys()))
     if a.save_cmd:
         open(a.save_cmd, "w", encoding="utf-8").write(payload)
+    if a.no_send:
+        return
 
     out = []
     def listen():

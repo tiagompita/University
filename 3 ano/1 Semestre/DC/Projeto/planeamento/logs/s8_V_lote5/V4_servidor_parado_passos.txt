@@ -1,0 +1,9 @@
+03:36:35 captura lancada; o reset e daqui a ~20 s
+03:37:31 == MQTT: telemetry_uri para o servidor coap:// do PC
+pedido: counter 1796701051584 campos ['telemetry_uri']
+eco: {"counter":1796701051584,"result":"pending","config":{..}}
+03:37:55 == servidor CoAP do PC parado (PID 33392)
+SUCCESS: The process with PID 33392 has been terminated.
+03:44:02 == POST /config: telemetry_uri de volta a mqtt://
+  t:ACK c:2.04 pending
+03:45:06 FIM
