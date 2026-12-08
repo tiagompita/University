@@ -182,7 +182,7 @@ Tomadas nesta sessão (08/12):
 | **`ECONODE_POWER_SAVE`** (Kconfig, **desligada por omissão**): light sleep com DFS 160/40, Wi-Fi em modem sleep máximo (`listen_interval` 10), anúncio BLE a 1 s, luz de fundo apagada 30 s depois do último toque no BOOT, BOOT lido de 100 em 100 ms, pinos protegidos no sono | `2967a8d` |
 | **A opção fica desligada na entrega:** mediu 29,6 mA, o critério era ≤ ~25 mA, e o teste funcional não foi feito | regra da app, aplicada a 08/12 |
 | Cenário de uso para a poupança: casa de máquinas, leituras de 2,5 a 3 min ("não é crítico ter as informações todos os segundos") | Tiago, 08/12 |
-| Montagem do PPK2: passou a ter 100 µF entre o 5V e o GND (sem ele a placa reinicia em ciclo) | Tiago, 08/12 ("Pus o condensador de 100 µF") |
+| Montagem do PPK2: passou a ter 100 µF entre o 3V e o GND (sem ele a placa reinicia em ciclo) | Tiago, 08/12 ("Pus o condensador de 100 µF") |
 
 ## H. Estado atual (08/12, 19:15)
 
@@ -190,7 +190,7 @@ Tomadas nesta sessão (08/12):
 
 **Repo pessoal:** o remoto tem até `f2851be2`. **Por commitar** (além deste ficheiro): `planeamento/medicoes/` (70 MB), `planeamento/logs/s8_W_simplificacoes/`, `planeamento/logs/s8_V_lote5/V4_servidor_coap.txt` (modificado), `planeamento/rascunhos/adr_0005_resumido.md`, `adr_0007_resumido.md`, `rnf8_power_save.md`, `planeamento/tools/ppk_capture.py`, `ppk_session.py`, `ppk_plano.py`. Os dois rascunhos de ADR têm marcas `<!-- -->` (já foram aplicados ao repo, sem elas).
 
-**Placa:** firmware `2967a8d` com a poupança **desligada**; `mqtt://192.168.1.207:1883`; período 60 s; chave HMAC e `dtls_psk` de **teste**; desligada (a última alimentação foi o PPK2). Condensador de 100 µF no 5V.
+**Placa:** firmware `2967a8d` com a poupança **desligada**; `mqtt://192.168.1.207:1883`; período 60 s; chave HMAC e `dtls_psk` de **teste**; desligada (a última alimentação foi o PPK2). Condensador de 100 µF entre o 3V e o GND.
 
 **Processos a correr no PC** (lançados por esta sessão; morrem com ela): `mosquitto.exe`, `coap_tool.py server` na 5683 (a escrever em `medicoes/2026-12-08/servidor_coap.txt`), `udp_relay.py` na 5684, `coap-server-openssl` no WSL.
 
@@ -238,7 +238,7 @@ Precisa do Tiago: tudo o que é em placa (item 2, primeiros dois), as decisões 
 | `timeout N coap-client \| grep \| tail` escondeu a resposta | `stdbuf -oL`, `-B`, saída para ficheiro |
 | Plano de medição lançado antes de a pasta da sessão existir | Lançar a sessão, confirmar o `_estado.txt`, só depois o plano |
 | Disse que a placa ficava ligada entre medições; o PPK2 desliga a saída quando o script acaba | `ppk_session.py` para medições seguidas |
-| Placa em ciclo de reinícios com o PPK2 (ecrã a apagar e a ligar, fundo preto iluminado); 3 medições perdidas | 100 µF no 5V; arrancar com o brilho baixo; `--need-mqtt` |
+| Placa em ciclo de reinícios com o PPK2 (ecrã a apagar e a ligar, fundo preto iluminado); 3 medições perdidas | 100 µF entre o 3V e o GND; arrancar com o brilho baixo; `--need-mqtt` |
 | Com a luz no máximo a placa reiniciou num envio por `coaps://` | Potenciómetro a meio nas medições longas com DTLS |
 | O handshake DTLS aconteceu antes de a medição começar | Recriar a sessão de propósito dentro de uma medição |
 | O relógio das amostras do PPK2 desliza ~1 s em 12 min face ao do PC | Procurar o pulso perto da chegada, não nela |
@@ -266,7 +266,25 @@ Precisa do Tiago: tudo o que é em placa (item 2, primeiros dois), as decisões 
 11. **`Projeto/CLAUDE.md`:** "O Claude pode fazer commits sem o Tiago pedir" contra os prompts que dizem "não faças commits". (A 08/12 seguiu-se o prompt de cada tarefa.)
 12. **RNF8:** o prompt da parte D fixa o período em 60 s; o cenário de uso que o Tiago descreveu é de 150 a 180 s. Um número a 180 s não é comparável com a referência.
 
+### Respostas do Tiago às contradições (08/12, 19:45)
+
+| N.º | Resposta |
+|---|---|
+| 1, 2, 5, 10 | Resolvidas pelo bloco do `CLAUDE.md`, aprovado e aplicado ("aprovo") |
+| 3 | "manter o que se faz hoje": o Claude escreve as secções dos ADR com as justificações ditadas por ele |
+| 4 | "Mantem a palavra \"TODO:\"". Atenção: o ADR 0005 ficou sem TODO a 08/12, por pedido da app; fica como está até a app dizer |
+| 6 | "Apenas com o condensador de 100uf que está ligado na 3v e gnd": o condensador está entre o **3V e o GND**, não no 5V (os metadados das medições foram corrigidos) |
+| 7 | "Sim é preciso guardar as mediçoes do ppk2": estão guardadas em `planeamento/medicoes/2026-12-08/`. Não há ficheiros `.ppk2` e já não se podem gerar |
+| 9 | "Linha do log para a APP tanto faz; para o log semanal deve seguir os outros logs como exemplo" |
+| 12 | "periodo 180 segundos na versao final; periodo mais curto para testes rapidos; periodo de 180 para mediçoes de consumo de energia" |
+| 8, 11 | Sem resposta |
+
+**Consequência da resposta 12, por resolver:** a medição D (firmware da entrega) foi feita a **60 s**. A 180 s só existe a C2, com a poupança ligada (28,35 mA). Não há medição a 180 s do firmware da entrega, e o PPK2 é devolvido a 09/12.
+
 ## L. Pontos em aberto
+
+**"Devem ser decididos na APP, nao aqui"** (Tiago, 08/12 19:45). Esta lista vai para a app; não se pergunta no chat.
+
 
 1. Data da defesa: por confirmar no eLearning (o plano dizia 10 a 18/12; ele tinha 21/12).
 2. Evidências do RF19 e do RF5 do lado do Dinis: o Tiago ia perguntar.
@@ -319,5 +337,5 @@ Precisa do Tiago: tudo o que é em placa (item 2, primeiros dois), as decisões 
 
 Acrescentado a 08/12 à tarde:
 - Com `ECONODE_POWER_SAVE=y`: o toque no BOOT que acende a luz não muda de página; um `config/set` pode demorar até ~1 s a chegar ao nó; a consola pela USB-Serial/JTAG pode cair em light sleep (os testes fazem-se pela UART).
-- A placa alimentada pelo PPK2 só arranca de forma fiável com 100 µF no 5V e o brilho baixo.
+- A placa alimentada pelo PPK2 só arranca de forma fiável com 100 µF entre o 3V e o GND e o brilho baixo.
 - `ble_service.c`: a bateria devolve sempre 100 e a função que a atualizaria não é chamada (RF19, do Dinis).

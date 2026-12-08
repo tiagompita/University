@@ -27,7 +27,7 @@ A defesa oral é sem IA e ambos têm de dominar todo o código. Por isso:
 - **Quando um módulo fica acabado:** pseudocódigo → o Tiago escreve o C → pede verificação → o Claude verifica, **corrige os erros diretamente no código** (substitui, para o Tiago, a regra de só apontar bugs), corre o build e, com o build a passar, põe os comentários. Só então o módulo está acabado. Cada correção é listada na mensagem para a app, com o porquê, para o Tiago a perceber antes da defesa.
 - **Comentários no código:** o Claude coloca-os no fim, só quando o build passa, nas zonas menos óbvias e nas verificações de erro acrescentadas. Diretos, com tom humano, a dizer o que o código faz ou porque está ali. Nada didático, sem etiquetas como "defensiva:". Com mais de 2 linhas, vão num bloco `/* */` sem asterisco no início de cada linha: só o texto, indentado com um tab.
 - **Testes de hardware:** a placa está com o Tiago, que faz os testes. O `planeamento/TESTES_HW.md` continua a ser o registo, por blocos de montagem.
-- **Fluxo com a app do Claude:** a app explica o tema e gera um prompt para aqui. Aqui responde-se a esse prompt lendo o código real do repo (ver `planeamento/CLAUDE_APP.md`). O ponto de situação está em `planeamento/CONTEXTO.md`, que se atualiza no fim de cada semana.
+- **Fluxo com a app do Claude:** a app explica o tema e gera um prompt para aqui. Aqui responde-se a esse prompt lendo o código real do repo (ver `planeamento/CLAUDE_APP.md`). O ponto de situação está em `planeamento/HANDOFF.md`.
 
 ## Git e ficheiros
 - O repo oficial é `Projeto/econode/` (remoto: `detiuaveiro/dispositivos-conectados-projeto-final-group-34`, branch **`master`**, commits diretos). Só aí vai código e documentação do projeto.
@@ -67,8 +67,8 @@ Pasta `planeamento/` (privada; o Dinis não lhe acede, por isso os textos para e
 node_id 1019 (0x03FB) · tópicos `econode/1019/` · UUID base `E0C0DE00-0000-4000-8000-0000000003FB` · mecanismo da tarefa de aquisição: **Message Buffer**.
 
 ## Divisão
-- **Tiago:** dispositivo local (config JSON, microSD, sensor DHT20 + Message Buffer, TFT, LED RGB, potenciómetro).
-- **Dinis:** conetividade (Wi-Fi, telemetria `mqtt://` e `ws://`, BLE ESS + serviço de config + provisionamento, consumo).
+- **Tiago:** dispositivo local (config JSON, microSD, sensor DHT20 + Message Buffer, TFT, LED RGB, potenciómetro) e a telemetria (`telemetry.c`, `remote_config.c`).
+- **Dinis:** `wifi_manager` e `ble_service` (BLE ESS, serviço de config, provisionamento). No código dele só se mexe com aprovação expressa do Tiago, o mínimo de linhas, e listado em "PARA O DINIS".
 
 ## Skills disponíveis
 **Do projeto** (`.claude/skills/`, usar sempre que se mexa em firmware):
@@ -106,8 +106,7 @@ Substitui, até à entrega, a regra de só entregar pseudocódigo. Depois da ent
 - Nunca ler nem copiar o `config.json` do cartão.
 - Nunca escrever SSID, password, `dtls_psk` ou a chave HMAC em logs, ecos, evidências ou commits.
 - Chaves de teste em `planeamento/segredos/` (fora do git).
-- Evidências: filtrar `ssid|pass|bssid` e trocar o `wifi_ssid` por `<rede>`; não filtrar por "mac" (apaga as linhas com "HMAC").
-- Nenhum registo bruto vai para `docs/evidences/`: gera-se com `tools/evid_filter.py` (`serie` ou `texto`; troca o nome da rede por `<ssid>`/`<rede>` e o AP por `<bssid>`) e, antes do commit, corre-se `python tools/evid_filter.py check docs/evidences --ssid-de <registo bruto> --segredo <cada chave de planeamento/segredos/>`. Só se faz o commit com 0 ficheiros com problemas.
+- Nenhum registo bruto vai para `docs/evidences/`: gera-se com `tools/evid_filter.py` (`serie` ou `texto`; troca o nome da rede por `<ssid>`/`<rede>` e o AP por `<bssid>`; nunca filtrar por "mac", que apaga as linhas com "HMAC") e, antes do commit, corre-se `python tools/evid_filter.py check docs/evidences --ssid-de <registo bruto> --segredo <cada chave de planeamento/segredos/>`. Só se faz o commit com 0 ficheiros com problemas.
 - Fotos e vídeos: comprimidos, sem som e sem metadados.
 
 ## Ambiente
@@ -120,3 +119,17 @@ Substitui, até à entrega, a regra de só entregar pseudocódigo. Depois da ent
 
 ## Ponto de situação
 - Está em `planeamento/HANDOFF.md` (o `CONTEXTO.md` parou em 21/11). Ler primeiro.
+
+## Regras acrescentadas a 08/12
+- Respostas no chat curtas. Numa decisão: 3 a 5 linhas e as opções com uma letra (A/B). A `MENSAGEM PARA A APP` pode ser longa.
+- Prompts colados da app: executar pela ordem; "SÓ ANÁLISE" e "No fim, só" à letra; do que já estiver feito, dizer só o hash.
+- **As decisões e os pontos em aberto decidem-se na app, não aqui:** vão na `MENSAGEM PARA A APP`, sem perguntar ao Tiago no chat.
+- O Tiago nem sempre está ao pé da placa: preparar tudo para testar de uma vez, agrupar as ações físicas e usar testes curtos. Confirmar no código o formato antes de pedir uma ação (as escritas BLE levam o prefixo `v1|`).
+- ADR aceites (0001 a 0004) e `docs/analise-impacto.md`: não se reescrevem, só levam uma secção "Atualização" no fim. O estado dos ADR não se muda sem o Tiago dizer.
+- ADR: o Claude pode escrever as secções inteiras quando as justificações são ditadas pelo Tiago (pela app); a decisão continua a ser do grupo.
+- Num ADR, o que falta confirmar leva a palavra "TODO:" (por exemplo "TODO: confirmar em hardware").
+- Linha do log de IA na `MENSAGEM PARA A APP`: o título tanto faz. No log semanal do README segue-se o formato das entradas anteriores.
+- Código experimental: atrás de uma opção Kconfig desligada por omissão, com um `sdkconfig.<nome>` à parte; compilado de raiz nas duas configurações.
+- **Período de amostragem:** 180 s na versão final e nas medições de consumo; mais curto só para testes rápidos.
+- Medições com o PPK2: os ficheiros guardam-se sempre (`planeamento/medicoes/<data>/`). Montagem: 5,0 V no pino 5V, USB desligado, e um condensador de 100 µF entre o 3V e o GND. Nunca ligar a saída do PPK2 com o USB da placa ligado.
+- Se todos os comandos derem "EPERM ... uv_spawn", foi o antivírus: reiniciar a app e relançar os servidores de teste.
