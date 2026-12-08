@@ -1,0 +1,15 @@
+W (1627499) TELEMETRY: Falha/NACK na entrega CoAP (reason=0, mid=26245); amostra mantida
+W (1627609) TELEMETRY: CoAP: nova tentativa daqui a 32 s
+W (1722669) TELEMETRY: Falha/NACK na entrega CoAP (reason=0, mid=26246); amostra mantida
+W (1722779) TELEMETRY: CoAP: nova tentativa daqui a 60 s
+W (1858489) TELEMETRY: Falha/NACK na entrega CoAP (reason=0, mid=26247); amostra mantida
+W (1858599) TELEMETRY: CoAP: nova tentativa daqui a 60 s
+W (2010729) TELEMETRY: Falha/NACK na entrega CoAP (reason=0, mid=26248); amostra mantida
+W (2010839) TELEMETRY: CoAP: nova tentativa daqui a 60 s
+I (2037849) BLE_SERVICE: Cliente BLE ligado (handle=0)
+I (2043489) BLE_SERVICE: Cliente BLE desligado (motivo=531)
+I (2043489) NimBLE: GAP procedure initiated: advertise; 
+I (2043489) NimBLE: disc_mode=2
+I (2043489) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0
+I (2043499) NimBLE: 
+

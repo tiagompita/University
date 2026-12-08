@@ -1,0 +1,10 @@
+00:18:12 relay para 172.27.142.189; teste local: ACK c:2.01
+00:18:12 captura com reset; servidor coap:// normal
+00:19:22 BLE: URI para coaps:// (servidor DTLS com a PSK certa)
+escrita aceite: uri
+00:21:06 servidor DTLS reiniciado com outra PSK
+00:24:27 servidor DTLS parado
+00:26:57 servidor DTLS com a PSK certa outra vez
+00:29:07 BLE: URI de volta a mqtt://
+escrita aceite: uri
+00:29:40 fim

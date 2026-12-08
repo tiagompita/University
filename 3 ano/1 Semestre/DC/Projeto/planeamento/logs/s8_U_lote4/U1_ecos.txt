@@ -1,0 +1,2 @@
+pedido: counter 1796686816601 campos ['dtls_psk', 'dtls_psk_id', 'sample_period_s', 'telemetry_uri']
+eco: {"counter":1796686816601,"result":"pending","config":{"sample_period_s":300,"wifi_ssid":"<rede>","telemetry_uri":"coap://192.168.1.207:5683/econode/1019/telemetry","dtls_psk_id":"econode-1019"}}

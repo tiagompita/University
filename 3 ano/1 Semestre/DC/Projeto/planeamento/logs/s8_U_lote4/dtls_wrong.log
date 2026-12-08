@@ -1,0 +1,143 @@
+Dec 08 00:21:07.947 DEBG created UDP  endpoint [::]:5683
+Dec 08 00:21:07.947 DEBG created DTLS endpoint [::]:5684
+Dec 08 00:21:07.947 DEBG created TCP  endpoint [::]:5683
+Dec 08 00:21:07.947 DEBG created TLS  endpoint [::]:5684
+Dec 08 00:21:18.005 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x5d4a95ae6e50: new incoming session
+Dec 08 00:21:18.006 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_NEW
+Dec 08 00:21:18.006 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:21:18.006 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   60 bytes
+Dec 08 00:21:18.018 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  187 bytes
+Dec 08 00:21:18.018 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent  137 bytes
+Dec 08 00:21:18.086 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:21:18.086 DEBG got psk_identity: 'econode-1019'
+Dec 08 00:21:19.017 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:21:19.017 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:21:19.017 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:21:19.017 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:21:19.035 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:21:19.113 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:21:21.017 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:21:21.017 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:21:21.017 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:21:21.017 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:21:21.066 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:21:21.096 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:21:25.004 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:21:25.004 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:21:25.004 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:21:25.004 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:21:25.999 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:21:27.944 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:21:31.943 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:21:33.003 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:21:33.003 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:21:33.003 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:21:33.003 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:21:40.526 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:21:48.503 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:21:49.003 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:21:49.003 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:21:49.003 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:21:49.003 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:21:49.510 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:21:51.498 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:21:55.431 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:22:03.216 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:22:21.705 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:22:21.705 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session disconnected (COAP_NACK_TLS_FAILED)
+Dec 08 00:22:21.705 DEBG ***EVENT: COAP_EVENT_DTLS_CLOSED
+Dec 08 00:22:21.705 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_DEL
+Dec 08 00:22:21.705 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x5d4a95ae6e50: closed
+Dec 08 00:22:35.402 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x5d4a95ae6e50: new incoming session
+Dec 08 00:22:35.402 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_NEW
+Dec 08 00:22:35.402 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:22:35.402 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   60 bytes
+Dec 08 00:22:35.409 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  187 bytes
+Dec 08 00:22:35.409 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent  137 bytes
+Dec 08 00:22:35.422 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:22:35.422 DEBG got psk_identity: 'econode-1019'
+Dec 08 00:22:36.408 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:22:36.408 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:22:36.408 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:22:36.408 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:22:36.434 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:22:36.508 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:22:38.408 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:22:38.408 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:22:38.408 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:22:38.408 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:22:38.433 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:22:38.448 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:22:42.407 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:22:42.407 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:22:42.407 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:22:42.407 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:22:51.088 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:22:51.088 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:22:51.088 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:22:51.088 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:23:07.088 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:23:07.088 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session disconnected (COAP_NACK_TLS_FAILED)
+Dec 08 00:23:07.088 DEBG ***EVENT: COAP_EVENT_DTLS_CLOSED
+Dec 08 00:23:07.088 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_DEL
+Dec 08 00:23:07.088 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x5d4a95ae6e50: closed
+Dec 08 00:23:10.469 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x5d4a95ae6e50: new incoming session
+Dec 08 00:23:10.469 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_NEW
+Dec 08 00:23:10.469 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:23:10.469 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   60 bytes
+Dec 08 00:23:10.477 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  187 bytes
+Dec 08 00:23:10.477 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent  137 bytes
+Dec 08 00:23:10.490 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:23:10.490 DEBG got psk_identity: 'econode-1019'
+Dec 08 00:23:11.477 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:23:11.477 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:23:11.477 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:23:11.477 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:23:11.488 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:23:11.508 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:23:13.477 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:23:13.477 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:23:13.477 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:23:13.477 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:23:13.500 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:23:13.513 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:23:18.177 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:23:18.177 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:23:18.177 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:23:18.177 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:23:26.176 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:23:26.176 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:23:26.176 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:23:26.176 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:23:42.175 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:23:42.175 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session disconnected (COAP_NACK_TLS_FAILED)
+Dec 08 00:23:42.175 DEBG ***EVENT: COAP_EVENT_DTLS_CLOSED
+Dec 08 00:23:42.175 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_DEL
+Dec 08 00:23:42.175 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x5d4a95ae6e50: closed
+Dec 08 00:24:13.640 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x5d4a95ae6e50: new incoming session
+Dec 08 00:24:13.640 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_NEW
+Dec 08 00:24:13.640 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:24:13.640 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   60 bytes
+Dec 08 00:24:13.714 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  187 bytes
+Dec 08 00:24:13.714 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent  137 bytes
+Dec 08 00:24:13.727 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:24:13.727 DEBG got psk_identity: 'econode-1019'
+Dec 08 00:24:14.714 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:24:14.714 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:24:14.714 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:24:14.714 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:24:14.733 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:24:14.752 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:24:16.715 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:24:16.715 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:24:16.715 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:24:16.715 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:24:16.726 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:24:16.742 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:24:20.714 DEBG ** [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: DTLS retransmit timeout
+Dec 08 00:24:20.714 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   78 bytes
+Dec 08 00:24:20.714 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   34 bytes
+Dec 08 00:24:20.714 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   25 bytes
+Dec 08 00:24:27.474 DEBG select: Interrupted system call (4)
+Dec 08 00:24:27.474 DEBG ***EVENT: COAP_EVENT_DTLS_CLOSED
+Dec 08 00:24:27.474 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x5d4a95ae6e50: closed

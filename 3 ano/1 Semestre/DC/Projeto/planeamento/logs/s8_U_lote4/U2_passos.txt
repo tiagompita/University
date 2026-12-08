@@ -1,0 +1,7 @@
+23:43:21 captura com reset; servidor normal a correr
+23:44:41 servidor parado (10 min)
+23:54:41 servidor a responder 4.04
+23:56:22 servidor normal
+23:57:32 servidor a responder 5.03
+23:59:12 servidor normal
+00:01:12 fim

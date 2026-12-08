@@ -1,0 +1,12 @@
+00:35:02 firmware com a confirmacao pelo estado da sessao; captura com reset (no em coaps://)
+00:35:57 BLE: URI para mqtt://
+escrita aceite: uri
+00:36:20 MQTT: periodo 300 s
+"result":"ok"
+00:36:39 MQTT: URI para coaps:// com a fila vazia
+"result":"pending"
+00:38:03 BLE: URI para mqtt://
+escrita aceite: uri
+00:38:23 MQTT: periodo 10 s
+"result":"ok"
+00:38:52 fim

@@ -1,0 +1,11 @@
+00:04:58 captura com reset; coap:// a funcionar
+00:05:48 BLE: URI para um host que nao existe (abre a janela)
+escrita aceite: uri
+00:05:51 BLE: periodo 5 durante a janela
+escrita recusada: period -> (129, 'GATT Protocol Error: Application-specific Error 0x81')
+00:07:13 BLE: URI para coaps:// (servidor DTLS com a PSK certa)
+escrita aceite: uri
+00:08:56 servidor DTLS reiniciado com outra PSK
+00:12:06 servidor DTLS parado
+00:15:06 servidor DTLS com a PSK certa outra vez
+00:17:06 fim

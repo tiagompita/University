@@ -1,0 +1,3 @@
+23:54:41.775 START servidor UDP 5683 (pid 12224)
+23:54:42.590 192.168.1.68:49569 CON 0.02 mid=56971 token=907560d32b78e03f path=/econode/1019/telemetry seq=36806 fv=2 bat=100 
+23:55:42.603 192.168.1.68:49569 CON 0.02 mid=56972 token=1d2cf2315ced4eb8 path=/econode/1019/telemetry seq=36806 fv=2 bat=100 DUP_SEQ(token anterior 907560d32b78e03f)

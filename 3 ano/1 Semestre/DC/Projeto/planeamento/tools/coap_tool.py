@@ -122,8 +122,17 @@ def server(args):
         out(fh, "%s %s:%d %s %s mid=%d token=%s path=/%s seq=%s %s %s" % (
             now(), addr[0], addr[1], TYPES[m["type"]], code_str(m["code"]),
             m["mid"], tok, path, seq, extra_of(m["payload"]), " ".join(marks)))
-        if m["type"] == 0:  # CON: ACK piggyback 2.04 com o mesmo MID e token
-            hdr = bytes([0x60 | len(m["token"]), 0x44, m["mid"] >> 8, m["mid"] & 0xFF])
+        if m["type"] == 0 and m["code"] == 0:  # CON vazio (ping): responde RST, como manda o RFC 7252
+            s.sendto(bytes([0x70, 0x00, m["mid"] >> 8, m["mid"] & 0xFF]), addr)
+            continue
+        if m["type"] == 0:  # CON: ACK piggyback com o mesmo MID e token
+            code = 0x44  # 2.04
+            if args.code:
+                c, d = args.code.split(".")
+                code = (int(c) << 5) | int(d)
+            if args.ok_path and path != args.ok_path:
+                code = 0x84  # 4.04
+            hdr = bytes([0x60 | len(m["token"]), code, m["mid"] >> 8, m["mid"] & 0xFF])
             s.sendto(hdr + m["token"], addr)
 
 
@@ -175,6 +184,8 @@ def main():
     a = sub.add_parser("server")
     a.add_argument("--port", type=int, default=5683)
     a.add_argument("--log")
+    a.add_argument("--code", help="responde sempre com este codigo, por exemplo 5.03")
+    a.add_argument("--ok-path", help="2.04 so neste caminho; 4.04 nos outros")
     b = sub.add_parser("observe")
     b.add_argument("ip")
     b.add_argument("--port", type=int, default=5683)

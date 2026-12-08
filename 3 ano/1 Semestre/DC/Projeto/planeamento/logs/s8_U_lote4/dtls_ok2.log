@@ -1,0 +1,403 @@
+Dec 08 00:26:57.753 DEBG created UDP  endpoint [::]:5683
+Dec 08 00:26:57.753 DEBG created DTLS endpoint [::]:5684
+Dec 08 00:26:57.753 DEBG created TCP  endpoint [::]:5683
+Dec 08 00:26:57.753 DEBG created TLS  endpoint [::]:5684
+Dec 08 00:27:03.101 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x56ce57e0ae50: new incoming session
+Dec 08 00:27:03.101 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_NEW
+Dec 08 00:27:03.101 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:27:03.101 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   60 bytes
+Dec 08 00:27:03.106 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  187 bytes
+Dec 08 00:27:03.106 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent  137 bytes
+Dec 08 00:27:03.121 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:27:03.121 DEBG got psk_identity: 'econode-1019'
+Dec 08 00:27:03.121 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent  282 bytes
+Dec 08 00:27:03.121 DEBG ***EVENT: COAP_EVENT_DTLS_CONNECTED
+Dec 08 00:27:03.121 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session connected
+Dec 08 00:27:03.188 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc32 {93db4b6142a3bfda} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37118,"timestamp_ms":180879,"boot_id":7599,"utc":"2026-12-08T00:21:16Z","temperature_c":20.55,"humidity_pct":60.55,"battery_pct":100,"sensor_status":0,"pending":34}'
+Dec 08 00:27:03.188 DEBG call custom handler for resource '- Unknown -' (3)
+Dec 08 00:27:03.188 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   72 bytes
+Dec 08 00:27:03.188 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   35 bytes
+v:1 t:ACK c:2.01 i:fc32 {93db4b6142a3bfda} [ Location-Path:econode, Location-Path:1019, Location-Path:telemetry ]
+Dec 08 00:27:03.288 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc33 {792c4cf87c055df6} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37119,"timestamp_ms":190879,"boot_id":7599,"utc":"2026-12-08T00:21:26Z","temperature_c":20.53,"humidity_pct":60.54,"battery_pct":100,"sensor_status":0,"pending":34}'
+Dec 08 00:27:03.288 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:03.288 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:03.288 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc33 {792c4cf87c055df6} [ ]
+Dec 08 00:27:03.390 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc34 {ce502f1ddb74aa3b} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37120,"timestamp_ms":200879,"boot_id":7599,"utc":"2026-12-08T00:21:36Z","temperature_c":20.52,"humidity_pct":60.53,"battery_pct":100,"sensor_status":0,"pending":33}'
+Dec 08 00:27:03.390 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:03.390 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:03.390 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc34 {ce502f1ddb74aa3b} [ ]
+Dec 08 00:27:03.488 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc35 {3cca654b9e1732b3} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37121,"timestamp_ms":210879,"boot_id":7599,"utc":"2026-12-08T00:21:46Z","temperature_c":20.5,"humidity_pct":60.44,"battery_pct":100,"sensor_status":0,"pending":32}'
+Dec 08 00:27:03.488 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:03.488 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:03.488 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc35 {3cca654b9e1732b3} [ ]
+Dec 08 00:27:03.589 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc36 {ec79e84d77a49761} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37122,"timestamp_ms":220879,"boot_id":7599,"utc":"2026-12-08T00:21:56Z","temperature_c":20.52,"humidity_pct":60.48,"battery_pct":100,"sensor_status":0,"pending":31}'
+Dec 08 00:27:03.589 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:03.589 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:03.589 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc36 {ec79e84d77a49761} [ ]
+Dec 08 00:27:03.689 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc37 {2150dba0bcf4af28} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37123,"timestamp_ms":230879,"boot_id":7599,"utc":"2026-12-08T00:22:06Z","temperature_c":20.53,"humidity_pct":60.56,"battery_pct":100,"sensor_status":0,"pending":30}'
+Dec 08 00:27:03.689 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:03.689 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:03.689 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc37 {2150dba0bcf4af28} [ ]
+Dec 08 00:27:03.789 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc38 {9989fc5f06616022} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37124,"timestamp_ms":240879,"boot_id":7599,"utc":"2026-12-08T00:22:16Z","temperature_c":20.51,"humidity_pct":60.52,"battery_pct":100,"sensor_status":0,"pending":29}'
+Dec 08 00:27:03.789 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:03.789 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:03.789 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc38 {9989fc5f06616022} [ ]
+Dec 08 00:27:03.889 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc39 {f762919fea815080} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37125,"timestamp_ms":250879,"boot_id":7599,"utc":"2026-12-08T00:22:26Z","temperature_c":20.51,"humidity_pct":60.48,"battery_pct":100,"sensor_status":0,"pending":28}'
+Dec 08 00:27:03.889 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:03.889 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:03.889 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc39 {f762919fea815080} [ ]
+Dec 08 00:27:03.989 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc3a {f639c90da900edff} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37126,"timestamp_ms":260879,"boot_id":7599,"utc":"2026-12-08T00:22:36Z","temperature_c":20.51,"humidity_pct":60.46,"battery_pct":100,"sensor_status":0,"pending":27}'
+Dec 08 00:27:03.989 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:03.989 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:03.989 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc3a {f639c90da900edff} [ ]
+Dec 08 00:27:04.089 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc3b {475bb539825e91c7} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37127,"timestamp_ms":270879,"boot_id":7599,"utc":"2026-12-08T00:22:46Z","temperature_c":20.53,"humidity_pct":60.5,"battery_pct":100,"sensor_status":0,"pending":26}'
+Dec 08 00:27:04.089 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.089 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.090 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc3b {475bb539825e91c7} [ ]
+Dec 08 00:27:04.190 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc3c {c1afd794076c8ba4} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37128,"timestamp_ms":280879,"boot_id":7599,"utc":"2026-12-08T00:22:56Z","temperature_c":20.52,"humidity_pct":60.42,"battery_pct":100,"sensor_status":0,"pending":25}'
+Dec 08 00:27:04.190 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.190 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.190 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc3c {c1afd794076c8ba4} [ ]
+Dec 08 00:27:04.290 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc3d {c7e8299dd8f6111c} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37129,"timestamp_ms":290879,"boot_id":7599,"utc":"2026-12-08T00:23:06Z","temperature_c":20.5,"humidity_pct":60.45,"battery_pct":100,"sensor_status":0,"pending":24}'
+Dec 08 00:27:04.290 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.290 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.290 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc3d {c7e8299dd8f6111c} [ ]
+Dec 08 00:27:04.390 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc3e {0850d8d47f6525af} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37130,"timestamp_ms":300879,"boot_id":7599,"utc":"2026-12-08T00:23:16Z","temperature_c":20.5,"humidity_pct":60.42,"battery_pct":100,"sensor_status":0,"pending":23}'
+Dec 08 00:27:04.390 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.390 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.390 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc3e {0850d8d47f6525af} [ ]
+Dec 08 00:27:04.490 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc3f {ba4e8bd45030fd85} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37131,"timestamp_ms":310879,"boot_id":7599,"utc":"2026-12-08T00:23:26Z","temperature_c":20.49,"humidity_pct":60.4,"battery_pct":100,"sensor_status":0,"pending":22}'
+Dec 08 00:27:04.490 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.490 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.490 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc3f {ba4e8bd45030fd85} [ ]
+Dec 08 00:27:04.592 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc40 {1cd624d6f3ca4758} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37132,"timestamp_ms":320879,"boot_id":7599,"utc":"2026-12-08T00:23:36Z","temperature_c":20.49,"humidity_pct":60.36,"battery_pct":100,"sensor_status":0,"pending":21}'
+Dec 08 00:27:04.592 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.592 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.592 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc40 {1cd624d6f3ca4758} [ ]
+Dec 08 00:27:04.691 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc41 {83a83d86991ea212} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37133,"timestamp_ms":330879,"boot_id":7599,"utc":"2026-12-08T00:23:46Z","temperature_c":20.5,"humidity_pct":60.32,"battery_pct":100,"sensor_status":0,"pending":20}'
+Dec 08 00:27:04.691 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.691 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.691 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc41 {83a83d86991ea212} [ ]
+Dec 08 00:27:04.791 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc42 {dc2c7835f6273906} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37134,"timestamp_ms":340879,"boot_id":7599,"utc":"2026-12-08T00:23:56Z","temperature_c":20.48,"humidity_pct":60.31,"battery_pct":100,"sensor_status":0,"pending":19}'
+Dec 08 00:27:04.791 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.791 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.791 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc42 {dc2c7835f6273906} [ ]
+Dec 08 00:27:04.891 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc43 {4ce4bc5580f118ad} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37135,"timestamp_ms":350879,"boot_id":7599,"utc":"2026-12-08T00:24:06Z","temperature_c":20.49,"humidity_pct":60.38,"battery_pct":100,"sensor_status":0,"pending":18}'
+Dec 08 00:27:04.891 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.891 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.891 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc43 {4ce4bc5580f118ad} [ ]
+Dec 08 00:27:04.991 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc44 {49272cca1bf981ee} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37136,"timestamp_ms":360879,"boot_id":7599,"utc":"2026-12-08T00:24:16Z","temperature_c":20.48,"humidity_pct":60.29,"battery_pct":100,"sensor_status":0,"pending":17}'
+Dec 08 00:27:04.991 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:04.991 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:04.991 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc44 {49272cca1bf981ee} [ ]
+Dec 08 00:27:05.093 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc45 {5aa879034327e4a9} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37137,"timestamp_ms":370879,"boot_id":7599,"utc":"2026-12-08T00:24:26Z","temperature_c":20.49,"humidity_pct":60.27,"battery_pct":100,"sensor_status":0,"pending":16}'
+Dec 08 00:27:05.093 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.093 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.093 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc45 {5aa879034327e4a9} [ ]
+Dec 08 00:27:05.192 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc46 {5a0c5ee1459ae329} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37138,"timestamp_ms":380879,"boot_id":7599,"utc":"2026-12-08T00:24:36Z","temperature_c":20.49,"humidity_pct":60.33,"battery_pct":100,"sensor_status":0,"pending":15}'
+Dec 08 00:27:05.192 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.192 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.192 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc46 {5a0c5ee1459ae329} [ ]
+Dec 08 00:27:05.292 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc47 {8641984a6bd16c0b} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37139,"timestamp_ms":390879,"boot_id":7599,"utc":"2026-12-08T00:24:46Z","temperature_c":20.49,"humidity_pct":60.31,"battery_pct":100,"sensor_status":0,"pending":14}'
+Dec 08 00:27:05.292 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.292 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.292 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc47 {8641984a6bd16c0b} [ ]
+Dec 08 00:27:05.392 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc48 {f38562f30910a555} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37140,"timestamp_ms":400879,"boot_id":7599,"utc":"2026-12-08T00:24:56Z","temperature_c":20.5,"humidity_pct":60.29,"battery_pct":100,"sensor_status":0,"pending":13}'
+Dec 08 00:27:05.392 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.392 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.392 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc48 {f38562f30910a555} [ ]
+Dec 08 00:27:05.492 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc49 {4ccf210c1eeb4038} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37141,"timestamp_ms":410879,"boot_id":7599,"utc":"2026-12-08T00:25:06Z","temperature_c":20.5,"humidity_pct":60.34,"battery_pct":100,"sensor_status":0,"pending":12}'
+Dec 08 00:27:05.492 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.492 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.492 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc49 {4ccf210c1eeb4038} [ ]
+Dec 08 00:27:05.592 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc4a {3d9756f54b24dc27} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37142,"timestamp_ms":420879,"boot_id":7599,"utc":"2026-12-08T00:25:16Z","temperature_c":20.5,"humidity_pct":60.39,"battery_pct":100,"sensor_status":0,"pending":12}'
+Dec 08 00:27:05.592 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.592 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.592 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc4a {3d9756f54b24dc27} [ ]
+Dec 08 00:27:05.693 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc4b {37be8907116733e1} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37143,"timestamp_ms":430879,"boot_id":7599,"utc":"2026-12-08T00:25:26Z","temperature_c":20.47,"humidity_pct":60.36,"battery_pct":100,"sensor_status":0,"pending":11}'
+Dec 08 00:27:05.693 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.693 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.693 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc4b {37be8907116733e1} [ ]
+Dec 08 00:27:05.800 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  284 bytes
+v:1 t:CON c:POST i:fc4c {2c1ad6d1db555445} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37144,"timestamp_ms":440879,"boot_id":7599,"utc":"2026-12-08T00:25:36Z","temperature_c":20.48,"humidity_pct":60.35,"battery_pct":100,"sensor_status":0,"pending":10}'
+Dec 08 00:27:05.800 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.800 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.800 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc4c {2c1ad6d1db555445} [ ]
+Dec 08 00:27:05.893 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc4d {0378a4e371d348de} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37145,"timestamp_ms":450879,"boot_id":7599,"utc":"2026-12-08T00:25:46Z","temperature_c":20.47,"humidity_pct":60.28,"battery_pct":100,"sensor_status":0,"pending":9}'
+Dec 08 00:27:05.893 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.893 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.893 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc4d {0378a4e371d348de} [ ]
+Dec 08 00:27:05.993 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  282 bytes
+v:1 t:CON c:POST i:fc4e {763d21bc584dac83} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37146,"timestamp_ms":460879,"boot_id":7599,"utc":"2026-12-08T00:25:56Z","temperature_c":20.5,"humidity_pct":60.31,"battery_pct":100,"sensor_status":0,"pending":8}'
+Dec 08 00:27:05.993 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:05.993 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:05.993 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc4e {763d21bc584dac83} [ ]
+Dec 08 00:27:06.142 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc4f {35d381de1e422e48} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37147,"timestamp_ms":470879,"boot_id":7599,"utc":"2026-12-08T00:26:06Z","temperature_c":20.48,"humidity_pct":60.31,"battery_pct":100,"sensor_status":0,"pending":7}'
+Dec 08 00:27:06.142 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:06.142 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:06.142 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc4f {35d381de1e422e48} [ ]
+Dec 08 00:27:06.294 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc50 {1339872c0bc8c3fd} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37148,"timestamp_ms":480879,"boot_id":7599,"utc":"2026-12-08T00:26:16Z","temperature_c":20.48,"humidity_pct":60.32,"battery_pct":100,"sensor_status":0,"pending":6}'
+Dec 08 00:27:06.294 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:06.294 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:06.294 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc50 {1339872c0bc8c3fd} [ ]
+Dec 08 00:27:06.394 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc51 {1b588028e946e7ea} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37149,"timestamp_ms":490879,"boot_id":7599,"utc":"2026-12-08T00:26:26Z","temperature_c":20.47,"humidity_pct":60.22,"battery_pct":100,"sensor_status":0,"pending":5}'
+Dec 08 00:27:06.394 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:06.394 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:06.394 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc51 {1b588028e946e7ea} [ ]
+Dec 08 00:27:06.494 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc52 {903bf52eaed790d6} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37150,"timestamp_ms":500879,"boot_id":7599,"utc":"2026-12-08T00:26:36Z","temperature_c":20.48,"humidity_pct":60.21,"battery_pct":100,"sensor_status":0,"pending":4}'
+Dec 08 00:27:06.494 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:06.494 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:06.494 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc52 {903bf52eaed790d6} [ ]
+Dec 08 00:27:06.594 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc53 {04f565936aea6556} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37151,"timestamp_ms":510879,"boot_id":7599,"utc":"2026-12-08T00:26:46Z","temperature_c":20.46,"humidity_pct":60.24,"battery_pct":100,"sensor_status":0,"pending":3}'
+Dec 08 00:27:06.594 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:06.594 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:06.594 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc53 {04f565936aea6556} [ ]
+Dec 08 00:27:06.694 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc54 {44f0987fb114aae9} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37152,"timestamp_ms":520879,"boot_id":7599,"utc":"2026-12-08T00:26:56Z","temperature_c":20.46,"humidity_pct":60.17,"battery_pct":100,"sensor_status":0,"pending":2}'
+Dec 08 00:27:06.694 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:06.694 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:06.694 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc54 {44f0987fb114aae9} [ ]
+Dec 08 00:27:06.795 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc55 {d8123ade6b1d8bf4} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37153,"timestamp_ms":530879,"boot_id":7599,"utc":"2026-12-08T00:27:06Z","temperature_c":20.46,"humidity_pct":60.24,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:27:06.795 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:06.795 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:06.795 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc55 {d8123ade6b1d8bf4} [ ]
+Dec 08 00:27:16.038 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc56 {0156b601c01c93d0} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37154,"timestamp_ms":540879,"boot_id":7599,"utc":"2026-12-08T00:27:16Z","temperature_c":20.47,"humidity_pct":60.26,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:27:16.038 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:16.038 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:16.038 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc56 {0156b601c01c93d0} [ ]
+Dec 08 00:27:25.848 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc57 {8182053427b3acfa} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37155,"timestamp_ms":550879,"boot_id":7599,"utc":"2026-12-08T00:27:26Z","temperature_c":20.47,"humidity_pct":60.31,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:27:25.848 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:25.848 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:25.848 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc57 {8182053427b3acfa} [ ]
+Dec 08 00:27:35.573 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc58 {38d8522f71a721da} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37156,"timestamp_ms":560879,"boot_id":7599,"utc":"2026-12-08T00:27:36Z","temperature_c":20.48,"humidity_pct":60.23,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:27:35.573 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:35.573 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:35.573 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc58 {38d8522f71a721da} [ ]
+Dec 08 00:27:46.106 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc59 {35f7b7fed657029f} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37157,"timestamp_ms":570879,"boot_id":7599,"utc":"2026-12-08T00:27:46Z","temperature_c":20.46,"humidity_pct":60.27,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:27:46.106 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:46.106 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:46.106 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc59 {35f7b7fed657029f} [ ]
+Dec 08 00:27:55.906 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc5a {a00394ef6fe76d11} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37158,"timestamp_ms":580879,"boot_id":7599,"utc":"2026-12-08T00:27:56Z","temperature_c":20.46,"humidity_pct":60.32,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:27:55.906 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:27:55.906 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:27:55.906 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc5a {a00394ef6fe76d11} [ ]
+Dec 08 00:28:05.654 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc5b {7c7d78b131d0396a} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37159,"timestamp_ms":590879,"boot_id":7599,"utc":"2026-12-08T00:28:06Z","temperature_c":20.45,"humidity_pct":60.28,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:28:05.654 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:28:05.654 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:28:05.654 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc5b {7c7d78b131d0396a} [ ]
+Dec 08 00:28:16.173 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc5c {3b77a1570af412f3} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37160,"timestamp_ms":600879,"boot_id":7599,"utc":"2026-12-08T00:28:16Z","temperature_c":20.46,"humidity_pct":60.27,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:28:16.174 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:28:16.174 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:28:16.174 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc5c {3b77a1570af412f3} [ ]
+Dec 08 00:28:25.989 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc5d {b178af8b02513031} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37161,"timestamp_ms":610879,"boot_id":7599,"utc":"2026-12-08T00:28:26Z","temperature_c":20.46,"humidity_pct":60.26,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:28:25.989 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:28:25.989 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:28:25.989 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc5d {b178af8b02513031} [ ]
+Dec 08 00:28:35.662 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc5e {d3aef7d10039cc84} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37162,"timestamp_ms":620879,"boot_id":7599,"utc":"2026-12-08T00:28:36Z","temperature_c":20.45,"humidity_pct":60.25,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:28:35.662 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:28:35.662 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:28:35.662 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc5e {d3aef7d10039cc84} [ ]
+Dec 08 00:28:45.469 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc5f {fcbfb9757db2bdb3} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37163,"timestamp_ms":630879,"boot_id":7599,"utc":"2026-12-08T00:28:46Z","temperature_c":20.43,"humidity_pct":60.26,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:28:45.469 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:28:45.469 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:28:45.469 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc5f {fcbfb9757db2bdb3} [ ]
+Dec 08 00:28:56.117 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc60 {4df0056556c5e6f7} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37164,"timestamp_ms":640879,"boot_id":7599,"utc":"2026-12-08T00:28:56Z","temperature_c":20.43,"humidity_pct":60.25,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:28:56.117 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:28:56.117 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:28:56.117 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc60 {4df0056556c5e6f7} [ ]
+Dec 08 00:29:05.824 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:fc61 {0560046228407efd} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37165,"timestamp_ms":650879,"boot_id":7599,"utc":"2026-12-08T00:29:06Z","temperature_c":20.43,"humidity_pct":60.24,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:29:05.824 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:29:05.824 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:29:05.824 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:fc61 {0560046228407efd} [ ]
+Dec 08 00:29:10.657 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv   39 bytes
+Dec 08 00:29:10.657 INFO *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: SSL3 alert read:warning:close notify
+Dec 08 00:29:10.657 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session disconnected (COAP_NACK_TLS_FAILED)
+Dec 08 00:29:10.657 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   39 bytes
+Dec 08 00:29:10.657 INFO *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: SSL3 alert write:warning:close notify
+Dec 08 00:29:10.657 DEBG ***EVENT: COAP_EVENT_DTLS_CLOSED
+Dec 08 00:29:10.657 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_DEL
+Dec 08 00:29:10.657 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x56ce57e0ae50: closed
+Dec 08 00:30:11.411 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x56ce57e0ae50: new incoming session
+Dec 08 00:30:11.411 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_NEW
+Dec 08 00:30:11.411 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:30:11.411 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   60 bytes
+Dec 08 00:30:11.425 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  187 bytes
+Dec 08 00:30:11.425 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent  137 bytes
+Dec 08 00:30:11.437 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:30:11.437 DEBG got psk_identity: 'econode-1019'
+Dec 08 00:30:11.437 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent  282 bytes
+Dec 08 00:30:11.437 DEBG ***EVENT: COAP_EVENT_DTLS_CONNECTED
+Dec 08 00:30:11.437 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session connected
+Dec 08 00:30:11.450 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:cda5 {a24608d19b1df902} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37166,"timestamp_ms":660879,"boot_id":7599,"utc":"2026-12-08T00:29:16Z","temperature_c":20.43,"humidity_pct":60.22,"battery_pct":100,"sensor_status":0,"pending":6}'
+Dec 08 00:30:11.450 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:30:11.450 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:30:11.450 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:cda5 {a24608d19b1df902} [ ]
+Dec 08 00:30:11.505 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:cda6 {77138ca426878f1e} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37167,"timestamp_ms":670879,"boot_id":7599,"utc":"2026-12-08T00:29:26Z","temperature_c":20.43,"humidity_pct":60.27,"battery_pct":100,"sensor_status":0,"pending":5}'
+Dec 08 00:30:11.505 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:30:11.505 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:30:11.505 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:cda6 {77138ca426878f1e} [ ]
+Dec 08 00:30:11.612 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:cda7 {b20c25965f50d5d4} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37168,"timestamp_ms":680879,"boot_id":7599,"utc":"2026-12-08T00:29:36Z","temperature_c":20.41,"humidity_pct":60.23,"battery_pct":100,"sensor_status":0,"pending":4}'
+Dec 08 00:30:11.612 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:30:11.612 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:30:11.612 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:cda7 {b20c25965f50d5d4} [ ]
+Dec 08 00:30:11.696 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:cda8 {e9e1497f22b8137a} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37169,"timestamp_ms":690879,"boot_id":7599,"utc":"2026-12-08T00:29:46Z","temperature_c":20.42,"humidity_pct":60.31,"battery_pct":100,"sensor_status":0,"pending":3}'
+Dec 08 00:30:11.696 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:30:11.696 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:30:11.696 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:cda8 {e9e1497f22b8137a} [ ]
+Dec 08 00:30:11.792 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:cda9 {7661fed6834d91f4} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37170,"timestamp_ms":700879,"boot_id":7599,"utc":"2026-12-08T00:29:56Z","temperature_c":20.41,"humidity_pct":60.23,"battery_pct":100,"sensor_status":0,"pending":2}'
+Dec 08 00:30:11.792 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:30:11.792 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:30:11.792 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:cda9 {7661fed6834d91f4} [ ]
+Dec 08 00:30:11.890 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  282 bytes
+v:1 t:CON c:POST i:cdaa {bd3c1b771939aeea} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37171,"timestamp_ms":710879,"boot_id":7599,"utc":"2026-12-08T00:30:06Z","temperature_c":20.4,"humidity_pct":60.23,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:30:11.890 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:30:11.890 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:30:11.890 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:cdaa {bd3c1b771939aeea} [ ]
+Dec 08 00:30:15.650 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  283 bytes
+v:1 t:CON c:POST i:cdab {3f83b03684ed1b50} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":37172,"timestamp_ms":720879,"boot_id":7599,"utc":"2026-12-08T00:30:16Z","temperature_c":20.42,"humidity_pct":60.25,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 08 00:30:15.650 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 08 00:30:15.650 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   49 bytes
+Dec 08 00:30:15.650 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:cdab {3f83b03684ed1b50} [ ]
+Dec 08 00:30:25.680 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:30:27.470 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:30:29.502 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:30:30.551 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:30:38.297 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:30:55.935 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:30:56.943 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:30:58.955 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:31:03.854 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:31:11.841 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:31:58.789 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:31:59.784 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:32:01.783 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:32:06.705 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:32:14.655 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:36:41.006 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: session 0x56ce57e1d160: new incoming session
+Dec 08 00:36:41.006 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_NEW
+Dec 08 00:36:41.006 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: netif: recv  155 bytes
+Dec 08 00:36:41.006 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: netif: sent   60 bytes
+Dec 08 00:36:41.022 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: netif: recv  187 bytes
+Dec 08 00:36:41.022 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: netif: sent  137 bytes
+Dec 08 00:36:41.189 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: netif: recv  114 bytes
+Dec 08 00:36:41.189 DEBG got psk_identity: 'econode-1019'
+Dec 08 00:36:41.189 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: netif: sent  282 bytes
+Dec 08 00:36:41.189 DEBG ***EVENT: COAP_EVENT_DTLS_CONNECTED
+Dec 08 00:36:41.189 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: session connected
+Dec 08 00:37:15.461 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_DEL
+Dec 08 00:37:15.461 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: netif: sent   39 bytes
+Dec 08 00:37:15.461 INFO *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: SSL3 alert write:warning:close notify
+Dec 08 00:37:15.461 DEBG ***EVENT: COAP_EVENT_DTLS_CLOSED
+Dec 08 00:37:15.461 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:54372 (if2) DTLS: session 0x56ce57e0ae50: closed
+Dec 08 00:38:07.717 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: netif: recv   39 bytes
+Dec 08 00:38:07.717 INFO *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: SSL3 alert read:warning:close notify
+Dec 08 00:38:07.717 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: session disconnected (COAP_NACK_TLS_FAILED)
+Dec 08 00:38:07.717 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: netif: sent   39 bytes
+Dec 08 00:38:07.717 INFO *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: SSL3 alert write:warning:close notify
+Dec 08 00:38:07.717 DEBG ***EVENT: COAP_EVENT_DTLS_CLOSED
+Dec 08 00:38:07.717 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_DEL
+Dec 08 00:38:07.717 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:62630 (if2) DTLS: session 0x56ce57e1d160: closed

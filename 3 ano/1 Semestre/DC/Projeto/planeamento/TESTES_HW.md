@@ -450,7 +450,7 @@ Por testar: nada. Os erros ATT e a confirmação em CoAP passaram para o bloco S
 | S.3 | MS, período 1 s | Broker parado; cartão fora dos 39 aos 69 s; broker ligado aos 110 s | Entrega por ordem de `seq`: cartão antigo, RAM, cartão novo | `S3_*` | OK (07/12) | Cartão (32974 a 33037) → RAM (33038 a 33068) → cartão (33069 em diante). 185 amostras, sem buracos. No ecrã o `Pend` caiu para a contagem da RAM ao tirar o cartão e voltou a somar ao repô-lo (é o decidido; ver pergunta em aberto) |
 | S.4 | MS, período 1 s, broker parado | URI para `coap://` com 86 pendentes | Nenhum se perde | `S4_*` | OK (07/12) | Saíram todos por CoAP, por ordem. 329 confirmadas no nó, `seq` 33400 a 33728 seguidos; 0 retransmissões e 0 `seq` repetidos nos servidores. A escrita foi gravada sem janela: o broker foi parado antes de o nó ligar neste arranque |
 | S.5 | MS | URI para outro `coap://` válido; depois para um host inexistente; depois de volta a `mqtt://` | Confirma; reverte aos 60 s; confirma | `S4_uri_coap.log` | OK (07/12) | Confirmada em 190 ms (primeira resposta 2.xx); revertida aos 60 s exatos (200,797 → 260,797 s); `mqtt://` confirmada em 2 s. A amostra 33609 chegou por CoAP e por MQTT (estava em voo na troca). Sem avisos do watchdog |
-| S.6 | MS | `v1\|0` no período; `v1\|5` no período durante uma janela | 0x80 e 0x81 no cliente | `S6_erros_ble.log`, log do nRF Connect | PARCIAL (07/12) | O nó recusou as duas (`ESP_ERR_INVALID_ARG` e `ESP_ERR_INVALID_STATE`) e o período não mudou (lido a seguir: `v1\|1`). O log do nRF Connect do iPhone mostra "Wrote" nas duas e não mostra código de erro: o que o cliente recebe ficou por verificar |
+| S.6 | MS | `v1\|0` no período; `v1\|5` no período durante uma janela | 0x80 e 0x81 no cliente | `S6_erros_ble.log`, log do nRF Connect | OK (08/12, ver U.9) | O nó recusou as duas (`ESP_ERR_INVALID_ARG` e `ESP_ERR_INVALID_STATE`) e o período não mudou (lido a seguir: `v1\|1`). O log do nRF Connect do iPhone mostra "Wrote" nas duas e não mostra código de erro: o que o cliente recebe ficou por verificar |
 | S.7 | MS, período 10 s | Broker parado; tirar o cartão; broker ligado; repor o cartão | A fila do cartão sai logo ao remontar, sem esperar pela amostra seguinte | `S8_cartao_volta.log` | OK (07/12) | Remontado aos 61,587 s; os 4 registos do cartão confirmados dos 61,727 aos 62,037 s; a amostra seguinte só aos 71,4 s. Primeira tentativa (`S7_*`) sem efeito: o cartão saiu com o broker já ligado |
 | S.8 | código | O dashboard descarta duplicados pelo `seq` | Sim | `dashboard/app.js:63` | OK (leitura) | Descarta dentro do mesmo `boot_id`. Um duplicado de um arranque antigo que chegue depois de amostras de um arranque novo conta como reinício |
 
@@ -483,6 +483,32 @@ Estado da placa no fim: URI `mqtt://192.168.1.207:1883`, período 10 s, chave de
 
 ---
 
+## Bloco U — Lote 4 da telemetria: CoAP robusto, `coaps://` e passkey no TFT (semana 8, executado pelo Tiago)
+**Requer:** commits 69a362e (display) e da62d70 (telemetria).
+**Montagem (MU):** a MR. Servidor CoAP de teste no PC (`tools/coap_tool.py`, com `--code` e RST ao ping); servidor DTLS `coap-server-openssl` no WSL com `tools/udp_relay.py`; escritas BLE do PC com `tools/blecfg.py` (bleak, adaptador TP-Link UB500). PSK de teste em `segredos/dtls_psk_teste.txt`. Logs em `logs/s8_U_lote4/`.
+
+| ID | Montagem | Ação | Esperado | Como se mede | Estado | Resultado |
+|---|---|---|---|---|---|---|
+| U.1 | MU, período 300 s, fila vazia | `config/set`: URI para `coap://` | Confirma pelo ping, não reverte | `U1_*` | OK (07/12) | Janela 28,849 s; cliente 29,039 s; "respondeu ao ping" 29,059 s; confirmada 29,099 s. CON vazio no servidor antes de qualquer amostra |
+| U.2 | MU, período 10 s | Servidor `coap://` parado 10 min | Espera crescente, sem TWDT, ecrã e LED a atualizar | `U2_coap.log` | OK (07/12), ecrã e LED não observados | 0 `task_wdt`, 1 arranque. Esperas de 2, 4, 8, 16, 32, 60 s; cada tentativa leva 80 a 95 s (retransmissões do libcoap) |
+| U.3 | MU | Servidor a responder 4.04, depois normal | Nada se perde, a fila sai | `U2_*` | OK (07/12) | A 36806 repetiu e saiu com a primeira 2.04. Corrigiu-se o servidor, não o URI |
+| U.4 | MU | Servidor a responder 5.03, depois normal | O mesmo | `U2_*` | OK (07/12) | A 36883 repetiu com 2, 4, 8, 16, 32, 60 s e saiu. 106 confirmadas no total, `seq` seguidos |
+| U.5 | MU, servidor DTLS com a PSK certa | BLE: URI para `coaps://` | Amostras chegam | `U4_coaps.log`, `dtls_ok.log` | OK (08/12) | Handshake em 0,3 s; POST com o JSON e 2.04 no servidor. A confirmação da janela veio pela primeira amostra (9 s), não pelo handshake: corrigido (U.8) |
+| U.6 | MU | Servidor DTLS reiniciado com outra PSK | Handshake falha, espera crescente, sem TWDT | `U4_coaps.log`, `dtls_wrong.log` | OK (08/12) | Sessão em baixo detetada (evento 0x0000), cliente recriado, handshake falha (0x0200, NACK razão 3); esperas 2 a 60 s; 0 `task_wdt` |
+| U.7 | MU | Servidor DTLS parado; depois de volta com a PSK certa | Sem TWDT; a fila sai | `U4_coaps.log`, `dtls_ok2.log` | OK (08/12) | Handshake esgota em ~31 s, espera 60 s. Ao voltar: 35 pendentes por ordem, 48 POST no servidor |
+| U.8 | MU, período 300 s, fila vazia, firmware com a correção | `config/set`: URI para `coaps://` | Confirma pelo handshake, não reverte | `U5_*` | OK (08/12) | Cliente 97,409 s; "Sessao DTLS estabelecida" 97,659 s; confirmada 97,699 s |
+| U.9 | MU | BLE do PC: período `v1\|0`; período `v1\|5` durante uma janela | 0x80 e 0x81 no cliente | `U3_passos.txt` | OK (08/12) | "Application-specific Error 0x80" e "0x81". Fecha o S.6 |
+| U.10 | código | NACK de uma notificação do Observe com uma amostra em voo | Não faz falhar a amostra | `telemetry.c`, `coap_nack_handler` | NÃO PROVOCADO | Só conta o NACK com o `mid` e o token da amostra em voo. Nos testes U.6 e U.7 os NACK da sessão (mid 0) aparecem como "de outra mensagem: ignorado" |
+| U.11 | MU, firmware de teste (chamada temporária) | `display_show_passkey(12345)` 10 s | "BLE PIN" e 012345 em grande; volta ao ecrã normal | foto | POR FAZER | O firmware de teste esteve na placa; falta a foto do Tiago |
+
+Notas: a primeira tentativa do U.5 a U.7 (`U3_*`) ficou sem efeito porque o WSL reiniciou e os servidores pararam; o nó reverteu sozinho aos 60 s. O `udp_relay.py` teve de passar a abrir um socket por porta de origem. O flash do U.8 falhou à primeira por a porta série estar ocupada por uma captura.
+
+Por testar: linhas do oplog (uma por episódio) lidas do cartão; ecrã e LED durante uma falha longa; servidor que não responde a CON vazios.
+
+Estado da placa no fim: URI `mqtt://192.168.1.207:1883`, período 10 s, `dtls_psk` e `dtls_psk_id` de TESTE (o Tiago repõe as dele).
+
+---
+
 ## RF16 (Dinis)
 Latência das confirmações, para a comparação entre transportes. Não condiciona o RF3: o amarelo normal sem piscar já está provado pelo E.7.
 **Requer:** a telemetria tem de registar, em cada confirmação, o `msg_id` e a latência envio→PUBACK em ms (guardar o tempo do publish com o `msg_id` e calcular a diferença no `MQTT_EVENT_PUBLISHED`). Hoje só regista "Amostra seq=N confirmada por PUBACK (pendentes=n)".
@@ -496,6 +522,7 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 08/12 | 69a362e, da62d70 | U | Tiago | Lote 4 da telemetria: CoAP sem watchdog com o servidor parado 10 min, espera crescente de 2 a 60 s, 4.04 e 5.03 sem perdas, `coaps://` com DTLS PSK (certa, errada, servidor parado), confirmação da janela pelo ping e pelo handshake, erros ATT 0x80 e 0x81 vistos no cliente. Falta a foto da passkey |
 | 07/12 | 0e78569, 895c50d, daf9638 | T | Tiago | Lote 3 da telemetria: `config/set` por MQTT com HMAC e contador (ok, err_validation, err_auth, err_replay, pending → ok, pending → reverted aos 60 s), chave importada do `config.json` e apagada do ficheiro, contador a sobreviver a um reset, pedido pelo dashboard, `Pend` a manter-se com o cartão fora. O `err_busy` não é provocável por MQTT |
 | 07/12 | 284f967, 29197c2, f04fc9b | S | Tiago | Lote 2 da telemetria: envio pela fila do cartão por ordem de `seq` (7109 registos antigos escoados sem perdas; broker parado 5 min; reset; cartão fora e de volta), `Pend` e `pending` como soma, troca para `coap://` com 86 pendentes sem perdas, janela de 60 s em CoAP a confirmar e a reverter. O código ATT no cliente ficou por verificar |
 | 07/12 | 1f52e21, 9f42961 | R | Tiago | Lote 1 da telemetria: `utc` no payload só depois do SNTP, `boot_id` igual ao do arranque, janela de 60 s a reverter com rede errada e a confirmar com rede certa (sem linhas temporárias), e alteração só da `dtls_psk` com `mqtt://` a confirmar em 120 ms |
