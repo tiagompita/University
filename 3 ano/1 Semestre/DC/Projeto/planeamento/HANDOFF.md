@@ -1,6 +1,6 @@
 # HANDOFF — EcoNode (passagem para uma sessão nova)
 
-Escrito a 08/12/2026, ~01:45, no fim de uma sessão longa do Claude Code. Lê isto **primeiro**. Cada regra leva a fonte; o que não tem fonte segura está em "A CONFIRMAR" (secção 11).
+Escrito a 08/12/2026, ~01:45, no fim de uma sessão longa do Claude Code. Lê isto **primeiro**. Cada regra leva a fonte; os pontos que estavam por confirmar foram respondidos pelo Tiago a 08/12 (secção 12).
 
 **Fontes lidas para este ficheiro:** as mensagens do Tiago desta sessão (06/12 15:00 a 08/12, extraídas do registo; a parte mais antiga da sessão só por resumo); os 19 ficheiros de memória em `C:\Users\tiago\.claude\projects\C--Users-tiago-Documents-University\memory\`; os três `CLAUDE.md` (global, `DC/`, `DC/Projeto/`); `.claude/` do projeto (só `launch.json` e as skills `esp32c6-specialist` e `iot-power-memory`); `planeamento/CONTEXTO.md`, `CLAUDE_APP.md`, cabeçalhos do `PLANO.md`, `DIVISAO.md`, `REGRAS_IA.md`, `TESTES_HW.md` (blocos R a U escritos nesta sessão) e `rascunhos/`; `git log` desde 01/12 dos dois repos; a tabela de requisitos do README; os estados dos ADR 0001 a 0010; uma pesquisa por palavras-chave nas 8 sessões gravadas deste projeto. **Não li por inteiro:** `PLANO.md`, `DIVISAO.md`, `REGRAS_IA.md`, `EXTRAS.md`, `LAYOUT_ECRA.md`, os blocos A a Q do `TESTES_HW.md`, o corpo dos ADR 0001 a 0007.
 
@@ -35,7 +35,7 @@ Escrito a 08/12/2026, ~01:45, no fim de uma sessão longa do Claude Code. Lê is
 | Convenção | Fonte |
 |---|---|
 | Comentários curtos, diretos, tom humano, nada didático, sem etiquetas ("defensiva:"). Sem acentos, minúsculas. Só nas zonas pouco óbvias e nas verificações de erro | memória `feedback-code-comments`; `Projeto/CLAUDE.md` |
-| Comentário com mais de 2 linhas: bloco `/* */` com `/*` e `*/` sozinhos na linha e o texto indentado, **sem asterisco em cada linha** | Tiago, 04/12; commit `3707108` |
+| Comentário com mais de 2 linhas: bloco `/* */` com `/*` e `*/` sozinhos na linha e o texto indentado com **um TAB**, **sem asterisco em cada linha** | Tiago, 04/12 e 08/12 (um tab, não 4 espaços); commit `3707108` |
 | Nos `.c` do Tiago: secções `DEFINES / TIPOS / VARIAVEIS / FUNCOES / PUBLICA`, com blocos por fase entre `// ###################`, por ordem de chegada; o cabeçalho lista as fases | memória `feedback-code-phase-structure` (04/12). **O `telemetry.c` (que era do Dinis) não segue esta estrutura** |
 | Identificadores em inglês; comentários e logs em português | memória `feedback-pseudocode-c-syntax` |
 | `switch` sobre enum com todos os `case` (o IDF compila com `-Werror=all`) | `Projeto/CLAUDE.md` |
@@ -86,7 +86,9 @@ Escrito a 08/12/2026, ~01:45, no fim de uma sessão longa do Claude Code. Lê is
 - Grupo 10, turma P1: Tiago (120152) e Dinis (126036). node_id 1019, tópicos `econode/1019/`, UUID base `E0C0DE00-0000-4000-8000-0000000003FB`, mecanismo: Message Buffer. (`Projeto/CLAUDE.md`)
 - Tiago: dispositivo local. Dinis: conetividade. **Desde 07/12 o `telemetry.c` é do Tiago** (resumo desta sessão e prompt de 08/12).
 - Dinis, combinado para 07/12: RF9′, RNF6′ do lado do GATT, reconexão única do `wifi_manager`, evidências do RF19/RF5 (prompt de 08/12). Os três primeiros estão feitos e integrados (secção 8).
-- **Prazo:** ver "A CONFIRMAR" (as fontes não coincidem).
+- **Entrega: quinta 10/12/2026 às 18:59** (foi adiada). **Nada de novo depois das 15:00.** Data da defesa: o Tiago confirma no eLearning (o `PLANO.md` diz 10 a 18/12; ele tinha 21/12). (Tiago, 08/12)
+- **O Dinis não acede ao `planeamento/`.** Os textos para ele são neutros e não referem ficheiros locais. (Tiago, 08/12)
+- **Até à entrega o Claude Code escreve o C** (mostra, o Tiago aprova, aplica); **depois da entrega volta o modo tutor.** (Tiago, 08/12)
 - Defesa: 10 min de demonstração + 10 min de perguntas, sem IA; o Tiago vai estudar o código depois da entrega e pedir um script de demonstração (memória `project-econode-endgame`).
 
 ## 7. Decisões técnicas
@@ -224,23 +226,34 @@ ADRs: 0001 a 0004 aceites; 0005, 0007, 0008, 0009, 0010 propostos; 0006 substitu
 | Respostas densas | Curtas; detalhe em ficheiro |
 | A lista de tarefas da app ficou parada e o Tiago julgou o trabalho atrasado | Atualizá-la a cada passo |
 
-## 12. A CONFIRMAR
+## 12. Respostas do Tiago aos pontos que estavam por confirmar (08/12)
 
-1. **Prazo de entrega.** O prompt de passagem diz "quinta 10/12 às 18:59, nada de novo depois das 15:00; defesa a 21/12". A memória e esta sessão trabalharam com **08/12**. O `PLANO.md` diz defesa de 10 a 18/12. Não encontrei o 10/12 em nenhuma outra fonte.
-2. **"Nunca apagar a flash"** (a NVS tem o `seq`, o `boot_id`, a chave HMAC e o contador). Não encontrei a regra escrita; os factos sobre a NVS confirmam-se no código. Tratar como regra.
-3. **"O Dinis não tem acesso ao `planeamento/`; textos para ele em tom neutro e sem ficheiros locais."** Sem fonte nas sessões. A memória antiga diz que o planeamento era partilhado à mão. Nas mensagens "PARA O DINIS" desta sessão citei ficheiros do repo, não do planeamento.
-4. **"Os ADR aceites não se reescrevem; só uma 'Atualização' no fim."** Sem fonte direta. O ADR 0002 (aceite) tem uma "Atualização para a v2" e foi editado dentro dela; os ADR 0008 e 0009 (propostos) foram reescritos.
-5. **"Os ficheiros de evidências com IDs locais (L.1_, M.2_) mudam de nome no fecho."** Sem fonte. Existem hoje no repo (`RF7p/L.*`, `RF18/M.*`).
-6. **"As cópias da NVS foram apagadas."** Sei que nunca se commitam; não sei se as cópias locais foram apagadas.
-7. **Logs semanais:** o remoto tem as tags `semana-1` a `semana-5`. Não sei o estado das semanas 6 a 8.
-8. **Evidências do RF19/RF5 do Dinis:** não vi nenhum commit dele com elas.
-9. **"Capturas com o PPK2"** feitas pelo Claude: sim, pelos scripts (`rnf8_measure.py`, `night_test.py`, `powercut.py`); os fios são do Tiago.
-10. O `Projeto/CLAUDE.md` ainda diz que o Claude não escreve o C e só entrega pseudocódigo. Está ultrapassado pela regra de 04/12 (secção 1); o que acontece depois da entrega não está decidido.
-11. O template dos ADR (`0000-template.md`) só tem "Consequências" em texto livre; os quatro pontos (mais fácil, mais difícil, limitações, se os requisitos mudarem) vêm do ADR 0009 e do 0010, não do template.
+1. **Entrega:** quinta 10/12 às 18:59 (adiada); nada de novo depois das 15:00. **Defesa:** por confirmar pelo Tiago no eLearning (o `PLANO.md` diz 10 a 18/12; ele tinha 21/12).
+2. **Nunca apagar a flash:** decidido a 07/12 (A3). A NVS tem o `seq`, o `boot_id`, a chave HMAC e o contador.
+3. **O Dinis não acede ao `planeamento/`.** Textos para ele neutros e sem ficheiros locais.
+4. **ADR aceites (0001 a 0004):** não se reescrevem; só se acrescenta uma secção "Atualização" no fim (decidido a 07/12).
+5. **Evidências com IDs locais no nome** (`L.1_`, `M.2_`…): mudam de nome **no fecho, na quinta**, num commit com os links atualizados.
+6. **Cópias da NVS:** foram apagadas no A3 (07/12); tinham credenciais.
+7. **Log semanal:** a semana 6 é a última e faz-se no dia da entrega (quinta 10/12), com o commit `log: semana 6` e a tag `semana-6`. Não há semana 7.
+8. **Evidências do RF19/RF5:** o Tiago pergunta ao Dinis.
+9. **PPK2:** montagem MN, 5,0 V no pino 5V, USB da placa desligado, sem condensadores; medir só depois de haver telemetria; o brownout fica documentado como limitação.
+10. **Quem escreve o C:** o Claude Code até à entrega; depois volta o modo tutor. Os blocos propostos para o `CLAUDE.md` foram aprovados e aplicados (secção 13).
+11. **Template dos ADR:** Consequências com mais fácil, mais difícil e impacto se os requisitos mudarem; "Limitações" é convenção do grupo desde o ADR 0009.
 
-## 13. O que está aqui e não está no `CLAUDE.md` (proposta, não aplicada)
+**Ainda em aberto:** a data da defesa (ponto 1) e as evidências do RF19/RF5 (ponto 8).
 
-Acrescento proposto ao `Projeto/CLAUDE.md`:
+### Lista do fecho (quinta 10/12, antes das 15:00)
+
+- Mudar o nome das evidências com IDs locais e atualizar os links (um commit).
+- Log da semana 6: commit `log: semana 6` e tag `semana-6` (escritos pelo grupo).
+- Tabela de requisitos do README com o estado real e os links.
+- Repor a `dtls_psk` e a `dtls_psk_id`; pôr a chave HMAC real.
+- Medição final do RNF8 (montagem MN) e RF16.
+- Push dos dois repos (é do Tiago).
+
+## 13. Acrescento ao `Projeto/CLAUDE.md` (aprovado e aplicado a 08/12)
+
+O `CLAUDE.md` não vai para o repo do projeto. Texto acrescentado:
 
 ```markdown
 ## Até à entrega (desde 04/12)

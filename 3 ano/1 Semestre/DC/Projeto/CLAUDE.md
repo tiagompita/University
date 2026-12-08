@@ -61,7 +61,7 @@ Aqui a placa está ligada em `/dev/ttyUSB0`: gravar com `bash planeamento/tools/
 - Tempos medidos: o primeiro build demora cerca de 1 min 40 s e um build sem alterações cerca de 2 s.
 
 ## Onde está o resto
-Pasta `planeamento/` (privada, partilhada com o Dinis): `PLANO.md` (prazos, regras do log, checklist 20/20), `DIVISAO.md` (frentes e tarefas por semana), `EXTRAS.md` (backlog de inovação), `REGRAS_IA.md`. O enunciado é `projeto_v1.pdf` e as regras da UC estão em `../dp-v1.1.pdf`. O enunciado manda sempre.
+Pasta `planeamento/` (privada; o Dinis não lhe acede, por isso os textos para ele são neutros e não referem ficheiros locais): `PLANO.md` (prazos, regras do log, checklist 20/20), `DIVISAO.md` (frentes e tarefas por semana), `EXTRAS.md` (backlog de inovação), `REGRAS_IA.md`. O enunciado é `projeto_v1.pdf` e as regras da UC estão em `../dp-v1.1.pdf`. O enunciado manda sempre.
 
 ## Dados do grupo
 node_id 1019 (0x03FB) · tópicos `econode/1019/` · UUID base `E0C0DE00-0000-4000-8000-0000000003FB` · mecanismo da tarefa de aquisição: **Message Buffer**.
@@ -94,3 +94,28 @@ node_id 1019 (0x03FB) · tópicos `econode/1019/` · UUID base `E0C0DE00-0000-40
 | `test-driven-development` | Testes em host da lógica pura (extra 13) | **cuidado**: mandam escrever código |
 | `executing-plans`, `subagent-driven-development`, `dispatching-parallel-agents` | Execução automatizada de planos | **cuidado**: nunca para o C do projeto |
 | `using-superpowers`, `writing-skills`, `diagnosing-superpowers` | Gerir e criar skills | meta, raramente |
+
+## Até à entrega (quinta 10/12/2026 às 18:59; nada de novo depois das 15:00)
+Substitui, até à entrega, a regra de só entregar pseudocódigo. Depois da entrega volta o modo tutor.
+- O Claude escreve o C: mostra primeiro o código final com comentários (num ficheiro de `planeamento/rascunhos/`, com blocos NOVO / SUBSTITUI / SAI), aplica só depois do "aprovo".
+- Cada commit de código é compilado de raiz (`git archive <hash>` para uma pasta nova) antes de se dizer que passa.
+- Nunca commitar um ficheiro com marcas `<!-- -->` por preencher.
+- Antes de uma captura com ação do Tiago: dizer o que fazer e esperar pelo "pronto".
+
+## Segredos
+- Nunca ler nem copiar o `config.json` do cartão.
+- Nunca escrever SSID, password, `dtls_psk` ou a chave HMAC em logs, ecos, evidências ou commits.
+- Chaves de teste em `planeamento/segredos/` (fora do git).
+- Evidências: filtrar `ssid|pass|bssid` e trocar o `wifi_ssid` por `<rede>`; não filtrar por "mac" (apaga as linhas com "HMAC").
+- Fotos e vídeos: comprimidos, sem som e sem metadados.
+
+## Ambiente
+- Flash e captura correm dentro do WSL; a porta série liga-se com `usbipd` (ver o busid com `usbipd.exe list`).
+- Quando o `sdkconfig.defaults` muda, apagar o `sdkconfig`.
+- Nunca apagar a flash: a NVS tem o `seq`, o `boot_id`, a chave HMAC e o contador.
+
+## Divisão desde 07/12
+- O `telemetry.c` é do Tiago.
+
+## Ponto de situação
+- Está em `planeamento/HANDOFF.md` (o `CONTEXTO.md` parou em 21/11). Ler primeiro.
