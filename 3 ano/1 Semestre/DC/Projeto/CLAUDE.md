@@ -127,9 +127,9 @@ Substitui, até à entrega, a regra de só entregar pseudocódigo. Depois da ent
 - O Tiago nem sempre está ao pé da placa: preparar tudo para testar de uma vez, agrupar as ações físicas e usar testes curtos. Confirmar no código o formato antes de pedir uma ação (as escritas BLE levam o prefixo `v1|`).
 - ADR aceites (0001 a 0004) e `docs/analise-impacto.md`: não se reescrevem, só levam uma secção "Atualização" no fim. O estado dos ADR não se muda sem o Tiago dizer.
 - ADR: o Claude pode escrever as secções inteiras quando as justificações são ditadas pelo Tiago (pela app); a decisão continua a ser do grupo.
-- Num ADR, o que falta confirmar leva a palavra "TODO:" (por exemplo "TODO: confirmar em hardware").
+- Num ADR, o que falta fazer ou confirmar leva a palavra "TODO:" (por exemplo "TODO: confirmar em hardware"); um TODO já feito sai e passa a facto.
 - Linha do log de IA na `MENSAGEM PARA A APP`: o título tanto faz. No log semanal do README segue-se o formato das entradas anteriores.
 - Código experimental: atrás de uma opção Kconfig desligada por omissão, com um `sdkconfig.<nome>` à parte; compilado de raiz nas duas configurações.
 - **Período de amostragem:** 180 s na versão final e nas medições de consumo; mais curto só para testes rápidos.
-- Medições com o PPK2: os ficheiros guardam-se sempre (`planeamento/medicoes/<data>/`). Montagem: 5,0 V no pino 5V, USB desligado, e um condensador de 100 µF entre o 3V e o GND. Nunca ligar a saída do PPK2 com o USB da placa ligado.
+- Medições com o PPK2: os ficheiros guardam-se sempre (`planeamento/medicoes/<data>/`). Montagem: 5,0 V no pino 5V, USB desligado, e dois condensadores de 100 µF: um entre o 5V e o GND e outro entre o 3V e o GND. Nunca ligar a saída do PPK2 com o USB da placa ligado.
 - Se todos os comandos derem "EPERM ... uv_spawn", foi o antivírus: reiniciar a app e relançar os servidores de teste.
