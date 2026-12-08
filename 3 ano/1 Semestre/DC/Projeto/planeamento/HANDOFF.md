@@ -1,6 +1,6 @@
 # HANDOFF — EcoNode (passagem para uma sessão nova)
 
-Escrito a 08/12/2026, ~01:45, no fim de uma sessão longa do Claude Code. Lê isto **primeiro**. Cada regra leva a fonte; os pontos que estavam por confirmar foram respondidos pelo Tiago a 08/12 (secção 12).
+Escrito a 08/12/2026, ~01:45, e **atualizado a 08/12, ~04:30**, no fim da sessão que fechou o lote 5 (secções 3, 5, 7, 8, 9, 10 e 11). Lê isto **primeiro**. Cada regra leva a fonte; os pontos que estavam por confirmar foram respondidos pelo Tiago a 08/12 (secção 12).
 
 **Fontes lidas para este ficheiro:** as mensagens do Tiago desta sessão (06/12 15:00 a 08/12, extraídas do registo; a parte mais antiga da sessão só por resumo); os 19 ficheiros de memória em `C:\Users\tiago\.claude\projects\C--Users-tiago-Documents-University\memory\`; os três `CLAUDE.md` (global, `DC/`, `DC/Projeto/`); `.claude/` do projeto (só `launch.json` e as skills `esp32c6-specialist` e `iot-power-memory`); `planeamento/CONTEXTO.md`, `CLAUDE_APP.md`, cabeçalhos do `PLANO.md`, `DIVISAO.md`, `REGRAS_IA.md`, `TESTES_HW.md` (blocos R a U escritos nesta sessão) e `rascunhos/`; `git log` desde 01/12 dos dois repos; a tabela de requisitos do README; os estados dos ADR 0001 a 0010; uma pesquisa por palavras-chave nas 8 sessões gravadas deste projeto. **Não li por inteiro:** `PLANO.md`, `DIVISAO.md`, `REGRAS_IA.md`, `EXTRAS.md`, `LAYOUT_ECRA.md`, os blocos A a Q do `TESTES_HW.md`, o corpo dos ADR 0001 a 0007.
 
@@ -56,6 +56,7 @@ Escrito a 08/12/2026, ~01:45, no fim de uma sessão longa do Claude Code. Lê is
 | Não fazer merge do trabalho do Dinis sem o Tiago aprovar; antes, revisão e merge de ensaio | prompt de 08/12 |
 | Fotos e vídeos: só comprimidos, sem som e sem metadados (o iPhone grava o GPS no EXIF). Fotos ~1200–1280 px, verificar com `getexif()` | Tiago, 06/12; memória `feedback-media-evidences` |
 | O commit do log semanal (`log: semana N` + tag) é escrito por eles | `Projeto/CLAUDE.md` |
+| **Nenhum registo bruto vai para `docs/evidences/`.** Gera-se com `tools/evid_filter.py` (`serie` / `texto`) e, antes do commit, corre-se o `check` contra o nome real da rede e as chaves de teste | Tiago, 08/12; `Projeto/CLAUDE.md` (Segredos); commit `9cf733c` |
 
 ## 4. Segredos (regra dura)
 
@@ -74,9 +75,11 @@ Escrito a 08/12/2026, ~01:45, no fim de uma sessão longa do Claude Code. Lê is
 - **`sdkconfig`:** é gerado e está no `.gitignore`. O `sdkconfig.defaults` só vale para opções que ainda não estão no `sdkconfig`: **quando o `sdkconfig.defaults` muda, apagar o `sdkconfig`** e recompilar.
 - **Broker de teste:** `mosquitto.exe -c mosquitto.conf` com a pasta de trabalho em `econode/dashboard` (1883 e 9001 WebSocket).
 - **Dashboard:** `.claude/launch.json` serve `econode/dashboard` em `http://localhost:8093`.
-- **Scripts (`planeamento/tools/`, cópias em `econode/tools/`):** `cfgset.py` (pedido `config/set` assinado; `--no-send --save-cmd` para enviar por CoAP), `coap_tool.py server` (`--code 5.03`, `--ok-path`, RST ao ping), `udp_relay.py` (UDP do Windows para o WSL), `blecfg.py` (BLE do PC com `bleak`), `powercut.py`, `rnf8_measure.py`, `rnf8_analyze.py`, `night_test.py`, `night_plots.py`, `vsweep.py`.
+- **Scripts (`planeamento/tools/`, cópias em `econode/tools/`):** `cfgset.py` (pedido `config/set` assinado; `--no-send --save-cmd` para enviar por CoAP), `coap_tool.py server` (`--code 5.03`, `--ok-path`, RST ao ping), `udp_relay.py` (UDP do Windows para o WSL), `blecfg.py` (BLE do PC com `bleak`), `powercut.py`, `rnf8_measure.py`, `rnf8_analyze.py`, `night_test.py`, `night_plots.py`, `vsweep.py`, `evid_filter.py` (filtro e `check` das evidências).
 - **Servidor DTLS de teste:** `coap-server-openssl -k <psk> -h econode -p 5683 -d 10 -v 7` no WSL (o DTLS fica na porta **5684**, que é `-p` + 1), com o `udp_relay.py 5684 <ip do WSL> 5684` no Windows.
-- **Cliente CoAP:** `coap-client-notls` no WSL chega ao nó (192.168.1.68) pela NAT.
+- **Cliente CoAP:** `coap-client-notls` no WSL chega ao nó (192.168.1.68) pela NAT. Para ver a resposta toda: `stdbuf -oL coap-client-notls -v 7 -B 14 ... > ficheiro`, sem `timeout` nem pipes.
+- **Pedido por CoAP:** `cfgset.py --no-send --save-cmd <ficheiro>` e depois `coap-client-notls -m post -t 50 -f <ficheiro> coap://192.168.1.68/config`. O `python.exe` do Windows corre a partir do WSL.
+- **Escrita BLE (nRF Connect):** o valor leva o prefixo `v1|` (por exemplo `v1|coap://...`), senão o nó recusa (`ble_service.c:166-173`). O URI é a característica `E0C0DE04`.
 - **BLE no PC:** adaptador TP-Link UB500 (o Realtek interno não apanha anúncios). Depois do merge do RF9′ as escritas exigem emparelhamento; o `bleak` no Windows não introduz a passkey.
 - **PC:** broker em 192.168.1.207; nó em 192.168.1.68.
 - Python: escrever os scripts de edição com caminhos Windows (o `/tmp` do Git Bash não é o do Python).
@@ -108,26 +111,28 @@ Todas confirmadas no código ou no ADR indicado, salvo nota.
 | Chave HMAC: campo opcional `hmac_key` (64 hex) no `config.json`, importada para a NVS (`econode`/`hmac_key`) **só no arranque** e apagada do ficheiro | ADR 0008 ("Como a chave chega à NVS"); `daf9638` |
 | PUBACK: prazo total de 35 s (`PUBACK_TOTAL_TIMEOUT_MS`), retransmissão do esp-mqtt a 10 s | `f04fc9b` |
 | CoAP: prazo do ACK 95 s; só conta o NACK da amostra em voo (mid + token); 4.xx/5.xx não confirmam e repetem com 2, 4, 8, 16, 32, 60 s; uma linha no oplog por episódio; erro = `system_status_set_telemetry(false)`; ping em `coap://`, fim do handshake em `coaps://` (lido no estado da sessão: o libcoap 4.3.5 não dá evento ao cliente); em `coaps://` "sem resposta" recria a sessão | ADR 0010; `da62d70` |
-| Lote 5: o servidor CoAP do nó (contexto, porta 5683, `/telemetry` e `/config`) cria-se uma vez e fica enquanto o transporte for CoAP; recriar o cliente só mexe na sessão. `/config`: GET (último eco de estado), **POST** (mesmo pedido do `config/set`, mesmo código), observável. Códigos: 2.04, 4.00, 4.01, 4.03 (replay), 5.03 (busy), 4.13. Em CoAP a tarefa acorda de 1 em 1 s. O pedido de mudança de URI fica pendente sem Wi-Fi | `cb28cfe`, `0b459b2`, `aad9ee6`. **Ainda sem ADR nem atualização do 0008/0010** |
+| Lote 5: o servidor CoAP do nó (contexto, porta 5683, `/telemetry` e `/config`) cria-se **antes do DNS** e fica enquanto o URI for CoAP; recriar o cliente só mexe na sessão. `/config`: GET (último eco de estado), **POST** (mesmo pedido do `config/set`, mesmo código), observável. Códigos: 2.04, 2.05, 4.00, 4.01, 4.03 (replay), 4.13, 5.03 (busy). Em CoAP a tarefa acorda de 1 em 1 s. O pedido de mudança de URI fica pendente sem Wi-Fi. Arranque falhado do transporte repete a 2, 4, 8, 16, 32, 60 s (todos os transportes); configuração nova arranca logo. Ao deixar o CoAP, as notificações pendentes saem antes de o contexto acabar. Respostas e NACK de outra sessão são ignorados | `cb28cfe`, `0b459b2`, `aad9ee6`, `e226173`, `4d45bca`, `971e8f5`, `5c5a27e`; **ADR 0010, secção "Atualização"** (decisões 8 a 13), contrato no `dashboard/README.md` |
 | Passkey no TFT: `display_show_passkey(uint32_t)` e `display_clear_passkey(void)`, seguras a partir de qualquer tarefa; ligadas no `main.c` aos callbacks `on_passkey_show` / `on_passkey_clear` do `ble_service` | `69a362e`, `d236b3f` |
 | RF9′ (Dinis): LE Secure Connections, MITM, bonding em NVS, DisplayOnly, `WRITE_ENC | WRITE_AUTHEN` nas cinco escritas (E0C0DE01 a 05); E0C0DE05 = `dtls_psk` só de escrita | `60be3b5`, `acf5f45` |
 | `wifi_manager` (Dinis): SSID + password numa só reconexão (debounce 50 ms); todo o trabalho na tarefa de timers do FreeRTOS | `b96e3e6` |
 | Brownout com o PPK2: limitação documentada, sem proteção no firmware; a montagem de medição ficou **sem condensadores** | decisões do Tiago de 07/12; `6e7dfc8`, `afb5b4b`, `be57db4` |
+| A janela de 60 s abre na escrita, com ou sem rede: uma alteração feita com o Wi-Fi em baixo só se confirma se o Wi-Fi voltar em 60 s | ADR 0008, Limitações (`8f65fcd`); `config.c:1202-1215` |
 | RNF8: referência na tag `rnf8-ref` (= `d0dc0d0`), **82,41 mA** em 30 min; meta da v2 **16,48 mA** (20 %); v2 antes da gestão de energia: 82,80 mA | `docs/evidences/RNF8/v1/README.md`; `f03e2c1`, `ed52323` |
 | O dashboard foi feito pelo Claude (não é matéria da UC) | memória `project-econode-dashboard-adr8` (05/12) |
 
 ## 8. Estado atual
 
 ### Git
-- **`econode`:** HEAD `aad9ee6`. O remoto tem até `d236b3f` (o Tiago fez push depois do merge). **Por enviar (4):** `ccf5122` (ADR 0010), `cb28cfe`, `0b459b2`, `aad9ee6` (lote 5). Working tree limpa. Todos compilados de raiz, 0 avisos.
-- **Repo pessoal:** 18 commits por enviar (último `e7dbdf67`). Por commitar: `planeamento/tools/cfgset.py` (opção `--no-send`), `planeamento/logs/s8_V_lote5/`, `planeamento/logs/s8_V_merge/`, `planeamento/rascunhos/lote5_proposta.md`, `.claude/launch.json`.
-- O trabalho do Dinis de 07/12 está integrado (`9148d09`) depois de revisão. Ele tem de **apagar o `sdkconfig` dele** depois do pull.
+- **`econode`:** HEAD `9cf733c`, working tree limpa. O remoto tem até `d236b3f`. **Por enviar (16):** `ccf5122` (ADR 0010), `cb28cfe`, `0b459b2`, `aad9ee6` (lote 5), `e226173`, `4d45bca`, `971e8f5`, `5c5a27e` (correções D2, D1, D3, D5), `7593037` (contrato CoAP no dashboard/README), `b92e429` e `236f1e6` (README), `dc21233` (evidências do lote 5), `a3f1f1b` (nome da rede e BSSID fora de 42 evidências), `966b156` (ADR 0010, atualização), `8f65fcd` (ADR 0008, limitação), `9cf733c` (`tools/evid_filter.py`). Os 8 de código foram compilados de raiz: 0 avisos do compilador, 5 do CMake do próprio IDF.
+- **Repo pessoal:** working tree limpa depois do commit deste ficheiro; ~24 commits por enviar.
+- **O histórico do `econode` (e o remoto, até ao push) ainda tem o nome da rede e o BSSID** em 41 evidências antigas. O Tiago escolheu não reescrever o histórico.
+- O trabalho do Dinis de 07/12 está integrado (`9148d09`). Ele tem de **apagar o `sdkconfig` dele** depois do pull.
 
 ### Placa
-Firmware do `aad9ee6`; `mqtt://192.168.1.207:1883`; período 10 s; chave HMAC de **teste** na NVS; `dtls_psk` e `dtls_psk_id` de **teste**.
+Firmware do `5c5a27e`; `mqtt://192.168.1.207:1883`; período 10 s; chave HMAC de **teste** na NVS; `dtls_psk` e `dtls_psk_id` de **teste**. Telemóvel do Tiago emparelhado (bond guardado).
 
 ### Processos a correr no PC (podem estar mortos; verificar)
-`mosquitto.exe`; `coap_tool.py server` na 5683; `udp_relay.py` na 5684; `coap-server-openssl` no WSL; servidor do dashboard na 8093.
+`mosquitto.exe`; `coap_tool.py server --port 5683 --log logs/s8_V_lote5/V4_servidor_coap.txt` (lançado nesta sessão, continua a escrever nesse ficheiro, que está commitado); `udp_relay.py` na 5684; servidor do dashboard na 8093. A porta série está no busid `9-3`.
 
 ### Lotes da telemetria
 | Lote | Estado |
@@ -136,25 +141,25 @@ Firmware do `aad9ee6`; `mqtt://192.168.1.207:1883`; período 10 s; chave HMAC de
 | 2 (fila do cartão, `pending`, PUBACK) | feito e testado (bloco S) |
 | 3 (`config/set` MQTT, HMAC, `Pend` com o cartão fora) | feito e testado (bloco T) |
 | 4 (CoAP robusto, `coaps://`, passkey no TFT) | feito e testado (bloco U) |
-| 5 (`/config` em CoAP, URI com Wi-Fi em baixo, acordar de 1 em 1 s) | **código commitado; testes do `/config` feitos; resto em curso** (secção 9) |
+| 5 (`/config` em CoAP, URI com Wi-Fi em baixo, acordar de 1 em 1 s, mais as correções D1, D2, D3, D5) | feito e testado (bloco V) |
 
 ### Por requisito
-Estado **real** hoje; a tabela do README está desatualizada nas linhas marcadas com (*).
+Estado **real** hoje. A tabela do README foi atualizada a 08/12 (RF4′, RF5′, RF7′, RF13, RF14); continuam desatualizadas as linhas marcadas com (*).
 
 | Req. | Estado real | Evidência |
 |---|---|---|
 | RF1, RF2, RF3, RF4, RF6, RF7 | validado | `docs/evidences/RF1…RF7/` |
-| RF4′ | funcional em placa: fila, `seq` entre arranques, `utc` por SNTP, `boot_id` (*README diz "em curso") | `RF4p/`, `RF17/` |
+| RF4′ | funcional em placa: fila, `seq` entre arranques, `utc` por SNTP, `boot_id` | `RF4p/`, `RF17/` |
 | RF5 | telemetria MQTT/WS e dashboard a funcionar; evidências do Dinis por fazer (*) | — |
-| RF5′ | funcional: PUBACK e ACK CON confirmam cada amostra (*README "em curso", sem evidência própria) | `RF17/fila-do-cartao/`, `RF14/` |
-| RF7′ | funcional por GATT, MQTT **e CoAP** (*README ainda diz "falta o recurso em CoAP") | `RF7p/`, `RF7p/config-set-mqtt/`; CoAP só em `planeamento/logs/s8_V_lote5/` |
+| RF5′ | funcional: PUBACK e ACK CON confirmam cada amostra (sem evidência própria) | `RF17/fila-do-cartao/`, `RF14/coap-robusto/` |
+| RF7′ | funcional por GATT, MQTT e CoAP | `RF7p/`, `RF7p/config-set-mqtt/`, `RF7p/coap/` |
 | RF8, RF9 | validado | `RF8-RF9-nrfconnect-*.png` |
 | RF9′ | código integrado; do PC: leituras abertas e escrita sem emparelhar recusada ("Insufficient Authentication"). **Emparelhamento com o telemóvel por testar** (*linha do Dinis) | `RF9p/` (só a passkey no TFT) |
-| RF10 | funcional; **por retestar com o emparelhamento obrigatório** | — |
+| RF10 | funcional; uma escrita de URI por BLE com o telemóvel emparelhado foi feita a 08/12 (`RF7p/coap/`); o provisionamento completo está por retestar | — |
 | RF11 | em curso (não há gestão de energia) | — |
 | RF12 | funcional: `coap://` e `coaps://` testados | `RF12/`, `RF12/coaps/` |
 | RF13 | funcional | `RF13/`, `RF13/com-pendentes/` |
-| RF14 | funcional: CON/ACK/token, retransmissão, Observe, falhas do servidor | `RF14/`, `RF14/coap-robusto/` |
+| RF14 | funcional: CON/ACK/token, retransmissão, Observe, falhas do servidor; ecrã e LED observados com o servidor parado 5 min | `RF14/`, `RF14/coap-robusto/`, `RF14/servidor-parado-5min/` |
 | RF15 | funcional: DTLS PSK certa, errada, servidor parado | `RF15/` → `RF12/coaps/` |
 | RF16 | não iniciado; rascunho analítico em `rascunhos/rf16_bytes_por_leitura.md` | — |
 | RF17 | funcional | `RF17/`, `RF17/fila-do-cartao/` |
@@ -165,23 +170,23 @@ Estado **real** hoje; a tabela do README está desatualizada nas linhas marcadas
 | RNF8 | referência medida; a medição final da v2 falta | `RNF8/` |
 | RNF3, RNF4 | em curso / não iniciado no README | — |
 
-ADRs: 0001 a 0004 aceites; 0005, 0007, 0008, 0009, 0010 propostos; 0006 substituído pelo 0007.
+ADRs: 0001 a 0004 aceites; 0005, 0007, 0008, 0009, 0010 propostos; 0006 substituído pelo 0007. Nenhum tem marcas `<!-- -->` por preencher.
 
 ## 9. Trabalho em curso e próximo passo
 
-**Lote 5 (prompt da app em curso):**
-1. Feito: código (3 commits), ADR 0010 com as justificações do Tiago, testes do `/config` por CoAP. Resultados (`planeamento/logs/s8_V_lote5/V2_*`): GET 2.05; POST válido 2.04 `ok`; período 0 → 4.00; HMAC errado → 4.01; repetido → 4.03; URI para host inexistente → 2.04 `pending`; POST na janela → **5.03 `err_busy`**; o observador recebe `ok`, `pending` e, aos 60,0 s, `reverted` com `fields:["telemetry_uri"]`; 0 `task_wdt`.
-2. **Falta, com o Tiago:** (a) Wi-Fi em baixo, mudança de URI por BLE, Wi-Fi de volta → arranca o transporte novo (precisa do emparelhamento no telemóvel); (b) servidor `coap://` parado 5 min, ele a ver o relógio do ecrã e o LED.
-3. **Falta, sem o Tiago:** evidências em `docs/evidences/RF7p/coap/` e `RF14/`; bloco V no `TESTES_HW.md`; nota no rascunho do RF16 (em CoAP o nó acorda de 1 em 1 s); atualizar no README as linhas RF4′, RF5′, RF7′, RF12, RF13, RF14, RF17, RF15, RF18 (**não mexer** em RF9′, RF19, RNF6′); `MENSAGEM PARA A APP` do lote 5 com o estado do âmbito mínimo requisito a requisito.
-4. As decisões do lote 5 (POST, códigos, servidor mantido, acordar de 1 em 1 s) ainda não estão em nenhum ADR.
+**O lote 5 está fechado** (código, correções, testes em placa, evidências, bloco V, README, ADR 0010 e 0008). O âmbito mínimo da telemetria está feito.
 
-**Pedidos pendentes fora do lote 5:**
-- Versão mais curta do ADR 0010 (966 palavras contra 735 do 0009), como rascunho, sem aplicar. Pedido a 08/12.
-- Resumos dos ADR 0005 e 0007, um de cada vez, no modelo do 0009. Pedido a 07/12; nunca começado.
+**Próximo passo: o push dos dois repos (é do Tiago)** e, a seguir, o que a app decidir da lista abaixo.
+
+**Pedidos pendentes:**
+- Versão mais curta do ADR 0010, como rascunho, sem aplicar (pedido a 08/12). O ADR cresceu com a secção "Atualização".
+- Resumos dos ADR 0005 e 0007, um de cada vez, no modelo do 0009 (pedido a 07/12; nunca começado).
 - Os 12 testes do emparelhamento (RF9′, RNF6′) com o telemóvel. O Tiago disse "Depois".
 - Folga da stack da tarefa de timers (o `wifi_manager` do Dinis corre lá, com 2048 B): por medir.
+- Rascunho do RF16: as contas de bytes são do payload antigo de nove campos; o payload atual tem `boot_id` e `utc`. As referências de linha estão atualizadas e há uma secção 4.4 com o acordar de 1 em 1 s; a energia está por medir.
+- Os 116 registos antigos de `planeamento/logs/` (repo pessoal) têm o nome da rede; o Tiago ainda não disse se os quer limpos.
 
-**Do lado do Tiago:** repor a `dtls_psk` e a `dtls_psk_id`; escolher a chave HMAC real e pô-la no `config.json`; push dos dois repos; avisar o Dinis do `sdkconfig`; medição final do RNF8; RF16.
+**Do lado do Tiago:** push dos dois repos; repor a `dtls_psk` e a `dtls_psk_id`; escolher a chave HMAC real e pô-la no `config.json`; avisar o Dinis do `sdkconfig` e das linhas RF9′ e RNF6′ do README; medição final do RNF8; RF16; confirmar a data da defesa.
 
 ## 10. Backlog e defeitos conhecidos
 
@@ -198,8 +203,12 @@ ADRs: 0001 a 0004 aceites; 0005, 0007, 0008, 0009, 0010 propostos; 0006 substitu
 - Duplicado possível quando a ligação cai com uma amostra em voo (o servidor descarta pelo `seq`).
 - `wifi_manager`: `s_disconnecting` sem prazo; password na stack sem ser apagada.
 - `ble_service`: o log imprime o URI recebido; REPEAT_PAIRING apaga o bond antigo.
+- Numa corrida dos pedidos ao `/config`, um `POST` ficou 12 s sem resposta no cliente (o nó aplicou-o) e o seguinte recebeu 4.03 em vez de 5.03. Não se repetiu em duas corridas; causa por identificar (`RF7p/coap/README.md`).
+- Se o ACK de um `POST /config` se perder, a retransmissão recebe `err_replay` de um pedido aplicado (ADR 0010, limitação).
+- Cada ligação confirmada produz um eco `ok` com counter 0, que substitui o `reverted` como estado do `/config` 1 s depois (ADR 0010, limitação; em MQTT é esse eco que dá a configuração ao dashboard).
+- O `dashboard/README.md` ainda diz, na introdução da configuração remota, que o nó não implementa o lado dele.
 - `datalog.csv` sem rotação; B1 (a config não se relê quando o cartão volta depois de um arranque sem cartão).
-- Por testar: `"saved": false`; PUBACK sem resposta mais de 35 s com a ligação de pé; fila em RAM cheia sem cartão; linhas do oplog por episódio lidas do cartão.
+- Por testar: `/config` com a telemetria em `coaps://`; corte de Wi-Fi com mais de 60 s depois de uma escrita por BLE (deve reverter); pedido CoAP com 768 bytes ou mais (4.13); `"saved": false`; PUBACK sem resposta mais de 35 s com a ligação de pé; fila em RAM cheia sem cartão; linhas do oplog por episódio lidas do cartão.
 
 ## 11. Armadilhas conhecidas
 
@@ -224,6 +233,13 @@ ADRs: 0001 a 0004 aceites; 0005, 0007, 0008, 0009, 0010 propostos; 0006 substitu
 | Vídeos `.MOV` originais num commit (80 MB, som, metadados) | Comprimir e limpar antes do `git add` |
 | Lançar uma captura sem o "pronto" do Tiago | Avisar e esperar |
 | Respostas densas | Curtas; detalhe em ficheiro |
+| `while pgrep -f capture.py` dentro de `bash -c` encontrava-se a si próprio e nunca saía (20 min perdidos) | `pgrep -f '[c]apture\.py'` |
+| `timeout N coap-client ... \| grep \| tail` escondeu o que o cliente viu | `stdbuf -oL`, `-B` em vez de `timeout`, saída para ficheiro |
+| Valor BLE dado ao Tiago sem o prefixo `v1\|`: escrita recusada e teste repetido | Ler o formato no `ble_service.c` antes de pedir uma escrita |
+| Teste do Wi-Fi em baixo desenhado sem saber que a janela de 60 s abre na escrita | Só o rádio do AP, de volta em menos de 60 s |
+| Registos brutos copiados para `docs/evidences/` levaram o nome da rede e o BSSID (41 ficheiros, já no remoto) | `tools/evid_filter.py` e o `check` antes do commit |
+| Um comando de diagnóstico mostrou o nome da rede na saída de ferramentas | Extrair o valor para uma variável e mostrar só contagens |
+| O servidor de teste antigo continuava a escrever num log já commitado | Ver a linha de comandos do processo antes de o parar e lançar o novo com outro `--log` |
 | A lista de tarefas da app ficou parada e o Tiago julgou o trabalho atrasado | Atualizá-la a cada passo |
 
 ## 12. Respostas do Tiago aos pontos que estavam por confirmar (08/12)
