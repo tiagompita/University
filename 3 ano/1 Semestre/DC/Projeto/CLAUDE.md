@@ -107,6 +107,7 @@ Substitui, até à entrega, a regra de só entregar pseudocódigo. Depois da ent
 - Nunca escrever SSID, password, `dtls_psk` ou a chave HMAC em logs, ecos, evidências ou commits.
 - Chaves de teste em `planeamento/segredos/` (fora do git).
 - Evidências: filtrar `ssid|pass|bssid` e trocar o `wifi_ssid` por `<rede>`; não filtrar por "mac" (apaga as linhas com "HMAC").
+- Nenhum registo bruto vai para `docs/evidences/`: gera-se com `tools/evid_filter.py` (`serie` ou `texto`; troca o nome da rede por `<ssid>`/`<rede>` e o AP por `<bssid>`) e, antes do commit, corre-se `python tools/evid_filter.py check docs/evidences --ssid-de <registo bruto> --segredo <cada chave de planeamento/segredos/>`. Só se faz o commit com 0 ficheiros com problemas.
 - Fotos e vídeos: comprimidos, sem som e sem metadados.
 
 ## Ambiente
