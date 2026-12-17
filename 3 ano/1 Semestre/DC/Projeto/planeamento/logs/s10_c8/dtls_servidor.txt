@@ -1,0 +1,41 @@
+Dec 10 02:50:09.150 DEBG created UDP  endpoint [::]:5683
+Dec 10 02:50:09.151 DEBG created DTLS endpoint [::]:5684
+Dec 10 02:50:09.151 DEBG created TCP  endpoint [::]:5683
+Dec 10 02:50:09.151 DEBG created TLS  endpoint [::]:5684
+Dec 10 10:14:06.413 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: session 0x59142f5dfe50: new incoming session
+Dec 10 10:14:06.414 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_NEW
+Dec 10 10:14:06.414 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: recv  155 bytes
+Dec 10 10:14:06.415 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: sent   60 bytes
+Dec 10 10:14:06.421 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: recv  187 bytes
+Dec 10 10:14:06.422 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: sent  137 bytes
+Dec 10 10:14:06.533 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: recv  114 bytes
+Dec 10 10:14:06.534 DEBG got psk_identity: 'econode-1019'
+Dec 10 10:14:06.535 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: sent  282 bytes
+Dec 10 10:14:06.535 DEBG ***EVENT: COAP_EVENT_DTLS_CONNECTED
+Dec 10 10:14:06.535 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: session connected
+Dec 10 10:15:09.185 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: recv   41 bytes
+v:1 t:CON c:0.00 i:5605 {} [ ]
+Dec 10 10:15:09.185 DEBG dropped message with invalid code (0.00)
+Dec 10 10:15:09.186 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: sent   41 bytes
+Dec 10 10:15:09.186 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: dtls:  sent    4 bytes
+v:1 t:RST c:0.00 i:5605 {} [ ]
+Dec 10 10:15:09.194 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: recv  285 bytes
+v:1 t:CON c:POST i:5606 {0a624330ecc5b87f} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":93245,"timestamp_ms":26700505,"boot_id":8822,"utc":"2026-12-10T10:15:06Z","temperature_c":17.37,"humidity_pct":70.78,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 10 10:15:09.194 DEBG call custom handler for resource '- Unknown -' (3)
+Dec 10 10:15:09.195 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: sent   72 bytes
+Dec 10 10:15:09.195 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: dtls:  sent   35 bytes
+v:1 t:ACK c:2.01 i:5606 {0a624330ecc5b87f} [ Location-Path:econode, Location-Path:1019, Location-Path:telemetry ]
+Dec 10 10:16:05.960 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: recv  285 bytes
+v:1 t:CON c:POST i:5607 {141c09ebdcdbf086} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: '{"format_version":2,"sample_version":1,"seq":93246,"timestamp_ms":26760524,"boot_id":8822,"utc":"2026-12-10T10:16:06Z","temperature_c":17.41,"humidity_pct":70.84,"battery_pct":100,"sensor_status":0,"pending":1}'
+Dec 10 10:16:05.961 DEBG call custom handler for resource 'econode/1019/telemetry' (3)
+Dec 10 10:16:05.961 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: sent   49 bytes
+Dec 10 10:16:05.961 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: dtls:  sent   12 bytes
+v:1 t:ACK c:2.04 i:5607 {141c09ebdcdbf086} [ ]
+Dec 10 10:16:07.105 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: recv   39 bytes
+Dec 10 10:16:07.106 INFO *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: SSL3 alert read:warning:close notify
+Dec 10 10:16:07.106 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: session disconnected (COAP_NACK_TLS_FAILED)
+Dec 10 10:16:07.106 DEBG *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: netif: sent   39 bytes
+Dec 10 10:16:07.107 INFO *  [::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: SSL3 alert write:warning:close notify
+Dec 10 10:16:07.107 DEBG ***EVENT: COAP_EVENT_DTLS_CLOSED
+Dec 10 10:16:07.108 DEBG ***EVENT: COAP_EVENT_SERVER_SESSION_DEL
+Dec 10 10:16:07.108 DEBG ***[::ffff:172.27.142.189]:5684 <-> [::ffff:172.27.128.1]:51098 (if2) DTLS: session 0x59142f5dfe50: closed

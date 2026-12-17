@@ -1,0 +1,48 @@
+% Capa: faixa de cor à esquerda, painel claro com o título e a placa a meio caminho
+% entre o painel e o branco, autores em baixo e a UA no rodapé.
+\begin{titlingpage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  % faixa de cor e painel claro
+  \fill[acento] (current page.north west) rectangle ([xshift=8mm]current page.south west);
+  \fill[fundo] ([xshift=8mm]current page.north west) rectangle ([yshift=-158mm]current page.north east);
+
+  % UC e ano
+  \node[anchor=north west,inner sep=0] at ([xshift=26mm,yshift=-30mm]current page.north west)
+    {\small\bfseries\color{acento}\MakeUppercase{\uc}\enspace\textcolor{cinza}{·\enspace\anoletivo}};
+
+  % título
+  \node[anchor=north west,inner sep=0,text width=150mm,align=left]
+    at ([xshift=26mm,yshift=-44mm]current page.north west) {%
+      {\fontsize{50}{52}\selectfont\bfseries\color{escuro}\titulo}\par\vspace{5mm}
+      {\fontsize{16}{21}\selectfont\color{texto}\subtitulo}\par\vspace{9mm}
+      {\color{acento}\rule{28mm}{2.2pt}}\par\vspace{4mm}
+      {\large\color{cinza}\tipodoc}};
+
+  % placa
+  \node[anchor=center,inner sep=0] (placa) at ([xshift=-62mm,yshift=-162mm]current page.north east)
+    {\includegraphics[width=112mm]{\imagemcapa}};
+  \node[anchor=north east,inner sep=0] at ([xshift=-18mm,yshift=-212mm]current page.north east)
+    {\tiny\color{cinza}\creditoimagem};
+
+  % grupo e autores
+  \node[anchor=south west,inner sep=0,align=left] at ([xshift=26mm,yshift=58mm]current page.south west) {%
+    {\small\bfseries\color{acento}\MakeUppercase{\grupo}}\\[3mm]
+    {\large\color{escuro}\autorA}\enspace{\color{cinza}\nmecA}\\[1.5mm]
+    {\large\color{escuro}\autorB}\enspace{\color{cinza}\nmecB}%
+    \ifthenelse{\equal{\docentes}{}}{}{\\[4mm]{\small\color{cinza}Docente(s): \docentes}}};
+
+  % rodapé: UA à esquerda, repositório e data à direita
+  \draw[linha,line width=0.4pt] ([xshift=26mm,yshift=40mm]current page.south west)
+    -- ([xshift=-20mm,yshift=40mm]current page.south east);
+  \node[anchor=south west,inner sep=0] (logo) at ([xshift=26mm,yshift=20mm]current page.south west)
+    {\includegraphics[height=12mm]{figs/uaLogoNew}};
+  \node[anchor=west,inner sep=0,align=left] at ([xshift=4mm]logo.east)
+    {\footnotesize\bfseries\color{escuro}Universidade de Aveiro\\[-0.5mm]
+     \footnotesize\color{cinza}Departamento de Eletrónica,\\[-0.5mm]
+     \footnotesize\color{cinza}Telecomunicações e Informática};
+  \node[anchor=south east,inner sep=0,align=right] at ([xshift=-20mm,yshift=20mm]current page.south east)
+    {\footnotesize\color{cinza}\href{\repourl/tree/\repotag}{github · tag \texttt{\repotag}}\\[1mm]
+     \footnotesize\color{cinza}\datadoc};
+\end{tikzpicture}
+\end{titlingpage}

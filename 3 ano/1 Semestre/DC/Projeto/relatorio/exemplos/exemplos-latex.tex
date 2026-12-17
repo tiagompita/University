@@ -1,0 +1,51 @@
+% Folha de consulta (vem do capítulo de demonstração do template da UA, adaptada).
+% Não entra no relatório: só se inclui se descomentarem o \input no relatorio.tex.
+\chapter{Exemplos de LaTeX para este relatório}
+\label{chap:exemplos}
+
+\section{Ligações ao repositório}
+O mecanismo de aquisição está descrito no \adr{0002-amostra-buffers-prioridades}; a comparação
+entre transportes está em \repo{docs/rf16-transportes.md} e as medições em \evid{RF16}.
+Com texto próprio: ver o \repo[dashboard]{dashboard/}.
+
+\section{Requisitos e acrónimos}
+O \req{RF7′} usa \ac{hmac}; a segunda vez fica só \ac{hmac}. Plural: \acp{adr}.
+Primeira vez \ac{ble}, depois \ac{ble}; forma longa: \acl{ble}.
+
+\section{Unidades}
+\SI{13,68}{\milli\ampere}, \SI{82,41}{\milli\ampere}, \SI{60}{\second}, \SI{221}{\byte},
+\SIrange{1}{3600}{\second}, \SI{-83,4}{\percent}.
+
+\section{Tabela}
+Tabelas com \texttt{booktabs}: legenda por cima (Tabela~\ref{tab:exemplo}).
+\begin{table}[H]
+  \centering
+  \caption{Exemplo: corrente média.}
+  \label{tab:exemplo}
+  \begin{tabular}{l S[table-format=2.2] l}
+    \toprule
+    \cab{Versão} & {\cab{Corrente (\si{\milli\ampere})}} & \cab{Condição} \\
+    \midrule
+    v1.0 & 82.41 & potenciómetro no máximo \\
+    v2.0 & 13.68 & luz apagada pela janela \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Figura}
+Legenda por baixo (Figura~\ref{fig:exemplo}).
+\begin{figure}[H]
+  \centering
+  \figuraporfazer{Diagrama de tarefas e filas}
+  \caption{Exemplo de figura provisória.}
+  \label{fig:exemplo}
+\end{figure}
+
+\section{Código}
+\begin{lstlisting}[language=C,caption={Excerto curto (exemplo).},label={lst:exemplo}]
+/* N mensagens: cada uma ocupa sizeof(amostra) + 4 bytes de cabeçalho */
+size_t tamanho = N * (sizeof(sample_t) + sizeof(size_t)) + 1;
+\end{lstlisting}
+
+\section{Citações}
+Texto com citação~\cite{rfc7641}. Notas para nós: \verb|\guia{...}| (só em rascunho) ou comentários com \verb|%|.

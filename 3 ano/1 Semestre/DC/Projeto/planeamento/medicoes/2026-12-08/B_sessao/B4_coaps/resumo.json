@@ -1,0 +1,25 @@
+{
+  "media_mA": 94.40084294491436,
+  "potencia_media_mW": 472.0042147245718,
+  "minimo_mA": 34.8066484375,
+  "maximo_mA": 402.53146875,
+  "tensao_V": 5.0,
+  "amostras_100khz": 60000255,
+  "duracao_s": 600.00255,
+  "estabilizacao_s": 120,
+  "inicio_unix": 1796744829.6698701,
+  "inicio_local": "2026-12-08 15:47:09",
+  "chegadas_mqtt": 0,
+  "meta": {
+    "firmware": "e15293e",
+    "transporte": "coaps://",
+    "periodo_s": "60",
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "arranque": "sem reiniciar desde a B1",
+    "chegadas": "ver servidor_dtls.txt (hora do PC)",
+    "handshake": "feito as 15:44:59, antes do aquecimento; nao esta nesta medicao (ver B5_handshake_dtls)"
+  }
+}

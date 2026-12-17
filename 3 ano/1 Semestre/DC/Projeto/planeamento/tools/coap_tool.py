@@ -81,6 +81,8 @@ def seq_of(payload):
 def extra_of(payload):
     try:
         j = json.loads(payload.decode("utf-8"))
+        if "result" in j:  # eco do /config (sem segredos)
+            return "result=%s counter=%s uri=%s" % (j.get("result"), j.get("counter"), (j.get("config") or {}).get("telemetry_uri"))
         return "fv=%s bat=%s" % (j.get("format_version"), j.get("battery_pct"))
     except Exception:
         return ""
@@ -161,9 +163,9 @@ def observe(args):
             continue
         obs = [int.from_bytes(v, "big") for k, v in m["opts"] if k == 6]
         n += 1
-        out(fh, "%s %s %s mid=%d observe=%s seq=%s" % (
+        out(fh, "%s %s %s mid=%d observe=%s seq=%s %s" % (
             now(), TYPES[m["type"]], code_str(m["code"]), m["mid"],
-            obs[0] if obs else "-", seq_of(m["payload"])))
+            obs[0] if obs else "-", seq_of(m["payload"]), extra_of(m["payload"])))
         if m["type"] == 0:
             s.sendto(bytes([0x60, 0x00, m["mid"] >> 8, m["mid"] & 0xFF]), addr)
     if args.dereg:

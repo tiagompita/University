@@ -1,0 +1,8 @@
+[
+ {"medir": {"nome": "D_experiencia_power_save_30min", "aquecimento": 30, "duracao": 1800,
+            "meta": {"firmware": "2967a8d + sdkconfig.power (ECONODE_POWER_SAVE=y)", "transporte": "mqtt://", "periodo_s": "60",
+                     "potenciometro": "a meio; a luz de fundo esta apagada (janela de 30 s ja passou)", "ble": "a anunciar de 1 em 1 s",
+                     "cartao": "sim", "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+                     "nota": "placa ligada desde as 17:12, sem reiniciar; nao e o firmware da entrega"}}},
+ {"parar": true}
+]

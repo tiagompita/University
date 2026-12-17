@@ -1,0 +1,23 @@
+{
+  "media_mA": 69.45508451938629,
+  "potencia_media_mW": 347.27542259693143,
+  "minimo_mA": 48.1938984375,
+  "maximo_mA": 288.18721875,
+  "tensao_V": 5.0,
+  "amostras_100khz": 7000064,
+  "duracao_s": 70.00064,
+  "estabilizacao_s": 0,
+  "inicio_unix": 1796749429.4608066,
+  "inicio_local": "2026-12-08 17:03:49",
+  "chegadas_mqtt": 0,
+  "meta": {
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "firmware": "e15293e",
+    "transporte": "coaps:// -> coap:// -> coaps://",
+    "periodo_s": "60",
+    "o_que_e": "sessao recriada de proposito aos ~35 s: o handshake DTLS fica isolado; horas no _plano.log e no servidor_dtls.txt"
+  }
+}

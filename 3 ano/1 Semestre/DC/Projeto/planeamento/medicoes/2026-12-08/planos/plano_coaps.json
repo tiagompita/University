@@ -1,0 +1,77 @@
+[
+ {
+  "esperar": 45
+ },
+ {
+  "medir": {
+   "nome": "B5_handshake_dtls",
+   "aquecimento": 0,
+   "duracao": 70,
+   "meta": {
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "firmware": "e15293e",
+    "transporte": "coaps:// -> coap:// -> coaps://",
+    "periodo_s": "60",
+    "o_que_e": "sessao recriada de proposito aos ~35 s: o handshake DTLS fica isolado; horas no _plano.log e no servidor_dtls.txt"
+   }
+  },
+  "durante": [
+   {
+    "aos": 8,
+    "coap_set": {
+     "telemetry_uri": "coap://192.168.1.207:5683/econode/1019/telemetry"
+    }
+   },
+   {
+    "aos": 35,
+    "coap_set": {
+     "telemetry_uri": "coaps://192.168.1.207:5684/econode/1019/telemetry"
+    }
+   }
+  ]
+ },
+ {
+  "esperar": 5
+ },
+ {
+  "coap_set": {
+   "sample_period_s": 10
+  }
+ },
+ {
+  "medir": {
+   "nome": "B4b_coaps_periodo_10s",
+   "aquecimento": 30,
+   "duracao": 150,
+   "meta": {
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "firmware": "e15293e",
+    "transporte": "coaps://",
+    "periodo_s": "10",
+    "nota": "periodo de 10 s para ter mais de 10 envios em pouco tempo; os outros transportes foram medidos a 60 s"
+   }
+  }
+ },
+ {
+  "coap_set": {
+   "sample_period_s": 60
+  }
+ },
+ {
+  "coap_set": {
+   "telemetry_uri": "mqtt://192.168.1.207:1883"
+  }
+ },
+ {
+  "esperar": 8
+ },
+ {
+  "parar": true
+ }
+]

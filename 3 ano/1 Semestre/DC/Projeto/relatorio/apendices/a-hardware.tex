@@ -1,0 +1,29 @@
+\chapter{Hardware e ligações}
+\label{ap:hardware}
+
+\begin{table}[H]
+  \centering
+  \caption{Ligações à placa ESP32-C6-DevKitC-1 (pinos definidos no código).}
+  \label{tab:pinos}
+  \begin{tabular}{rlll}
+    \toprule
+    \cab{GPIO} & \cab{Periférico} & \cab{Sinal} & \cab{Módulo} \\
+    \midrule
+    6 & DHT20 & SDA (\ac{i2c}, \SI{100}{\kilo\hertz}) & \cod{sensor} \\
+    7 & DHT20 & SCL & \cod{sensor} \\
+    19 & SPI partilhado & MOSI & \cod{spi_bus} \\
+    20 & SPI partilhado & MISO & \cod{spi_bus} \\
+    21 & SPI partilhado & SCK & \cod{spi_bus} \\
+    18 & microSD & CS & \cod{sd_card} \\
+    22 & TFT & CS & \cod{display} \\
+    23 & TFT & DC & \cod{display} \\
+    10 & TFT & RST & \cod{display} \\
+    11 & TFT & luz de fundo (PWM, LEDC) & \cod{display} \\
+    3 & potenciómetro & entrada analógica (ADC1) & \cod{display} \\
+    8 & LED RGB da placa & dados (RMT) & \cod{led} \\
+    9 & botão BOOT & entrada, acorda do light sleep & \cod{display} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Alimentação: USB, ou \SI{5,0}{\volt} no pino 5V nas medições com o PPK2 (USB desligado), com condensadores de \SI{100}{\micro\farad} entre o 5V e o GND e entre o 3V3 e o GND.

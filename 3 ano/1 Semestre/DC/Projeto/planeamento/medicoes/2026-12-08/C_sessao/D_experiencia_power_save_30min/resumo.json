@@ -1,0 +1,23 @@
+{
+  "media_mA": 29.622161597392655,
+  "potencia_media_mW": 148.11080798696327,
+  "minimo_mA": 1.673305908203125,
+  "maximo_mA": 351.02690625,
+  "tensao_V": 5.0,
+  "amostras_100khz": 180000767,
+  "duracao_s": 1800.00767,
+  "estabilizacao_s": 30,
+  "inicio_unix": 1796750888.848084,
+  "inicio_local": "2026-12-08 17:28:08",
+  "chegadas_mqtt": 29,
+  "meta": {
+    "firmware": "2967a8d + sdkconfig.power (ECONODE_POWER_SAVE=y)",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "a meio; a luz de fundo esta apagada (janela de 30 s ja passou)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "nota": "placa ligada desde as 17:12, sem reiniciar; nao e o firmware da entrega"
+  }
+}

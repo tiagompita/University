@@ -1,0 +1,4 @@
+1.a entrega 8.5 s depois de o servidor voltar
+entregas: 9 seq unicos: 9 de 92324 a 92332
+por ordem: True | sem falhas: True | duplicados: 0
+RF16_OK

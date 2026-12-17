@@ -1,0 +1,134 @@
+[
+ {
+  "esperar": 30
+ },
+ {
+  "medir": {
+   "nome": "R1_mqtt",
+   "aquecimento": 120,
+   "duracao": 600,
+   "meta": {
+    "firmware": "890b7aa (build de raiz; ECONODE_POWER_SAVE=y)",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "para": "RF16: energia por leitura e corrente de base por transporte"
+   }
+  }
+ },
+ {
+  "mqtt_set": {
+   "telemetry_uri": "ws://192.168.1.207:9001"
+  }
+ },
+ {
+  "medir": {
+   "nome": "R2_ws",
+   "aquecimento": 120,
+   "duracao": 600,
+   "meta": {
+    "firmware": "890b7aa (build de raiz; ECONODE_POWER_SAVE=y)",
+    "transporte": "ws://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "para": "RF16: energia por leitura e corrente de base por transporte"
+   }
+  }
+ },
+ {
+  "mqtt_set": {
+   "telemetry_uri": "coap://192.168.1.207:5683/econode/1019/telemetry"
+  }
+ },
+ {
+  "medir": {
+   "nome": "R3_coap",
+   "aquecimento": 120,
+   "duracao": 600,
+   "meta": {
+    "firmware": "890b7aa (build de raiz; ECONODE_POWER_SAVE=y)",
+    "transporte": "coap://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "para": "RF16: energia por leitura e corrente de base por transporte"
+   }
+  }
+ },
+ {
+  "coap_set": {
+   "telemetry_uri": "coaps://192.168.1.207:5684/econode/1019/telemetry"
+  }
+ },
+ {
+  "medir": {
+   "nome": "R4_coaps",
+   "aquecimento": 120,
+   "duracao": 600,
+   "meta": {
+    "firmware": "890b7aa (build de raiz; ECONODE_POWER_SAVE=y)",
+    "transporte": "coaps://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "para": "RF16: energia por leitura e corrente de base por transporte"
+   }
+  }
+ },
+ {
+  "esperar": 20
+ },
+ {
+  "medir": {
+   "nome": "R5_handshake_dtls",
+   "aquecimento": 0,
+   "duracao": 70,
+   "meta": {
+    "firmware": "890b7aa (build de raiz; ECONODE_POWER_SAVE=y)",
+    "transporte": "coaps:// -> coap:// -> coaps://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "para": "RF16: energia por leitura e corrente de base por transporte",
+    "o_que_e": "sessao recriada de proposito aos ~35 s: handshake DTLS isolado; horas no _plano.log e no servidor_dtls.txt"
+   }
+  },
+  "durante": [
+   {
+    "aos": 8,
+    "coap_set": {
+     "telemetry_uri": "coap://192.168.1.207:5683/econode/1019/telemetry"
+    }
+   },
+   {
+    "aos": 35,
+    "coap_set": {
+     "telemetry_uri": "coaps://192.168.1.207:5684/econode/1019/telemetry"
+    }
+   }
+  ]
+ },
+ {
+  "esperar": 5
+ },
+ {
+  "coap_set": {
+   "telemetry_uri": "mqtt://192.168.1.207:1883"
+  }
+ },
+ {
+  "esperar": 10
+ }
+]

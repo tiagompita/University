@@ -1,0 +1,102 @@
+[
+  {"id": "capa", "tipo": "capa", "titulo": "EcoNode", "sub": "Nó de monitorização ambiental · ESP32-C6", "tempo": 0},
+
+  {"id": "arranque", "ato": "Arranque", "quem": "Tiago", "titulo": "Do cartão ao ecrã", "sub": "config.json → sensor → TFT, LED, microSD",
+   "reqs": ["RF7", "RF1", "RF2", "RF3", "RF4"], "tempo": 65, "img": "/ev/RF2/paginas/ecra_arranque.jpg",
+   "pista": "Apontar: ecrã de arranque (node_id, UUID, tópicos), LED verde, 1.ª leitura, oplog",
+   "acoes": [{"tipo": "reset"}]},
+
+  {"id": "local", "ato": "Local", "quem": "Tiago", "titulo": "Na mão", "sub": "brilho · páginas · resposta imediata",
+   "reqs": ["RF6", "RNF3", "RNF4"], "tempo": 40, "img": "/ev/RF2/paginas/barras_pagina2.jpg",
+   "pista": "Rodar o potenciómetro; carregar no BOOT (muda de página)",
+   "acoes": [{"tipo": "nota", "texto": "potenciómetro → brilho"}, {"tipo": "nota", "texto": "BOOT → página 2"}]},
+
+  {"id": "telemetria", "ato": "Telemetria", "quem": "Tiago", "titulo": "Em tempo real", "sub": "MQTT QoS 1 · só sai da fila com PUBACK",
+   "reqs": ["RF5", "RF5′", "RF4′", "RF19"], "tempo": 60, "dash": true,
+   "pista": "No payload: seq, boot_id, utc (SNTP), battery_pct, pending"},
+
+  {"id": "sem-rede", "ato": "Sem perdas", "quem": "Tiago", "titulo": "O servidor cai", "sub": "as leituras ficam no cartão",
+   "reqs": ["RF17", "RF18", "RNF2"], "tempo": 35,
+   "pista": "Olhar para o TFT: o número de pendentes sobe",
+   "acoes": [{"tipo": "broker", "op": "stop"}]},
+
+  {"id": "reinicio", "ato": "Sem perdas", "quem": "Tiago", "titulo": "E a placa reinicia", "sub": "a fila sobrevive",
+   "reqs": ["RF4′"], "tempo": 25,
+   "pista": "No arranque: 'fila do cartão: N por entregar'",
+   "acoes": [{"tipo": "reset"}]},
+
+  {"id": "rede-volta", "ato": "Sem perdas", "quem": "Tiago", "titulo": "O servidor volta", "sub": "tudo entregue, pela ordem",
+   "reqs": ["RF17", "RF5′"], "tempo": 30,
+   "pista": "seq seguidos, sem buracos; pendentes volta a 0",
+   "acoes": [{"tipo": "broker", "op": "start"}]},
+
+  {"id": "ble-par", "ato": "BLE", "quem": "Dinis", "titulo": "Passkey no ecrã", "sub": "LE Secure Connections",
+   "reqs": ["RF9′"], "tempo": 35, "img": "/ev/RF9p/passkey_no_tft.jpg",
+   "pista": "Telemóvel (nRF Connect): ligar, escrever numa característica, PIN do TFT",
+   "acoes": [{"tipo": "nota", "texto": "telemóvel → emparelhar com o PIN do TFT"}]},
+
+  {"id": "ble-ler", "ato": "BLE", "quem": "Dinis", "titulo": "Ler", "sub": "o que se pode ler, e o que não",
+   "reqs": ["RF8", "RF19", "RNF6′"], "tempo": 25,
+   "pista": "O SSID não se consegue ler: só escrita",
+   "acoes": [{"tipo": "ble_read", "car": "temp"}, {"tipo": "ble_read", "car": "hum"}, {"tipo": "ble_read", "car": "bat"}, {"tipo": "ble_read", "car": "ssid"}]},
+
+  {"id": "ble-escrever", "ato": "BLE", "quem": "Dinis", "titulo": "Escrever", "sub": "aplica sem reiniciar",
+   "reqs": ["RF9", "RF7′", "RNF5"], "tempo": 20,
+   "pista": "O período passa a 3 s: ver o ritmo das leituras",
+   "acoes": [{"tipo": "ble_write", "car": "period", "valor": "3"}]},
+
+  {"id": "assinado", "ato": "Config remota", "quem": "Tiago", "titulo": "Pedido assinado", "sub": "HMAC-SHA256 + contador",
+   "reqs": ["RF7′", "RNF6"], "tempo": 30,
+   "pista": "1.º com a chave errada (err_auth); 2.º certo (ok) e o eco do estado",
+   "acoes": [{"tipo": "cfgset", "set": {"sample_period_s": 5}, "bad_hmac": true},
+             {"tipo": "cfgset", "set": {"sample_period_s": 5, "dtls_psk_id": "econode-1019", "dtls_psk": "${PSK}"}, "antes": 6}]},
+
+  {"id": "ws", "ato": "Transportes", "quem": "Tiago", "titulo": "mqtt → ws", "sub": "só muda o URI",
+   "reqs": ["RF13"], "tempo": 25,
+   "pista": "Sem buracos no seq",
+   "acoes": [{"tipo": "cfgset", "set": {"telemetry_uri": "ws://${IP}:9001/"}}]},
+
+  {"id": "coap", "ato": "Transportes", "quem": "Tiago", "titulo": "ws → coap", "sub": "CON · ACK · token",
+   "reqs": ["RF12", "RF14"], "tempo": 35,
+   "pista": "No servidor: CON POST com o seq, ACK 2.04",
+   "acoes": [{"tipo": "proc", "nome": "servidor CoAP", "cmd": ["python3", "${REPO}/tools/coap_tool.py", "server", "--port", "5683"]},
+             {"tipo": "cfgset", "set": {"telemetry_uri": "coap://${IP}:5683"}, "antes": 1}]},
+
+  {"id": "coaps", "ato": "Transportes", "quem": "Tiago", "titulo": "coap → coaps", "sub": "DTLS com PSK",
+   "reqs": ["RF15", "RF13"], "tempo": 30,
+   "pista": "Handshake e depois as leituras cifradas",
+   "acoes": [{"tipo": "proc", "nome": "servidor DTLS", "cmd": ["coap-server-openssl", "-p", "5684", "-k", "${PSK}", "-h", "econode-1019", "-v", "6"]},
+             {"tipo": "ble_write", "car": "uri", "valor": "coaps://${IP}:5684", "antes": 1}]},
+
+  {"id": "reversao", "ato": "Reversão", "quem": "Tiago", "titulo": "Uma rede que não existe", "sub": "60 s para ligar, ou volta atrás",
+   "reqs": ["RF7′"], "tempo": 25,
+   "pista": "Volta a mqtt e muda para um SSID errado: eco 'pending'",
+   "acoes": [{"tipo": "ble_write", "car": "uri", "valor": "mqtt://${IP}:1883"},
+             {"tipo": "cfgset", "set": {"wifi_ssid": "rede-que-nao-existe", "wifi_password": "12345678"}, "antes": 8},
+             {"tipo": "contagem", "segundos": 60, "rotulo": "reversão"}]},
+
+  {"id": "atomica", "ato": "Enquanto esperamos", "quem": "Tiago", "titulo": "Corte de energia a meio da escrita", "sub": "o config.json nunca fica corrompido",
+   "reqs": ["RF7′"], "tempo": 15, "img": "/ev/RF7p/powercut/traco_ciclo_25.png"},
+
+  {"id": "energia", "ato": "Enquanto esperamos", "quem": "Dinis", "titulo": "82,41 → 13,68 mA", "sub": "−83 % · light sleep, Wi-Fi por janela",
+   "reqs": ["RF11", "RNF8"], "tempo": 20, "img": "/ev/RNF8/v2/periodo_60s.png",
+   "pista": "Dizer a condição: potenciómetro na metade de baixo (luz apagada)"},
+
+  {"id": "transportes", "ato": "Enquanto esperamos", "quem": "Tiago", "titulo": "Quatro transportes, medidos", "sub": "",
+   "reqs": ["RF16"], "tempo": 20,
+   "tabela": {"cols": ["", "mqtt", "ws", "coap", "coaps"],
+              "linhas": [["bytes por leitura", "1059", "1872", "315", "389"],
+                         ["volta a entregar em", "6 s", "13 s", "8,5 s", "18,5 s"],
+                         ["energia por leitura", "0,70 J", "0,74 J", "0,60 J", "0,64 J"]]}},
+
+  {"id": "prov", "ato": "Enquanto esperamos", "quem": "Dinis", "titulo": "Sem configuração", "sub": "provisionamento por BLE",
+   "reqs": ["RF10"], "tempo": 15, "video": "/ev/RF3/led_prov_sem_erro.mp4", "img": "/ev/RF2/prov_pagina1.jpg"},
+
+  {"id": "revertido", "ato": "Reversão", "quem": "Tiago", "titulo": "Voltou sozinho", "sub": "eco 'reverted', sem perder leituras",
+   "reqs": ["RF7′", "RF17"], "tempo": 20,
+   "pista": "Esperar pelo eco reverted e pelas leituras em atraso"},
+
+  {"id": "fecho", "tipo": "fecho", "ato": "Fecho", "quem": "Ambos", "titulo": "Tudo o que viram", "sub": "tarefas independentes · interfaces públicas",
+   "reqs": ["RNF1", "RNF7"], "tempo": 30,
+   "pista": "Limitações ditas por nós: RF19 fixo a 100 %; RNF8 só com a luz apagada"}
+]

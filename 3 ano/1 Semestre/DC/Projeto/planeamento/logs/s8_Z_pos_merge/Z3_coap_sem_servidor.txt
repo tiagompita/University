@@ -1,0 +1,6 @@
+pedido: counter 1796837373708 campos ['telemetry_uri']
+eco: {"counter":0,"result":"ok","config":{"sample_period_s":60,"telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}
+eco: {"counter":1796837373708,"result":"pending","config":{"sample_period_s":60,"telemetry_uri":"coap://192.168.1.207:5683","dtls_psk_id":"econode-1019"}}
+eco: {"counter":0,"result":"ok","config":{"sample_period_s":60,"telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}
+eco: {"counter":1796837373708,"result":"reverted","fields":["telemetry_uri"],"config":{"sample_period_s":60,"telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}
+eco: {"counter":0,"result":"ok","config":{"sample_period_s":60,"telemetry_uri":"mqtt://192.168.1.207:1883","dtls_psk_id":"econode-1019"}}

@@ -1,0 +1,24 @@
+{
+  "media_mA": 29.565251462037832,
+  "potencia_media_mW": 147.82625731018916,
+  "minimo_mA": 7.7610615234375,
+  "maximo_mA": 309.32771875,
+  "tensao_V": 5.0,
+  "amostras_100khz": 7000064,
+  "duracao_s": 70.00064,
+  "estabilizacao_s": 0,
+  "inicio_unix": 1796773300.0795949,
+  "inicio_local": "2026-12-08 23:41:40",
+  "chegadas_mqtt": 0,
+  "meta": {
+    "firmware": "890b7aa (build de raiz; ECONODE_POWER_SAVE=y)",
+    "transporte": "coaps:// -> coap:// -> coaps://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "para": "RF16: energia por leitura e corrente de base por transporte",
+    "o_que_e": "sessao recriada de proposito aos ~35 s: handshake DTLS isolado; horas no _plano.log e no servidor_dtls.txt"
+  }
+}

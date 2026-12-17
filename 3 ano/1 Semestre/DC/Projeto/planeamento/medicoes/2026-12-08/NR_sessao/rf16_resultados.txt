@@ -1,0 +1,6 @@
+mqtt://  media 30.99 mA | base (sem as leituras) 30.70 mA | leituras n=10: 16.81 mC (dp 5.73, erro padrao 1.81) =  84.1 mJ a 5,0 V | chegada - pulso +0.96 s
+ws://    media 29.12 mA | base (sem as leituras) 28.69 mA | leituras n= 9: 25.09 mC (dp 5.14, erro padrao 1.71) = 125.4 mJ a 5,0 V | chegada - pulso +2.36 s
+coap://  media 29.22 mA | base (sem as leituras) 28.98 mA | leituras n= 9: 14.87 mC (dp 6.82, erro padrao 2.27) =  74.4 mJ a 5,0 V | chegada - pulso +3.80 s
+coaps:// media 30.11 mA | base (sem as leituras) 30.02 mA | leituras n= 9:  6.57 mC (dp 6.04, erro padrao 2.01) =  32.9 mJ a 5,0 V | chegada - pulso +1.56 s
+handshake: SESSION_NEW aos [43.53] s; DTLS_CONNECTED aos [43.71] s
+  janela de 42.0 a 44.7 s: base local 30.1 mA, carga extra 11.04 mC = 55.2 mJ a 5,0 V (duracao no servidor 180 ms)

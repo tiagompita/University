@@ -1,0 +1,5 @@
+base sem leituras (D5, 18 minutos sem janela): 11.53 mA
+mqtt (D4)  media 13.68 mA -> por leitura 140 mC = 0.70 J a 5,0 V (periodo real ~65 s)
+ws         media 13.81 mA -> por leitura 148 mC = 0.74 J a 5,0 V (periodo real ~65 s)
+coap       media 13.37 mA -> por leitura 119 mC = 0.60 J a 5,0 V (periodo real ~65 s)
+coaps      media 13.49 mA -> por leitura 127 mC = 0.64 J a 5,0 V (periodo real ~65 s)

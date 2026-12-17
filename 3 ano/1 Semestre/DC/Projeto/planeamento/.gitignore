@@ -1,2 +1,5 @@
 __pycache__/
 segredos/
+
+# Captura bruta do PPK2 a 100 kHz (~690 MB): passa o limite de 100 MB do GitHub, fica so local
+medicoes/**/bruto_*.bin

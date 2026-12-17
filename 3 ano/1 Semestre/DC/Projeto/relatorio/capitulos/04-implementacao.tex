@@ -1,0 +1,136 @@
+\chapter{Implementação}
+\label{chap:implementacao}
+
+Este capítulo descreve o que cada parte faz e as soluções técnicas menos óbvias. O código está no repositório; aqui ficam só os pontos que ajudam a perceber o comportamento. No fim de cada parte indicam-se os requisitos que cobre.
+
+\section{Dispositivo local}
+\label{sec:local}
+
+\subsection{Aquisição (DHT20)}
+
+A tarefa \cod{sensor} usa o driver \ac{i2c} \emph{master} do ESP-IDF v6 (\cod{i2c_new_master_bus}). Em cada leitura envia o comando de medição (\texttt{0xAC 0x33 0x00}), espera \SI{80}{\milli\second}, lê 7 bytes e verifica o bit de ocupado e o CRC-8 do datasheet (polinómio \texttt{0x31}). O resultado fica no estado da amostra: leitura certa, falha de comunicação, dados corrompidos ou sensor ocupado. Ao fim de 3 falhas seguidas, o \cod{system_status} passa a ``sensor em erro'', e volta ao normal na primeira leitura válida.
+
+O período é pedido ao \cod{config} em cada ciclo e marcado por um \cod{esp_timer}. Com a gestão de energia ligada, os ticks do FreeRTOS atrasam-se no light sleep: a contar por ticks, os \SI{60}{\second} configurados davam 63 a \SI{65}{\second} reais. Com o \cod{esp_timer} o intervalo medido ficou entre \SI{59987}{} e \SI{60013}{\milli\second} (\evid{revisao-final}). \textbf{RF1.}
+
+\subsection{Registo no cartão}
+
+O \cod{sd_datalog} grava cada amostra numa linha do \cod{datalog.csv}, no formato v2 do RF4′ (apêndice~\ref{ap:formatos}), e gere a fila persistente (secção~\ref{sec:fila}). O \cod{sd_oplog} recebe mensagens por uma queue, sem bloquear quem regista, e escreve-as no \cod{oplog.txt} com a versão do formato, o \emph{uptime}, o nível e o módulo. O oplog regista arranques, falhas e recuperações do cartão, falhas do sensor, alterações e reversões de configuração e perdas de amostras. Nunca regista SSID, password, PSK ou a chave \ac{hmac}: as escritas \ac{ble} ficam registadas só com o nome do parâmetro e o tamanho (\evid{RF9/log-sem-valores}). \textbf{RF4, RF4′, RNF6.}
+
+\subsection{Ecrã TFT}
+
+O ESP-IDF v6.1 não traz driver para o ST7735S. O módulo \cod{display} usa o \emph{panel IO} SPI do \texttt{esp\_lcd} e envia diretamente os comandos do controlador, com um tipo de letra próprio. O ecrã tem uma zona fixa e páginas (Figura~\ref{fig:ecra}):
+\begin{itemize}
+  \item \textbf{arranque}: \cod{node_id}, UUID base do serviço proprietário e base dos tópicos, como pede a especificação;
+  \item \textbf{barra de estado}, sempre visível: Wi-Fi, telemetria (com o nome do protocolo), \ac{ble} e cartão; cinzento quando desligado;
+  \item \textbf{página 1}: temperatura, humidade, hora e data, leituras pendentes (\texttt{Pend}, RF18), \cod{seq} e \cod{node_id};
+  \item \textbf{página 2}: \cod{node_id} em hexadecimal, período, protocolo de telemetria e amostras que não ficaram gravadas no cartão (\texttt{Perdas SD});
+  \item \textbf{ecrã inteiro} com a \emph{passkey} durante o emparelhamento \ac{ble} (RF9′) e indicação \texttt{PROV} em provisionamento (RF10).
+\end{itemize}
+O botão BOOT muda de página e, sem toques, o ecrã volta à página 1 ao fim de \SI{30}{\second}. \textbf{RF2, RF18, RNF4.}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.31\textwidth}
+    \centering\includegraphics[width=\textwidth]{figs/ecra-arranque.jpg}
+    \caption{Arranque}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.31\textwidth}
+    \centering\includegraphics[width=\textwidth]{figs/ecra-pagina1.jpg}
+    \caption{Página 1}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.235\textwidth}
+    \centering\includegraphics[width=\textwidth]{figs/ecra-passkey.jpg}
+    \caption{Passkey}
+  \end{subfigure}
+  \caption{Ecrã do EcoNode.}
+  \label{fig:ecra}
+\end{figure}
+
+\subsection{LED RGB}
+
+O \cod{led} usa o componente \texttt{led\_strip} (RMT) e calcula a cor só a partir do \cod{system_status} e do tempo atual, sem conhecer a rede (\adr{0005-estado-de-transmissao-e-erros-no-system-status}). A ordem de prioridade é provisionamento (azul) > erro (vermelho) > transmissão (amarelo) > normal (verde). Os erros distinguem-se pelo padrão: vermelho fixo para o cartão, intermitente lento para o sensor, rápido para a configuração inválida. Em provisionamento, um erro aparece como flashes vermelhos no meio do padrão azul. O amarelo dura pelo menos \SI{500}{\milli\second}, para ser visível, e fica intermitente se a confirmação demorar mais de \SI{300}{\milli\second}. A tabela completa está no README. \textbf{RF3.}
+
+\subsection{Potenciómetro e luz de fundo}
+
+A tarefa \cod{brightness} lê o potenciómetro com o \texttt{adc\_oneshot} e regula a luz de fundo por \ac{pwm} (LEDC). O curso do potenciómetro tem duas metades:
+\begin{itemize}
+  \item \textbf{metade de cima}: a luz fica sempre acesa, com o brilho escolhido;
+  \item \textbf{metade de baixo}: a luz apaga \SI{30}{\second} depois do último toque no BOOT ou no potenciómetro, e mexer em qualquer um volta a acendê-la.
+\end{itemize}
+A luz de fundo é o maior consumidor fixo da placa, por isso esta escolha decide o RNF8 (secção~\ref{sec:rnf8}). \textbf{RF6, RF11.}
+
+\section{Conetividade}
+\label{sec:conetividade}
+
+\subsection{Seleção do transporte pelo URI}
+
+O transporte é escolhido só pelo esquema do campo \cod{telemetry_uri}: \texttt{mqtt://}, \texttt{ws://}, \texttt{coap://} ou \texttt{coaps://}. Quando o URI muda em execução, por \ac{ble} ou pela telemetria, a tarefa fecha o transporte antigo e abre o novo. A amostra em voo não é confirmada e continua na fila, por isso segue pelo transporte novo, sem perdas. Se o URI mudar sem Wi-Fi, o transporte novo arranca quando a rede voltar (\evid{RF13/quatro-transportes}). \textbf{RF5, RF12, RF13.}
+
+\subsection{MQTT e WebSocket}
+
+Os dois esquemas usam o cliente \texttt{espressif/mqtt} (MQTT 3.1.1~\cite{mqtt311}); o \texttt{ws://} é MQTT sobre WebSocket. Cada leitura é publicada em \texttt{econode/1019/telemetry} com \ac{qos}~1 e só sai da fila com o PUBACK (RF5′); sem PUBACK em \SI{35}{\second}, volta a ser enviada. O dispositivo usa uma sessão persistente com \emph{client\_id} fixo (\texttt{econode-1019}) e subscreve \texttt{config/set} com \ac{qos}~1. Assim o broker guarda os pedidos de configuração enquanto o dispositivo tem o rádio desligado e entrega-os na ligação seguinte.
+
+\paragraph{Janela do Wi-Fi.} Em \texttt{mqtt://} e \texttt{ws://}, o rádio só liga uma vez por leitura: associa-se ao ponto de acesso, reutiliza o último IP (com DHCP só em 1 de cada 60 ligações), liga ao broker, entrega a fila, ouve pedidos durante \SI{2}{\second} e desliga. Cada janela dura cerca de \SI{4,5}{\second}. \textbf{RF5, RF5′, RF17, RNF2.}
+
+\subsection{CoAP e CoAPS}
+
+O CoAP usa a biblioteca libcoap do componente \texttt{espressif/coap}~\cite{rfc7252}:
+\begin{itemize}
+  \item cada leitura vai num POST em mensagem confirmável (CON) para \texttt{/econode/1019/telemetry} e só sai da fila com uma resposta 2.xx. O token e o \emph{message id} identificam a amostra em voo; um NACK de outra mensagem não a afeta;
+  \item a libcoap retransmite e descarta duplicados. Por cima disso, o dispositivo tem um prazo total de \SI{95}{\second} por amostra, o MAX\_TRANSMIT\_WAIT do RFC~7252 com folga. Uma resposta 4.xx ou 5.xx não confirma a amostra; ela repete com espera crescente (2, 4, 8, 16, 32 e \SI{60}{\second}) (\adr{0010-entrega-por-coap-falhas-e-confirmacao});
+  \item o dispositivo é também servidor, com os recursos \texttt{telemetry} e \texttt{config} observáveis (RFC~7641~\cite{rfc7641}). Um cliente subscreve as leituras em vez de as pedir periodicamente e pode alterar a configuração por \texttt{POST /config};
+  \item em \texttt{coaps://} a sessão usa \ac{dtls} com chave pré-partilhada (\ac{psk})~\cite{rfc6347}, lida da configuração. Se o servidor reiniciar e perder a sessão, o dispositivo faz um \emph{handshake} novo.
+\end{itemize}
+Como o dispositivo é servidor, em CoAP não há janela do Wi-Fi: o rádio fica sempre ligado. \textbf{RF12, RF14, RF15, RF5′.}
+
+\subsection{Bluetooth Low Energy}
+
+O \cod{ble_service} usa o NimBLE e expõe três serviços (tabela no apêndice~\ref{ap:formatos}):
+\begin{itemize}
+  \item \textbf{\ac{ess}} (\texttt{0x181A}): temperatura (\texttt{0x2A6E}) e humidade (\texttt{0x2A6F}), com leitura e notificação, atualizadas a cada amostra (RF8);
+  \item \textbf{serviço proprietário de configuração}, com o UUID base do grupo: período, SSID, password, URI e PSK, cada um com uma descrição (\texttt{0x2901}). As escritas exigem uma ligação cifrada e autenticada, e a password, o SSID e a PSK não são legíveis (RF9, RNF6, RNF6′);
+  \item \textbf{Battery Service} (\texttt{0x180F}), com o nível de carga, que também vai no payload da telemetria (RF19).
+\end{itemize}
+O emparelhamento usa \ac{lesc}: o dispositivo mostra uma \emph{passkey} de 6 dígitos no ecrã e o telemóvel tem de a introduzir. As associações (\emph{bonds}) ficam em NVS e sobrevivem a reinícios (RF9′). O anúncio é feito de segundo a segundo.
+
+\paragraph{Provisionamento.} Sem configuração de rede válida (cartão sem \cod{config.json}, SSID vazio ou nenhum cartão), o dispositivo entra em provisionamento: o LED fica azul e o ecrã mostra \texttt{PROV}. Aceita o SSID, a password e o URI por \ac{ble} e grava-os no cartão. O provisionamento só termina quando o dispositivo obtém IP, para que uma password errada não o deixe preso fora dele. \textbf{RF8, RF9, RF9′, RF10, RF19.}
+
+\section{Segurança}
+\label{sec:seguranca}
+
+\begin{itemize}
+  \item \textbf{Credenciais só de escrita} (RNF6, RNF6′): a password, o SSID e a PSK não são legíveis por \ac{ble}, não aparecem no ecrã nem no oplog, e o eco \texttt{config/status} não os inclui. O driver do Wi-Fi foi posto só a mostrar avisos, porque escrevia o nome da rede na consola. A verificação procurou a PSK e a chave \ac{hmac} de teste nos logs série, na telemetria e no oplog, e encontrou 0 ocorrências (\evid{RNF6p}).
+  \item \textbf{\ac{ble}}: escritas de configuração só com \ac{lesc} e \emph{passkey} (RF9′).
+  \item \textbf{Configuração remota}: \ac{hmac}-SHA256 com contador contra repetição (secção~\ref{sec:config-remota}). O \ac{hmac} autentica o pedido, mas não o cifra: por MQTT a password e a PSK passam em claro, por isso o canal recomendado para os segredos é o \ac{ble}.
+  \item \textbf{CoAPS}: \ac{dtls} com \ac{psk} (RF15).
+\end{itemize}
+
+\section{Gestão de energia}
+\label{sec:energia}
+
+A estratégia de consumo (RF11) parte de uma observação: o dispositivo passa quase todo o tempo à espera. A especificação 2.0 pede que se identifiquem as interfaces de gestão de energia do ESP-IDF v6 efetivamente usadas~\cite{enunciado-v2}. A Tabela~\ref{tab:energia} resume-as; o detalhe está em \repo{docs/arquitetura-v2.md}.
+
+\begin{table}[H]
+  \centering
+  \caption{Interfaces de gestão de energia usadas (ESP-IDF v6.1, esp32c6).}
+  \label{tab:energia}
+  \small
+  \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.42\textwidth}X}
+    \toprule
+    \cab{Interface} & \cab{Efeito} \\
+    \midrule
+    \cod{CONFIG_PM_ENABLE}, \cod{CONFIG_FREERTOS_USE_TICKLESS_IDLE} & ativam a gestão de energia e o \emph{tickless idle} \\
+    \cod{esp_pm_configure()} (DFS 160--\SI{40}{\mega\hertz}, \cod{light_sleep_enable}) & light sleep automático quando todas as tarefas estão bloqueadas \\
+    \cod{gpio_sleep_sel_dis()} & os \emph{chip selects} do cartão e do ecrã mantêm o nível no sono \\
+    \cod{esp_wifi_set_ps(WIFI_PS_MAX_MODEM)}, \cod{listen_interval} = 10 & o rádio só acorda de 10 em 10 \emph{beacons} \\
+    \cod{esp_wifi_stop()} / \cod{esp_wifi_start()} & janela do Wi-Fi: rádio ligado só durante a entrega (\texttt{mqtt://}, \texttt{ws://}) \\
+    \cod{esp_netif_set_ip_info()} com o último IP & evita o DHCP em cada janela (DHCP em 1 de cada 60) \\
+    \cod{gpio_wakeup_enable()}, \cod{esp_sleep_enable_gpio_wakeup()} & o BOOT acorda o dispositivo do light sleep \\
+    anúncio \ac{ble} a \SI{1}{\second} & o controlador dorme entre anúncios \\
+    LEDC: luz apagada \SI{30}{\second} depois do último toque & o maior consumidor fixo deixa de estar sempre aceso \\
+    \cod{esp_timer_start_once()} no período do sensor & o período conta em tempo real, apesar do sono \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\paragraph{Porquê light sleep e não deep sleep.} O dispositivo tem de continuar a anunciar \ac{ble}, a aceitar emparelhamentos e escritas, a mostrar o ecrã quando se carrega no BOOT e a manter a fila em RAM. O deep sleep reinicia o processador e perde tudo isso. O light sleep automático mantém a RAM e os periféricos e só exige que as tarefas bloqueiem, o que a arquitetura de notificações já garante. Os resultados medidos estão na secção~\ref{sec:rnf8}. \textbf{RF11, RNF8.}

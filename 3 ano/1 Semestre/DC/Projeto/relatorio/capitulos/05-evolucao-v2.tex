@@ -1,0 +1,80 @@
+\chapter{Evolução da versão 1.0 para a 2.0}
+\label{chap:evolucao}
+
+A revisão 2.0 chegou a 15 de novembro, com a primeira fase fechada na tag \texttt{v1.0}. Uma semana depois, o grupo entregou a análise de impacto (\repo{docs/analise-impacto.md}), que identificava os módulos afetados, as decisões invalidadas, o esforço e os conflitos. Este capítulo confronta essa análise com o que aconteceu e reflete sobre as decisões da primeira fase.
+
+\section{Análise de impacto: previsto e observado}
+
+A análise previa 63 horas de trabalho, 38 delas para o âmbito mínimo e as duas exigências transversais da secção~5. A Tabela~\ref{tab:impacto} compara as principais previsões com o resultado; a própria análise tem, no fim, as secções ``O que mudou face a esta análise''.
+
+\begin{table}[H]
+  \centering
+  \caption{Previsões da análise de impacto e o que aconteceu.}
+  \label{tab:impacto}
+  \small
+  \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+    \toprule
+    \cab{Ponto} & \cab{Previsto (22/11)} & \cab{Observado} \\
+    \midrule
+    \adr{0002-amostra-buffers-prioridades} & substituído: a amostra crescia com o RF4′ & mantido: a hora e o \cod{boot_id} entram no \cod{sd_datalog}, a amostra ficou com 16 B \\
+    \adr{0001-distribuicao-amostras} & revisto: a telemetria deixa o \cod{sample_bus} & confirmado: a telemetria lê a fila do cartão \\
+    Fila em RAM da telemetria & eliminada & mantida (64), só para amostras que não ficaram no cartão \\
+    Eco da configuração (RF7′ $\times$ RNF6′) & envia um \emph{hash} dos segredos & omite a password e a PSK \\
+    Proteção do \texttt{config/set} & não prevista & \ac{hmac}-SHA256 com contador contra repetição \\
+    SNTP & no \cod{wifi_manager} & na \cod{telemetry}, depois de haver IP \\
+    Energia (RNF8) & light sleep, Wi-Fi em poupança, anúncio espaçado & tudo isso e ainda a janela do Wi-Fi por leitura, que não estava prevista \\
+    RF19 & nível de bateria real & nível fixo a \SI{100}{\percent}: a placa não tem bateria \\
+    ADR & 4 da v1.0 revistos & mais 6 novos (0005 a 0010) \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+O repositório não regista as horas reais, por isso não se comparam com a estimativa. A maior diferença foi o RNF8: a análise previa 6 horas e acabou por ser a parte que mais mexeu na arquitetura (janela do Wi-Fi, período pelo \cod{esp_timer}, sessão MQTT persistente, luz de fundo por metades do potenciómetro).
+
+\section{Decisões da v1.0 que facilitaram a adaptação}
+
+\begin{itemize}
+  \item \textbf{Distribuidor com uma queue por consumidor} (\adr{0001-distribuicao-amostras}). Tirar a telemetria do \cod{sample_bus} e pô-la a ler o cartão não mexeu no sensor nem nos outros consumidores.
+  \item \textbf{Um único dono do cartão} (\adr{0004-propriedade-do-cartao-sd}). A fila persistente ficou toda dentro do \cod{sd_datalog}; a telemetria só ganhou três funções da interface.
+  \item \textbf{Acesso à configuração só pela interface} (\adr{0003-config-e-estado-do-sistema}). Como nenhum módulo tinha cópias, a configuração em execução (RF7′) mudou o interior do \cod{config}, e os outros módulos passaram a ver os valores novos sem alterações.
+  \item \textbf{\cod{system_status} como ponto de encontro}. O RF18 (pendentes no ecrã) e o estado de transmissão do LED entraram como campos novos, sem o ecrã ou o LED conhecerem a rede.
+  \item \textbf{\cod{seq} na amostra desde o início}. Serviu de base à deteção de duplicados que a entrega ``pelo menos uma vez'' exige.
+\end{itemize}
+
+\section{Decisões da v1.0 que dificultaram a adaptação}
+
+\begin{itemize}
+  \item \textbf{A telemetria retirava a amostra da queue ao publicar.} O RF5′ e o RF17 obrigaram a reescrever o envio: a amostra só sai com a confirmação, e a fonte passou a ser o cartão.
+  \item \textbf{A rede não estava integrada na tag \texttt{v1.0}.} O \cod{main.c} não arrancava o Wi-Fi nem a telemetria, por isso a referência do RNF8 teve de ser medida numa versão própria (\texttt{rnf8-ref}), com a rede integrada e sem nada da v2.
+  \item \textbf{Tarefas acordadas por tempo.} O LED, o brilho e o sensor acordavam periodicamente. Com o light sleep, o período por ticks atrasou-se (63 a \SI{65}{\second} em vez de 60) e as tarefas periódicas mantêm o CPU acordado \SI{7}{\percent} do tempo.
+  \item \textbf{Gravação da configuração não atómica} (apagar antes de renomear) e \textbf{remontagem do cartão pelos escritores} (\adr{0006-remontagem-do-cartao-sd}): ambas foram refeitas (\adr{0008-configuracao-remota-e-reversao}, \adr{0007-detecao-e-remontagem-do-cartao-sd}).
+\end{itemize}
+
+\section{O que faríamos de outra forma}
+
+\begin{itemize}
+  \item \textbf{Pensar na energia desde o início}: tarefas acordadas só por eventos e o tempo contado pelo \cod{esp_timer}. Teria evitado mexer no sensor, no LED e no ecrã no fim.
+  \item \textbf{Fila persistente desde a v1.0}: o RF4 já pedia registo no cartão; usá-lo desde logo como fila teria tornado o RF17 quase gratuito.
+  \item \textbf{Uma interface de transporte}: o \cod{telemetry.c} juntou MQTT, WebSocket, CoAP, CoAPS, a janela do Wi-Fi e a configuração remota num só módulo. Uma interface comum por transporte teria tornado o RF13 e os testes mais simples.
+  \item \textbf{Medir cedo}: a referência de consumo e os testes em placa chegaram tarde, e alguns problemas (atraso dos ticks, arranque a frio) só apareceram nas medições.
+\end{itemize}
+
+\section{Conflitos entre requisitos e resolução}
+
+\begin{table}[H]
+  \centering
+  \caption{Conflitos identificados na análise de impacto e solução adotada.}
+  \label{tab:conflitos}
+  \small
+  \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.2\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X}
+    \toprule
+    \cab{Requisitos} & \cab{Conflito} & \cab{Solução} \\
+    \midrule
+    RF7′ $\times$ RNF6′ & o eco da configuração exporia a password e a PSK & o eco omite esses campos \\
+    RF7′ $\times$ rede intermitente & a reversão aos \SI{60}{\second} podia desfazer uma configuração certa & fica definitiva na primeira ligação ao servidor; em CoAP confirma-se por ping ou \emph{handshake} \\
+    RNF8 $\times$ RF14, RF17, BLE & dormir impede o Observe, o anúncio e o reenvio & light sleep (não deep sleep), anúncio a \SI{1}{\second}; janela do Wi-Fi só em MQTT e WS; em CoAP o rádio fica ligado \\
+    RF13 $\times$ RF5′ & na troca de transporte há mensagens por confirmar & ficam na fila e seguem pelo transporte novo; duplicados descartados pelo \cod{seq} \\
+    RNF8 $\times$ RF7′ & com a janela, o dispositivo só ouve pedidos uma vez por período & sessão MQTT persistente: o broker guarda o pedido; o atraso máximo é um período (limitação documentada) \\
+    \bottomrule
+  \end{tabularx}
+\end{table}

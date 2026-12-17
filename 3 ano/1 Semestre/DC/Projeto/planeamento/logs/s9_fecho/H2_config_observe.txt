@@ -1,0 +1,5 @@
+02:36:19.475 GET Observe=0 coap://192.168.1.68:5683/config token=951e35ba
+02:36:20.515 ACK 2.05 mid=31090 observe=2 seq=None
+02:37:32.973 NON 2.05 mid=9736 observe=3 seq=None
+02:39:34.349 NON 2.05 mid=9737 observe=4 seq=None
+02:39:34.352 NON 4.04 mid=9738 observe=- seq=None

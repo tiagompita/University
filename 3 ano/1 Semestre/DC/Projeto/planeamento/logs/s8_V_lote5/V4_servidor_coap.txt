@@ -46,3 +46,8 @@
 03:57:15.152 192.168.1.68:61823 CON 0.02 mid=9420 token=7c158ecde53050a5 path=/econode/1019/telemetry seq=40112 fv=2 bat=100 
 03:57:25.155 192.168.1.68:61823 CON 0.02 mid=9421 token=15777ce420f76f0a path=/econode/1019/telemetry seq=40113 fv=2 bat=100 
 03:57:35.191 192.168.1.68:61823 CON 0.02 mid=9422 token=7d7c59dfed4447d0 path=/econode/1019/telemetry seq=40114 fv=2 bat=100 
+04:31:53.244 192.168.1.68:60529 CON 0.00 mid=7364 token= path=/ seq=None  
+04:31:59.375 192.168.1.68:60529 CON 0.02 mid=7365 token=9fb0bf289bcbc6c3 path=/econode/1019/telemetry seq=40406 fv=2 bat=100 
+04:32:09.409 192.168.1.68:60529 CON 0.02 mid=7366 token=67b59260e187c672 path=/econode/1019/telemetry seq=40407 fv=2 bat=100 
+04:32:19.356 192.168.1.68:60529 CON 0.02 mid=7367 token=d20d5aaaf4db7d22 path=/econode/1019/telemetry seq=40408 fv=2 bat=100 
+04:32:29.378 192.168.1.68:60529 CON 0.02 mid=7368 token=a666bfabacf0943b path=/econode/1019/telemetry seq=40409 fv=2 bat=100 

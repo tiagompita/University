@@ -1,0 +1,4 @@
+22:23:55 ultimo seq antes: 92303 boot_id 8819
+22:23:55 broker parado
+22:26:57 broker de volta
+22:30:57 RF17_OK seq [92304, 92305, 92306, 92307, 92308, 92309, 92310] boot_id [8819] primeira chegada 6 s depois de o broker voltar

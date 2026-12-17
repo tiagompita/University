@@ -1,6 +1,6 @@
 # HANDOFF — EcoNode (passagem para uma sessão nova)
 
-Escrito a **08/12/2026, 19:15**, no fim da sessão que começou a 08/12 às ~02:10. **Lê isto primeiro**, antes de fazer qualquer coisa. Substitui a versão das 04:30.
+Secções H, I, J e L atualizadas a **09/12/2026, 05:50** (noite autónoma); o resto foi escrito a **08/12/2026, 19:15**, no fim da sessão que começou a 08/12 às ~02:10. **Lê isto primeiro**, antes de fazer qualquer coisa. Substitui a versão das 04:30.
 
 Cada regra leva a fonte e a data. Frases entre aspas são do Tiago, à letra. "INFERIDO" quer dizer que é dedução do Claude e não palavra dele.
 
@@ -184,44 +184,21 @@ Tomadas nesta sessão (08/12):
 | Cenário de uso para a poupança: casa de máquinas, leituras de 2,5 a 3 min ("não é crítico ter as informações todos os segundos") | Tiago, 08/12 |
 | Montagem do PPK2: passou a ter 100 µF entre o 5V e o GND (sem ele a placa reinicia em ciclo); entre o 3V e o GND já havia outro de 100 µF | Tiago, 08/12 ("Pus o condensador de 100 µF") |
 
-## H. Estado atual (08/12, 19:15)
-
-**`econode`:** HEAD `2967a8d`, working tree limpa. O remoto tem até `e15293e` (o Tiago fez push). **Por enviar: 1** (`2967a8d`).
-
-**Repo pessoal:** o remoto tem até `f2851be2`. **Por commitar** (além deste ficheiro): `planeamento/medicoes/` (70 MB), `planeamento/logs/s8_W_simplificacoes/`, `planeamento/logs/s8_V_lote5/V4_servidor_coap.txt` (modificado), `planeamento/rascunhos/adr_0005_resumido.md`, `adr_0007_resumido.md`, `rnf8_power_save.md`, `planeamento/tools/ppk_capture.py`, `ppk_session.py`, `ppk_plano.py`. Os dois rascunhos de ADR têm marcas `<!-- -->` (já foram aplicados ao repo, sem elas).
-
-**Placa:** firmware `2967a8d` com a poupança **desligada**; `mqtt://192.168.1.207:1883`; período 60 s; chave HMAC e `dtls_psk` de **teste**; desligada (a última alimentação foi o PPK2). Condensadores de 100 µF entre o 5V e o GND (posto a 08/12) e entre o 3V e o GND (já lá estava).
-
-**Processos a correr no PC** (lançados por esta sessão; morrem com ela): `mosquitto.exe`, `coap_tool.py server` na 5683 (a escrever em `medicoes/2026-12-08/servidor_coap.txt`), `udp_relay.py` na 5684, `coap-server-openssl` no WSL.
-
-**Lotes da telemetria:** 1 a 5 feitos e testados (blocos R a V do `TESTES_HW.md`). O âmbito mínimo está feito.
-
-**Medições de 08/12** (índice em `planeamento/medicoes/2026-12-08/LEIA-ME.md`):
-
-| | Média |
-|---|---|
-| Luz de fundo no máximo / mínimo / a zero | 83,28 / 68,44 / 65,56 mA |
-| `mqtt://`, `ws://`, `coap://` (10 min cada, 60 s) | 82,28 / 83,41 / 83,67 mA |
-| Energia por leitura, preliminar | mqtt ~60 mJ, ws ~60 mJ, coap ~34 mJ, coaps ~39 mJ (este a 10 s e com a luz a meio) |
-| Experiência de poupança, 30 min | 29,62 mA |
-| **D: v2 no firmware da entrega (`2967a8d`), 30 min** | **84,05 mA** (v1: 82,41 mA) |
-
-**Requisitos:** a tabela do README está atualizada, menos RF9′, RF19 e RNF6′ (do Dinis, texto antigo), RF10 (sem evidência de provisionamento completo), RF11 ("em curso"), RF16 ("não iniciado").
-
-**ADR:** 0001 a 0004 aceites; 0005, 0007, 0008, 0009, 0010 propostos; 0006 substituído. Nenhum tem marcas por preencher.
+## H. Estado atual (10/12, 11:20)
+- master em **e366ca9** (remoto em 5205a6a). Push do Tiago: tudo de 4d3e063 a e366ca9 e a tag rnf8-medido. Tags semana-6 e v2.0 só depois do log e do OK do Tiago.
+- Revisão final com o council aplicada (código 359baba..c556e3f, docs 34af5cf..54327e9, ff89254 ADR aceites, 6625b4c RF16, 190028e estados validados; testes 043a5e5 e 4d1eb40).
+- C8 corrigido (opção A): 26c8bfc telemetry.c (rede volta a ficar por confirmar em CoAP depois do IP seguinte), builds de raiz base/nowin/nopow 0 avisos; 9c42167 evidência do antes; e366ca9 docs (RF7′ validado sem exceção, limitação retirada do README, ADR 0008 Atualização, evidência RF7p/rede-em-coap-confirmada/).
+  - Testes em placa: a) coap mesma rede ok; b) coap password errada reverted com eco no /config; c) mqtt pelo dashboard ok e reverted (aviso no dashboard); d) coaps mesma rede ok; soak 1 h mqtt 61 leituras, boot_id 8822, sem buracos.
+- Caça a bugs com 4 agentes (só análise): rascunhos/agentes_bugs_10-12.md. Nada aplicado; vai à app.
+- Placa: 26c8bfc, mqtt, período 60 s, chaves de teste, cartão dentro.
 
 ## I. Trabalho pendente, por ordem
-
-1. **Push do `2967a8d`** (Tiago).
-2. **Amanhã (09/12), sem PPK2**, previsto pela app:
-   - bug do `main.c:125-126` (com a rede confirmada, escrever só o SSID pode tirar o nó do provisionamento): precisa de teste em placa;
-   - `telemetry.c:1192` (em CoAP o ecrã mostra a telemetria "ligada" ao criar o cliente, antes de qualquer resposta);
-   - RF16: bytes por leitura, perda de ligação e reconexão; refazer as contas do `rascunhos/rf16_bytes_por_leitura.md` (o payload ganhou `boot_id` e `utc`); tirar os números finais das medições de 08/12.
-3. **Documentar a experiência da poupança** como tentada, com os números (onde: por decidir, ver L).
-4. **Fecho, quinta 10/12, antes das 15:00:** renomear as evidências com IDs locais; log da semana 6 (escrito por eles); estado dos ADR; repor a `dtls_psk` e escolher a chave HMAC real; push dos dois repos.
-5. **Pedidos antigos ainda por fazer:** versão mais curta do ADR 0010; os 12 testes do emparelhamento (RF9′, RNF6′); folga da stack da tarefa de timers; `/config` com a telemetria em `coaps://`; corte de Wi-Fi com mais de 60 s depois de uma escrita por BLE; pedido CoAP com 768 bytes ou mais.
-
-Precisa do Tiago: tudo o que é em placa (item 2, primeiros dois), as decisões da secção L e o push.
+1. Log da semana 6: rascunhos/log_semana6_rascunho.md (já com os estados finais e os testes); texto final e commit "log: semana 6" do Tiago.
+2. App decide sobre rascunhos/agentes_bugs_10-12.md (counter do dashboard e cast sem limite são os únicos com consequência real).
+3. Chaves reais na placa (o Tiago).
+4. Push do Tiago; depois tags semana-6 e v2.0 com o OK dele.
+5. Para a app decidir: linhas `wifi:<ba-add> ... TAHI/TALO` (BSSID codificado) em 74 ficheiros antigos de evidência.
+6. PARA O DINIS: comentário do wifi_manager.c:90 ("WPA/WPA2/WPA3", o limiar exclui WPA); imagem do nRF Connect reposta.
 
 ## J. Armadilhas
 
@@ -242,6 +219,10 @@ Precisa do Tiago: tudo o que é em placa (item 2, primeiros dois), as decisões 
 | Com a luz no máximo a placa reiniciou num envio por `coaps://` | Potenciómetro a meio nas medições longas com DTLS |
 | O handshake DTLS aconteceu antes de a medição começar | Recriar a sessão de propósito dentro de uma medição |
 | O relógio das amostras do PPK2 desliza ~1 s em 12 min face ao do PC | Procurar o pulso perto da chegada, não nela |
+| Com o USB ligado o PPK2 mede mal (26,27 em vez de 30,60 mA): os picos entram pelo díodo do VBUS e o CP2102N fica ativo | Medir sempre com o USB desligado; o USB serve só para gravar e ver a série |
+| Fechar a janela à primeira falha de ligação deixou o nó 6 min sem entrar no AP | Com este AP, insistir dentro da mesma janela; nunca dar a correção como boa sem ver várias janelas seguidas |
+| Scripts em Python a escrever ficheiros de texto no Windows mudaram LF para CRLF | `open(..., newline="")` ou `sed -i 's/\r$//'` |
+| Parar uma sessão do PPK2 matando o processo deixa a saída como estava | Usar `{"parar": true}`; para recomeçar, sessão nova (desliga 2 s e volta a ligar) |
 | Antivírus bloqueou o `claude.exe`: `EPERM`, broker morto, medição perdida | Reiniciar a app; relançar os servidores; a exclusão é decisão do Tiago |
 | PC reiniciado: todos os servidores de teste mortos e o IP do WSL mudado | `netstat` e `wsl hostname -I` antes de cada bateria |
 | `sdkconfig` antigo depois de mudar o `sdkconfig.defaults` | Apagar o `sdkconfig` |
@@ -304,6 +285,14 @@ Precisa do Tiago: tudo o que é em placa (item 2, primeiros dois), as decisões 
 16. As linhas RF9′ e RNF6′ do README e o README das evidências do RF9′ (falta um log de emparelhamento real): quem os atualiza, e quando?
 17. A bateria devolve sempre 100 (`ble_service.c`), com o RF19 "funcional": o Dinis já sabe?
 18. As contradições 1, 2, 5 e 9 da secção K resolvem-se com o bloco proposto para o `CLAUDE.md` (entregue no chat a 08/12, por aprovar).
+
+### Acrescentado na noite de 08 para 09/12 (para a app)
+
+19. A janela do Wi-Fi entra na entrega? Como (A/B/C da secção I)? O RF14 (Observe) deixa de funcionar com ela e um `config/set` só é recebido durante a janela (até um período de atraso; QoS 0 sem sessão).
+20. Merge do branch `rnf8-janelas`: só depois de simplificado e revisto pelo Tiago? Ou fica como experiência medida e a entrega fica no 890b7aa (30,60 mA)?
+21. Período real das leituras ~65 s em vez de 60 s com a poupança ligada (62,4 s com o Wi-Fi sempre ligado): ticks do FreeRTOS a 100 Hz perdem frações em light sleep. Afeta o master. Corrige-se (tick a 1000 Hz, ou o sensor a usar o `esp_timer`) ou documenta-se?
+22. Reinícios 8799 a 8803: todos BROWNOUT, todos com o PPK2 a alimentar sem medir. Confirmar no USB (boot_id estável durante horas) antes de qualquer merge.
+23. O IP reutilizado (sem DHCP em 59 de cada 60 ligações) pode colidir se o router der o endereço a outro aparelho: aceitável ou só com IP fixo no `config.json`?
 
 ## M. Cobertura desta passagem
 

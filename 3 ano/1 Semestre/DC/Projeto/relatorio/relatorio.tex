@@ -1,0 +1,170 @@
+%!TEX encoding = UTF-8 Unicode
+%!TEX program = pdflatex
+%
+% Relatório do projeto final de Dispositivos Conectados (DETI/UA, 2026/27).
+% Partiu do template de teses da UA (github.com/detiuaveiro/ua-thesis-template,
+% licença MIT, ver LICENSE-template-UA), sem as partes de tese. O aspeto está em estilo.tex.
+%
+% Compilar: pdflatex -> biber -> pdflatex x2 (latexmk faz isto sozinho).
+% No Overleaf: compilador pdfLaTeX, documento principal relatorio.tex.
+%
+\documentclass[11pt,a4paper,oneside,openany]{memoir}
+
+%% ---------------------------------------------------------------------------
+%% Modo rascunho: 1 mostra as notas cinzentas \guia{} com o que escrever em cada
+%% secção; 0 esconde-as (versão a entregar).
+%% ---------------------------------------------------------------------------
+\newcommand{\modorascunho}{0}
+
+%% ---------------------------------------------------------------------------
+%% Dados do documento (capa e metadados do PDF)
+%% ---------------------------------------------------------------------------
+\newcommand{\titulo}{EcoNode}
+\newcommand{\subtitulo}{Dispositivo de monitorização de temperatura e humidade com ESP32-C6}
+\newcommand{\tipodoc}{Relatório do Projeto Final}
+\newcommand{\uc}{Dispositivos Conectados}
+\newcommand{\anoletivo}{2026/2027}
+\newcommand{\grupo}{Grupo 10 · Turma P1}
+\newcommand{\autorA}{Tiago Pita}       \newcommand{\nmecA}{120152}
+\newcommand{\autorB}{Dinis Monteiro}   \newcommand{\nmecB}{126036}
+\newcommand{\docentes}{}               % opcional: nome do(s) docente(s); vazio = não aparece
+\newcommand{\datadoc}{\today}
+\newcommand{\imagemcapa}{figs/placa-esp32c6} % trocar por uma foto vossa da montagem, se quiserem
+\newcommand{\creditoimagem}{Imagem: Espressif Systems, ESP32-C6-DevKitC-1 User Guide}
+
+%% Repositório: os links do relatório apontam para a tag de entrega (enunciado v2.0, sec. 8).
+\newcommand{\repourl}{https://github.com/detiuaveiro/dispositivos-conectados-projeto-final-group-34}
+\newcommand{\repotag}{v2.0}
+
+%% ---------------------------------------------------------------------------
+%% Pacotes
+%% ---------------------------------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english,portuguese]{babel}
+\usepackage{microtype}
+\usepackage{newunicodechar}
+
+\usepackage{graphicx}
+\usepackage[dvipsnames,table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage{xstring}
+\usepackage{ifthen}
+\usepackage{amsmath,amssymb}
+\usepackage{siunitx}
+\sisetup{locale=FR, group-minimum-digits=4, mode=text} % vírgula decimal: \SI{13,68}{\milli\ampere}
+
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage[section]{placeins}        % figuras não saltam para outra secção
+
+\usepackage{csquotes}
+\usepackage[backend=biber,style=ieee,sorting=none,mincitenames=1,maxcitenames=2]{biblatex}
+\addbibresource{bib/referencias.bib}
+
+\usepackage[printonlyused]{acronym}
+\usepackage{multicol}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}         % só o necessário (o [most] carregava muita coisa e atrasava o Overleaf)
+\usepackage{listings}                 % não precisa de --shell-escape (minted precisa)
+\renewcommand{\lstlistingname}{Código}
+
+\usepackage{hyperref}
+\hypersetup{
+  pdftitle={\titulo{} -- \tipodoc},
+  pdfauthor={\autorA, \autorB},
+  pdfsubject={\uc, \anoletivo},
+}
+\usepackage{bookmark}
+
+%% Caracteres que aparecem no README e nos ADR e que o pdflatex não conhece.
+\newunicodechar{′}{\ensuremath{'}}      % RF5′, RF7′ ...
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{Ω}{\ensuremath{\Omega}}
+
+\input{estilo}
+
+%% ---------------------------------------------------------------------------
+%% Comandos do relatório
+%% ---------------------------------------------------------------------------
+\newcommand{\req}[1]{\textbf{#1}}
+% Nome de código (aceita _ sem escapar e parte a linha no _): \cod{sd_datalog}
+\DeclareUrlCommand\cod{\urlstyle{tt}}
+\makeatletter\g@addto@macro\UrlBreaks{\do\_}\makeatother
+
+% Ligações ao repositório na tag de entrega:
+%   \repo{docs/rf16-transportes.md}       -> ficheiro ou pasta, mostra o caminho
+%   \repo[texto]{docs/arquitetura-v2.md}  -> com texto à escolha
+%   \adr{0009-fila-persistente-no-cartao} -> "ADR 0009" com link
+%   \evid{RF17/fila-do-cartao}            -> link para docs/evidences/RF17/fila-do-cartao
+\newcommand{\repo}[2][]{%
+  \ifthenelse{\equal{#1}{}}%
+    {\href{\repourl/tree/\repotag/#2}{\nolinkurl{#2}}}%
+    {\href{\repourl/tree/\repotag/#2}{#1}}}
+\newcommand{\adr}[1]{\href{\repourl/blob/\repotag/docs/adr/#1.md}{ADR~\StrLeft{#1}{4}}}
+\newcommand{\evid}[1]{\href{\repourl/tree/\repotag/docs/evidences/#1}{\nolinkurl{evidences/#1}}}
+
+% Nota de escrita: o que vai em cada secção. Só aparece em modo rascunho.
+% \figuraporfazer{texto}: retângulo cinzento no lugar de uma figura que ainda não existe.
+\newcommand{\figuraporfazer}[1]{\fcolorbox{linha}{fundo}{\parbox[c][40mm][c]{0.6\textwidth}{\centering\small\color{cinza}#1}}}
+\newcommand{\guia}[1]{\ifthenelse{\equal{\modorascunho}{1}}{\begin{notaguia}#1\end{notaguia}}{}}
+
+\addto\captionsportuguese{%
+  \renewcommand{\contentsname}{Índice}
+  \renewcommand{\bibname}{Referências}
+}
+
+%% ---------------------------------------------------------------------------
+\begin{document}
+%% ---------------------------------------------------------------------------
+
+\input{capa}
+
+\frontmatter
+\pagestyle{modernoplain}
+\input{resumo}
+
+\begin{KeepFromToc}
+\tableofcontents*
+\end{KeepFromToc}
+% Listas de figuras e tabelas: tiradas (relatório curto). Descomentar se fizerem falta.
+% \listoffigures*
+% \listoftables*
+\clearpage
+\input{acronimos}
+
+\mainmatter
+\pagestyle{moderno}
+
+\input{capitulos/01-introducao}
+\input{capitulos/02-sistema}
+\input{capitulos/03-arquitetura}
+\input{capitulos/04-implementacao}
+\input{capitulos/05-evolucao-v2}
+\input{capitulos/06-validacao}
+\input{capitulos/07-conclusoes}
+
+\begingroup
+\setlength\bibitemsep{4pt}
+\printbibliography[heading=bibintoc,title={Referências}]
+\endgroup
+
+\appendix
+\input{apendices/a-hardware}
+\input{apendices/b-formatos}
+
+% Folha de exemplos (figuras, tabelas, código, unidades). Não entra no relatório.
+% \input{exemplos/exemplos-latex}
+
+\end{document}

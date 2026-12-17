@@ -1,0 +1,25 @@
+{
+  "media_mA": 12.11575761688777,
+  "potencia_media_mW": 60.57878808443885,
+  "minimo_mA": 7.18908447265625,
+  "maximo_mA": 339.1981875,
+  "tensao_V": 5.0,
+  "amostras_100khz": 180000767,
+  "duracao_s": 1800.00767,
+  "estabilizacao_s": 200,
+  "inicio_unix": 1796788083.2632651,
+  "inicio_local": "2026-12-09 03:48:03",
+  "chegadas_mqtt": 10,
+  "meta": {
+    "firmware": "f3222b5 + sdkconfig.knobs (valores da entrega)",
+    "transporte": "mqtt://",
+    "periodo_s": "180",
+    "potenciometro": "a meio (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "parametros_desta_iteracao": "",
+    "estado_acumulado": "win=1, escuta 2 s, IP reutilizado, li=10; periodo 180 s",
+    "descricao": "fase 2 com o periodo da versao final: mqtt, 180 s, janela ligada"
+  }
+}

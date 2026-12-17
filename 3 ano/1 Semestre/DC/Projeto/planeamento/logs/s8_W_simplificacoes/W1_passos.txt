@@ -1,0 +1,11 @@
+04:31:52 == MQTT: telemetry_uri para coap://
+pedido: counter 1796704312357 campos ['telemetry_uri']
+eco: {"counter":1796704312357,"result":"pending","config":{..}}
+04:32:31 == POST /config: telemetry_uri de volta a mqtt://
+  t:ACK c:2.04 pending
+04:33:00 == MQTT: telemetry_uri para coaps:// (sem servidor DTLS: reverte aos 60 s)
+pedido: counter 1796704381128 campos ['telemetry_uri']
+eco: {"counter":1796704381128,"result":"pending","config":{..}}
+04:33:46 == POST /config: de volta a mqtt:// (se o coaps:// ligou; se reverteu, o no ja la esta)
+   
+04:34:27 FIM

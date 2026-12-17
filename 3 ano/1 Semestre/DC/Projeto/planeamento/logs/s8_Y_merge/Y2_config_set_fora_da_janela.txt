@@ -1,0 +1,4 @@
+leitura 10:10:26
+enviado 10:10:46 counter 1796811046664
+leitura seguinte 10:11:26
+eco 10:11:26 resultado ok atraso 39.9 s

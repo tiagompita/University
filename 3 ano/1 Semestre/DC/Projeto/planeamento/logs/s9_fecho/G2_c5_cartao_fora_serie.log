@@ -1,0 +1,180 @@
+I (113220) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (113270) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (113330) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (113330) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (113330) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (113340) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (113380) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+E (113390) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (113390) transport_base: Failed to open a new connection: 32772
+E (113390) mqtt_client: Error transport connect
+W (113400) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (113400) TELEMETRY: Desligado do broker MQTT/WS
+E (118450) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (118450) transport_base: Failed to open a new connection: 32772
+E (118450) mqtt_client: Error transport connect
+W (118460) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (118460) TELEMETRY: Desligado do broker MQTT/WS
+E (123480) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (123480) transport_base: Failed to open a new connection: 32772
+E (123490) mqtt_client: Error transport connect
+W (123490) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (123500) TELEMETRY: Desligado do broker MQTT/WS
+E (128500) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (128500) transport_base: Failed to open a new connection: 32772
+E (128500) mqtt_client: Error transport connect
+W (128510) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (128510) TELEMETRY: Desligado do broker MQTT/WS
+I (133530) TELEMETRY: Janela Wi-Fi fechada (sem rede ou sem servidor), 20370 ms aberta
+I (169950) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (169990) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (170020) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (170020) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (170030) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (170040) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (170050) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+E (170060) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (170060) transport_base: Failed to open a new connection: 32772
+E (170070) mqtt_client: Error transport connect
+W (170070) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (170080) TELEMETRY: Desligado do broker MQTT/WS
+E (175110) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (175120) transport_base: Failed to open a new connection: 32772
+E (175120) mqtt_client: Error transport connect
+W (175120) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (175130) TELEMETRY: Desligado do broker MQTT/WS
+E (180140) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (180140) transport_base: Failed to open a new connection: 32772
+E (180140) mqtt_client: Error transport connect
+W (180140) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (180150) TELEMETRY: Desligado do broker MQTT/WS
+E (185200) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (185200) transport_base: Failed to open a new connection: 32772
+E (185210) mqtt_client: Error transport connect
+W (185210) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (185210) TELEMETRY: Desligado do broker MQTT/WS
+I (190230) TELEMETRY: Janela Wi-Fi fechada (sem rede ou sem servidor), 20340 ms aberta
+E (226620) sdmmc_cmd: sdmmc_read_sectors_dma: sdmmc_send_cmd returned 0x107, failed to get status (0x107)
+E (226620) diskio_sdmmc: sdmmc_read_blocks failed (0x107)
+E (226620) SD_DATALOG: escrita falhou (cartao removido?)
+W (226630) gpio: conflict found for GPIO[18]
+W (226630) SD_CARD: cartao em falta
+W (226630) gpio: conflict found for GPIO[18]
+E (226660) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (226660) gpio: conflict found for GPIO[18]
+E (226660) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+I (226690) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (226740) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (227790) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (227790) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (227790) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (227800) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (227820) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (227830) TELEMETRY: Ligado ao broker MQTT/WS
+I (227910) TELEMETRY: Amostra seq=92604 confirmada (MQTT PUBACK, RAM, pendentes=2)
+I (230120) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3480 ms aberta
+W (231660) gpio: conflict found for GPIO[18]
+E (231680) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (231680) gpio: conflict found for GPIO[18]
+E (231680) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (236680) gpio: conflict found for GPIO[18]
+E (236700) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (236700) gpio: conflict found for GPIO[18]
+E (236700) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (241700) gpio: conflict found for GPIO[18]
+E (241720) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (241720) gpio: conflict found for GPIO[18]
+E (241720) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (246720) gpio: conflict found for GPIO[18]
+E (246740) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (246740) gpio: conflict found for GPIO[18]
+E (246740) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (251740) gpio: conflict found for GPIO[18]
+E (251760) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (251760) gpio: conflict found for GPIO[18]
+E (251760) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (256760) gpio: conflict found for GPIO[18]
+E (256780) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (256780) gpio: conflict found for GPIO[18]
+E (256780) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (261780) gpio: conflict found for GPIO[18]
+E (261800) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (261800) gpio: conflict found for GPIO[18]
+E (261800) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (266800) gpio: conflict found for GPIO[18]
+E (266820) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (266820) gpio: conflict found for GPIO[18]
+E (266820) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (271820) gpio: conflict found for GPIO[18]
+E (271840) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (271840) gpio: conflict found for GPIO[18]
+E (271840) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (276840) gpio: conflict found for GPIO[18]
+E (276860) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (276860) gpio: conflict found for GPIO[18]
+E (276860) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (281860) gpio: conflict found for GPIO[18]
+E (281880) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (281880) gpio: conflict found for GPIO[18]
+E (281880) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+I (284200) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (285350) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (285850) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (285910) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (285960) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (285960) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (285960) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (285970) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (285980) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (285990) TELEMETRY: Ligado ao broker MQTT/WS
+I (286010) TELEMETRY: Amostra seq=92605 confirmada (MQTT PUBACK, RAM, pendentes=2)
+W (286880) gpio: conflict found for GPIO[18]
+E (286900) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (286900) gpio: conflict found for GPIO[18]
+E (286900) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+I (288320) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4170 ms aberta
+W (291900) gpio: conflict found for GPIO[18]
+E (291920) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+W (291920) gpio: conflict found for GPIO[18]
+E (291920) vfs_fat_sdmmc: esp_vfs_fat_sdspi_sdcard_init failed (0x107).
+W (296920) gpio: conflict found for GPIO[18]
+I (296960) sdspi_transaction: cmd=5, R1 response: command not supported
+I (296980) SD_CARD: cartao remontado
+I (297040) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (297040) SD_DATALOG: fila: 2 por entregar, cursor no byte 628039
+W (297090) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (297130) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (297130) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (297130) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (297140) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (297160) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (297170) TELEMETRY: Ligado ao broker MQTT/WS
+I (297320) TELEMETRY: Amostra seq=92602 confirmada (MQTT PUBACK, cartao, pendentes=1)
+I (297410) TELEMETRY: Amostra seq=92603 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (298190) DISPLAY: ecra reiniciado depois de repor o cartao
+I (299630) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2640 ms aberta
+I (340810) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (341840) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 500 ms
+I (342340) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (347150) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms
+I (347650) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (347700) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (347730) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (347730) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (347740) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (347750) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (347760) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (347770) TELEMETRY: Ligado ao broker MQTT/WS
+I (347900) TELEMETRY: Amostra seq=92606 confirmada (MQTT PUBACK, cartao, pendentes=0)
+W (348000) CONFIG: alteracao de rede em teste durante 60 s
+I (348150) TELEMETRY: Servidor CoAP do no em coap://<ip>:5683 (/telemetry e /config, observaveis)
+I (348160) TELEMETRY: Cliente CoAP iniciado: coap://192.168.1.207:5683 (path=/econode/1019/telemetry)
+I (348160) TELEMETRY: Servidor CoAP respondeu ao ping
+I (348210) CONFIG: alteracao de rede confirmada e gravada
+I (396230) TELEMETRY: Amostra seq=92607 confirmada (CoAP ACK, cartao, pendentes=0)
+I (451060) TELEMETRY: Amostra seq=92608 confirmada (CoAP ACK, cartao, pendentes=0)
+W (452070) CONFIG: alteracao de rede em teste durante 60 s
+I (452080) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (452140) TELEMETRY: Ligado ao broker MQTT/WS
+I (452190) CONFIG: alteracao de rede confirmada e gravada
+I (454260) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 113510 ms aberta

@@ -539,6 +539,78 @@ Estado da placa no fim: firmware do 5c5a27e, URI `mqtt://192.168.1.207:1883`, pe
 
 ---
 
+## Bloco X — Fecho das medições com o PPK2: reset em `coaps://`, `listen_interval`, teste funcional da poupança e medição final (RNF8, RF11, RF15, semana 8, executado pelo Tiago)
+**Requer:** commit 2967a8d (`ECONODE_POWER_SAVE`) e, para o X.6, o 890b7aa (opção ligada por omissão).
+**Montagem (MX):** a MN (PPK2 em source meter, 5,0 V no pino 5V, USB desligado, 100 µF entre o 5V e o GND e 100 µF entre o 3V e o GND) nas medições; a placa no USB, sem PPK2, no X.2 e no X.4. Logs em `logs/s8_X_fecho_ppk/`; medições em `medicoes/2026-12-08/E_sessao/` e `D2_sessao/`.
+
+| ID | Montagem | Ação | Esperado | Como se mede | Estado | Resultado |
+|---|---|---|---|---|---|---|
+| X.1 | cartão no PC | Ler no `oplog.txt` o motivo do reset da medição B4 (`coaps://`, luz no máximo, PPK2) | Saber se foi brownout ou panic/watchdog | linhas "arranque N: reset ..." | OK (08/12) | BROWNOUT. O arranque 8229 tem as três mudanças de transporte e o 8230 entra por BROWNOUT. Em todo o oplog: 1108 BROWNOUT, 113 POWERON, nenhum PANIC, WDT ou outro |
+| X.2 | USB, 2967a8d sem poupança, potenciómetro no máximo | `coaps://` a 60 s, 5 envios | Sem reset | `X1_coaps_usb_luz_max_serie.log` | OK (08/12) | Sessão DTLS aos 21,4 s; 6 envios confirmados (seq 84301 a 84306), um só arranque. O reset da B4 só acontece com a alimentação do PPK2 |
+| X.3 | MX, 2967a8d + `sdkconfig.power` + patch de teste fora do repo (o `listen_interval` muda sozinho aos 750 s e aos 1500 s, com nova associação) | mqtt a 60 s, 1 + 10 min por valor | Escolher o valor | `E_sessao/` | OK (08/12) | 10: 31,12 mA; 3: 33,71 mA; 20: 28,61 mA. Tempo acima de 60 mA: 18 %, 23 %, 17 %. Médias por minuto entre 26 e 43 mA: a diferença entre 10 e 20 está dentro dessa variação. Fica o 10. Sem log série nesta sessão: a troca de valor só se confirma pela fração de tempo com o rádio ligado |
+| X.4 | USB, 2967a8d + `sdkconfig.power` (`listen_interval` 10) | Teste funcional: luz apaga aos 30 s; BOOT acende e depois muda de página; brilho pelo potenciómetro; BLE (scan, ligação, passkey, escrita); cartão; MQTT; `config/set`; `coap://` | Tudo a funcionar, nenhum reset | `X3_funcional_power_save_serie.log` + o que o Tiago viu | OK (08/12) | Luz, BOOT, páginas e brilho: ok (Tiago; "pagina 2/1" no log). BLE: ligação cifrada com o bond antigo e escrita `v1\|30` recebida; depois, com o dispositivo esquecido no telemóvel, "bond antigo removido", passkey no TFT aos 596,7 s (a luz acendeu sozinha), ligação cifrada aos 606,1 s e escrita `v1\|60` recebida. Cartão: seq 85200 a 85214 seguidos, todos "cartao". MQTT com PUBACK. `config/set` por MQTT: `ok` (período 20 e 60) e `pending` → confirmada na mudança para `coap://`. 3 envios com CoAP ACK. `POST /config` 2.04 de volta ao MQTT. Um só arranque em 15 min |
+| X.5 | — | Build de raiz do 890b7aa nas duas configurações | Compila; por omissão com a opção a `y` | `~/chk-890b7aa-2106/` | OK (08/12) | Por omissão: `CONFIG_ECONODE_POWER_SAVE=y`. Com `sdkconfig.nopower`: opção desligada. Os dois compilam |
+| X.6 | MX, binário do build de raiz do 890b7aa | Medição final D2: mqtt a 60 s, potenciómetro no máximo, BLE a anunciar, cartão, 2 + 30 min | Média da v2 para o RNF8 | `D2_sessao/D2_final_v2_power_save_30min/` | OK (08/12) | **30,60 mA** (153 mW), das 21:21:50 às 21:51:50; 180 000 768 amostras. 29 mensagens, seq 85404 a 85432 seguidos, um só `boot_id`. Médias por minuto entre 26,5 e 37,4 mA, com um minuto a ~37 mA de 7 em 7 minutos. Referência v1: 82,41 mA; redução de 62,9 %. A meta escrita na referência (16,48 mA) não é atingida |
+
+Notas:
+- X.4: na primeira ligação o telemóvel não pediu passkey porque ainda tinha o bond (`bonded=1` no log). As leituras nunca pedem passkey: só as escritas das características de configuração exigem ligação cifrada e autenticada.
+- X.4: o ecrã da passkey é de ecrã inteiro ("BLE PIN" e seis dígitos grandes), diferente do layout da maquete (barras visíveis, símbolo Bluetooth, "Emparelhar BLE", "Confirme no telemovel").
+- X.3: o brownout no arranque não aconteceu em nenhuma das duas sessões de hoje com a poupança ligada (arranque com o potenciómetro a meio).
+- A captura do X.4 foi lançada três vezes: a primeira foi parada a pedido do Tiago e na segunda ele carregou no RST em vez do BOOT.
+
+Por testar: telemetria pelo hotspot de um telemóvel com a poupança ligada (é a rede da demonstração); `coaps://` e `ws://` com a poupança ligada; consola pela USB-Serial/JTAG.
+
+Estado da placa no fim: firmware do 890b7aa (build de raiz), URI `mqtt://192.168.1.207:1883`, período 60 s, chave HMAC e `dtls_psk` de TESTE.
+
+---
+
+## Bloco Y — Testes à mão do merge do `rnf8-janelas` (janela só em mqtt/ws, sessão MQTT persistente, período pelo `esp_timer`; semana 8, 09/12, executado pelo Tiago)
+**Requer:** fb39c69 (build de raiz, `sdkconfig.defaults`, janela ligada), gravado às 10:04. Dashboard a partir do 00bbd31.
+**Montagem (MY):** placa no USB, sem PPK2; cartão; broker mosquitto do PC (1883/9001), servidor CoAP 5683 e DTLS 5684 no PC; chave HMAC e `dtls_psk` de TESTE. Logs em `logs/s8_Y_merge/`; telemetria em `medicoes/2026-12-08/noite_mqtt.txt`. Evidências filtradas em `econode/docs/evidences/<RF>/merge-rnf8/` (sem commit).
+
+| ID | Montagem | Ação | Esperado | Como se mede | Estado | Resultado |
+|---|---|---|---|---|---|---|
+| Y.1 | MY, mqtt 60 s | 6 leituras seguidas | período real de 60 s (RF1) | `timestamp_ms` e `utc` | OK (09/12) | 59 990 a 60 002 ms entre leituras (antes 63 a 65 s). O log série ainda mostra ~56 s: o `esp_log` conta em ticks |
+| Y.2 | MY | config/set (QoS 1) 20 s depois de a janela fechar | eco na janela seguinte | `merge_outside.py` | OK (09/12) | enviado 10:10:46, eco `ok` 10:11:26 (39,9 s) |
+| Y.3 | MY | broker parado 3 min (RF17) | atrasadas por ordem | `night_rf17.py` | OK (09/12) | RF17_OK, seq 90809 a 90814, primeira chegada 5 s depois de o broker voltar |
+| Y.4 | MY, `ws://` | URI para ws e config/set fora da janela | janela em ws; eco na seguinte | `merge_outside.py` | OK (09/12) | eco `ok` 40,0 s depois |
+| Y.5 | MY, `coap://` | Observe pelo PC e POST /config | rádio sempre ligado; notificações; 2.04 | `coap_tool.py observe`, `night_coapset.py` | OK (09/12) | nenhuma "Janela Wi-Fi fechada" em CoAP. Observe: 1.ª corrida 1 de 2 NON (perdeu-se a 1.ª depois da troca de URI), 2.ª corrida 4 de 4. POST /config 2.04 `ok` |
+| Y.6 | MY, `coaps://` | entrega com DTLS e POST /config | sessão DTLS, CoAP ACK, 2.04 | log série e servidor DTLS | OK (09/12) | DTLS estabelecida, 3 entregas, POST 2.04 `ok`; volta a mqtt com a janela de novo |
+| Y.7 | MY + telemóvel (nRF Connect) | ler ESS, 0x180F, config; escrever `v1\|60` | leituras livres; SSID/password/PSK só escrita; escrita com passkey | capturas de ecrã e log | OK (09/12) | 18,70 °C, 67,04 %, bateria 100; …02, …03, …05 só "Write". 3.ª tentativa de emparelhamento passou (duas com status 1281 do lado do telemóvel); `bonded=1` |
+| Y.8 | Y.7 + RST | voltar a ligar e escrever | sem passkey (RF9′) | log série | OK (09/12) | arranque 8809, ligação já cifrada com `bonded=1`, escrita `v1\|60` aceite |
+| Y.9 | MY | BOOT curto e BOOT longo 3 s | curto acende; longo ignorado | Tiago | OK (09/12) | longo não faz nada (pressão ≥ 1 s reservada, sem ação), sem bloquear; depois dele um toque curto volta a acender o ecrã (confirmado pelo Tiago) |
+| Y.10 | MY + dashboard | SSID e password no mesmo pedido | uma reconexão; `ok` | log série e ecos | OK (09/12) | uma só "credenciais detetada"; `pending` 11:12:57, `ok` 11:13:09 |
+| Y.11 | MY + dashboard | password errada | reversão aos 60 s | log série e ecos | OK (09/12) | `reverted` (`wifi_password`) às 11:16:05; a janela ficou aberta durante o teste e fechou logo depois da reversão: o eco e a 1.ª leitura saem na janela seguinte |
+| Y.12 | MY | tirar o cartão 3 min e voltar a pôr | LED de erro; entregas da RAM | Tiago e telemetria | OK (09/12) | LED vermelho fixo (é o padrão do erro do cartão); seq 90933 a 90941 seguidos; "Perdas SD" 5 (as leituras não gravadas no cartão) |
+| Y.13 | MY sem cartão + telemóvel | RST, provisionamento por BLE (SSID, password, URI) | PROV; padrão do LED; sai e entrega | Tiago e log série | OK (09/12) | arranque 8810 com defaults; LED 2 azuis + 1 vermelho; ligou à rede depois do SSID e da password; seq 91003 no broker do PC depois do URI |
+| Y.14 | MY + hotspot + portátil | ida pelo dashboard do PC, volta pelo do portátil | confirmação em cada rede | log série e ecos | OK (09/12) | ida confirmada no broker do portátil (`172.20.10.5`); volta: `pending` → rede de casa confirmada e gravada, `ok` no PC às 12:18:57 |
+| Y.15 | — | builds de raiz de db65967, 85cb7d3 e fb39c69 nas duas configurações | compilam sem avisos | `~/chk-<hash>/` | OK (09/12) | 6 de 6, 0 avisos |
+
+Notas:
+- Y.13: com a configuração por omissão o URI é `mqtt://test.mosquitto.org:1883`. Entre o SSID e o URI, o nó publicou 3 leituras (seq 91000 a 91002) e o eco de estado (com o SSID) nesse broker público, e subscreveu lá o `config/set`. Já era assim antes do merge.
+- Y.14: o dashboard do portátil era o antigo (QoS 0): os pedidos fora da janela perdiam-se e a contagem de 60 s acabava sem resposta, porque a confirmação sai no broker novo. A volta passou com o pedido enviado logo a seguir a uma leitura.
+- Y.7: as fotos do TFT com a passkey não foram tiradas; o ecrã continua a ser o de ecrã inteiro "BLE PIN" e não o da maquete.
+- RNF6′: em todos os logs série e em toda a telemetria do dia, 0 ocorrências da `dtls_psk` e da chave HMAC de teste; o `config/status` leva `sample_period_s`, `wifi_ssid`, `telemetry_uri` e `dtls_psk_id` (nem password nem PSK). O oplog não foi verificado.
+
+Ensaio de 4 h no USB (12:19 a 16:20): OK. 241 leituras, seq 91129 a 91369 sem buracos, boot_id 8811 sempre, período 59 986 a 60 014 ms (média 60 000,0), 0 panic/WDT no log série. Oplog: arranques 8804 a 8811 todos POWERON (último BROWNOUT no 8803, da noite com o PPK2), nenhuma entrada durante o ensaio, 0 ocorrências da `dtls_psk` e da chave HMAC de teste, 0 linhas com valores de password.
+
+## Bloco Z — Depois do merge: 5 commits pós-merge e potenciómetro por metades (semana 8, 09/12, executado pelo Tiago)
+**Requer:** merge b2e34f0 no master; d787588 (build de raiz, gravado às 16:35); 4d3e063 (gravado às 18:41). Montagem MY sem o servidor CoAP 5683. Logs em `logs/s8_Z_pos_merge/`.
+
+| ID | Montagem | Ação | Esperado | Como se mede | Estado | Resultado |
+|---|---|---|---|---|---|---|
+| Z.1 | MY | dois config/set com 2 s de intervalo, fora da janela | o 2.º recebe `err_busy` com o seu counter | `cfgset.py` | OK (09/12) | 1.º `ok`, 2.º `err_busy` (counter do pedido); eco sem SSID |
+| Z.2 | MY, sem servidor CoAP | config/set para `coap://` | `pending`, "CoAP" cinzento no TFT, `reverted` aos 60 s | `cfgset.py`, foto | OK (09/12) | `pending` → `reverted` (`telemetry_uri`); foto IMG_3477: "CoAP" cinzento |
+| Z.3 | MY sem cartão + telemóvel | RST, SSID só, depois password, depois URI | arranque sem timeout; PROV até haver IP; "Telem --" com URI vazio; telemetria depois do URI | Tiago e log série | OK (09/12) | arranque 8815 em 0,6 s; "URI de telemetria nao configurado"; ao repor o cartão as alterações foram gravadas no config.json |
+| Z.4 | MY | ensaio de 1 h no USB (17:42 a 18:40) | sem reinícios nem buracos | `ensaio_check.py` | OK (09/12) | 58 leituras, seq 91712 a 91769, boot_id 8815, período médio 60 000,0 ms, 0 panic/WDT |
+| Z.5 | MY, 4d3e063 | mínimo 30 s; máximo > 1 min; mínimo outra vez | apaga; fica acesa; apaga ~30 s depois | Tiago | OK (09/12) | os três como previsto; arranque 8817 sem erros |
+
+Notas:
+- Z.3: o Tiago escreveu por engano um valor que não é um URI na característica do URI; foi rejeitado, mas o `ble_service` escreve em claro no log série o valor dos parâmetros 1 e 4. Linha retirada do registo bruto e da evidência. Escreveu também `30` no parâmetro 1 (período), que ficou gravado; reposto a 60 s por config/set.
+- Evidências filtradas em `docs/evidences/{RF10,RF7p,RF14}/pos-merge/`, commit `9462c5c`.
+
+---
+
 ## RF16 (Dinis)
 Latência das confirmações, para a comparação entre transportes. Não condiciona o RF3: o amarelo normal sem piscar já está provado pelo E.7.
 **Requer:** a telemetria tem de registar, em cada confirmação, o `msg_id` e a latência envio→PUBACK em ms (guardar o tempo do publish com o `msg_id` e calcular a diferença no `MQTT_EVENT_PUBLISHED`). Hoje só regista "Amostra seq=N confirmada por PUBACK (pendentes=n)".
@@ -552,6 +624,8 @@ Latência das confirmações, para a comparação entre transportes. Não condic
 ## Histórico de execuções
 | Data | Commit | Blocos feitos | Quem | Resumo |
 |---|---|---|---|---|
+| 09/12 | b2e34f0, d787588, 4d3e063 | Y (ensaio), Z | Tiago | Ensaio de 4 h limpo e oplog sem brownout nem segredos; merge; err_busy, CoAP sem servidor revertido, RF10 com URI vazio, ensaio de 1 h e potenciómetro por metades OK |
+| 08/12 | 2967a8d, 890b7aa | X | Tiago | Fecho das medições com o PPK2: o reset em `coaps://` da B4 foi brownout e não se repete no USB (6 envios); `listen_interval` 3, 10 e 20 medidos (33,7, 31,1 e 28,6 mA), fica o 10; teste funcional da poupança passou em todos os pontos (hotspot por testar); opção ligada por omissão no 890b7aa; medição final D2 da v2: 30,60 mA em 30 min (v1: 82,41 mA) |
 | 08/12 | 69a362e, da62d70 | U | Tiago | Lote 4 da telemetria: CoAP sem watchdog com o servidor parado 10 min, espera crescente de 2 a 60 s, 4.04 e 5.03 sem perdas, `coaps://` com DTLS PSK (certa, errada, servidor parado), confirmação da janela pelo ping e pelo handshake, erros ATT 0x80 e 0x81 vistos no cliente. |
 | 07/12 | 0e78569, 895c50d, daf9638 | T | Tiago | Lote 3 da telemetria: `config/set` por MQTT com HMAC e contador (ok, err_validation, err_auth, err_replay, pending → ok, pending → reverted aos 60 s), chave importada do `config.json` e apagada do ficheiro, contador a sobreviver a um reset, pedido pelo dashboard, `Pend` a manter-se com o cartão fora. O `err_busy` não é provocável por MQTT |
 | 07/12 | 284f967, 29197c2, f04fc9b | S | Tiago | Lote 2 da telemetria: envio pela fila do cartão por ordem de `seq` (7109 registos antigos escoados sem perdas; broker parado 5 min; reset; cartão fora e de volta), `Pend` e `pending` como soma, troca para `coap://` com 86 pendentes sem perdas, janela de 60 s em CoAP a confirmar e a reverter. O código ATT no cliente ficou por verificar |

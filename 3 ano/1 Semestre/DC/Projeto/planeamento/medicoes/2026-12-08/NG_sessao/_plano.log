@@ -1,0 +1,28 @@
+02:35:19 plano com 1 passos
+02:35:19 medir D4_final_f3222b5_60s_30min (120 + 1800 s)
+03:07:26 em espera; ultimos 5 s: 12.5 mA; chegadas MQTT: 36
+03:07:26 plano terminado
+03:18:54 plano com 1 passos
+03:18:54 medir I07_associado_li50 (60 + 420 s)
+03:26:55 em espera; ultimos 5 s: 20.0 mA; chegadas MQTT: 55
+03:26:55 plano terminado
+03:44:49 plano com 1 passos
+03:44:49 medir D5_final_f3222b5_180s_30min (200 + 1800 s)
+04:18:16 em espera; ultimos 5 s: 16.0 mA; chegadas MQTT: 83
+04:18:16 plano terminado
+04:26:45 plano com 1 passos
+04:26:45 medir T1_janela_ws (60 + 300 s)
+04:32:47 em espera; ultimos 5 s: 11.0 mA; chegadas MQTT: 91
+04:32:47 plano terminado
+04:34:08 plano com 1 passos
+04:34:08 medir T2_janela_coap (60 + 300 s)
+04:40:10 em espera; ultimos 5 s: 10.8 mA; chegadas MQTT: 93
+04:40:10 plano terminado
+04:47:48 plano com 1 passos
+04:47:48 medir T3_janela_coaps (60 + 300 s)
+04:53:49 em espera; ultimos 5 s: 10.7 mA; chegadas MQTT: 93
+04:53:49 plano terminado
+05:04:24 plano com 1 passos
+05:04:24 medir D4b_repeticao_f3222b5_60s_30min (120 + 1800 s)
+05:36:30 em espera; ultimos 5 s: 13.7 mA; chegadas MQTT: 125
+05:36:30 plano terminado

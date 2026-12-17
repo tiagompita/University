@@ -1,0 +1,22 @@
+{
+  "media_mA": 68.44234847467112,
+  "potencia_media_mW": 342.2117423733556,
+  "minimo_mA": 38.99423046875,
+  "maximo_mA": 315.60484375,
+  "tensao_V": 5.0,
+  "amostras_100khz": 18000895,
+  "duracao_s": 180.00895,
+  "estabilizacao_s": 60.0,
+  "inicio_unix": 1796741586.6379268,
+  "inicio_local": "2026-12-08 14:53:06",
+  "chegadas_mqtt": 3,
+  "meta": {
+    "firmware": "e15293e",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "minimo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND"
+  }
+}

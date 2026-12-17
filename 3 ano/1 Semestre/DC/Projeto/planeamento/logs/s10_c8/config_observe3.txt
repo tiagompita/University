@@ -1,0 +1,6 @@
+10:14:26.744 GET Observe=0 coap://192.168.1.68:5683/config token=1c039936
+10:14:27.447 ACK 2.05 mid=54145 observe=2 seq=None result=ok counter=1796897646156 uri=coaps://192.168.1.207:5684/econode/1019/telemetry
+10:15:09.235 NON 2.05 mid=26262 observe=3 seq=None result=ok counter=0 uri=coaps://192.168.1.207:5684/econode/1019/telemetry
+10:15:10.455 CON 2.05 mid=26263 observe=4 seq=None result=ok counter=0 uri=coaps://192.168.1.207:5684/econode/1019/telemetry
+10:16:07.113 NON 2.05 mid=26264 observe=5 seq=None result=pending counter=1796897766088 uri=mqtt://192.168.1.207:1883
+10:16:07.114 NON 4.04 mid=26265 observe=- seq=None 

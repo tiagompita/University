@@ -1,0 +1,58 @@
+14:00:17.103 START servidor UDP 5683 (pid 9472)
+14:37:45.377 START servidor UDP 5683 (pid 26164)
+15:32:34.913 192.168.1.68:49844 CON 0.00 mid=60323 token= path=/ seq=None  
+15:33:13.503 192.168.1.68:49844 CON 0.02 mid=60324 token=5edbfc3e2eb1130f path=/econode/1019/telemetry seq=49326 fv=2 bat=100 
+15:34:13.510 192.168.1.68:49844 CON 0.02 mid=60325 token=e9c1d6083f4172a4 path=/econode/1019/telemetry seq=49327 fv=2 bat=100 
+15:35:13.515 192.168.1.68:49844 CON 0.02 mid=60326 token=b0b0556dd86100af path=/econode/1019/telemetry seq=49328 fv=2 bat=100 
+15:36:13.520 192.168.1.68:49844 CON 0.02 mid=60327 token=9b45d7bda93cd2f3 path=/econode/1019/telemetry seq=49329 fv=2 bat=100 
+15:37:13.462 192.168.1.68:49844 CON 0.02 mid=60328 token=5e10ad64b4f51c10 path=/econode/1019/telemetry seq=49330 fv=2 bat=100 
+15:38:13.461 192.168.1.68:49844 CON 0.02 mid=60329 token=aa1753654e560c10 path=/econode/1019/telemetry seq=49331 fv=2 bat=100 
+15:39:13.463 192.168.1.68:49844 CON 0.02 mid=60330 token=ced644c95143b126 path=/econode/1019/telemetry seq=49332 fv=2 bat=100 
+15:40:13.464 192.168.1.68:49844 CON 0.02 mid=60331 token=77d8d29dbd3de558 path=/econode/1019/telemetry seq=49333 fv=2 bat=100 
+15:41:13.462 192.168.1.68:49844 CON 0.02 mid=60332 token=4455a173d2265e0d path=/econode/1019/telemetry seq=49334 fv=2 bat=100 
+15:42:13.463 192.168.1.68:49844 CON 0.02 mid=60333 token=156976ed22e2ebc4 path=/econode/1019/telemetry seq=49335 fv=2 bat=100 
+15:43:13.461 192.168.1.68:49844 CON 0.02 mid=60334 token=59e915e5b47ec451 path=/econode/1019/telemetry seq=49336 fv=2 bat=100 
+15:44:13.469 192.168.1.68:49844 CON 0.02 mid=60335 token=e7270320202bfd4a path=/econode/1019/telemetry seq=49337 fv=2 bat=100 
+17:03:58.700 192.168.1.68:63869 CON 0.00 mid=40028 token= path=/ seq=None  
+17:03:59.125 192.168.1.68:63869 CON 0.02 mid=40029 token=ee89874f0f41a6bb path=/econode/1019/telemetry seq=83501 fv=2 bat=100 
+20:56:06.494 192.168.1.68:62697 CON 0.00 mid=21062 token= path=/ seq=None  
+20:56:22.377 192.168.1.68:62697 CON 0.02 mid=21063 token=fbdd1a116e99373a path=/econode/1019/telemetry seq=85206 fv=2 bat=100 
+20:56:43.171 192.168.1.68:62697 CON 0.02 mid=21064 token=fec6cc330a4c7016 path=/econode/1019/telemetry seq=85207 fv=2 bat=100 
+20:57:03.998 192.168.1.68:62697 CON 0.02 mid=21065 token=eb3602b52bb84b8a path=/econode/1019/telemetry seq=85208 fv=2 bat=100 
+23:17:15.919 192.168.1.68:52753 CON 0.00 mid=64220 token= path=/ seq=None  
+23:18:17.404 192.168.1.68:52753 CON 0.02 mid=64221 token=ff6cc61e5b260e13 path=/econode/1019/telemetry seq=86234 fv=2 bat=100 
+23:19:19.842 192.168.1.68:52753 CON 0.02 mid=64222 token=b809918abe4a3aec path=/econode/1019/telemetry seq=86235 fv=2 bat=100 
+23:20:22.732 192.168.1.68:52753 CON 0.02 mid=64223 token=ce0579aae9786a3d path=/econode/1019/telemetry seq=86236 fv=2 bat=100 
+23:21:25.256 192.168.1.68:52753 CON 0.02 mid=64224 token=16b15cf548d9f925 path=/econode/1019/telemetry seq=86237 fv=2 bat=100 
+23:22:27.695 192.168.1.68:52753 CON 0.02 mid=64225 token=c453ff5e8994c391 path=/econode/1019/telemetry seq=86238 fv=2 bat=100 
+23:23:30.177 192.168.1.68:52753 CON 0.02 mid=64226 token=3107d55a68e79297 path=/econode/1019/telemetry seq=86239 fv=2 bat=100 
+23:24:32.757 192.168.1.68:52753 CON 0.02 mid=64227 token=c1b2934a10fdc788 path=/econode/1019/telemetry seq=86240 fv=2 bat=100 
+23:25:35.232 192.168.1.68:52753 CON 0.02 mid=64228 token=198d0eac13eb43b5 path=/econode/1019/telemetry seq=86241 fv=2 bat=100 
+23:26:37.446 192.168.1.68:52753 CON 0.02 mid=64229 token=380282156064c1e0 path=/econode/1019/telemetry seq=86242 fv=2 bat=100 
+23:27:39.365 192.168.1.68:52753 CON 0.02 mid=64230 token=b2898d8fd544aada path=/econode/1019/telemetry seq=86243 fv=2 bat=100 
+23:28:41.782 192.168.1.68:52753 CON 0.02 mid=64231 token=0006ac9e11575faa path=/econode/1019/telemetry seq=86244 fv=2 bat=100 
+23:41:56.257 192.168.1.68:52755 CON 0.00 mid=36036 token= path=/ seq=None  
+23:42:12.711 192.168.1.68:52755 CON 0.02 mid=36037 token=65ed670263bd227a path=/econode/1019/telemetry seq=86257 fv=2 bat=100 
+04:34:07.934 192.168.1.68:63048 CON 0.00 mid=31028 token= path=/ seq=None  
+04:35:11.050 192.168.1.68:63049 CON 0.02 mid=25946 token=e3f4da30a213e0b2 path=/econode/1019/telemetry seq=89848 fv=2 bat=100 
+04:36:14.021 192.168.1.68:63050 CON 0.02 mid=26192 token=8950f387460b0074 path=/econode/1019/telemetry seq=89849 fv=2 bat=100 
+04:37:17.064 192.168.1.68:63051 CON 0.02 mid=63813 token=6d6af82950080025 path=/econode/1019/telemetry seq=89850 fv=2 bat=100 
+04:38:20.051 192.168.1.68:63052 CON 0.02 mid=30312 token=53ebd15d8f022268 path=/econode/1019/telemetry seq=89851 fv=2 bat=100 
+04:39:23.011 192.168.1.68:63053 CON 0.02 mid=55419 token=8b53d78c2047bc16 path=/econode/1019/telemetry seq=89852 fv=2 bat=100 
+04:40:26.095 192.168.1.68:63054 CON 0.02 mid=46833 token=71ed8c75973d34a3 path=/econode/1019/telemetry seq=89853 fv=2 bat=100 
+04:41:29.070 192.168.1.68:63055 CON 0.02 mid=43095 token=c050764a409b8146 path=/econode/1019/telemetry seq=89854 fv=2 bat=100 
+04:42:32.084 192.168.1.68:63056 CON 0.02 mid=56475 token=ce7307eec7aaaacb path=/econode/1019/telemetry seq=89855 fv=2 bat=100 
+04:43:35.141 192.168.1.68:63057 CON 0.02 mid=1983 token=1ed216d4a8fd68a8 path=/econode/1019/telemetry seq=89856 fv=2 bat=100 
+04:44:38.208 192.168.1.68:63058 CON 0.02 mid=26614 token=aadc0a7fa639a07a path=/econode/1019/telemetry seq=89857 fv=2 bat=100 
+04:45:41.318 192.168.1.68:63059 CON 0.02 mid=11029 token=950bed14f8f8f7f1 path=/econode/1019/telemetry seq=89858 fv=2 bat=100 
+04:46:44.350 192.168.1.68:63060 CON 0.02 mid=48820 token=ce8abe80f52bf76a path=/econode/1019/telemetry seq=89859 fv=2 bat=100 
+04:47:47.439 192.168.1.68:63061 CON 0.02 mid=41519 token=b0364da9c558c388 path=/econode/1019/telemetry seq=89860 fv=2 bat=100 
+10:22:26.976 192.168.1.68:59293 CON 0.00 mid=62551 token= path=/ seq=None  
+10:23:25.858 192.168.1.68:59293 CON 0.02 mid=62552 token=46a32c0eaab524d5 path=/econode/1019/telemetry seq=90819 fv=2 bat=100 
+10:24:25.845 192.168.1.68:59293 CON 0.02 mid=62553 token=4215df8707d19254 path=/econode/1019/telemetry seq=90820 fv=2 bat=100 
+10:25:25.852 192.168.1.68:59293 CON 0.02 mid=62554 token=fdbfb3a80a416c95 path=/econode/1019/telemetry seq=90821 fv=2 bat=100 
+10:26:25.859 192.168.1.68:59293 CON 0.02 mid=62555 token=66bab122f4e69fd3 path=/econode/1019/telemetry seq=90822 fv=2 bat=100 
+10:27:25.802 192.168.1.68:59293 CON 0.02 mid=62556 token=bfe265d56955e54d path=/econode/1019/telemetry seq=90823 fv=2 bat=100 
+10:28:25.806 192.168.1.68:59293 CON 0.02 mid=62557 token=5c02019e18d1994a path=/econode/1019/telemetry seq=90824 fv=2 bat=100 
+10:29:25.794 192.168.1.68:59293 CON 0.02 mid=62558 token=a90f0607de96dec6 path=/econode/1019/telemetry seq=90825 fv=2 bat=100 
+10:30:25.782 192.168.1.68:59293 CON 0.02 mid=62559 token=4a1866f6b8984781 path=/econode/1019/telemetry seq=90826 fv=2 bat=100 

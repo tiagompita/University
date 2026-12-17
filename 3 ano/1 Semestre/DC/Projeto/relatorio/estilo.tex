@@ -1,0 +1,140 @@
+% Aspeto do relatório: fontes, cores, títulos, índice, legendas, listas, código.
+% Tudo o que é visual está aqui; o conteúdo não precisa de saber disto.
+
+%% ---------------------------------------------------------------------------
+%% Fontes: família Source (Adobe), sem serifas no texto, monoespaçada a condizer.
+%% Alternativas (trocar as duas linhas de baixo por uma destas):
+%%   IBM Plex:  \usepackage[sfdefault]{plex-sans} \usepackage[scale=0.86]{plex-mono}
+%%   Fira:      \usepackage[sfdefault,light]{FiraSans} \usepackage[scale=0.86]{FiraMono}
+%%   Inter:     \usepackage[sfdefault]{inter} \usepackage[scale=0.86]{sourcecodepro}
+%% Todas existem no Overleaf; localmente precisam do texlive-fonts-extra.
+%% ---------------------------------------------------------------------------
+% No TeX Live 2026 (Overleaf) o pacote chama-se sourcesans; em versões antigas sourcesanspro.
+\IfFileExists{sourcesans.sty}%
+  {\usepackage[default,semibold]{sourcesans}}%
+  {\usepackage[default,semibold]{sourcesanspro}}
+\usepackage[scale=0.86]{sourcecodepro}
+\renewcommand{\familydefault}{\sfdefault}
+
+%% Cores
+\definecolor{acento}{HTML}{0E7490}   % azul-petróleo: números, links, detalhes
+\definecolor{acentoclaro}{HTML}{CFFAFE}
+\definecolor{escuro}{HTML}{0F172A}   % títulos
+\definecolor{texto}{HTML}{1E293B}    % corpo do texto
+\definecolor{cinza}{HTML}{64748B}    % rodapés, notas
+\definecolor{linha}{HTML}{CBD5E1}    % filetes de tabelas
+\definecolor{fundo}{HTML}{F1F5F9}    % fundo de código e da capa
+\AtBeginDocument{\color{texto}}
+
+%% Página
+\settrimmedsize{297mm}{210mm}{*}
+\setlrmarginsandblock{2.6cm}{2.6cm}{*}
+\setulmarginsandblock{2.6cm}{2.8cm}{*}
+\setheadfoot{\onelineskip}{2.5\onelineskip}
+\setheaderspaces{*}{1.6\onelineskip}{*}
+\checkandfixthelayout
+
+\setSingleSpace{1.18}\SingleSpacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em plus 0.15em}
+
+%% ---------------------------------------------------------------------------
+%% Títulos
+%% ---------------------------------------------------------------------------
+\setsecnumdepth{subsection}
+\settocdepth{subsection}
+
+\makechapterstyle{moderno}{%
+  \setlength{\beforechapskip}{0pt}
+  \setlength{\midchapskip}{4pt}
+  \setlength{\afterchapskip}{26pt}
+  \renewcommand{\printchaptername}{}
+  \renewcommand{\chapternamenum}{}
+  \renewcommand{\chapnumfont}{\fontsize{46}{46}\selectfont\bfseries\color{acento}}
+  \renewcommand{\printchapternum}{\chapnumfont\thechapter}
+  \renewcommand{\afterchapternum}{\par\nobreak\vskip\midchapskip}
+  \renewcommand{\chaptitlefont}{\fontsize{25}{30}\selectfont\bfseries\color{escuro}}
+  \renewcommand{\printchaptertitle}[1]{%
+    \raggedright\chaptitlefont ##1\par\nobreak\vskip 2pt
+    {\color{acento}\rule{28mm}{2.2pt}}}
+  \renewcommand{\printchapternonum}{}
+}
+\chapterstyle{moderno}
+
+\setsecheadstyle{\Large\bfseries\color{escuro}\raggedright}
+\setsubsecheadstyle{\large\bfseries\color{escuro}\raggedright}
+\setsubsubsecheadstyle{\normalsize\bfseries\color{escuro}\raggedright}
+\setbeforesecskip{-1.6\onelineskip plus -0.4\onelineskip}
+\setaftersecskip{0.6\onelineskip}
+\setbeforesubsecskip{-1.2\onelineskip plus -0.3\onelineskip}
+\setaftersubsecskip{0.4\onelineskip}
+\setsecnumformat{\textcolor{acento}{\csname the#1\endcsname}\hspace{0.8em}}
+
+%% ---------------------------------------------------------------------------
+%% Cabeçalho e rodapé: só o capítulo em cima e o número de página em baixo
+%% ---------------------------------------------------------------------------
+\makepagestyle{moderno}
+\makeoddhead{moderno}{}{}{\footnotesize\color{cinza}\leftmark}
+\makeoddfoot{moderno}{\footnotesize\color{cinza}\titulo\enspace·\enspace\tipodoc}{}%
+  {\footnotesize\bfseries\color{acento}\thepage}
+\makepsmarks{moderno}{\createmark{chapter}{left}{shownumber}{}{\enspace}}
+\makepagestyle{modernoplain}
+\makeoddfoot{modernoplain}{\footnotesize\color{cinza}\titulo\enspace·\enspace\tipodoc}{}%
+  {\footnotesize\bfseries\color{acento}\thepage}
+\aliaspagestyle{chapter}{modernoplain}
+
+%% ---------------------------------------------------------------------------
+%% Índice: sem pontinhos, capítulos a negrito com o número da página em cor
+%% ---------------------------------------------------------------------------
+\renewcommand{\cftchapterfont}{\bfseries\color{escuro}}
+\renewcommand{\cftchapterpagefont}{\bfseries\color{acento}}
+\renewcommand{\cftsectionpagefont}{\color{cinza}}
+\renewcommand{\cftsubsectionpagefont}{\color{cinza}}
+\renewcommand{\cftsectiondotsep}{\cftnodots}
+\renewcommand{\cftsubsectiondotsep}{\cftnodots}
+\setlength{\cftbeforechapterskip}{0.9em}
+\renewcommand{\cftchapterleader}{\hfill}
+
+%% ---------------------------------------------------------------------------
+%% Legendas, listas, tabelas, links
+%% ---------------------------------------------------------------------------
+\DeclareCaptionFont{acento}{\color{acento}}
+\captionsetup{font=small,labelfont={bf,acento},labelsep=quad,justification=raggedright,
+  singlelinecheck=true}
+
+\setlist{noitemsep,topsep=2pt,leftmargin=1.4em}
+\setlist[itemize]{label=\textcolor{acento}{\small\textbullet}}
+\setlist[enumerate]{label=\textcolor{acento}{\bfseries\arabic*.}}
+
+\arrayrulecolor{linha}
+\setlength{\heavyrulewidth}{0.8pt}
+\setlength{\lightrulewidth}{0.4pt}
+\renewcommand{\arraystretch}{1.25}
+% Linha de cabeçalho de tabela: \cab{Coluna} dá negrito escuro
+\newcommand{\cab}[1]{\textbf{\color{escuro}#1}}
+
+\hypersetup{colorlinks=true,linkcolor=texto,citecolor=acento,urlcolor=acento}
+
+%% Código
+\lstset{
+  basicstyle=\ttfamily\small,
+  backgroundcolor=\color{fundo},
+  keywordstyle=\color{acento}\bfseries,
+  commentstyle=\color{cinza}\itshape,
+  stringstyle=\color{BrickRed},
+  numbers=left, numberstyle=\scriptsize\color{cinza}, numbersep=8pt,
+  frame=none, xleftmargin=1.6em, framexleftmargin=1.6em, framesep=6pt,
+  aboveskip=1em, belowskip=0.6em,
+  breaklines=true, columns=fullflexible, keepspaces=true,
+  showstringspaces=false, tabsize=4, captionpos=b,
+  literate={á}{{\'a}}1 {à}{{\`a}}1 {ã}{{\~a}}1 {â}{{\^a}}1 {é}{{\'e}}1 {ê}{{\^e}}1
+           {í}{{\'i}}1 {ó}{{\'o}}1 {õ}{{\~o}}1 {ô}{{\^o}}1 {ú}{{\'u}}1 {ç}{{\c c}}1
+           {Á}{{\'A}}1 {É}{{\'E}}1 {Ó}{{\'O}}1 {Ç}{{\c C}}1 {°}{{$^\circ$}}1
+}
+
+%% Notas de escrita (\guia): texto cinzento com um filete à esquerda, sem caixa.
+%% Só aparecem com \modorascunho = 1.
+\newtcolorbox{notaguia}{enhanced,frame hidden,colback=white,boxrule=0pt,arc=0pt,
+  borderline west={1.5pt}{0pt}{acento!45},left=8pt,right=0pt,top=1pt,bottom=1pt,
+  before skip=4pt,after skip=8pt,fontupper=\small\itshape\color{cinza}}
+

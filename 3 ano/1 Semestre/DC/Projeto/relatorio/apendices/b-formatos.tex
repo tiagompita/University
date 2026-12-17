@@ -1,0 +1,91 @@
+\chapter{Formatos de dados e interfaces}
+\label{ap:formatos}
+
+Todos os formatos trocados com o exterior têm um campo de versão, como pede a especificação~\cite{enunciado-v1}. O contrato completo da telemetria e da configuração remota está em \repo{dashboard/README.md}.
+
+\section{Ficheiro de configuração}
+
+Exemplo de \cod{config.json} do repositório (\repo{sdcard/config.json}), sem credenciais:
+\begin{lstlisting}[language={},numbers=none]
+{
+    "config_version": 1,
+    "node_id": 1019,
+    "topic_base": "econode/1019/",
+    "ble_service_uuid": "E0C0DE00-0000-4000-8000-0000000003FB",
+    "sample_period_s": 60,
+    "wifi": { "ssid": "", "password": "" },
+    "telemetry": { "uri": "mqtt://192.168.1.10:1883" }
+}
+\end{lstlisting}
+Campos opcionais: a identidade e a chave do \ac{dtls}, para \texttt{coaps://}, e a \cod{hmac_key} (64 dígitos hexadecimais), que é importada para a NVS no primeiro arranque e apagada do ficheiro.
+
+\section{Mensagem de telemetria}
+
+Tópico \texttt{econode/1019/telemetry} (MQTT e WS) ou recurso \texttt{/econode/1019/telemetry} (CoAP), um objeto JSON por leitura:
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabularx}{\textwidth}{ll>{\raggedright\arraybackslash}X}
+    \toprule
+    \cab{Campo} & \cab{Tipo} & \cab{Significado} \\
+    \midrule
+    \cod{format_version} & inteiro & versão do payload (2) \\
+    \cod{sample_version} & inteiro & versão da amostra (1) \\
+    \cod{seq} & inteiro & número de sequência, monótono entre arranques \\
+    \cod{timestamp_ms} & inteiro & ms desde o arranque, no momento da leitura \\
+    \cod{boot_id} & inteiro & número do arranque \\
+    \cod{utc} & texto ISO 8601 & hora UTC da leitura (só quando conhecida) \\
+    \cod{temperature_c}, \cod{humidity_pct} & número & medidas, com duas casas decimais \\
+    \cod{battery_pct} & inteiro & nível de carga (RF19) \\
+    \cod{sensor_status} & inteiro & 0 certa, 1 falha de comunicação, 2 dados corrompidos, 3 ocupado \\
+    \cod{pending} & inteiro & leituras por confirmar no dispositivo (RF18) \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{Configuração remota}
+
+Pedido em \texttt{econode/1019/config/set} (ou \texttt{POST /config} em CoAP). O \ac{hmac} é calculado sobre o texto exato do campo \texttt{cmd}, e o dispositivo só interpreta o comando depois de o verificar:
+\begin{lstlisting}[language={},numbers=none]
+{ "cmd":  "{\"counter\":1796518482291,\"set\":{\"sample_period_s\":10}}",
+  "hmac": "<64 digitos hexadecimais>" }
+\end{lstlisting}
+O eco sai em \texttt{econode/1019/config/status}, com o \texttt{counter} do pedido, o resultado (\texttt{ok}, \texttt{pending}, \texttt{reverted}, \texttt{err\_validation}, \texttt{err\_busy}, \texttt{err\_auth} ou \texttt{err\_replay}) e a configuração atual, sem SSID, password nem PSK.
+
+\section{Registos no cartão}
+
+\paragraph{\texttt{datalog.csv}} (formato v2, RF4′), que é também a fila persistente:
+\begin{lstlisting}[language={},numbers=none]
+seq,utc,uptime_ms,boot_id,temperature_c100,humidity_c100,status,version
+0,,772,1,1846,6495,0,2
+\end{lstlisting}
+O \cod{utc} fica vazio antes da primeira sincronização \ac{sntp}.
+
+\paragraph{\texttt{oplog.txt}}: uma linha por evento, no formato \texttt{v1 <uptime\_ms> <INFO|WARN|ERROR> <módulo>: <mensagem>}.
+
+\section{Serviços e características GATT}
+
+\begin{table}[H]
+  \centering
+  \small
+  \begin{tabular}{lll}
+    \toprule
+    \cab{Característica} & \cab{UUID} & \cab{Propriedades} \\
+    \midrule
+    \multicolumn{3}{l}{\itshape Environmental Sensing Service (\texttt{0x181A})} \\
+    Temperatura & \texttt{0x2A6E} & leitura, notificação \\
+    Humidade & \texttt{0x2A6F} & leitura, notificação \\
+    \midrule
+    \multicolumn{3}{l}{\itshape Serviço de configuração (\texttt{E0C0DE00-0000-4000-8000-0000000003FB})} \\
+    Período de amostragem & \texttt{E0C0DE01-\ldots} & leitura, escrita cifrada e autenticada \\
+    SSID & \texttt{E0C0DE02-\ldots} & só escrita cifrada e autenticada \\
+    Password & \texttt{E0C0DE03-\ldots} & só escrita cifrada e autenticada \\
+    URI da telemetria & \texttt{E0C0DE04-\ldots} & leitura, escrita cifrada e autenticada \\
+    PSK do \ac{dtls} & \texttt{E0C0DE05-\ldots} & só escrita cifrada e autenticada \\
+    \midrule
+    \multicolumn{3}{l}{\itshape Battery Service (\texttt{0x180F})} \\
+    Nível de carga & \texttt{0x2A19} & leitura, notificação \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+As características do serviço de configuração têm o mesmo sufixo do UUID base e uma descrição (\texttt{0x2901}). Os valores escritos levam o prefixo de versão \texttt{v1|}.

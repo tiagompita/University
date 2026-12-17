@@ -1,0 +1,8 @@
+[
+ {"medir": {"nome": "D_final_v2_30min", "aquecimento": 120, "duracao": 1800,
+            "meta": {"firmware": "2967a8d (ECONODE_POWER_SAVE=n, o que esta no repo)", "transporte": "mqtt://", "periodo_s": "60",
+                     "potenciometro": "maximo", "ble": "a_anunciar", "cartao": "sim", "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+                     "arranque": "com o potenciometro a meio, rodado para o maximo antes do aquecimento",
+                     "nota": "a referencia v1 (82,41 mA) foi medida sem condensador"}}},
+ {"parar": true}
+]

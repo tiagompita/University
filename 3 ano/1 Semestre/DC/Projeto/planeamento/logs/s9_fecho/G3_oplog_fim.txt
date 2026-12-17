@@ -1,0 +1,8 @@
+14042092 INFO CONFIG: alteracao de rede confirmada e gravada
+14240334 WARN TELEMETRY: CoAP: servidor sem resposta; a amostra fica na fila
+14701813 INFO CONFIG: alteracao de rede em teste durante 60 s
+14701949 INFO CONFIG: alteracao de rede confirmada e gravada
+v1 124 INFO MAIN: cartao montado
+v1 153 INFO MAIN: arranque 8820: reset POWERON, cartao ESP_OK, config lido
+v1 124 INFO MAIN: cartao montado
+v1 153 INFO MAIN: arranque 8821: reset POWERON, cartao ESP_OK, config lido

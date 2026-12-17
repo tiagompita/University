@@ -1,0 +1,16 @@
+parado 22:56:06
+volta 22:59:16
+22:59:34.457 CON POST /econode/1019/telemetry seq=92336 (recebido pelo servidor DTLS)
+22:59:34.546 CON POST /econode/1019/telemetry seq=92337 (recebido pelo servidor DTLS)
+22:59:34.648 CON POST /econode/1019/telemetry seq=92338 (recebido pelo servidor DTLS)
+22:59:49.917 CON POST /econode/1019/telemetry seq=92339 (recebido pelo servidor DTLS)
+23:00:49.691 CON POST /econode/1019/telemetry seq=92340 (recebido pelo servidor DTLS)
+23:01:49.700 CON POST /econode/1019/telemetry seq=92341 (recebido pelo servidor DTLS)
+23:02:49.608 CON POST /econode/1019/telemetry seq=92342 (recebido pelo servidor DTLS)
+23:03:49.680 CON POST /econode/1019/telemetry seq=92343 (recebido pelo servidor DTLS)
+23:04:49.696 CON POST /econode/1019/telemetry seq=92344 (recebido pelo servidor DTLS)
+23:05:49.726 CON POST /econode/1019/telemetry seq=92345 (recebido pelo servidor DTLS)
+1.a entrega 18.5 s depois de o servidor voltar
+entregas: 9 seq unicos: 9 de 92336 a 92344
+por ordem: True | sem falhas: True | duplicados: 0
+RF16_OK

@@ -1,0 +1,837 @@
+I (566350) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (567380) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 500 ms
+I (567880) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (567930) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (569000) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (569000) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (569000) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (569020) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+W (569020) wifi:<ba-add>idx:1, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (569060) TELEMETRY: Ligado ao broker MQTT/WS
+I (569170) TELEMETRY: Amostra seq=92610 confirmada (MQTT PUBACK, cartao, pendentes=0)
+E (569320) transport_base: tcp_read error, errno=Connection reset by peer
+E (569320) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=5
+W (569330) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+E (569330) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2
+W (569340) TELEMETRY: Desligado do broker MQTT/WS
+E (574350) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (574350) transport_base: Failed to open a new connection: 32772
+E (574350) mqtt_client: Error transport connect
+W (574360) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (574360) TELEMETRY: Desligado do broker MQTT/WS
+E (579370) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (579370) transport_base: Failed to open a new connection: 32772
+E (579380) mqtt_client: Error transport connect
+W (579380) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (579380) TELEMETRY: Desligado do broker MQTT/WS
+E (584810) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (584810) transport_base: Failed to open a new connection: 32772
+E (584810) mqtt_client: Error transport connect
+W (584810) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (584820) TELEMETRY: Desligado do broker MQTT/WS
+I (587330) TELEMETRY: Janela Wi-Fi fechada (sem rede ou sem servidor), 21040 ms aberta
+I (622120) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (622170) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (622220) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (622220) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (622220) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (622230) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (622250) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+E (622250) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (622260) transport_base: Failed to open a new connection: 32772
+E (622260) mqtt_client: Error transport connect
+W (622260) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (622270) TELEMETRY: Desligado do broker MQTT/WS
+E (627270) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (627270) transport_base: Failed to open a new connection: 32772
+E (627270) mqtt_client: Error transport connect
+W (627280) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (627280) TELEMETRY: Desligado do broker MQTT/WS
+E (633930) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (633930) transport_base: Failed to open a new connection: 32772
+E (633930) mqtt_client: Error transport connect
+W (633930) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (633940) TELEMETRY: Desligado do broker MQTT/WS
+E (638940) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (638940) transport_base: Failed to open a new connection: 32772
+E (638940) mqtt_client: Error transport connect
+W (638950) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (638950) TELEMETRY: Desligado do broker MQTT/WS
+I (643970) TELEMETRY: Janela Wi-Fi fechada (sem rede ou sem servidor), 21910 ms aberta
+I (677730) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (677800) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (677830) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (677830) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (677840) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (677850) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (677860) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+E (677860) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (677870) transport_base: Failed to open a new connection: 32772
+E (677870) mqtt_client: Error transport connect
+W (677880) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (677880) TELEMETRY: Desligado do broker MQTT/WS
+E (682940) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (682940) transport_base: Failed to open a new connection: 32772
+E (682940) mqtt_client: Error transport connect
+W (682950) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (682950) TELEMETRY: Desligado do broker MQTT/WS
+E (687960) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (687960) transport_base: Failed to open a new connection: 32772
+E (687960) mqtt_client: Error transport connect
+W (687970) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (687970) TELEMETRY: Desligado do broker MQTT/WS
+E (695790) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (695790) transport_base: Failed to open a new connection: 32772
+E (695790) mqtt_client: Error transport connect
+W (695800) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (695800) TELEMETRY: Desligado do broker MQTT/WS
+I (698320) TELEMETRY: Janela Wi-Fi fechada (sem rede ou sem servidor), 20650 ms aberta
+I (733300) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (733340) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (733380) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (733380) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (733380) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (733390) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (733410) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+E (733410) esp-tls: [sock=54] delayed connect error: Connection reset by peer
+E (733420) transport_base: Failed to open a new connection: 32772
+E (733420) mqtt_client: Error transport connect
+W (733430) TELEMETRY: Erro no transporte MQTT/WS (type=1)
+W (733430) TELEMETRY: Desligado do broker MQTT/WS
+I (738450) TELEMETRY: Ligado ao broker MQTT/WS
+I (738610) TELEMETRY: Amostra seq=92611 confirmada (MQTT PUBACK, cartao, pendentes=2)
+I (740060) TELEMETRY: Amostra seq=92612 confirmada (MQTT PUBACK, cartao, pendentes=1)
+I (741500) TELEMETRY: Amostra seq=92613 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (743710) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 10470 ms aberta
+I (790120) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (790170) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (790210) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (790210) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (790210) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (790230) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (790260) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (790340) TELEMETRY: Ligado ao broker MQTT/WS
+I (790500) TELEMETRY: Amostra seq=92614 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (792720) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2660 ms aberta
+I (846070) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (846110) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (846140) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (846150) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (846150) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (846160) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (846170) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (847500) TELEMETRY: Ligado ao broker MQTT/WS
+I (847690) TELEMETRY: Amostra seq=92615 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (850650) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4640 ms aberta
+I (902620) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (903670) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (904170) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (905200) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 500 ms
+I (905700) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (905740) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (905780) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (905780) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (905780) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (905790) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (905800) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (905820) TELEMETRY: Ligado ao broker MQTT/WS
+I (905980) TELEMETRY: Amostra seq=92616 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (908250) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 5690 ms aberta
+I (958670) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (958770) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (958800) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (958800) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (958800) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (958810) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (958830) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (958840) TELEMETRY: Ligado ao broker MQTT/WS
+I (958980) TELEMETRY: Amostra seq=92617 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (961960) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3340 ms aberta
+I (1014630) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1014760) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1014820) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1014820) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1014830) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1014840) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1014850) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1014860) TELEMETRY: Ligado ao broker MQTT/WS
+I (1015080) TELEMETRY: Amostra seq=92618 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1017290) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2720 ms aberta
+I (1070660) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1070710) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1070770) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1070770) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1070770) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1070790) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1070800) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+I (1070810) TELEMETRY: Ligado ao broker MQTT/WS
+I (1070960) TELEMETRY: Amostra seq=92619 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1073170) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2570 ms aberta
+I (1126620) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1126660) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1126700) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1126700) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1126700) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1126710) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+W (1126730) wifi:<ba-add>idx:1, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (1126790) TELEMETRY: Ligado ao broker MQTT/WS
+I (1126950) TELEMETRY: Amostra seq=92620 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1129940) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3380 ms aberta
+I (1182560) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1182620) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1182660) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1182660) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1182660) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1182680) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:1, win:64, cur_ssn:1), CONF:0xc0007005
+W (1182680) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1182730) TELEMETRY: Ligado ao broker MQTT/WS
+I (1182910) TELEMETRY: Amostra seq=92621 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1185140) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2640 ms aberta
+I (1238460) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1238500) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1238540) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1238540) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1238540) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1238560) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1238570) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1238640) TELEMETRY: Ligado ao broker MQTT/WS
+I (1238800) TELEMETRY: Amostra seq=92622 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1241010) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2610 ms aberta
+I (1294390) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1294430) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1294460) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1294470) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1294470) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1294480) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1294490) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1294500) TELEMETRY: Ligado ao broker MQTT/WS
+I (1295950) TELEMETRY: Amostra seq=92623 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1298190) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3860 ms aberta
+I (1350310) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1351350) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (1351850) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1351930) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1351970) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1351970) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1351970) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1351980) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1352000) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1352000) TELEMETRY: Ligado ao broker MQTT/WS
+I (1352190) TELEMETRY: Amostra seq=92624 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1354410) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4160 ms aberta
+I (1406260) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1406330) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1406370) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1406370) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1406380) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1406390) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1406400) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1406480) TELEMETRY: Ligado ao broker MQTT/WS
+I (1407990) TELEMETRY: Amostra seq=92625 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1410260) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4060 ms aberta
+I (1463390) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1463430) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1463460) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1463460) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1463470) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1463480) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1463490) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1463510) TELEMETRY: Ligado ao broker MQTT/WS
+I (1463660) TELEMETRY: Amostra seq=92626 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1465880) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2540 ms aberta
+I (1519420) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1519460) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1519500) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1519500) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1519500) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1519510) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1519520) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1519540) TELEMETRY: Ligado ao broker MQTT/WS
+I (1521110) TELEMETRY: Amostra seq=92627 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1523370) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4010 ms aberta
+I (1575370) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1576410) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (1576910) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1577940) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 500 ms
+I (1578440) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1579470) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (1579970) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1581010) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (1581510) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1581570) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1581610) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1581610) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1581610) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1581620) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1581640) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1581660) TELEMETRY: Ligado ao broker MQTT/WS
+I (1581820) TELEMETRY: Amostra seq=92628 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1584090) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 8780 ms aberta
+I (1632570) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1632630) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1632680) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1632680) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1632680) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1632690) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1632700) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1632720) TELEMETRY: Ligado ao broker MQTT/WS
+I (1632890) TELEMETRY: Amostra seq=92629 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1635100) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2590 ms aberta
+I (1688560) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1688610) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1688650) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1688650) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1688650) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1688670) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1688680) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1688700) TELEMETRY: Ligado ao broker MQTT/WS
+I (1688890) TELEMETRY: Amostra seq=92630 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1691110) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2610 ms aberta
+I (1745720) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1746760) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (1747260) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1747320) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1747380) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1747380) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1747380) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1747400) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1747410) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1747460) TELEMETRY: Ligado ao broker MQTT/WS
+I (1747620) TELEMETRY: Amostra seq=92631 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1749870) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4210 ms aberta
+I (1801720) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1801800) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1801840) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1801840) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1801840) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1801850) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1801870) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1801900) TELEMETRY: Ligado ao broker MQTT/WS
+I (1802040) TELEMETRY: Amostra seq=92632 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1805020) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3360 ms aberta
+I (1857640) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1857730) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1858780) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1858780) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1858790) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1858800) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1858810) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+I (1858870) TELEMETRY: Ligado ao broker MQTT/WS
+I (1859000) TELEMETRY: Amostra seq=92633 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1861220) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3640 ms aberta
+I (1913690) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1913730) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1913760) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1913760) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1913770) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1913780) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1913790) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1913940) TELEMETRY: Ligado ao broker MQTT/WS
+I (1914100) TELEMETRY: Amostra seq=92634 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1916320) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2690 ms aberta
+I (1970740) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (1970800) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1971840) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (1971840) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (1971850) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (1971860) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (1971870) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (1971880) TELEMETRY: Ligado ao broker MQTT/WS
+I (1972020) TELEMETRY: Amostra seq=92635 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (1974230) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3550 ms aberta
+I (2027530) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2027600) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2027640) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2027640) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2027640) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2027660) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2027670) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2027740) TELEMETRY: Ligado ao broker MQTT/WS
+I (2027910) TELEMETRY: Amostra seq=92636 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2030140) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2660 ms aberta
+I (2083560) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2083610) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2083660) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2083660) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2083660) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2083670) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2083680) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2083750) TELEMETRY: Ligado ao broker MQTT/WS
+I (2083910) TELEMETRY: Amostra seq=92637 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2086130) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2630 ms aberta
+I (2139890) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2139930) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2139970) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2139970) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2139980) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2139990) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2140000) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2142030) TELEMETRY: Ligado ao broker MQTT/WS
+I (2142170) TELEMETRY: Amostra seq=92638 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2144390) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4560 ms aberta
+I (2196220) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2196260) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2196300) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2196300) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2196300) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2196310) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2196320) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2196340) TELEMETRY: Ligado ao broker MQTT/WS
+I (2196530) TELEMETRY: Amostra seq=92639 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2198850) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2690 ms aberta
+I (2252570) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2252610) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2252640) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2252640) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2252650) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2252660) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2252670) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2252700) TELEMETRY: Ligado ao broker MQTT/WS
+I (2252890) TELEMETRY: Amostra seq=92640 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2255140) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2630 ms aberta
+I (2310460) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2310510) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2310550) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2310550) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2310550) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2310560) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2310570) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2310600) TELEMETRY: Ligado ao broker MQTT/WS
+I (2310760) TELEMETRY: Amostra seq=92641 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2313010) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2610 ms aberta
+I (2366730) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2366770) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2366800) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2366800) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2366800) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2366820) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2366830) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2366840) TELEMETRY: Ligado ao broker MQTT/WS
+I (2368140) TELEMETRY: Amostra seq=92642 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2370390) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3720 ms aberta
+I (2423080) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2423140) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2423170) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2423170) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2423170) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2423180) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2423200) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2423240) TELEMETRY: Ligado ao broker MQTT/WS
+I (2423430) TELEMETRY: Amostra seq=92643 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2425640) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2620 ms aberta
+I (2479390) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2479430) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2479470) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2479470) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2479480) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2479490) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2479500) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2479570) TELEMETRY: Ligado ao broker MQTT/WS
+I (2479730) TELEMETRY: Amostra seq=92644 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2481960) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2630 ms aberta
+I (2535790) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2535830) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2535860) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2535860) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2535870) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2536630) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:1, win:64, cur_ssn:1), CONF:0xc0007005
+W (2537390) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2537410) TELEMETRY: Ligado ao broker MQTT/WS
+I (2537520) TELEMETRY: Amostra seq=92645 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2539820) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4090 ms aberta
+I (2592060) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2592100) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2592130) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2592130) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2592140) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2592150) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2592160) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2592170) TELEMETRY: Ligado ao broker MQTT/WS
+I (2592320) TELEMETRY: Amostra seq=92646 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2594560) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2560 ms aberta
+I (2650020) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2650060) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2650100) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2650100) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2650100) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2650130) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2650130) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2650160) TELEMETRY: Ligado ao broker MQTT/WS
+I (2650370) TELEMETRY: Amostra seq=92647 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2652590) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2630 ms aberta
+I (2706290) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2706340) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2706370) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2706370) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2706380) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2706390) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2706410) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2706420) TELEMETRY: Ligado ao broker MQTT/WS
+I (2706570) TELEMETRY: Amostra seq=92648 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2708840) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2610 ms aberta
+I (2764170) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2764230) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+W (2764670) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+W (2766200) wifi:<ba-add>idx:1, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (2767280) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2767280) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2767280) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (2767350) TELEMETRY: Ligado ao broker MQTT/WS
+I (2767520) TELEMETRY: Amostra seq=92649 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2769730) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 5620 ms aberta
+I (2820460) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2821020) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2821050) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2821050) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2821060) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2821070) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2821080) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2821100) TELEMETRY: Ligado ao broker MQTT/WS
+I (2821260) TELEMETRY: Amostra seq=92650 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2824250) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3850 ms aberta
+I (2876390) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2876430) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2876460) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2876460) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2876470) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2876480) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2876490) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2876540) TELEMETRY: Ligado ao broker MQTT/WS
+I (2876690) TELEMETRY: Amostra seq=92651 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2879680) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3350 ms aberta
+I (2932350) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2933380) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (2933880) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2934910) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 500 ms
+I (2935410) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2935460) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (2935500) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (2935500) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (2935500) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (2935520) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (2935530) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (2935580) TELEMETRY: Ligado ao broker MQTT/WS
+I (2935760) TELEMETRY: Amostra seq=92652 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (2937970) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 5680 ms aberta
+I (2988450) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2993260) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms
+I (2993760) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (2998570) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms
+I (2999070) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3003880) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms
+I (3004380) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (3008400) TELEMETRY: Janela Wi-Fi fechada (sem rede ou sem servidor), 20010 ms aberta
+I (3045590) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3045880) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3045930) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3045930) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3045930) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3045950) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3045960) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3046030) TELEMETRY: Ligado ao broker MQTT/WS
+I (3046170) TELEMETRY: Amostra seq=92653 confirmada (MQTT PUBACK, cartao, pendentes=1)
+I (3046270) TELEMETRY: Amostra seq=92654 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3048510) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2980 ms aberta
+I (3102720) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3102760) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3102790) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3102790) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3102790) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3102810) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3102810) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3102830) TELEMETRY: Ligado ao broker MQTT/WS
+I (3102940) TELEMETRY: Amostra seq=92655 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3105200) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2530 ms aberta
+I (3158650) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3158710) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3158740) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3158740) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3158750) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3158760) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3158770) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3158780) TELEMETRY: Ligado ao broker MQTT/WS
+I (3158950) TELEMETRY: Amostra seq=92656 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3161160) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2570 ms aberta
+I (3214570) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3214620) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3214650) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3214650) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3214650) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3214660) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3214680) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3214720) TELEMETRY: Ligado ao broker MQTT/WS
+I (3214890) TELEMETRY: Amostra seq=92657 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3217120) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2610 ms aberta
+I (3271280) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3271320) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3271340) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3271340) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3271350) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3271360) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3271370) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3271450) TELEMETRY: Ligado ao broker MQTT/WS
+I (3271610) TELEMETRY: Amostra seq=92658 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3273870) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2650 ms aberta
+I (3328370) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3328410) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3328440) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3328440) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3328450) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3328460) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3328470) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3328510) TELEMETRY: Ligado ao broker MQTT/WS
+I (3328660) TELEMETRY: Amostra seq=92659 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3330870) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2550 ms aberta
+I (3384310) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3384360) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3384400) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3384400) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3384400) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3384410) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3384430) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3384490) TELEMETRY: Ligado ao broker MQTT/WS
+I (3385950) TELEMETRY: Amostra seq=92660 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3388180) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3930 ms aberta
+I (3441480) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3441520) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3441550) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3441550) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3441550) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3441560) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3441580) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3441590) TELEMETRY: Ligado ao broker MQTT/WS
+I (3441720) TELEMETRY: Amostra seq=92661 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3443930) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2510 ms aberta
+I (3497450) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3497490) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3497530) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3497530) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3497530) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3497540) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3497560) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3497570) TELEMETRY: Ligado ao broker MQTT/WS
+I (3497680) TELEMETRY: Amostra seq=92662 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3499910) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2520 ms aberta
+I (3553410) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3553450) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3553490) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3553490) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3553490) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3553500) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3553510) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3553520) TELEMETRY: Ligado ao broker MQTT/WS
+I (3553660) TELEMETRY: Amostra seq=92663 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3556150) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2800 ms aberta
+I (3609440) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3609490) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3609530) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3609530) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3609530) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3609540) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3609560) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3609570) TELEMETRY: Ligado ao broker MQTT/WS
+I (3609690) TELEMETRY: Amostra seq=92664 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3611910) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2530 ms aberta
+I (3664990) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3665040) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3665070) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3665070) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3665070) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3665080) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3665090) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3665110) TELEMETRY: Ligado ao broker MQTT/WS
+I (3665260) TELEMETRY: Amostra seq=92665 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3667510) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2580 ms aberta
+I (3720740) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3720780) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3720800) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3720800) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3720810) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3720820) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3720830) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3720870) TELEMETRY: Ligado ao broker MQTT/WS
+I (3721020) TELEMETRY: Amostra seq=92666 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3723270) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2590 ms aberta
+I (3776690) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3776740) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3776770) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3776770) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3776770) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3776790) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3776800) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3781080) TELEMETRY: Ligado ao broker MQTT/WS
+I (3781210) TELEMETRY: Amostra seq=92667 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3783420) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 6790 ms aberta
+I (3832540) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3832580) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3832610) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3832610) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3832620) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3832630) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3832640) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3832670) TELEMETRY: Ligado ao broker MQTT/WS
+I (3832820) TELEMETRY: Amostra seq=92668 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3835090) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2610 ms aberta
+I (3889670) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3892320) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3892350) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3892350) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3892350) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3892370) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3892380) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3892400) TELEMETRY: Ligado ao broker MQTT/WS
+I (3892540) TELEMETRY: Amostra seq=92669 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3895550) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 5940 ms aberta
+I (3946840) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (3946880) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (3946900) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (3946900) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (3946900) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (3946910) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (3946930) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (3946990) TELEMETRY: Ligado ao broker MQTT/WS
+I (3947060) TELEMETRY: Amostra seq=92670 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (3949330) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2550 ms aberta
+I (4003530) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4003570) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4003610) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4003610) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4003610) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4003620) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4003630) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4003640) TELEMETRY: Ligado ao broker MQTT/WS
+I (4003760) TELEMETRY: Amostra seq=92671 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4006030) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2560 ms aberta
+I (4059430) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4059470) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4059500) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4059500) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4059500) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4059510) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4059530) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4059530) TELEMETRY: Ligado ao broker MQTT/WS
+I (4059670) TELEMETRY: Amostra seq=92672 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4061950) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2580 ms aberta
+I (4116110) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4116150) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4116180) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4116180) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4116180) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4116190) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4116210) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4116220) TELEMETRY: Ligado ao broker MQTT/WS
+I (4117620) TELEMETRY: Amostra seq=92673 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4119840) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3790 ms aberta
+I (4172040) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4173280) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4173320) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4173320) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4173320) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4173340) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4173370) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+I (4173370) TELEMETRY: Ligado ao broker MQTT/WS
+I (4173510) TELEMETRY: Amostra seq=92674 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4175750) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3770 ms aberta
+I (4228060) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4228110) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4228150) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4228150) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4228150) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4228160) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4228180) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4228190) TELEMETRY: Ligado ao broker MQTT/WS
+I (4228320) TELEMETRY: Amostra seq=92675 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4230550) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2550 ms aberta
+I (4285120) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4286160) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 500 ms
+I (4286660) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4286710) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4286760) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4286760) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4286760) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4286770) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4286780) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4286840) TELEMETRY: Ligado ao broker MQTT/WS
+I (4286990) TELEMETRY: Amostra seq=92676 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4289220) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4160 ms aberta
+I (4341190) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4341250) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4341280) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4341280) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4341290) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4341300) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4341310) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4341320) TELEMETRY: Ligado ao broker MQTT/WS
+I (4341480) TELEMETRY: Amostra seq=92677 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4343700) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2570 ms aberta
+I (4396600) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4396640) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4396670) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4396670) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4396670) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4396680) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4396690) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4396740) TELEMETRY: Ligado ao broker MQTT/WS
+I (4396890) TELEMETRY: Amostra seq=92678 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4399160) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2620 ms aberta
+I (4452060) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4452100) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4452130) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4452130) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4452130) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4452200) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4452220) TELEMETRY: Ligado ao broker MQTT/WS
+I (4452360) TELEMETRY: Amostra seq=92679 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4455360) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3360 ms aberta
+I (4508010) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4509050) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (4509550) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4509610) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4509630) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4509630) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4509640) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4509650) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4509660) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4509670) TELEMETRY: Ligado ao broker MQTT/WS
+I (4509800) TELEMETRY: Amostra seq=92680 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4512050) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4100 ms aberta
+I (4564460) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4564500) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4564530) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4564530) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4564540) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4564550) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4564560) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4564570) TELEMETRY: Ligado ao broker MQTT/WS
+I (4564670) TELEMETRY: Amostra seq=92681 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4566890) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2490 ms aberta
+I (4620400) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4620440) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4620460) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4620460) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4620470) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4620480) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4620490) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4620570) TELEMETRY: Ligado ao broker MQTT/WS
+I (4620730) TELEMETRY: Amostra seq=92682 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4622980) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2640 ms aberta
+I (4674460) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4674500) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4674530) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4674530) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4674540) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4674550) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4674560) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4674580) TELEMETRY: Ligado ao broker MQTT/WS
+I (4674780) TELEMETRY: Amostra seq=92683 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4677020) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2620 ms aberta
+I (4730390) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (4730430) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (4730460) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (4730460) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (4730460) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (4730470) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (4730480) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (4730500) TELEMETRY: Ligado ao broker MQTT/WS
+I (4730640) TELEMETRY: Amostra seq=92684 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (4732890) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2560 ms aberta

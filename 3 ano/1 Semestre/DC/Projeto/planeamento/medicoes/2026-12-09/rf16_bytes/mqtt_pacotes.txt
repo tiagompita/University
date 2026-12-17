@@ -1,0 +1,79 @@
+9 43.994882200 no pc 44 0 TCP 50688\ →\ 1883\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+10 43.994967300 pc no 44 0 TCP 1883\ →\ 50688\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+11 44.007272700 no pc 40 0 TCP 50688\ →\ 1883\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+12 44.008906800 no pc 66 26 MQTT Connect\ Command
+13 44.009001800 pc no 44 4 MQTT Connect\ Ack
+14 44.239761500 pc no 44 4 TCP [TCP\ Retransmission]\ 1883\ →\ 50688\ [PSH,\ ACK]\ Seq=1\ Ack=27\ Win=65509\ Len=4
+15 44.349913900 no pc 40 0 TCP [TCP\ Previous\ segment\ not\ captured]\ 50688\ →\ 1883\ [ACK]\ Seq=57\ Ack=5\ Win=5756\ Len=0
+21 55.298891400 no pc 70 30 TCP [TCP\ Retransmission]\ 50688\ →\ 1883\ [PSH,\ ACK]\ Seq=27\ Ack=5\ Win=5756\ Len=30
+22 55.298987900 pc no 45 5 MQTT Subscribe\ Ack\ (id=64812)
+23 55.365026500 no pc 441 401 MQTT Publish\ Message\ [econode/1019/config/status],\ Publish\ Message\ (id=47506)\ [econode/1019/telemetry]
+24 55.365258900 pc no 44 4 MQTT Publish\ Ack\ (id=47506)
+25 55.374039400 no pc 278 238 MQTT Publish\ Message\ (id=47506)\ [econode/1019/telemetry]
+26 55.374168300 pc no 44 4 MQTT Publish\ Ack\ (id=47506)
+27 55.489838000 no pc 40 0 TCP 50688\ →\ 1883\ [ACK]\ Seq=696\ Ack=18\ Win=5743\ Len=0
+28 57.809157200 no pc 42 2 MQTT Disconnect\ Req
+29 57.809272600 pc no 40 0 TCP 1883\ →\ 50688\ [FIN,\ ACK]\ Seq=18\ Ack=698\ Win=64838\ Len=0
+30 57.812064600 no pc 40 0 TCP 50688\ →\ 1883\ [ACK]\ Seq=698\ Ack=19\ Win=5742\ Len=0
+31 57.813087400 no pc 40 0 TCP 50688\ →\ 1883\ [FIN,\ ACK]\ Seq=698\ Ack=19\ Win=5742\ Len=0
+32 57.813112900 pc no 40 0 TCP 1883\ →\ 50688\ [ACK]\ Seq=19\ Ack=699\ Win=64838\ Len=0
+41 98.677162600 no pc 44 0 TCP 50689\ →\ 1883\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+42 98.677258900 pc no 44 0 TCP 1883\ →\ 50689\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+43 98.684829700 no pc 40 0 TCP 50689\ →\ 1883\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+44 98.687759700 no pc 66 26 MQTT Connect\ Command
+45 98.687846600 pc no 44 4 MQTT Connect\ Ack
+46 98.691617400 no pc 70 30 MQTT Subscribe\ Request\ (id=43714)\ [econode/1019/config/set]
+47 98.691688200 pc no 45 5 MQTT Subscribe\ Ack\ (id=43714)
+48 98.703618400 no pc 203 163 MQTT Publish\ Message\ [econode/1019/config/status]
+49 98.749083600 pc no 40 0 TCP 1883\ →\ 50689\ [ACK]\ Seq=10\ Ack=220\ Win=65316\ Len=0
+50 98.771748300 no pc 277 237 MQTT Publish\ Message\ (id=45841)\ [econode/1019/telemetry]
+51 98.771851000 pc no 44 4 MQTT Publish\ Ack\ (id=45841)
+52 98.921413400 no pc 40 0 TCP 50689\ →\ 1883\ [ACK]\ Seq=457\ Ack=14\ Win=5747\ Len=0
+53 101.227293800 no pc 42 2 MQTT Disconnect\ Req
+54 101.227362100 pc no 40 0 TCP 1883\ →\ 50689\ [FIN,\ ACK]\ Seq=14\ Ack=459\ Win=65077\ Len=0
+55 101.241144700 no pc 40 0 TCP 50689\ →\ 1883\ [ACK]\ Seq=459\ Ack=15\ Win=5746\ Len=0
+56 101.242136000 no pc 40 0 TCP 50689\ →\ 1883\ [FIN,\ ACK]\ Seq=459\ Ack=15\ Win=5746\ Len=0
+57 101.242158300 pc no 40 0 TCP 1883\ →\ 50689\ [ACK]\ Seq=15\ Ack=460\ Win=65077\ Len=0
+67 160.312762100 no pc 44 0 TCP 50690\ →\ 1883\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+68 160.312846900 pc no 44 0 TCP 1883\ →\ 50690\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+69 160.315944500 no pc 40 0 TCP 50690\ →\ 1883\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+70 160.316549700 no pc 66 26 MQTT Connect\ Command
+71 160.316629600 pc no 44 4 MQTT Connect\ Ack
+72 160.320409700 no pc 70 30 MQTT Subscribe\ Request\ (id=53860)\ [econode/1019/config/set]
+73 160.320486600 pc no 45 5 MQTT Subscribe\ Ack\ (id=53860)
+74 160.323205200 no pc 203 163 MQTT Publish\ Message\ [econode/1019/config/status]
+75 160.370910300 pc no 40 0 TCP 1883\ →\ 50690\ [ACK]\ Seq=10\ Ack=220\ Win=65316\ Len=0
+76 160.418158400 no pc 278 238 MQTT Publish\ Message\ (id=12990)\ [econode/1019/telemetry]
+77 160.418332900 pc no 44 4 MQTT Publish\ Ack\ (id=12990)
+78 160.452595900 no pc 40 0 TCP 50690\ →\ 1883\ [ACK]\ Seq=458\ Ack=14\ Win=5747\ Len=0
+86 218.590862900 no pc 44 0 TCP 50691\ →\ 1883\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+87 218.590967100 pc no 44 0 TCP 1883\ →\ 50691\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+88 218.593937800 no pc 40 0 TCP 50691\ →\ 1883\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+89 218.594566900 no pc 66 26 MQTT Connect\ Command
+90 218.594630900 pc no 40 0 TCP 1883\ →\ 50690\ [FIN,\ ACK]\ Seq=14\ Ack=458\ Win=65078\ Len=0
+91 218.594668900 pc no 44 4 MQTT Connect\ Ack
+92 218.596241300 no pc 40 0 TCP 50690\ →\ 1883\ [RST,\ ACK]\ Seq=458\ Ack=15\ Win=32790\ Len=0
+93 218.598854300 no pc 70 30 MQTT Subscribe\ Request\ (id=25381)\ [econode/1019/config/set]
+94 218.598921000 pc no 45 5 MQTT Subscribe\ Ack\ (id=25381)
+95 218.601547200 no pc 203 163 MQTT Publish\ Message\ [econode/1019/config/status]
+96 218.652369800 pc no 40 0 TCP 1883\ →\ 50691\ [ACK]\ Seq=10\ Ack=220\ Win=65316\ Len=0
+97 218.697522400 no pc 278 238 MQTT Publish\ Message\ (id=45248)\ [econode/1019/telemetry]
+98 218.697657700 pc no 44 4 MQTT Publish\ Ack\ (id=45248)
+99 218.792225500 no pc 40 0 TCP 50691\ →\ 1883\ [ACK]\ Seq=458\ Ack=14\ Win=5747\ Len=0
+111 280.238106600 no pc 44 0 TCP 50692\ →\ 1883\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+112 280.238189300 pc no 44 0 TCP 1883\ →\ 50692\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+113 280.246383000 no pc 40 0 TCP 50692\ →\ 1883\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+114 280.247982300 no pc 66 26 MQTT Connect\ Command
+115 280.248084100 pc no 40 0 TCP 1883\ →\ 50691\ [FIN,\ ACK]\ Seq=14\ Ack=458\ Win=65078\ Len=0
+116 280.248136300 pc no 44 4 MQTT Connect\ Ack
+117 280.323336700 no pc 70 30 MQTT Subscribe\ Request\ (id=52485)\ [econode/1019/config/set]
+118 280.323423400 pc no 45 5 MQTT Subscribe\ Ack\ (id=52485)
+119 280.323504200 no pc 40 0 TCP 50691\ →\ 1883\ [RST,\ ACK]\ Seq=458\ Ack=15\ Win=32790\ Len=0
+120 280.327271600 no pc 441 401 MQTT Publish\ Message\ [econode/1019/config/status],\ Publish\ Message\ (id=10804)\ [econode/1019/telemetry]
+121 280.327487000 pc no 44 4 MQTT Publish\ Ack\ (id=10804)
+122 280.522099900 no pc 40 0 TCP 50692\ →\ 1883\ [ACK]\ Seq=458\ Ack=14\ Win=5747\ Len=0
+123 282.782021900 no pc 42 2 MQTT Disconnect\ Req
+124 282.782122100 pc no 40 0 TCP 1883\ →\ 50692\ [FIN,\ ACK]\ Seq=14\ Ack=460\ Win=65076\ Len=0
+125 282.784718400 no pc 40 0 TCP 50692\ →\ 1883\ [ACK]\ Seq=460\ Ack=15\ Win=5746\ Len=0
+126 282.786380300 no pc 40 0 TCP 50692\ →\ 1883\ [FIN,\ ACK]\ Seq=460\ Ack=15\ Win=5746\ Len=0
+127 282.786403500 pc no 40 0 TCP 1883\ →\ 50692\ [ACK]\ Seq=15\ Ack=461\ Win=65076\ Len=0

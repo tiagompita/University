@@ -1,0 +1,25 @@
+{
+  "media_mA": 13.677915324920454,
+  "potencia_media_mW": 68.38957662460227,
+  "minimo_mA": 7.79858251953125,
+  "maximo_mA": 366.04059375,
+  "tensao_V": 5.0,
+  "amostras_100khz": 42000383,
+  "duracao_s": 420.00383,
+  "estabilizacao_s": 60,
+  "inicio_unix": 1796780232.8336184,
+  "inicio_local": "2026-12-09 01:37:12",
+  "chegadas_mqtt": 7,
+  "meta": {
+    "firmware": "cfbdb0c + sdkconfig.knobs (build ~/janelas-wt-knobs)",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "a meio (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "parametros_desta_iteracao": "{\"fastch\":0,\"bright_ms\":500}",
+    "estado_acumulado": "win=1 fastip=1 led_ms=500 bright_ms=500",
+    "descricao": "reverte o fastch; tarefa do brilho e do BOOT de 500 em 500 ms (era 100)"
+  }
+}

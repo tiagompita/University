@@ -1,0 +1,34 @@
+132 INFO MAIN: cartao montado
+160 INFO MAIN: arranque 8743: reset POWERON, cartao ESP_OK, config lido
+130 INFO MAIN: cartao montado
+160 INFO MAIN: arranque 8744: reset POWERON, cartao ESP_OK, config lido
+20569 INFO CONFIG: alteracao de rede em teste durante 60 s
+20959 INFO CONFIG: alteracao de rede confirmada e gravada
+377699 INFO CONFIG: alteracao de rede em teste durante 60 s
+377786 INFO CONFIG: alteracao de rede confirmada e gravada
+124 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8745: reset POWERON, cartao ESP_OK, config lido
+123 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8746: reset POWERON, cartao ESP_OK, config lido
+126 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8747: reset POWERON, cartao ESP_OK, config lido
+126 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8748: reset POWERON, cartao ESP_OK, config lido
+123 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8749: reset POWERON, cartao ESP_OK, config lido
+123 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8750: reset POWERON, cartao ESP_OK, config lido
+123 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8751: reset POWERON, cartao ESP_OK, config lido
+124 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8752: reset POWERON, cartao ESP_OK, config lido
+123 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8753: reset POWERON, cartao ESP_OK, config lido
+237798 INFO CONFIG: alteracao de rede em teste durante 60 s
+237940 INFO CONFIG: alteracao de rede confirmada e gravada
+299673 INFO CONFIG: alteracao de rede em teste durante 60 s
+299774 INFO CONFIG: alteracao de rede confirmada e gravada
+124 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8754: reset POWERON, cartao ESP_OK, config lido
+126 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8755: reset POWERON, cartao ESP_OK, config lido

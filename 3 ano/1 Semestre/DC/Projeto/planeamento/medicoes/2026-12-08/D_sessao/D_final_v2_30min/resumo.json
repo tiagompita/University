@@ -1,0 +1,24 @@
+{
+  "media_mA": 84.04710847585524,
+  "potencia_media_mW": 420.2355423792762,
+  "minimo_mA": 42.12366796875,
+  "maximo_mA": 416.0680625,
+  "tensao_V": 5.0,
+  "amostras_100khz": 180000767,
+  "duracao_s": 1800.00767,
+  "estabilizacao_s": 120,
+  "inicio_unix": 1796754287.072605,
+  "inicio_local": "2026-12-08 18:24:47",
+  "chegadas_mqtt": 30,
+  "meta": {
+    "firmware": "2967a8d (ECONODE_POWER_SAVE=n, o que esta no repo)",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "arranque": "com o potenciometro a meio, rodado para o maximo antes do aquecimento",
+    "nota": "a referencia v1 (82,41 mA) foi medida sem condensador"
+  }
+}

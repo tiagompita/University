@@ -1,0 +1,25 @@
+{
+  "media_mA": 13.273151125254902,
+  "potencia_media_mW": 66.3657556262745,
+  "minimo_mA": 7.5823818359375,
+  "maximo_mA": 369.20575,
+  "tensao_V": 5.0,
+  "amostras_100khz": 42000383,
+  "duracao_s": 420.00383,
+  "estabilizacao_s": 60,
+  "inicio_unix": 1796781231.4625714,
+  "inicio_local": "2026-12-09 01:53:51",
+  "chegadas_mqtt": 7,
+  "meta": {
+    "firmware": "cfbdb0c + sdkconfig.knobs (build ~/janelas-wt-knobs)",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "a meio (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "parametros_desta_iteracao": "{\"listen_ms\":1000}",
+    "estado_acumulado": "win=1 fastip=1 led_ms=500 bright_ms=500 listen_ms=1000",
+    "descricao": "escuta de 1 s depois do ultimo envio (era 2 s)"
+  }
+}

@@ -1,0 +1,10 @@
+02:51:14.890 GET Observe=0 coap://192.168.1.68:5683/config token=186c4489
+02:51:15.188 ACK 2.05 mid=62537 observe=2 seq=None
+02:51:36.539 GET Observe=0 coap://192.168.1.68:5683/config token=abd5c0e4
+02:51:36.899 ACK 2.05 mid=63788 observe=2 seq=None result=ok counter=0 uri=coap://192.168.1.207:5683
+03:41:36.560 sai sem cancelar o registo
+03:41:36.560 FIM: 1 mensagens
+03:41:44.517 GET Observe=0 coap://192.168.1.68:5683/config token=35f75eec
+03:41:44.636 ACK 2.05 mid=27764 observe=2 seq=None result=ok counter=0 uri=coap://192.168.1.207:5683
+07:41:45.040 sai sem cancelar o registo
+07:41:45.040 FIM: 1 mensagens

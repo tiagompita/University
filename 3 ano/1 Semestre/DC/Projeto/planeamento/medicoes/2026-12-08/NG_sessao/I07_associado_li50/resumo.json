@@ -1,0 +1,25 @@
+{
+  "media_mA": 24.11947194861516,
+  "potencia_media_mW": 120.59735974307581,
+  "minimo_mA": 7.7331513671875,
+  "maximo_mA": 306.19140625,
+  "tensao_V": 5.0,
+  "amostras_100khz": 42000384,
+  "duracao_s": 420.00384,
+  "estabilizacao_s": 60,
+  "inicio_unix": 1796786389.1116865,
+  "inicio_local": "2026-12-09 03:19:49",
+  "chegadas_mqtt": 7,
+  "meta": {
+    "firmware": "f3222b5 + sdkconfig.knobs",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "a meio (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "parametros_desta_iteracao": "{\"win\":0}",
+    "estado_acumulado": "win=0 li=50 fastip=1",
+    "descricao": "sem janela: no sempre associado ao AP, listen_interval 50 (~5 s), modem sleep maximo"
+  }
+}

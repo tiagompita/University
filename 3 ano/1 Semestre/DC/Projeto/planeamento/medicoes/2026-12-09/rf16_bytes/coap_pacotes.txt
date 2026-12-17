@@ -1,0 +1,12 @@
+10 25.686484600 no pc 275 255 CoAP/JSON CON,\ MID:46162,\ POST,\ TKN:1f\ 0f\ 7f\ 17\ ee\ 0b\ 13\ 0b,\ /econode/1019/telemetry,\ JSON\ (application/json)
+11 25.686788900 pc no 40 20 CoAP ACK,\ MID:46162,\ 2.04\ Changed,\ TKN:1f\ 0f\ 7f\ 17\ ee\ 0b\ 13\ 0b,\ /econode/1019/telemetry
+23 85.692648000 no pc 275 255 CoAP/JSON CON,\ MID:46163,\ POST,\ TKN:00\ 57\ ed\ 2c\ 68\ 4e\ 6f\ 6b,\ /econode/1019/telemetry,\ JSON\ (application/json)
+24 85.693168400 pc no 40 20 CoAP ACK,\ MID:46163,\ 2.04\ Changed,\ TKN:00\ 57\ ed\ 2c\ 68\ 4e\ 6f\ 6b,\ /econode/1019/telemetry
+38 145.698876400 no pc 275 255 CoAP/JSON CON,\ MID:46164,\ POST,\ TKN:f9\ 5b\ 25\ 0c\ b6\ 00\ b4\ 71,\ /econode/1019/telemetry,\ JSON\ (application/json)
+39 145.699087000 pc no 40 20 CoAP ACK,\ MID:46164,\ 2.04\ Changed,\ TKN:f9\ 5b\ 25\ 0c\ b6\ 00\ b4\ 71,\ /econode/1019/telemetry
+51 205.705117000 no pc 275 255 CoAP/JSON CON,\ MID:46165,\ POST,\ TKN:4c\ 43\ 92\ f9\ 32\ e2\ 66\ c0,\ /econode/1019/telemetry,\ JSON\ (application/json)
+52 205.705373900 pc no 40 20 CoAP ACK,\ MID:46165,\ 2.04\ Changed,\ TKN:4c\ 43\ 92\ f9\ 32\ e2\ 66\ c0,\ /econode/1019/telemetry
+66 265.634355800 no pc 275 255 CoAP/JSON CON,\ MID:46166,\ POST,\ TKN:4a\ 57\ 62\ a7\ 28\ 93\ 52\ 8b,\ /econode/1019/telemetry,\ JSON\ (application/json)
+67 265.634582300 pc no 40 20 CoAP ACK,\ MID:46166,\ 2.04\ Changed,\ TKN:4a\ 57\ 62\ a7\ 28\ 93\ 52\ 8b,\ /econode/1019/telemetry
+96 325.624547000 no pc 274 254 CoAP/JSON CON,\ MID:46167,\ POST,\ TKN:2c\ e7\ 28\ 07\ b4\ fb\ 1e\ f9,\ /econode/1019/telemetry,\ JSON\ (application/json)
+97 325.624781000 pc no 40 20 CoAP ACK,\ MID:46167,\ 2.04\ Changed,\ TKN:2c\ e7\ 28\ 07\ b4\ fb\ 1e\ f9,\ /econode/1019/telemetry

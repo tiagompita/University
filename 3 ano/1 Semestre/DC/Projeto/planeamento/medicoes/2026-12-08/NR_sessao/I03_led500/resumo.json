@@ -1,0 +1,25 @@
+{
+  "media_mA": 14.909136666670152,
+  "potencia_media_mW": 74.54568333335077,
+  "minimo_mA": 7.5537587890625,
+  "maximo_mA": 369.20575,
+  "tensao_V": 5.0,
+  "amostras_100khz": 42000383,
+  "duracao_s": 420.00383,
+  "estabilizacao_s": 60,
+  "inicio_unix": 1796775557.2559423,
+  "inicio_local": "2026-12-09 00:19:17",
+  "chegadas_mqtt": 7,
+  "meta": {
+    "firmware": "cfbdb0c + sdkconfig.knobs (build ~/janelas-wt-knobs)",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "a meio (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "parametros_desta_iteracao": "{\"led_ms\":500}",
+    "estado_acumulado": "win=1 fastip=1 led_ms=500",
+    "descricao": "tarefa do LED de 500 em 500 ms (era 50)"
+  }
+}

@@ -1,0 +1,649 @@
+ESP-ROM:esp32c6-20220919
+Build:Sep 19 2022
+rst:0x1 (POWERON),boot:0x6d (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:2
+load:0x40875730,len:0x1648
+load:0x4086b910,len:0xdbc
+load:0x4086e610,len:0x31f0
+entry 0x4086b91a
+I (23) boot: ESP-IDF v6.1 2nd stage bootloader
+I (24) boot: compile time Dec  8 2026 22:33:16
+I (24) boot: chip revision: v0.2
+I (24) boot: efuse block revision: v0.3
+I (27) boot.esp32c6: SPI Speed      : 80MHz
+I (31) boot.esp32c6: SPI Mode       : DIO
+I (35) boot.esp32c6: SPI Flash Size : 8MB
+I (38) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (45) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00300000
+I (71) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42160020 size=3ce6ch (249452) map
+I (130) esp_image: segment 1: paddr=0004ce94 vaddr=40800000 size=03184h ( 12676) load
+I (133) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=158efch (1412860) map
+I (403) esp_image: segment 3: paddr=001a8f24 vaddr=40803184 size=23230h (143920) load
+I (434) esp_image: segment 4: paddr=001cc15c vaddr=408263c0 size=04e3ch ( 20028) load
+I (439) esp_image: segment 5: paddr=001d0fa0 vaddr=50000000 size=00054h (    84) load
+I (440) esp_image: segment 6: paddr=001d0ffc vaddr=50000058 size=00024h (    36) load
+I (455) boot: Loaded app from partition at offset 0x10000
+I (455) boot: Disabling RNG early entropy source...
+I (467) cpu_start: Unicore app
+I (476) cpu_start: GPIO 17 and 16 are used as console UART I/O pins
+I (476) cpu_start: Pro cpu start user code
+I (476) cpu_start: cpu freq: 160000000 Hz
+I (478) app_init: Application information:
+I (482) app_init: Project name:     econode
+I (486) app_init: App version:      rnf8-ref-163-g890b7aa-dirty
+I (491) app_init: Compile time:     Dec  8 2026 22:33:04
+I (496) app_init: ELF file SHA256:  28e59dc34...
+I (501) app_init: ESP-IDF:          v6.1
+I (504) efuse_init: Min chip rev:     v0.0
+I (508) efuse_init: Max chip rev:     v0.99 
+I (512) efuse_init: Chip rev:         v0.2
+I (516) heap_init: Initializing. RAM available for dynamic allocation:
+I (522) heap_init: At 408358D0 len 00046D40 (283 KiB): RAM
+I (527) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM
+I (532) heap_init: At 5000007C len 00003F6C (15 KiB): RTCRAM
+I (539) spi_flash: detected chip: generic
+I (542) spi_flash: flash io: dio
+I (545) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (551) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (569) coexist: coex firmware version: a830d28
+I (569) coexist: coexist rom version 5b8dcfa
+I (570) main_task: Started on CPU0
+I (580) main_task: Calling app_main()
+W (580) MAIN: reset: POWERON
+I (600) sdspi_transaction: cmd=52, R1 response: command not supported
+I (640) sdspi_transaction: cmd=5, R1 response: command not supported
+I (660) SD_CARD: cartao montado em /sdcard
+I (660) SD_OPLOG: iniciado
+I (690) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)
+W (690) MAIN: arranque 8759: reset POWERON, cartao ESP_OK, config lido
+I (690) pm: Frequency switching config: CPU_MAX: 160, APB_MAX: 80, APB_MIN: 40, Light sleep: ENABLED
+I (700) pp: pp rom version: 5b8dcfa
+I (700) net80211: net80211 rom version: 5b8dcfa
+I (710) wifi:wifi driver task: 40841dfc, prio:23, stack:6656, core=0
+I (720) wifi:wifi firmware version: e12a754
+I (720) wifi:wifi certification version: v7.0
+I (720) wifi:config NVS flash: enabled
+I (720) wifi:config nano formatting: disabled
+I (720) wifi:mac_version:HAL_MAC_ESP32AX_761,ut_version:N, band mode:0x1
+I (730) wifi:Init data frame dynamic rx buffer num: 32
+I (740) wifi:Init static rx mgmt buffer num: 5
+I (740) wifi:Init management short buffer num: 32
+I (740) wifi:Init dynamic tx buffer num: 32
+I (750) wifi:Init static tx FG buffer num: 2
+I (750) wifi:Init static rx buffer size: 1700 (rxctrl:92, csi:512)
+I (760) wifi:Init static rx buffer num: 10
+I (760) wifi:Init dynamic rx buffer num: 32
+I (770) sleep_clock: Modem Power, Clock and Reset sleep retention initialization
+I (770) SD_DATALOG: fila: 0 por entregar, cursor no byte 549691
+I (790) wifi_init: rx ba win: 6
+I (790) wifi_init: accept mbox: 6
+I (790) wifi_init: tcpip mbox: 32
+I (790) wifi_init: udp mbox: 6
+I (790) wifi_init: tcp mbox: 6
+I (790) wifi_init: tcp tx win: 5760
+I (800) wifi_init: tcp rx win: 5760
+I (800) wifi_init: tcp mss: 1440
+I (800) wifi_init: WiFi IRAM OP enabled
+I (810) wifi_init: WiFi RX IRAM OP enabled
+I (810) wifi_init: WiFi SLP IRAM OP enabled
+I (810) wifi:Set ps type: 2, coexist: 0
+
+I (820) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00
+I (880) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (880) wifi:mode : sta (10:51:db:01:e6:c4)
+I (880) wifi:enable tsf
+I (890) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=1)
+I (890) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)
+I (900) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 3 clientes
+I (940) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (950) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (950) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (950) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (960) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (970) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (980) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (980) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (990) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (1000) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (1010) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (1020) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (1030) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (1030) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (1040) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (1050) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (1060) wifi:state: init -> auth (0xb0)
+I (1070) SENSOR_LOG: seq comeca em 85800
+I (1070) BLE_INIT: Using main XTAL as clock source, chip ver: 2
+I (1070) BLE_INIT: ble controller commit:[a651979]
+W (1080) BLE_INIT: BLE modem sleep is enabled
+I (1080) BLE_INIT: Modem BLE MAC retention initialization
+W (1080) BLE_INIT: Enable light sleep, the wake up source is BLE timer
+I (1090) wifi:state: auth -> assoc (0x0)
+I (1090) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6
+I (1100) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04
+I (1110) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+I (1120) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (1120) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (1130) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (1130) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (1140) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (1150) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (1150) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (1160) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (1170) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (1180) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (1190) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (1190) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (1210) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (1210) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (1220) wifi:state: assoc -> run (0x10)
+I (1220) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (1230) wifi:(trc)phytype:CBW20-SGI, snr:34, maxRate:172, highestRateIdx:0
+W (1240) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (1250) wifi:(trc)band:2G, rate(L-MCS7, rateIdx:1), ampdu(rate:L-MCS7, schedIdx(1, stop:8)), snr:34, ampduState:wait operational
+I (1260) wifi:ifidx:0, rssi:-62, nf:-96, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (1270) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (1280) NimBLE: GAP procedure initiated: stop advertising.
+
+I (1280) NimBLE: GAP procedure initiated: stop advertising.
+
+I (1290) NimBLE: GAP procedure initiated: advertise; 
+I (1290) NimBLE: disc_mode=2
+I (1290) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=1600 adv_itvl_max=1600
+I (1300) NimBLE: 
+
+I (1310) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'
+I (1310) main_task: Returned from app_main()
+I (2170) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (2170) wifi:connected with Vodafone-Casa 2GHz, aid = 1, channel 6, BW20, bssid = 94:a4:f9:43:03:9c
+I (2180) wifi:security: WPA2-PSK, phy: ax, rssi: -62, cipher(pairwise:0x3, group:0x3), pmf:0
+I (2190) wifi:pm start, type: 2, twt_start:0
+
+I (2190) wifi:pm start, type:2, aid:0x1, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (2200) wifi:dp: 1, bi: 102400, li: 10, scale listen interval from 1024000 us to 1024000 us
+I (2210) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (2220) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:1, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (2230) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:2, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (2240) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:3, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (2250) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (2260) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (2270) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (2280) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+W (4340) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (5450) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (5450) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (5450) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (5460) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (5470) TELEMETRY: Ligado ao broker MQTT/WS
+I (5680) TELEMETRY: Amostra seq=85800 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (22920) wifi:state: run -> init (0x0)
+I (22930) wifi:teardown, set twt_inactive_time_secs:6, sp_count:0
+I (22930) wifi:pm stop, total sleep time: 16676025 us / 21262387 us
+
+I (22930) wifi:<ba-del>idx:1, tid:0
+I (22930) wifi:<ba-del>idx:0, tid:7
+I (22970) wifi:flush txq
+I (22970) wifi:stop sw txq
+I (22970) wifi:lmac stop hw txq
+I (22970) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 22400 ms aberta
+I (61160) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (61160) wifi:mode : sta (10:51:db:01:e6:c4)
+I (61160) wifi:enable tsf
+I (61220) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (61230) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (61240) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (61240) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (61240) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (61250) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (61260) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (61270) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (61280) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (61280) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (61300) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (61300) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (61310) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (61320) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (61330) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (61330) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (61340) wifi:state: init -> auth (0xb0)
+I (61370) wifi:state: auth -> assoc (0x0)
+I (61390) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (61390) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (61400) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (61400) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (61410) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (61420) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (61420) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (61430) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (61440) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (61450) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (61460) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (61460) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (61480) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (61480) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (61490) wifi:state: assoc -> run (0x10)
+I (61490) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (61500) wifi:(trc)phytype:CBW20-SGI, snr:26, maxRate:172, highestRateIdx:0
+W (61510) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (61520) wifi:(trc)band:2G, rate(L-MCS4, rateIdx:4), ampdu(rate:L-MCS4, schedIdx(4, stop:8)), snr:26, ampduState:wait operational
+I (61530) wifi:ifidx:0, rssi:-66, nf:-92, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (61540) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (61580) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (61580) wifi:connected with Vodafone-Casa 2GHz, aid = 1, channel 6, BW20, bssid = 94:a4:f9:43:03:9c
+I (61590) wifi:security: WPA2-PSK, phy: ax, rssi: -66, cipher(pairwise:0x3, group:0x3), pmf:0
+I (61600) wifi:pm start, type: 2, twt_start:0
+
+I (61600) wifi:pm start, type:2, aid:0x1, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (61610) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (61620) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:4, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (61630) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:5, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (61640) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:6, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (61660) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (61660) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (61670) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (61680) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+W (63950) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (65130) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (65130) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (65130) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (65220) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+I (65230) TELEMETRY: Ligado ao broker MQTT/WS
+I (65420) TELEMETRY: Amostra seq=85801 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (71630) wifi:state: run -> init (0x0)
+I (71640) wifi:teardown, set twt_inactive_time_secs:6, sp_count:0
+I (71640) wifi:pm stop, total sleep time: 7755919 us / 10440778 us
+
+I (71640) wifi:<ba-del>idx:1, tid:0
+I (71640) wifi:<ba-del>idx:0, tid:7
+I (71650) wifi:flush txq
+I (71650) wifi:stop sw txq
+I (71650) wifi:lmac stop hw txq
+I (71650) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 10490 ms aberta
+I (81160) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (81160) wifi:mode : sta (10:51:db:01:e6:c4)
+I (81160) wifi:enable tsf
+I (81220) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (81230) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (81230) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (81240) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (81240) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (81250) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (81260) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (81270) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (81280) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (81280) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (81300) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (81300) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (81310) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (81320) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (81330) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (81330) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (81340) wifi:state: init -> auth (0xb0)
+I (81350) wifi:state: auth -> assoc (0x0)
+I (81370) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (81370) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (81380) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (81380) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (81390) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (81400) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (81400) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (81410) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (81420) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (81430) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (81430) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (81440) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (81450) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (81460) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (81470) wifi:state: assoc -> run (0x10)
+I (81470) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (81480) wifi:(trc)phytype:CBW20-SGI, snr:25, maxRate:172, highestRateIdx:0
+W (81490) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (81500) wifi:(trc)band:2G, rate(L-MCS4, rateIdx:4), ampdu(rate:L-MCS4, schedIdx(4, stop:8)), snr:25, ampduState:wait operational
+I (81510) wifi:ifidx:0, rssi:-66, nf:-91, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (81520) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (81560) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (81560) wifi:connected with Vodafone-Casa 2GHz, aid = 1, channel 6, BW20, bssid = 94:a4:f9:43:03:9c
+I (81560) wifi:security: WPA2-PSK, phy: ax, rssi: -66, cipher(pairwise:0x3, group:0x3), pmf:0
+I (81570) wifi:pm start, type: 2, twt_start:0
+
+I (81580) wifi:pm start, type:2, aid:0x1, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (81590) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (81600) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:7, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (81610) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:8, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (81620) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:9, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (81630) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (81640) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (81650) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (81730) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+W (83000) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (83000) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (83010) wifi:<ba-del>idx:0, tid:7
+W (83010) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:2, win:64, cur_ssn:2), CONF:0xc0007005
+I (84760) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (84760) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (84760) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (84850) TELEMETRY: Ligado ao broker MQTT/WS
+I (84970) TELEMETRY: Amostra seq=85802 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (92000) wifi:state: run -> init (0x0)
+I (92010) wifi:teardown, set twt_inactive_time_secs:6, sp_count:0
+I (92010) wifi:pm stop, total sleep time: 8305362 us / 10969417 us
+
+I (92010) wifi:<ba-del>idx:1, tid:0
+I (92010) wifi:<ba-del>idx:0, tid:7
+I (92020) wifi:flush txq
+I (92020) wifi:stop sw txq
+I (92020) wifi:lmac stop hw txq
+I (92020) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 10860 ms aberta
+I (101160) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (101160) wifi:mode : sta (10:51:db:01:e6:c4)
+I (101160) wifi:enable tsf
+I (101220) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (101230) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (101230) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (101230) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (101230) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (101240) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (101250) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (101260) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (101270) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (101270) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (101290) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (101300) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (101300) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (101310) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (101320) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (101330) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (101330) wifi:state: init -> auth (0xb0)
+I (101350) wifi:state: auth -> assoc (0x0)
+I (102360) wifi:state: assoc -> init (0x400)
+I (102370) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (102370) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 5000 ms
+I (107370) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (107380) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (107380) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (107380) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (107380) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (107390) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (107400) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (107410) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (107420) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (107420) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (107440) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (107450) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (107450) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (107460) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (107470) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (107480) wifi:state: init -> auth (0xb0)
+I (107510) wifi:state: auth -> assoc (0x0)
+I (107520) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (107520) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (107530) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (107540) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (107540) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (107550) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (107550) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (107560) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (107570) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (107580) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (107590) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (107590) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (107610) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (107620) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (107620) wifi:state: assoc -> run (0x10)
+I (107630) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (107630) wifi:(trc)phytype:CBW20-SGI, snr:26, maxRate:172, highestRateIdx:0
+W (107640) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (107650) wifi:(trc)band:2G, rate(L-MCS4, rateIdx:4), ampdu(rate:L-MCS4, schedIdx(4, stop:8)), snr:26, ampduState:wait operational
+I (107660) wifi:ifidx:0, rssi:-65, nf:-91, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (107670) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (108550) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (108550) wifi:connected with Vodafone-Casa 2GHz, aid = 1, channel 6, BW20, bssid = 94:a4:f9:43:03:9c
+I (108560) wifi:security: WPA2-PSK, phy: ax, rssi: -65, cipher(pairwise:0x3, group:0x3), pmf:0
+I (108570) wifi:pm start, type: 2, twt_start:0
+
+I (108570) wifi:pm start, type:2, aid:0x1, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (108590) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (108590) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:10, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (108610) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:11, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (108620) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:12, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (108630) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (108640) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (108710) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+W (109950) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+W (110650) wifi:<ba-add>idx:1, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (111720) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (111720) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (111720) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (111750) TELEMETRY: Ligado ao broker MQTT/WS
+I (111870) TELEMETRY: Amostra seq=85803 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (118200) wifi:state: run -> init (0x0)
+I (118210) wifi:teardown, set twt_inactive_time_secs:6, sp_count:0
+I (118210) wifi:pm stop, total sleep time: 6056297 us / 10089448 us
+
+I (118210) wifi:<ba-del>idx:0, tid:0
+I (118210) wifi:<ba-del>idx:1, tid:7
+I (118250) wifi:flush txq
+I (118250) wifi:stop sw txq
+I (118250) wifi:lmac stop hw txq
+I (118250) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 17090 ms aberta
+I (121160) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (121170) wifi:mode : sta (10:51:db:01:e6:c4)
+I (121170) wifi:enable tsf
+I (121220) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (121220) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (121220) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (121230) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (121230) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (121240) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (121250) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (121260) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (121270) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (121270) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (121290) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (121300) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (121300) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (121310) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (121320) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (121330) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (121330) wifi:state: init -> auth (0xb0)
+I (121360) wifi:state: auth -> assoc (0x0)
+I (121370) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (121370) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (121380) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (121380) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (121390) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (121400) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (121400) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (121410) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (121420) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (121430) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (121440) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (121440) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (121460) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (121470) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (121470) wifi:state: assoc -> run (0x10)
+I (121480) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (121480) wifi:(trc)phytype:CBW20-SGI, snr:25, maxRate:172, highestRateIdx:0
+W (121490) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (121500) wifi:(trc)band:2G, rate(L-MCS4, rateIdx:4), ampdu(rate:L-MCS4, schedIdx(4, stop:8)), snr:25, ampduState:wait operational
+I (121510) wifi:ifidx:0, rssi:-66, nf:-91, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (121520) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (121550) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (121550) wifi:connected with Vodafone-Casa 2GHz, aid = 1, channel 6, BW20, bssid = 94:a4:f9:43:03:9c
+I (121550) wifi:security: WPA2-PSK, phy: ax, rssi: -66, cipher(pairwise:0x3, group:0x3), pmf:0
+I (121560) wifi:pm start, type: 2, twt_start:0
+
+I (121570) wifi:pm start, type:2, aid:0x1, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (121580) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (121590) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:13, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (121600) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:14, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (121610) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:15, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (121630) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (121630) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (121640) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (121640) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+W (121780) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (122130) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (124850) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (124850) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (124850) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (124870) TELEMETRY: Ligado ao broker MQTT/WS
+I (124980) TELEMETRY: Amostra seq=85804 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (131250) wifi:state: run -> init (0x0)
+I (131260) wifi:teardown, set twt_inactive_time_secs:6, sp_count:0
+I (131260) wifi:pm stop, total sleep time: 6470318 us / 10112186 us
+
+I (131260) wifi:<ba-del>idx:1, tid:0
+I (131260) wifi:<ba-del>idx:0, tid:7
+I (131270) wifi:flush txq
+I (131270) wifi:stop sw txq
+I (131270) wifi:lmac stop hw txq
+I (131270) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 10110 ms aberta
+I (141160) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (141160) wifi:mode : sta (10:51:db:01:e6:c4)
+I (141160) wifi:enable tsf
+I (141220) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (141320) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (141320) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (141320) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (141330) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (141330) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (141340) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (141350) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (141360) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (141370) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (141380) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (141390) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (141390) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (141400) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (141410) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (141420) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (141420) wifi:state: init -> auth (0xb0)
+I (141450) wifi:state: auth -> assoc (0x0)
+I (141460) wifi:(assoc)RESP, Extended Capabilities length:10, operating_mode_notification:0
+I (141460) wifi:(assoc)RESP, Extended Capabilities, MBSSID:0, TWT Responder:0, OBSS Narrow Bandwidth RU In OFDMA Tolerance:0
+I (141470) wifi:Extended Capabilities length:10, operating_mode_notification:1
+I (141480) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (141490) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (141490) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (141500) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (141510) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (141520) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (141520) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (141530) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (141540) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (141550) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (141560) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (141570) wifi:state: assoc -> run (0x10)
+I (141570) wifi:(he)ppe_thresholds_present:1, nominal_packet_padding(rx:0, cfg:2)
+I (141580) wifi:(trc)phytype:CBW20-SGI, snr:25, maxRate:172, highestRateIdx:0
+W (141580) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (141590) wifi:(trc)band:2G, rate(L-MCS4, rateIdx:4), ampdu(rate:L-MCS4, schedIdx(4, stop:8)), snr:25, ampduState:wait operational
+I (141600) wifi:ifidx:0, rssi:-66, nf:-91, phytype(0x3, CBW20-SGI), phymode(0x7, 11ax), max_rate:172, he:1, vht:0, ht:1
+I (141620) wifi:(ht)max.RxAMPDULenExponent:3(65535 bytes), MMSS:0(no restriction)
+I (141660) wifi:(extcap)mbssid:0, enhanced_mbssid_advertise:0, complete_nontxbssid_profiles:0, twt_responder: 1
+I (141660) wifi:connected with Vodafone-Casa 2GHz, aid = 1, channel 6, BW20, bssid = 94:a4:f9:43:03:9c
+I (141670) wifi:security: WPA2-PSK, phy: ax, rssi: -66, cipher(pairwise:0x3, group:0x3), pmf:0
+I (141680) wifi:pm start, type: 2, twt_start:0
+
+I (141680) wifi:pm start, type:2, aid:0x1, trans-BSSID:94:a4:f9:43:03:9c, BSSID[5]:0x9c, mbssid(max-indicator:0, index:0), he:1
+I (141690) wifi:set rx beacon pti, rx_bcn_pti: 10, bcn_timeout: 25000, mt_pti: 10, mt_time: 10000
+I (141700) wifi:[ADDBA]TX addba request, tid:0, dialogtoken:16, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+I (141710) wifi:[ADDBA]TX addba request, tid:7, dialogtoken:17, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x20)
+I (141720) wifi:[ADDBA]TX addba request, tid:5, dialogtoken:18, bufsize:32, A-MSDU:0(not supported), policy:1(IMR), ssn:0(0x0)
+W (141730) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:4, win:64, cur_ssn:4), CONF:0xc0000005
+I (141740) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (141750) wifi:[ADDBA]RX addba response, status:0, tid:0/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (141760) wifi:[ADDBA]RX addba response, status:0, tid:7/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+I (141770) wifi:[ADDBA]RX addba response, status:0, tid:5/tb:1(0xa1), bufsize:32, batimeout:0, txa_wnd:32
+W (143950) wifi:<ba-add>idx:1, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (145030) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (145030) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (145030) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (145120) TELEMETRY: Ligado ao broker MQTT/WS
+I (145250) TELEMETRY: Amostra seq=85805 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (151620) wifi:state: run -> init (0x0)
+I (151630) wifi:teardown, set twt_inactive_time_secs:6, sp_count:0
+I (151630) wifi:pm stop, total sleep time: 5894421 us / 10315407 us
+
+I (151630) wifi:<ba-del>idx:0, tid:0
+I (151630) wifi:<ba-del>idx:1, tid:7
+I (151640) wifi:flush txq
+I (151640) wifi:stop sw txq
+I (151640) wifi:lmac stop hw txq
+I (151640) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 10480 ms aberta
+I (161160) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (161160) wifi:mode : sta (10:51:db:01:e6:c4)
+I (161160) wifi:enable tsf
+I (161220) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (161230) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (161230) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (161230) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (161230) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (161240) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (161250) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (161260) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (161270) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (161270) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (161290) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (161300) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (161300) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (161310) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (161320) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (161330) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (161330) wifi:state: init -> auth (0xb0)
+I (161360) wifi:state: auth -> assoc (0x0)
+I (162360) wifi:state: assoc -> init (0x400)
+I (162370) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (162370) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 5000 ms
+I (167370) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (167370) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (167380) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (167380) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (167380) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (167390) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (167400) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (167410) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (167420) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (167420) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (167440) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (167450) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (167450) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (167460) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (167470) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (167470) wifi:state: init -> auth (0xb0)
+I (168490) wifi:state: auth -> init (0x200)
+I (168500) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (168500) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 5000 ms
+I (173500) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (173510) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (173510) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (173510) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (173510) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (173520) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (173530) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (173540) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (173550) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (173550) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (173570) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (173580) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (173580) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (173590) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (173600) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (173610) wifi:state: init -> auth (0xb0)

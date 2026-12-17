@@ -1,0 +1,15 @@
+17:03:04 plano com 9 passos
+17:03:04 esperar 45 s
+17:03:49 medir B5_handshake_dtls (0 + 70 s)
+17:03:58 coap_set ['telemetry_uri'] -> resposta 2.04 pending
+17:04:26 coap_set ['telemetry_uri'] -> resposta 2.04 pending
+17:04:59 em espera; ultimos 5 s: 63.7 mA; chegadas MQTT: 0
+17:04:59 esperar 5 s
+17:05:05 coap_set ['sample_period_s'] -> resposta 2.04 ok
+17:05:05 medir B4b_coaps_periodo_10s (30 + 150 s)
+17:08:05 em espera; ultimos 5 s: 63.5 mA; chegadas MQTT: 0
+17:08:07 coap_set ['sample_period_s'] -> resposta 2.04 ok
+17:08:08 coap_set ['telemetry_uri'] -> resposta 2.04 pending
+17:08:08 esperar 8 s
+17:08:16 parar: a placa desliga
+17:08:16 plano terminado

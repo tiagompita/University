@@ -1,0 +1,177 @@
+I (7873500) BLE_SERVICE: Cliente BLE ligado (handle=0)
+I (7873990) BLE_SERVICE: Emparelhamento BLE iniciado: passkey apresentada no TFT
+I (7874050) DISPLAY: passkey BLE no ecra
+I (7883910) NimBLE: GAP procedure initiated: stop advertising.
+
+I (7883910) BLE_SERVICE: Ligação BLE cifrada (enc=1, auth=1, bonded=1, key_size=16)
+I (7883980) DISPLAY: passkey BLE retirada do ecra
+I (7888140) BLE_SERVICE: Cliente BLE desligado (motivo=531)
+I (7888140) NimBLE: GAP procedure initiated: advertise; 
+I (7888140) NimBLE: disc_mode=2
+I (7888140) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=1600 adv_itvl_max=1600
+I (7888150) NimBLE: 
+
+I (7892120) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (7892160) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (7892210) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (7892210) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (7892220) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (7892230) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (7892240) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (7892250) TELEMETRY: Ligado ao broker MQTT/WS
+I (7892380) TELEMETRY: Amostra seq=92740 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (7894590) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2530 ms aberta
+I (7948440) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (7948480) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (7948500) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (7948510) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (7948510) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (7948520) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (7948530) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (7948650) TELEMETRY: Ligado ao broker MQTT/WS
+I (7948810) TELEMETRY: Amostra seq=92741 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (7951070) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2690 ms aberta
+I (7965860) BLE_SERVICE: Ligação BLE cifrada (enc=1, auth=1, bonded=1, key_size=16)
+I (7966180) BLE_SERVICE: Cliente BLE ligado (handle=0)
+I (7969250) BLE_SERVICE: Cliente BLE desligado (motivo=531)
+I (7969250) NimBLE: GAP procedure initiated: advertise; 
+I (7969250) NimBLE: disc_mode=2
+I (7969250) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=1600 adv_itvl_max=1600
+I (7969260) NimBLE: 
+
+I (8004720) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8004770) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (8004790) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (8004790) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (8004800) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (8004810) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (8004820) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (8004850) TELEMETRY: Ligado ao broker MQTT/WS
+I (8004990) TELEMETRY: Amostra seq=92742 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (8007220) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2560 ms aberta
+I (8060670) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8060750) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (8060780) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (8060780) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (8060780) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (8060790) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (8060800) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+I (8060820) TELEMETRY: Ligado ao broker MQTT/WS
+I (8060950) TELEMETRY: Amostra seq=92743 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (8063290) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2680 ms aberta
+I (8117400) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8118440) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 500 ms
+I (8118940) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8118970) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (8119010) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (8119010) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (8119010) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (8119030) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (8119040) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (8119050) TELEMETRY: Ligado ao broker MQTT/WS
+I (8119170) TELEMETRY: Amostra seq=92744 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (8121380) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4040 ms aberta
+I (8173340) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8173380) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (8174410) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (8174410) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (8174410) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (8174420) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (8174440) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (8174440) TELEMETRY: Ligado ao broker MQTT/WS
+I (8174580) TELEMETRY: Amostra seq=92745 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (8176810) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3530 ms aberta
+I (8229750) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8229810) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+W (8231990) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (8233020) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (8233020) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (8233020) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (8233720) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (8234640) TELEMETRY: Ligado ao broker MQTT/WS
+I (8234780) TELEMETRY: Amostra seq=92746 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (8237790) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 8100 ms aberta
+I (8285500) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8286540) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (8287040) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8287100) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (8287130) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (8287130) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (8287130) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (8287140) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (8287160) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (8287170) TELEMETRY: Ligado ao broker MQTT/WS
+I (8287310) TELEMETRY: Amostra seq=92747 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (8290310) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 4870 ms aberta
+I (8341740) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8342830) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (8343330) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (8343430) BLE_SERVICE: Ligação BLE cifrada (enc=1, auth=1, bonded=1, key_size=16)
+W (8343580) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (8343620) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (8343620) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (8343620) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (8343640) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (8343900) BLE_SERVICE: Cliente BLE ligado (handle=0)
+I (8344120) BLE_SERVICE: Parâmetro 4 recebido via BLE (25 bytes)
+W (8344120) CONFIG: alteracao de rede em teste durante 60 s
+W (8344680) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:1, win:64, cur_ssn:1), CONF:0xc0000005
+I (8344700) TELEMETRY: Ligado ao broker MQTT/WS
+I (8344710) TELEMETRY: Servidor CoAP do no em coap://<ip>:5683 (/telemetry e /config, observaveis)
+I (8344710) TELEMETRY: Cliente CoAP iniciado: coap://192.168.1.207:5683 (path=/econode/1019/telemetry)
+I (8347370) TELEMETRY: Servidor CoAP respondeu ao ping
+I (8347420) CONFIG: alteracao de rede confirmada e gravada
+I (8347470) TELEMETRY: Amostra seq=92748 confirmada (CoAP ACK, cartao, pendentes=0)
+I (8347550) BLE_SERVICE: Cliente BLE desligado (motivo=531)
+I (8347550) NimBLE: GAP procedure initiated: advertise; 
+I (8347550) NimBLE: disc_mode=2
+I (8347550) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=1600 adv_itvl_max=1600
+I (8347560) NimBLE: 
+
+I (8391490) BLE_SERVICE: Cliente BLE ligado (handle=0)
+I (8391790) BLE_SERVICE: Ligação BLE cifrada (enc=1, auth=1, bonded=1, key_size=16)
+I (8396650) TELEMETRY: Amostra seq=92749 confirmada (CoAP ACK, cartao, pendentes=0)
+I (8405420) BLE_SERVICE: Credencial/segredo (param 2) recebido via BLE [OCULTO POR RNF6']
+I (8415960) BLE_SERVICE: Credencial/segredo (param 3) recebido via BLE [OCULTO POR RNF6']
+W (8415960) CONFIG: alteracao de rede em teste durante 60 s
+I (8416020) WIFI_MGR: Atualização de credenciais detetada: a reiniciar ligação Wi-Fi
+W (8416030) WIFI_MGR: Wi-Fi desligado (motivo=8). Nova tentativa em 50 ms
+I (8416080) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8416120) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+W (8418710) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+I (8419740) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (8419740) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (8424360) BLE_SERVICE: Cliente BLE desligado (motivo=531)
+I (8424360) NimBLE: GAP procedure initiated: advertise; 
+I (8424360) NimBLE: disc_mode=2
+I (8424360) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=1600 adv_itvl_max=1600
+I (8424370) NimBLE: 
+
+W (8452050) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (8452090) TELEMETRY: Amostra seq=92750 confirmada (CoAP ACK, cartao, pendentes=0)
+W (8471210) CONFIG: alteracao de rede sem ligacao em 60 s, revertida
+I (8507080) TELEMETRY: Amostra seq=92751 confirmada (CoAP ACK, cartao, pendentes=0)
+I (8530910) BLE_SERVICE: Ligação BLE cifrada (enc=1, auth=1, bonded=1, key_size=16)
+I (8531180) BLE_SERVICE: Cliente BLE ligado (handle=0)
+I (8531450) BLE_SERVICE: Parâmetro 4 recebido via BLE (25 bytes)
+W (8531450) CONFIG: alteracao de rede em teste durante 60 s
+I (8531460) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+I (8531470) TELEMETRY: Ligado ao broker MQTT/WS
+I (8531520) CONFIG: alteracao de rede confirmada e gravada
+I (8533550) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 191870 ms aberta
+I (8534620) BLE_SERVICE: Cliente BLE desligado (motivo=531)
+I (8534620) NimBLE: GAP procedure initiated: advertise; 
+I (8534620) NimBLE: disc_mode=2
+I (8534620) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=1600 adv_itvl_max=1600
+I (8534630) NimBLE: 
+
+I (8562620) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+W (8562650) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14
+I (8562690) esp_netif_handlers: sta ip: 192.168.1.68, mask: 255.255.255.0, gw: 192.168.1.1
+I (8562690) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 192.168.1.68
+I (8562690) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://192.168.1.207:1883
+W (8562700) wifi:<ba-add>idx:0, ifx:0, tid:7, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0007005
+W (8562710) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x1009c03, TALO:0x43f9a494, (ssn:0, win:64, cur_ssn:0), CONF:0xc0000005
+I (8562720) TELEMETRY: Ligado ao broker MQTT/WS
+I (8562810) TELEMETRY: Amostra seq=92752 confirmada (MQTT PUBACK, cartao, pendentes=0)
+I (8565020) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2460 ms aberta

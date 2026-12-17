@@ -1,0 +1,65 @@
+[
+ {
+  "esperar": 20
+ },
+ {
+  "medir": {
+   "nome": "E1_listen_10",
+   "aquecimento": 60,
+   "duracao": 600,
+   "meta": {
+    "firmware": "2967a8d + sdkconfig.power + patch de teste (listen_interval muda sozinho aos 750 s e aos 1500 s; fora do repo)",
+    "listen_interval": 10,
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND"
+   }
+  }
+ },
+ {
+  "esperar": 80
+ },
+ {
+  "medir": {
+   "nome": "E2_listen_3",
+   "aquecimento": 60,
+   "duracao": 600,
+   "meta": {
+    "firmware": "2967a8d + sdkconfig.power + patch de teste (listen_interval muda sozinho aos 750 s e aos 1500 s; fora do repo)",
+    "listen_interval": 3,
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND"
+   }
+  }
+ },
+ {
+  "esperar": 90
+ },
+ {
+  "medir": {
+   "nome": "E3_listen_20",
+   "aquecimento": 60,
+   "duracao": 600,
+   "meta": {
+    "firmware": "2967a8d + sdkconfig.power + patch de teste (listen_interval muda sozinho aos 750 s e aos 1500 s; fora do repo)",
+    "listen_interval": 20,
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND"
+   }
+  }
+ },
+ {
+  "parar": true
+ }
+]

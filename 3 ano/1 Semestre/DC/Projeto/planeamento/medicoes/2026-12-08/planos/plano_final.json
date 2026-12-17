@@ -1,0 +1,24 @@
+[
+ {
+  "esperar": 40
+ },
+ {
+  "medir": {
+   "nome": "D_final_v2",
+   "aquecimento": 120,
+   "duracao": 1800,
+   "meta": {
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "firmware": "A PREENCHER",
+    "transporte": "mqtt://",
+    "periodo_s": "60"
+   }
+  }
+ },
+ {
+  "parar": true
+ }
+]

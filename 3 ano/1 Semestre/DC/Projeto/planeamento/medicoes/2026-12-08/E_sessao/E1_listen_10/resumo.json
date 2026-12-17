@@ -1,0 +1,23 @@
+{
+  "media_mA": 31.12153376217732,
+  "potencia_media_mW": 155.60766881088662,
+  "minimo_mA": 7.782140625,
+  "maximo_mA": 352.6056875,
+  "tensao_V": 5.0,
+  "amostras_100khz": 60000255,
+  "duracao_s": 600.00255,
+  "estabilizacao_s": 60,
+  "inicio_unix": 1796759668.3407078,
+  "inicio_local": "2026-12-08 19:54:28",
+  "chegadas_mqtt": 10,
+  "meta": {
+    "firmware": "2967a8d + sdkconfig.power + patch de teste (listen_interval muda sozinho aos 750 s e aos 1500 s; fora do repo)",
+    "listen_interval": 10,
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND"
+  }
+}

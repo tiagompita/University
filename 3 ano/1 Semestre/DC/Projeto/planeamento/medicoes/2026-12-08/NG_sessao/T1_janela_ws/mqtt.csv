@@ -1,0 +1,6 @@
+t_s_desde_o_inicio,hora_unix,mensagem
+14.541,1796790468.441,"{""format_version"":2,""sample_version"":1,""seq"":89841,""timestamp_ms"":4263801,""boot_id"":8799,""utc"":""2026-12-09T04:27:48Z"",""temperature_c"":18.2,""humidity_pct"":68.04,""battery_pct"":100,""sensor_status"":0,""pending"":1}"
+77.510,1796790531.413,"{""format_version"":2,""sample_version"":1,""seq"":89842,""timestamp_ms"":4326801,""boot_id"":8799,""utc"":""2026-12-09T04:28:51Z"",""temperature_c"":18.16,""humidity_pct"":68.09,""battery_pct"":100,""sensor_status"":0,""pending"":1}"
+140.588,1796790594.491,"{""format_version"":2,""sample_version"":1,""seq"":89843,""timestamp_ms"":4389880,""boot_id"":8799,""utc"":""2026-12-09T04:29:54Z"",""temperature_c"":18.17,""humidity_pct"":68.24,""battery_pct"":100,""sensor_status"":0,""pending"":1}"
+203.573,1796790657.467,"{""format_version"":2,""sample_version"":1,""seq"":89844,""timestamp_ms"":4452916,""boot_id"":8799,""utc"":""2026-12-09T04:30:57Z"",""temperature_c"":18.16,""humidity_pct"":68.15,""battery_pct"":100,""sensor_status"":0,""pending"":1}"
+266.651,1796790720.554,"{""format_version"":2,""sample_version"":1,""seq"":89845,""timestamp_ms"":4515902,""boot_id"":8799,""utc"":""2026-12-09T04:32:00Z"",""temperature_c"":18.15,""humidity_pct"":68.17,""battery_pct"":100,""sensor_status"":0,""pending"":1}"

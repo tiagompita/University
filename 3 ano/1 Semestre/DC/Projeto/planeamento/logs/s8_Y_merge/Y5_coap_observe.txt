@@ -1,0 +1,5 @@
+10:22:31.111 GET Observe=0 coap://192.168.1.68:5683/telemetry token=2f0a061f
+10:22:31.464 ACK 2.05 mid=1037 observe=2 seq=90818
+10:24:25.845 NON 2.05 mid=60760 observe=4 seq=90820
+10:25:01.160 sai sem cancelar o registo
+10:25:01.160 FIM: 2 mensagens

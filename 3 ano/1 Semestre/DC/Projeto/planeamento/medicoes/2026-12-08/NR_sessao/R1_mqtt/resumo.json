@@ -1,0 +1,23 @@
+{
+  "media_mA": 30.99392829032058,
+  "potencia_media_mW": 154.96964145160288,
+  "minimo_mA": 7.76885400390625,
+  "maximo_mA": 349.4485,
+  "tensao_V": 5.0,
+  "amostras_100khz": 60000256,
+  "duracao_s": 600.00256,
+  "estabilizacao_s": 120,
+  "inicio_unix": 1796770503.0645006,
+  "inicio_local": "2026-12-08 22:55:03",
+  "chegadas_mqtt": 10,
+  "meta": {
+    "firmware": "890b7aa (build de raiz; ECONODE_POWER_SAVE=y)",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "para": "RF16: energia por leitura e corrente de base por transporte"
+  }
+}

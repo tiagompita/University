@@ -1,0 +1,19 @@
+[
+ {
+  "medir": {
+   "nome": "N0_usb_ligado_890b7aa",
+   "aquecimento": 60,
+   "duracao": 420,
+   "meta": {
+    "firmware": "890b7aa (build de raiz)",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (luz apagada pela janela)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN + USB de dados LIGADO ao PC (porta UART), ligado ao WSL e com a serie a ser capturada",
+    "o_que_e": "comparar com a D2 (30,60 mA, USB desligado)"
+   }
+  }
+ }
+]

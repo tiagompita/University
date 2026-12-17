@@ -1,0 +1,25 @@
+{
+  "media_mA": 30.595059326916083,
+  "potencia_media_mW": 152.97529663458042,
+  "minimo_mA": 2.81072314453125,
+  "maximo_mA": 1049.26025,
+  "tensao_V": 5.0,
+  "amostras_100khz": 180000768,
+  "duracao_s": 1800.00768,
+  "estabilizacao_s": 120,
+  "inicio_unix": 1796764910.861312,
+  "inicio_local": "2026-12-08 21:21:50",
+  "chegadas_mqtt": 29,
+  "meta": {
+    "firmware": "890b7aa (ECONODE_POWER_SAVE=y por omissao), binario do build de raiz desse hash",
+    "listen_interval": 10,
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "maximo (a luz apaga pela janela de 30 s)",
+    "ble": "a anunciar de 1 em 1 s",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "arranque": "com o potenciometro a meio, rodado para o maximo durante o aquecimento",
+    "nota": "medicao final do RNF8 para a v2; a referencia v1 (82,41 mA) foi medida sem condensadores"
+  }
+}

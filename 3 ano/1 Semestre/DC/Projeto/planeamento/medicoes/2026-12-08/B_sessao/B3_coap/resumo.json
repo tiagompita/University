@@ -1,0 +1,24 @@
+{
+  "media_mA": 83.67283464814513,
+  "potencia_media_mW": 418.3641732407257,
+  "minimo_mA": 5.200185546875,
+  "maximo_mA": 350.23765625,
+  "tensao_V": 5.0,
+  "amostras_100khz": 60000255,
+  "duracao_s": 600.00255,
+  "estabilizacao_s": 120,
+  "inicio_unix": 1796744084.5364385,
+  "inicio_local": "2026-12-08 15:34:44",
+  "chegadas_mqtt": 0,
+  "meta": {
+    "firmware": "e15293e",
+    "transporte": "coap://",
+    "periodo_s": "60",
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "arranque": "sem reiniciar desde a B1",
+    "chegadas": "ver servidor_coap.txt (hora do PC)"
+  }
+}

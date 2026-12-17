@@ -1,0 +1,12 @@
+19:53:08 plano com 7 passos
+19:53:08 esperar 20 s
+19:53:28 medir E1_listen_10 (60 + 600 s)
+20:04:29 em espera; ultimos 5 s: 28.6 mA; chegadas MQTT: 12
+20:04:29 esperar 80 s
+20:05:49 medir E2_listen_3 (60 + 600 s)
+20:16:52 em espera; ultimos 5 s: 37.5 mA; chegadas MQTT: 23
+20:16:52 esperar 90 s
+20:18:22 medir E3_listen_20 (60 + 600 s)
+20:29:24 em espera; ultimos 5 s: 24.4 mA; chegadas MQTT: 35
+20:29:24 parar: a placa desliga
+20:29:24 plano terminado

@@ -1,0 +1,25 @@
+{
+  "media_mA": 13.67834202655311,
+  "potencia_media_mW": 68.39171013276555,
+  "minimo_mA": 7.4859111328125,
+  "maximo_mA": 388.2285,
+  "tensao_V": 5.0,
+  "amostras_100khz": 180000767,
+  "duracao_s": 1800.00767,
+  "estabilizacao_s": 120,
+  "inicio_unix": 1796783839.9730985,
+  "inicio_local": "2026-12-09 02:37:19",
+  "chegadas_mqtt": 29,
+  "meta": {
+    "firmware": "f3222b5 + sdkconfig.knobs (build de raiz ~/chk-f3222b5/b-knobs); codigo igual ao 9ff70e1, parametros de teste compilados e nos valores da entrega",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "potenciometro": "a meio (luz apagada pela janela de 30 s)",
+    "ble": "a anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND, USB desligado",
+    "parametros_desta_iteracao": "",
+    "estado_acumulado": "valores por omissao: win=1, escuta 2 s, IP reutilizado, li=10, modem sleep maximo, anuncio BLE 1 s, LED 250 ms com a cor parada, brilho 500 ms as escuras",
+    "descricao": "medicao final da fase 2: mqtt, 60 s, janela ligada"
+  }
+}

@@ -1,0 +1,11 @@
+19:02:20.449 START servidor UDP 5683 (pid 30784)
+19:11:45.638 START servidor UDP 5683 (pid 6748)
+19:32:51.965 192.168.1.68:57026 CON 0.00 mid=46159 token= path=/ seq=None  
+19:33:50.955 192.168.1.68:57026 CON 0.02 mid=46160 token=980894e6a947e4ec path=/econode/1019/telemetry seq=92133 fv=2 bat=100 
+19:34:51.005 192.168.1.68:57026 CON 0.02 mid=46161 token=68faaaafa41408d8 path=/econode/1019/telemetry seq=92134 fv=2 bat=100 
+19:35:50.945 192.168.1.68:57026 CON 0.02 mid=46162 token=1f0f7f17ee0b130b path=/econode/1019/telemetry seq=92135 fv=2 bat=100 
+19:36:50.952 192.168.1.68:57026 CON 0.02 mid=46163 token=0057ed2c684e6f6b path=/econode/1019/telemetry seq=92136 fv=2 bat=100 
+19:37:50.958 192.168.1.68:57026 CON 0.02 mid=46164 token=f95b250cb600b471 path=/econode/1019/telemetry seq=92137 fv=2 bat=100 
+19:38:50.964 192.168.1.68:57026 CON 0.02 mid=46165 token=4c4392f932e266c0 path=/econode/1019/telemetry seq=92138 fv=2 bat=100 
+19:39:50.893 192.168.1.68:57026 CON 0.02 mid=46166 token=4a5762a72893528b path=/econode/1019/telemetry seq=92139 fv=2 bat=100 
+19:40:50.884 192.168.1.68:57026 CON 0.02 mid=46167 token=2ce72807b4fb1ef9 path=/econode/1019/telemetry seq=92140 fv=2 bat=100 

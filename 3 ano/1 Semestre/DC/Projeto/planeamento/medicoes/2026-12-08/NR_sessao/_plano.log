@@ -1,0 +1,55 @@
+22:43:59 plano com 2 passos
+22:43:59 esperar 25 s
+22:44:24 medir N1_controlo_cfbdb0c_win0 (60 + 420 s)
+22:52:26 em espera; ultimos 5 s: 31.5 mA; chegadas MQTT: 10
+22:52:26 plano terminado
+22:52:33 plano com 13 passos
+22:52:33 esperar 30 s
+22:53:03 medir R1_mqtt (120 + 600 s)
+23:05:05 em espera; ultimos 5 s: 27.8 mA; chegadas MQTT: 22
+23:05:12 mqtt_set ['telemetry_uri'] -> ecos: pending, ok
+23:05:12 medir R2_ws (120 + 600 s)
+23:17:14 em espera; ultimos 5 s: 28.0 mA; chegadas MQTT: 33
+23:17:20 mqtt_set ['telemetry_uri'] -> ecos: pending
+23:17:20 medir R3_coap (120 + 600 s)
+23:29:23 em espera; ultimos 5 s: 25.1 mA; chegadas MQTT: 34
+23:29:24 coap_set ['telemetry_uri'] -> resposta 2.04 pending
+23:29:24 medir R4_coaps (120 + 600 s)
+23:41:26 em espera; ultimos 5 s: 24.3 mA; chegadas MQTT: 34
+23:41:26 esperar 20 s
+23:41:46 medir R5_handshake_dtls (0 + 70 s)
+23:41:56 coap_set ['telemetry_uri'] -> resposta 2.04 pending
+23:42:23 coap_set ['telemetry_uri'] -> resposta 2.04 pending
+23:42:57 em espera; ultimos 5 s: 28.8 mA; chegadas MQTT: 34
+23:42:57 esperar 5 s
+23:43:02 coap_set ['telemetry_uri'] -> resposta 2.04 pending
+23:43:02 esperar 10 s
+23:43:12 plano terminado
+23:44:18 plano com 1 passos
+23:44:18 medir I01_win (60 + 420 s)
+23:52:20 em espera; ultimos 5 s: 32.4 mA; chegadas MQTT: 42
+23:52:20 plano terminado
+00:00:14 plano com 1 passos
+00:00:14 medir I02_fastip (60 + 420 s)
+00:08:16 em espera; ultimos 5 s: 38.1 mA; chegadas MQTT: 57
+00:08:16 plano terminado
+00:18:26 plano com 1 passos
+00:18:26 medir I03_led500 (60 + 420 s)
+00:26:27 em espera; ultimos 5 s: 11.3 mA; chegadas MQTT: 73
+00:26:27 plano terminado
+00:34:54 plano com 1 passos
+00:34:54 medir D3_final_janelas_30min (120 + 1800 s)
+01:07:02 em espera; ultimos 5 s: 13.1 mA; chegadas MQTT: 110
+01:07:02 plano terminado
+01:19:05 plano com 1 passos
+01:19:05 medir I04_fastch (60 + 420 s)
+01:27:07 em espera; ultimos 5 s: 11.2 mA; chegadas MQTT: 129
+01:27:07 plano terminado
+01:36:31 plano com 1 passos
+01:36:31 medir I05_bright500 (60 + 420 s)
+01:44:34 em espera; ultimos 5 s: 10.4 mA; chegadas MQTT: 145
+01:44:34 plano terminado
+01:53:11 plano com 1 passos
+01:53:11 medir I06_listen1000 (60 + 420 s)
+02:01:13 em espera; ultimos 5 s: 10.6 mA; chegadas MQTT: 161
+02:01:13 plano terminado

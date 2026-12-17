@@ -1,0 +1,4 @@
+t_s_desde_o_inicio,hora_unix,mensagem
+30.064,1796750086.174,"{""format_version"":2,""sample_version"":1,""seq"":83802,""timestamp_ms"":126978,""boot_id"":8739,""utc"":""2026-12-08T17:14:46Z"",""temperature_c"":17.58,""humidity_pct"":67.49,""battery_pct"":100,""sensor_status"":0,""pending"":1}"
+93.252,1796750149.354,"{""format_version"":2,""sample_version"":1,""seq"":83803,""timestamp_ms"":190161,""boot_id"":8739,""utc"":""2026-12-08T17:15:50Z"",""temperature_c"":17.54,""humidity_pct"":67.19,""battery_pct"":100,""sensor_status"":0,""pending"":1}"
+156.642,1796750212.739,"{""format_version"":2,""sample_version"":1,""seq"":83804,""timestamp_ms"":253510,""boot_id"":8739,""utc"":""2026-12-08T17:16:53Z"",""temperature_c"":17.48,""humidity_pct"":66.86,""battery_pct"":100,""sensor_status"":0,""pending"":1}"

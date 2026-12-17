@@ -1,0 +1,49 @@
+[
+ {
+  "esperar": 40
+ },
+ {
+  "medir": {
+   "nome": "C1_power_save_60s",
+   "aquecimento": 60,
+   "duracao": 180,
+   "meta": {
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "firmware": "2967a8d + sdkconfig.power",
+    "transporte": "mqtt://",
+    "periodo_s": "60",
+    "luz_de_fundo": "apaga 30 s depois do arranque (potenciometro no maximo)"
+   }
+  }
+ },
+ {
+  "mqtt_set": {
+   "sample_period_s": 180
+  }
+ },
+ {
+  "medir": {
+   "nome": "C2_power_save_180s",
+   "aquecimento": 30,
+   "duracao": 400,
+   "meta": {
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "firmware": "2967a8d + sdkconfig.power",
+    "transporte": "mqtt://",
+    "periodo_s": "180",
+    "luz_de_fundo": "apagada"
+   }
+  }
+ },
+ {
+  "mqtt_set": {
+   "sample_period_s": 60
+  }
+ }
+]

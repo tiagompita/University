@@ -1,0 +1,14 @@
+17:12:35 plano com 5 passos
+17:12:35 esperar 40 s
+17:13:15 medir C1_power_save_60s (60 + 180 s)
+17:17:16 em espera; ultimos 5 s: 21.4 mA; chegadas MQTT: 5
+17:17:22 mqtt_set ['sample_period_s'] -> ecos: ok
+17:17:22 medir C2_power_save_180s (30 + 400 s)
+17:24:34 em espera; ultimos 5 s: 29.6 mA; chegadas MQTT: 8
+17:24:40 mqtt_set ['sample_period_s'] -> ecos: ok
+17:24:40 plano terminado
+17:27:39 plano com 2 passos
+17:27:39 medir D_experiencia_power_save_30min (30 + 1800 s)
+17:58:15 em espera; ultimos 5 s: 14.0 mA; chegadas MQTT: 38
+17:58:15 parar: a placa desliga
+17:58:15 plano terminado

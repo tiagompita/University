@@ -1,0 +1,2 @@
+15:57:38.969 POST /config: telemetry_uri para coap:// (a sessao DTLS acaba)
+fim do pedido

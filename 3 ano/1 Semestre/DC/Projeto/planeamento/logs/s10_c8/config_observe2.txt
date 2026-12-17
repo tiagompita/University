@@ -1,0 +1,8 @@
+07:41:51.554 GET Observe=0 coap://192.168.1.68:5683/config token=cfcb45c1
+07:41:52.425 ACK 2.05 mid=45650 observe=2 seq=None result=ok counter=0 uri=coap://192.168.1.207:5683
+10:04:27.598 NON 2.05 mid=65159 observe=4 seq=None result=reverted counter=0 uri=coap://192.168.1.207:5683
+10:04:31.079 NON 2.05 mid=65160 observe=5 seq=None result=ok counter=0 uri=coap://192.168.1.207:5683
+10:05:56.907 NON 2.05 mid=65164 observe=6 seq=None result=ok counter=0 uri=coap://192.168.1.207:5683
+10:06:07.123 NON 2.05 mid=65165 observe=7 seq=None result=ok counter=0 uri=coap://192.168.1.207:5683
+10:08:07.057 NON 2.05 mid=65166 observe=8 seq=None result=pending counter=1796897286060 uri=mqtt://192.168.1.207:1883
+10:08:07.060 NON 4.04 mid=65167 observe=- seq=None 

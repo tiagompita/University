@@ -1,0 +1,20 @@
+7 13.563493400 no pc 183 163 DTLS Client\ Hello
+8 13.565218700 pc no 88 68 DTLSv1.0 Hello\ Verify\ Request
+9 13.576358000 no pc 215 195 DTLSv1.0 Client\ Hello
+10 13.577073400 pc no 165 145 DTLSv1.2 Server\ Hello,\ Server\ Key\ Exchange,\ Server\ Hello\ Done
+11 13.760665500 no pc 142 122 DTLSv1.2 Client\ Key\ Exchange,\ Change\ Cipher\ Spec,\ Encrypted\ Handshake\ Message
+12 13.762150200 pc no 310 290 DTLSv1.2 New\ Session\ Ticket,\ Change\ Cipher\ Spec,\ Encrypted\ Handshake\ Message
+18 33.619481100 no pc 312 292 DTLSv1.2 Application\ Data
+19 33.620784000 pc no 100 80 DTLSv1.2 Application\ Data
+29 93.625477000 no pc 312 292 DTLSv1.2 Application\ Data
+30 93.626738900 pc no 77 57 DTLSv1.2 Application\ Data
+44 153.631787700 no pc 311 291 DTLSv1.2 Application\ Data
+45 153.632999300 pc no 77 57 DTLSv1.2 Application\ Data
+59 213.638007700 no pc 312 292 DTLSv1.2 Application\ Data
+60 213.639301900 pc no 77 57 DTLSv1.2 Application\ Data
+76 273.570874100 no pc 312 292 DTLSv1.2 Application\ Data
+77 273.572197800 pc no 77 57 DTLSv1.2 Application\ Data
+89 333.566833400 no pc 312 292 DTLSv1.2 Application\ Data
+90 333.568265900 pc no 77 57 DTLSv1.2 Application\ Data
+112 393.554303300 no pc 312 292 DTLSv1.2 Application\ Data
+115 393.564357300 pc no 77 57 DTLSv1.2 Application\ Data

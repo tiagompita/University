@@ -1,0 +1,23 @@
+{
+  "media_mA": 28.354476184215514,
+  "potencia_media_mW": 141.77238092107757,
+  "minimo_mA": 7.74510107421875,
+  "maximo_mA": 319.531125,
+  "tensao_V": 5.0,
+  "amostras_100khz": 40000511,
+  "duracao_s": 400.00511,
+  "estabilizacao_s": 30,
+  "inicio_unix": 1796750272.7352943,
+  "inicio_local": "2026-12-08 17:17:52",
+  "chegadas_mqtt": 3,
+  "meta": {
+    "potenciometro": "maximo",
+    "ble": "a_anunciar",
+    "cartao": "sim",
+    "montagem": "MN_5V0_com_100uF_no_5V_e_100uF_entre_3V_e_GND",
+    "firmware": "2967a8d + sdkconfig.power",
+    "transporte": "mqtt://",
+    "periodo_s": "180",
+    "luz_de_fundo": "apagada"
+  }
+}

@@ -1,0 +1,22 @@
+oplog do cartao lido a 09/12 de manha (arranques 8798 a 8803); horas do boot_id em medicoes/2026-12-08/noite_mqtt.txt
+8799 03:16:48 | 8800 06:40:48 | 8801 07:29:25 | 8802 07:44:15 | 8803 07:59:02
+
+153 INFO MAIN: arranque 8798: reset BROWNOUT, cartao ESP_OK, config lido
+124 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8799: reset BROWNOUT, cartao ESP_OK, config lido
+4201651 INFO CONFIG: alteracao de rede em teste durante 60 s
+4201899 INFO CONFIG: alteracao de rede confirmada e gravada
+4644006 INFO CONFIG: alteracao de rede em teste durante 60 s
+4644218 INFO CONFIG: alteracao de rede confirmada e gravada
+5464247 INFO CONFIG: alteracao de rede em teste durante 60 s
+5464665 INFO CONFIG: alteracao de rede confirmada e gravada
+6347297 INFO CONFIG: alteracao de rede em teste durante 60 s
+6347384 INFO CONFIG: alteracao de rede confirmada e gravada
+124 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8800: reset BROWNOUT, cartao ESP_OK, config lido
+124 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8801: reset BROWNOUT, cartao ESP_OK, config lido
+124 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8802: reset BROWNOUT, cartao ESP_OK, config lido
+124 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8803: reset BROWNOUT, cartao ESP_OK, config lido

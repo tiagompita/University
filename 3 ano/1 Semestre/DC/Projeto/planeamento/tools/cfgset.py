@@ -51,7 +51,7 @@ def main():
         out.extend(r.stdout.splitlines())
     t = threading.Thread(target=listen); t.start()
     time.sleep(0.7)
-    subprocess.run([MOSQ + r"\mosquitto_pub.exe", "-h", a.host, "-t", a.base + "config/set", "-m", payload], check=True)
+    subprocess.run([MOSQ + r"\mosquitto_pub.exe", "-h", a.host, "-t", a.base + "config/set", "-q", "1", "-m", payload], check=True)
     t0 = time.time()
     t.join()
     for line in out:

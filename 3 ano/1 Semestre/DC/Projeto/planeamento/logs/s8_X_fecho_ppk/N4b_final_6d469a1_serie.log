@@ -1,0 +1,63 @@
+I (301148) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (301148) wifi:mode : sta (10:51:db:01:e6:c4)
+I (301148) wifi:enable tsf
+I (301208) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (301208) wifi:Set ps type: 2, coexist: 1
+
+I (301218) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (301218) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (301218) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (301228) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (301228) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (301238) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (301248) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (301258) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (301268) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (301278) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (301288) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (301288) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (301298) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (301308) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (301318) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (301318) wifi:state: init -> auth (0xb0)
+I (301348) wifi:state: auth -> assoc (0x0)
+I (302348) wifi:state: assoc -> init (0x400)
+I (302358) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (302358) WIFI_MGR: Wi-Fi desligado (motivo=4). Nova tentativa em 500 ms
+I (302358) wifi:flush txq
+I (302358) wifi:stop sw txq
+I (302358) wifi:lmac stop hw txq
+I (302368) TELEMETRY: Janela Wi-Fi fechada (o AP nao respondeu), 1220 ms aberta
+I (361148) wifi:11ax coex: WDEVAX_PTI0(0x55777555), WDEVAX_PTI1(0x00003377).
+
+I (361148) wifi:mode : sta (10:51:db:01:e6:c4)
+I (361148) wifi:enable tsf
+I (361208) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...
+I (361208) wifi:Set ps type: 2, coexist: 1
+
+I (361228) wifi:(he)max.RxAMPDULenExponentExtension:3, max.RxAMPDUpre-EOFpaddingBytes:8388607(0x7fffff)
+I (361228) wifi:(mac)omc_ul_mu_data_disable_rx:1
+I (361228) wifi:(phy)ppe_thresholds_present:1, nominal_packet_padding:0
+I (361238) wifi:(phy)dcm tx(constellation:0, nss:0), dcm rx(constellation:1, nss:0)
+I (361248) wifi:(phy)rx_mcs_map:0xffaa, tx_mcs_map:0xffaa, stbc_tx:0, bfmer(su:1, mu:1), ldpc:1, max_rate:172
+I (361258) wifi:(phy)nsts:4, ru_index_bitmap:0x3(242:1, 484:1, 996:0, 2*996:0)
+I (361258) wifi:(phy)threshold_bits:48, nsts_num:4, ru_num:2, he_cap->len:29, ppe_threshold_len:7(6,11,4)
+I (361268) wifi:(ppe)RU242, NSTS0, PPE16:0, PPE8:7, nominal_packet_padding:2
+I (361278) wifi:(opr)len:7, TWT Required:0, VHT Opr Info Present:0, 6GHz Opr Info Present:0, Co-Hosted BSS:0(max_indicator:0), Basic MCS and NSS:0xfffc
+I (361288) wifi:(opr)len:7, Default PE Duration:4, TXOP RTS Threshold:1023(0 us), ER-SU-Disable:0
+I (361298) wifi:(opr)len:7, BSS Color:41, disabled:0, Partial BSS Color:0
+I (361308) wifi:(spr)len:2, ctrl:0x3, PSR Disallowed:1, Non-SRG OBSS PD SR Disallowed:1
+I (361308) wifi:(spr)len:2, ctrl:0x3, Non-SRG Offset Present:0, SRG Info Present:0
+I (361318) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0
+I (361328) wifi:(connect)dot11_authmode:0x3, pairwise_cipher:0x3, group_cipher:0x3
+I (361338) wifi:state: init -> auth (0xb0)
+I (362348) wifi:state: auth -> init (0x200)
+I (362358) wifi:Coexist: Wi-Fi connect fail, apply reconnect coex policy
+
+W (362358) WIFI_MGR: Wi-Fi desligado (motivo=2). Nova tentativa em 500 ms
+I (362358) wifi:flush txq
+I (362358) wifi:stop sw txq
+I (362358) wifi:lmac stop hw txq
+I (362368) TELEMETRY: Janela Wi-Fi fechada (o AP nao respondeu), 1220 ms aberta

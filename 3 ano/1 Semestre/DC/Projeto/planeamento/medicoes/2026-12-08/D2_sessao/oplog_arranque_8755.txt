@@ -1,0 +1,2 @@
+126 INFO MAIN: cartao montado
+153 INFO MAIN: arranque 8755: reset POWERON, cartao ESP_OK, config lido

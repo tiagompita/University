@@ -1,0 +1,146 @@
+5 0.311941600 no pc 44 0 TCP 50697\ →\ 9001\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+6 0.312039000 pc no 44 0 TCP 9001\ →\ 50697\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+7 0.326288100 no pc 40 0 TCP 50697\ →\ 9001\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+8 0.328330600 no pc 263 223 HTTP GET\ /\ HTTP/1.1\ 
+9 0.328398200 pc no 199 159 HTTP HTTP/1.1\ 101\ Switching\ Protocols\ 
+10 0.331594500 no pc 46 6 TCP 50697\ →\ 9001\ [PSH,\ ACK]\ Seq=224\ Ack=160\ Win=5601\ Len=6
+11 0.382710200 pc no 40 0 TCP 9001\ →\ 50697\ [ACK]\ Seq=160\ Ack=230\ Win=65306\ Len=0
+12 0.408501000 no pc 66 26 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+13 0.408646200 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+14 0.414300300 no pc 46 6 TCP 50697\ →\ 9001\ [PSH,\ ACK]\ Seq=256\ Ack=166\ Win=5595\ Len=6
+15 0.461058700 pc no 40 0 TCP 9001\ →\ 50697\ [ACK]\ Seq=166\ Ack=262\ Win=65274\ Len=0
+16 0.513272600 no pc 485 445 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]WebSocket\ Binary\ [FIN]\ [MASKED]
+17 0.513387200 pc no 47 7 WebSocket WebSocket\ Binary\ [FIN]\ 
+18 0.606789300 no pc 40 0 TCP 50697\ →\ 9001\ [ACK]\ Seq=707\ Ack=173\ Win=5588\ Len=0
+19 0.606807500 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+20 0.819095500 no pc 40 0 TCP 50697\ →\ 9001\ [ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=0
+23 3.064116800 no pc 46 6 TCP 50697\ →\ 9001\ [PSH,\ ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=6
+24 3.114928000 pc no 40 0 TCP 9001\ →\ 50697\ [ACK]\ Seq=179\ Ack=713\ Win=64823\ Len=0
+25 3.173285500 no pc 42 2 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+26 3.173353200 pc no 44 4 WebSocket WebSocket\ Connection\ Close\ [FIN]\ 
+27 3.173372200 pc no 40 0 TCP 9001\ →\ 50697\ [FIN,\ ACK]\ Seq=183\ Ack=715\ Win=64821\ Len=0
+28 3.176107000 no pc 40 0 TCP 50697\ →\ 9001\ [ACK]\ Seq=715\ Ack=184\ Win=5577\ Len=0
+29 3.176676000 no pc 40 0 TCP 50697\ →\ 9001\ [RST,\ ACK]\ Seq=715\ Ack=184\ Win=32790\ Len=0
+30 3.476227500 pc no 40 0 TCP 9001\ →\ 50695\ [RST,\ ACK]\ Seq=1\ Ack=1\ Win=0\ Len=0
+40 60.320907500 no pc 44 0 TCP 50698\ →\ 9001\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+41 60.321010200 pc no 44 0 TCP 9001\ →\ 50698\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+42 60.332236000 no pc 40 0 TCP 50698\ →\ 9001\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+43 60.334288900 no pc 263 223 HTTP GET\ /\ HTTP/1.1\ 
+44 60.334377800 pc no 199 159 HTTP HTTP/1.1\ 101\ Switching\ Protocols\ 
+45 60.337665100 no pc 46 6 TCP 50698\ →\ 9001\ [PSH,\ ACK]\ Seq=224\ Ack=160\ Win=5601\ Len=6
+46 60.387999900 pc no 40 0 TCP 9001\ →\ 50698\ [ACK]\ Seq=160\ Ack=230\ Win=65306\ Len=0
+47 60.414676300 no pc 66 26 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+48 60.414771600 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+49 60.420493700 no pc 46 6 TCP 50698\ →\ 9001\ [PSH,\ ACK]\ Seq=256\ Ack=166\ Win=5595\ Len=6
+50 60.467502500 pc no 40 0 TCP 9001\ →\ 50698\ [ACK]\ Seq=166\ Ack=262\ Win=65274\ Len=0
+51 60.519491200 no pc 485 445 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]WebSocket\ Binary\ [FIN]\ [MASKED]
+52 60.519587500 pc no 47 7 WebSocket WebSocket\ Binary\ [FIN]\ 
+53 60.733112100 pc no 53 13 TCP [TCP\ Retransmission]\ 9001\ →\ 50698\ [PSH,\ ACK]\ Seq=166\ Ack=707\ Win=64829\ Len=13
+54 60.881144100 no pc 40 0 TCP [TCP\ ACKed\ unseen\ segment]\ 50698\ →\ 9001\ [ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=0
+55 63.172697500 no pc 46 6 TCP 50698\ →\ 9001\ [PSH,\ ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=6
+56 63.221573200 pc no 40 0 TCP 9001\ →\ 50698\ [ACK]\ Seq=179\ Ack=713\ Win=64823\ Len=0
+64 120.323434300 no pc 44 0 TCP 50699\ →\ 9001\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+65 120.323537700 pc no 44 0 TCP 9001\ →\ 50699\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+66 120.337385900 no pc 40 0 TCP 50699\ →\ 9001\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+67 120.339467700 no pc 263 223 HTTP GET\ /\ HTTP/1.1\ 
+68 120.339538900 pc no 199 159 HTTP HTTP/1.1\ 101\ Switching\ Protocols\ 
+69 120.342997200 no pc 46 6 TCP 50699\ →\ 9001\ [PSH,\ ACK]\ Seq=224\ Ack=160\ Win=5601\ Len=6
+70 120.395024800 pc no 40 0 TCP 9001\ →\ 50699\ [ACK]\ Seq=160\ Ack=230\ Win=65306\ Len=0
+71 120.421059700 no pc 66 26 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+72 120.421132800 pc no 44 4 WebSocket WebSocket\ Connection\ Close\ [FIN]\ 
+73 120.421152400 pc no 40 0 TCP 9001\ →\ 50698\ [FIN,\ ACK]\ Seq=183\ Ack=713\ Win=64823\ Len=0
+74 120.421183100 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+75 120.423094500 no pc 40 0 TCP 50698\ →\ 9001\ [RST,\ ACK]\ Seq=713\ Ack=183\ Win=32790\ Len=0
+76 120.423951100 no pc 40 0 TCP 50698\ →\ 9001\ [RST,\ ACK]\ Seq=713\ Ack=184\ Win=32790\ Len=0
+77 120.427752900 no pc 46 6 TCP 50699\ →\ 9001\ [PSH,\ ACK]\ Seq=256\ Ack=166\ Win=5595\ Len=6
+78 120.473984100 pc no 40 0 TCP 9001\ →\ 50699\ [ACK]\ Seq=166\ Ack=262\ Win=65274\ Len=0
+79 120.525686800 no pc 485 445 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]WebSocket\ Binary\ [FIN]\ [MASKED]
+80 120.525764400 pc no 47 7 WebSocket WebSocket\ Binary\ [FIN]\ 
+81 120.559639700 no pc 40 0 TCP 50699\ →\ 9001\ [ACK]\ Seq=707\ Ack=173\ Win=5588\ Len=0
+82 120.559657900 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+83 120.784077500 pc no 46 6 TCP [TCP\ Retransmission]\ 9001\ →\ 50699\ [PSH,\ ACK]\ Seq=173\ Ack=707\ Win=64829\ Len=6
+84 121.100093000 pc no 46 6 TCP [TCP\ Retransmission]\ 9001\ →\ 50699\ [PSH,\ ACK]\ Seq=173\ Ack=707\ Win=64829\ Len=6
+85 121.189870700 no pc 40 0 TCP 50699\ →\ 9001\ [ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=0
+86 122.988241000 no pc 46 6 TCP 50699\ →\ 9001\ [PSH,\ ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=6
+87 123.049303100 pc no 40 0 TCP 9001\ →\ 50699\ [ACK]\ Seq=179\ Ack=713\ Win=64823\ Len=0
+88 123.087036500 no pc 42 2 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+89 123.087129800 pc no 44 4 WebSocket WebSocket\ Connection\ Close\ [FIN]\ 
+90 123.087161000 pc no 40 0 TCP 9001\ →\ 50699\ [FIN,\ ACK]\ Seq=183\ Ack=715\ Win=64821\ Len=0
+91 123.088570600 no pc 40 0 TCP 50699\ →\ 9001\ [ACK]\ Seq=715\ Ack=184\ Win=5577\ Len=0
+92 123.089501500 no pc 40 0 TCP 50699\ →\ 9001\ [RST,\ ACK]\ Seq=715\ Ack=184\ Win=32790\ Len=0
+100 180.329560400 no pc 44 0 TCP 50700\ →\ 9001\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+101 180.329662200 pc no 44 0 TCP 9001\ →\ 50700\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+102 180.344271100 no pc 40 0 TCP 50700\ →\ 9001\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+103 180.346341300 no pc 263 223 HTTP GET\ /\ HTTP/1.1\ 
+104 180.346419700 pc no 199 159 HTTP HTTP/1.1\ 101\ Switching\ Protocols\ 
+105 180.349898600 no pc 46 6 TCP 50700\ →\ 9001\ [PSH,\ ACK]\ Seq=224\ Ack=160\ Win=5601\ Len=6
+106 180.396914600 pc no 40 0 TCP 9001\ →\ 50700\ [ACK]\ Seq=160\ Ack=230\ Win=65306\ Len=0
+107 180.427059400 no pc 66 26 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+108 180.427139800 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+109 180.432937200 no pc 46 6 TCP 50700\ →\ 9001\ [PSH,\ ACK]\ Seq=256\ Ack=166\ Win=5595\ Len=6
+110 180.473432800 pc no 40 0 TCP 9001\ →\ 50700\ [ACK]\ Seq=166\ Ack=262\ Win=65274\ Len=0
+111 180.532016000 no pc 482 442 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]WebSocket\ Binary\ [FIN]\ [MASKED]
+112 180.532129400 pc no 47 7 WebSocket WebSocket\ Binary\ [FIN]\ 
+113 180.555230400 no pc 40 0 TCP 50700\ →\ 9001\ [ACK]\ Seq=704\ Ack=173\ Win=5588\ Len=0
+114 180.555246300 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+115 180.782960500 pc no 46 6 TCP [TCP\ Retransmission]\ 9001\ →\ 50700\ [PSH,\ ACK]\ Seq=173\ Ack=704\ Win=64832\ Len=6
+116 180.830129800 no pc 40 0 TCP 50700\ →\ 9001\ [ACK]\ Seq=704\ Ack=179\ Win=5582\ Len=0
+117 180.836633700 no pc 40 0 TCP [TCP\ Dup\ ACK\ 116#1]\ 50700\ →\ 9001\ [ACK]\ Seq=704\ Ack=179\ Win=5582\ Len=0
+118 182.980788100 no pc 46 6 TCP 50700\ →\ 9001\ [PSH,\ ACK]\ Seq=704\ Ack=179\ Win=5582\ Len=6
+119 183.031432800 pc no 40 0 TCP 9001\ →\ 50700\ [ACK]\ Seq=179\ Ack=710\ Win=64826\ Len=0
+120 183.089831500 no pc 42 2 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+121 183.089915600 pc no 44 4 WebSocket WebSocket\ Connection\ Close\ [FIN]\ 
+122 183.089936100 pc no 40 0 TCP 9001\ →\ 50700\ [FIN,\ ACK]\ Seq=183\ Ack=712\ Win=64824\ Len=0
+123 183.093615500 no pc 40 0 TCP 50700\ →\ 9001\ [ACK]\ Seq=712\ Ack=184\ Win=5577\ Len=0
+124 183.093713500 no pc 40 0 TCP 50700\ →\ 9001\ [RST,\ ACK]\ Seq=712\ Ack=184\ Win=32790\ Len=0
+132 240.337044900 no pc 44 0 TCP 50701\ →\ 9001\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+133 240.337125100 pc no 44 0 TCP 9001\ →\ 50701\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+134 240.349076200 no pc 40 0 TCP 50701\ →\ 9001\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+135 240.351133800 no pc 263 223 HTTP GET\ /\ HTTP/1.1\ 
+136 240.351198300 pc no 199 159 HTTP HTTP/1.1\ 101\ Switching\ Protocols\ 
+137 240.354883600 no pc 46 6 TCP 50701\ →\ 9001\ [PSH,\ ACK]\ Seq=224\ Ack=160\ Win=5601\ Len=6
+138 240.409510800 pc no 40 0 TCP 9001\ →\ 50701\ [ACK]\ Seq=160\ Ack=230\ Win=65306\ Len=0
+139 240.435818200 no pc 66 26 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+140 240.435890700 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+141 240.442140000 no pc 46 6 TCP 50701\ →\ 9001\ [PSH,\ ACK]\ Seq=256\ Ack=166\ Win=5595\ Len=6
+142 240.488093100 pc no 40 0 TCP 9001\ →\ 50701\ [ACK]\ Seq=166\ Ack=262\ Win=65274\ Len=0
+143 240.538152300 no pc 485 445 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]WebSocket\ Binary\ [FIN]\ [MASKED]
+144 240.538225900 pc no 47 7 WebSocket WebSocket\ Binary\ [FIN]\ 
+145 240.547991800 no pc 40 0 TCP 50701\ →\ 9001\ [ACK]\ Seq=707\ Ack=173\ Win=5588\ Len=0
+146 240.548008600 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+147 240.769147200 pc no 46 6 TCP [TCP\ Retransmission]\ 9001\ →\ 50701\ [PSH,\ ACK]\ Seq=173\ Ack=707\ Win=64829\ Len=6
+148 240.838273000 no pc 40 0 TCP 50701\ →\ 9001\ [ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=0
+149 240.843238900 no pc 40 0 TCP [TCP\ Dup\ ACK\ 148#1]\ 50701\ →\ 9001\ [ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=0
+152 243.089253200 no pc 46 6 TCP 50701\ →\ 9001\ [PSH,\ ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=6
+153 243.137843400 pc no 40 0 TCP 9001\ →\ 50701\ [ACK]\ Seq=179\ Ack=713\ Win=64823\ Len=0
+154 243.202206600 no pc 42 2 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+155 243.202275900 pc no 44 4 WebSocket WebSocket\ Connection\ Close\ [FIN]\ 
+156 243.202294900 pc no 40 0 TCP 9001\ →\ 50701\ [FIN,\ ACK]\ Seq=183\ Ack=715\ Win=64821\ Len=0
+157 243.431943700 pc no 44 4 TCP [TCP\ Retransmission]\ 9001\ →\ 50701\ [FIN,\ PSH,\ ACK]\ Seq=179\ Ack=715\ Win=64821\ Len=4
+158 243.746863500 pc no 44 4 TCP [TCP\ Retransmission]\ 9001\ →\ 50701\ [FIN,\ PSH,\ ACK]\ Seq=179\ Ack=715\ Win=64821\ Len=4
+159 244.350679200 pc no 44 4 TCP [TCP\ Retransmission]\ 9001\ →\ 50701\ [FIN,\ PSH,\ ACK]\ Seq=179\ Ack=715\ Win=64821\ Len=4
+160 245.553056600 pc no 44 4 TCP [TCP\ Retransmission]\ 9001\ →\ 50701\ [FIN,\ PSH,\ ACK]\ Seq=179\ Ack=715\ Win=64821\ Len=4
+163 247.961291700 pc no 44 4 TCP [TCP\ Retransmission]\ 9001\ →\ 50701\ [FIN,\ PSH,\ ACK]\ Seq=179\ Ack=715\ Win=64821\ Len=4
+180 300.341589600 no pc 44 0 TCP 50702\ →\ 9001\ [SYN]\ Seq=0\ Win=5760\ Len=0\ MSS=1440
+181 300.341697700 pc no 44 0 TCP 9001\ →\ 50702\ [SYN,\ ACK]\ Seq=0\ Ack=1\ Win=65535\ Len=0\ MSS=1460
+182 300.355709200 no pc 40 0 TCP 50702\ →\ 9001\ [ACK]\ Seq=1\ Ack=1\ Win=5760\ Len=0
+183 300.357782500 no pc 263 223 HTTP GET\ /\ HTTP/1.1\ 
+184 300.357859600 pc no 199 159 HTTP HTTP/1.1\ 101\ Switching\ Protocols\ 
+185 300.361185000 no pc 46 6 TCP 50702\ →\ 9001\ [PSH,\ ACK]\ Seq=224\ Ack=160\ Win=5601\ Len=6
+186 300.407086600 pc no 40 0 TCP 9001\ →\ 50702\ [ACK]\ Seq=160\ Ack=230\ Win=65306\ Len=0
+187 300.441532200 no pc 66 26 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+188 300.441689500 pc no 46 6 WebSocket WebSocket\ Binary\ [FIN]\ 
+189 300.447197000 no pc 46 6 TCP 50702\ →\ 9001\ [PSH,\ ACK]\ Seq=256\ Ack=166\ Win=5595\ Len=6
+190 300.500206000 pc no 40 0 TCP 9001\ →\ 50702\ [ACK]\ Seq=166\ Ack=262\ Win=65274\ Len=0
+191 300.541990100 no pc 485 445 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]WebSocket\ Binary\ [FIN]\ [MASKED]
+192 300.542078700 pc no 47 7 WebSocket WebSocket\ Binary\ [FIN]\ 
+193 300.764007200 pc no 53 13 TCP [TCP\ Retransmission]\ 9001\ →\ 50702\ [PSH,\ ACK]\ Seq=166\ Ack=707\ Win=64829\ Len=13
+194 300.842665400 no pc 40 0 TCP 50702\ →\ 9001\ [ACK]\ Seq=707\ Ack=173\ Win=5588\ Len=0
+195 300.842679700 pc no 46 6 TCP [TCP\ Retransmission]\ 9001\ →\ 50702\ [PSH,\ ACK]\ Seq=173\ Ack=707\ Win=64829\ Len=6
+196 300.846567500 no pc 40 0 TCP 50702\ →\ 9001\ [ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=0
+197 303.402653400 no pc 46 6 TCP 50702\ →\ 9001\ [PSH,\ ACK]\ Seq=707\ Ack=179\ Win=5582\ Len=6
+198 303.447312700 pc no 40 0 TCP 9001\ →\ 50702\ [ACK]\ Seq=179\ Ack=713\ Win=64823\ Len=0
+199 303.505070300 no pc 42 2 WebSocket WebSocket\ Binary\ [FIN]\ [MASKED]
+200 303.505191200 pc no 44 4 WebSocket WebSocket\ Connection\ Close\ [FIN]\ 
+201 303.505214500 pc no 40 0 TCP 9001\ →\ 50702\ [FIN,\ ACK]\ Seq=183\ Ack=715\ Win=64821\ Len=0
+202 303.511580200 no pc 40 0 TCP 50702\ →\ 9001\ [ACK]\ Seq=715\ Ack=184\ Win=5577\ Len=0
