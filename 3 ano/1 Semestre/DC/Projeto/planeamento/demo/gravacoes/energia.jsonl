@@ -1,0 +1,16 @@
+{"id": 2016, "t": 1797524063.3624487, "src": "serie", "d": "", "text": "E (465180) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "energia"}
+{"id": 2017, "t": 1797524063.3654788, "src": "serie", "d": "", "text": "E (465180) transport_base: Failed to open a new connection: 32772", "slide": "energia"}
+{"id": 2018, "t": 1797524063.3661082, "src": "serie", "d": "", "text": "E (465180) mqtt_client: Error transport connect", "slide": "energia"}
+{"id": 2019, "t": 1797524063.3665643, "src": "serie", "d": "", "text": "W (465180) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "energia"}
+{"id": 2020, "t": 1797524063.3672707, "src": "serie", "d": "", "text": "W (465190) TELEMETRY: Desligado do broker MQTT/WS", "slide": "energia"}
+{"id": 2021, "t": 1797524064.7701762, "src": "serie", "d": "", "text": "W (466560) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "energia"}
+{"id": 2022, "t": 1797524065.371875, "src": "serie", "d": "", "text": "I (467060) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "energia"}
+{"id": 2023, "t": 1797524068.3772268, "src": "serie", "d": "", "text": "E (470190) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "energia"}
+{"id": 2024, "t": 1797524068.3776724, "src": "serie", "d": "", "text": "E (470190) transport_base: Failed to open a new connection: 32772", "slide": "energia"}
+{"id": 2025, "t": 1797524068.3786619, "src": "serie", "d": "", "text": "E (470190) mqtt_client: Error transport connect", "slide": "energia"}
+{"id": 2026, "t": 1797524068.3791173, "src": "serie", "d": "", "text": "W (470190) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "energia"}
+{"id": 2027, "t": 1797524068.3796542, "src": "serie", "d": "", "text": "W (470200) TELEMETRY: Desligado do broker MQTT/WS", "slide": "energia"}
+{"id": 3741, "t": 1797524785.1535878, "src": "serie", "d": "", "text": "I (1030) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=1600 adv_itvl_max=1600", "slide": "energia"}
+{"id": 3742, "t": 1797524785.1538143, "src": "serie", "d": "", "text": "I (1040) NimBLE:", "slide": "energia"}
+{"id": 3743, "t": 1797524785.1540878, "src": "serie", "d": "", "text": "I (1040) BLE_SERVICE: BLE inicializado como 'EcoNode-1019'", "slide": "energia"}
+{"id": 3744, "t": 1797524785.1544297, "src": "serie", "d": "", "text": "I (1040) main_task: Returned from app_main()", "slide": "energia"}

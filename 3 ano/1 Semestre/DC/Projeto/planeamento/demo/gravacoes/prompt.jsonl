@@ -1,0 +1,119 @@
+{"id": 3823, "t": 1797524860.0968928, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0db1 {36ad6faf80c84aad} [ ]", "slide": "prompt", "erro": false}
+{"id": 3824, "t": 1797524860.097687, "src": "coap", "d": "<", "text": "t:CON c:POST i:0db2 {6282a9e1800b9f00} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95315", "slide": "prompt", "erro": false}
+{"id": 3825, "t": 1797524860.300644, "src": "serie", "d": "", "text": "I (68630) TELEMETRY: Amostra seq=95315 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3826, "t": 1797524865.2167592, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0db2 {6282a9e1800b9f00} [ ]", "slide": "prompt", "erro": false}
+{"id": 3827, "t": 1797524865.217522, "src": "coap", "d": "<", "text": "t:CON c:POST i:0db3 {e177b3ae93c9c16e} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95316", "slide": "prompt", "erro": false}
+{"id": 3828, "t": 1797524865.510164, "src": "serie", "d": "", "text": "I (73440) TELEMETRY: Amostra seq=95316 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3829, "t": 1797524870.0208817, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0db3 {e177b3ae93c9c16e} [ ]", "slide": "prompt", "erro": false}
+{"id": 3830, "t": 1797524870.0218465, "src": "coap", "d": "<", "text": "t:CON c:POST i:0db4 {cce79802c0fdd931} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95317", "slide": "prompt", "erro": false}
+{"id": 3831, "t": 1797524870.1202486, "src": "serie", "d": "", "text": "I (77650) TELEMETRY: Amostra seq=95317 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3832, "t": 1797524875.0893724, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0db4 {cce79802c0fdd931} [ ]", "slide": "prompt", "erro": false}
+{"id": 3833, "t": 1797524875.0903206, "src": "coap", "d": "<", "text": "t:CON c:POST i:0db5 {ee328555ac766eb3} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95318", "slide": "prompt", "erro": false}
+{"id": 3834, "t": 1797524875.329945, "src": "serie", "d": "", "text": "I (82240) TELEMETRY: Amostra seq=95318 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3835, "t": 1797524880.167438, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0db5 {ee328555ac766eb3} [ ]", "slide": "prompt", "erro": false}
+{"id": 3836, "t": 1797524880.1683505, "src": "coap", "d": "<", "text": "t:CON c:POST i:0db6 {ce53915577dcbc24} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95319", "slide": "prompt", "erro": false}
+{"id": 3837, "t": 1797524880.3394501, "src": "serie", "d": "", "text": "I (86670) TELEMETRY: Amostra seq=95319 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3838, "t": 1797524884.9875078, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0db6 {ce53915577dcbc24} [ ]", "slide": "prompt", "erro": false}
+{"id": 3839, "t": 1797524884.9885647, "src": "coap", "d": "<", "text": "t:CON c:POST i:0db7 {c36fc9ea47a2482d} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95320", "slide": "prompt", "erro": false}
+{"id": 3840, "t": 1797524885.1479084, "src": "serie", "d": "", "text": "I (91050) TELEMETRY: Amostra seq=95320 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3841, "t": 1797524890.0999928, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0db7 {c36fc9ea47a2482d} [ ]", "slide": "prompt", "erro": false}
+{"id": 3842, "t": 1797524890.1009257, "src": "coap", "d": "<", "text": "t:CON c:POST i:0db8 {0e3a7cb1456bc7b4} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95321", "slide": "prompt", "erro": false}
+{"id": 3843, "t": 1797524890.357005, "src": "serie", "d": "", "text": "I (95600) TELEMETRY: Amostra seq=95321 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3844, "t": 1797524895.220617, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0db8 {0e3a7cb1456bc7b4} [ ]", "slide": "prompt", "erro": false}
+{"id": 3845, "t": 1797524895.2214794, "src": "coap", "d": "<", "text": "t:CON c:POST i:0db9 {1c216109fe58714a} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95322", "slide": "prompt", "erro": false}
+{"id": 3846, "t": 1797524895.3673604, "src": "serie", "d": "", "text": "I (100290) TELEMETRY: Amostra seq=95322 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3847, "t": 1797524900.0226872, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0db9 {1c216109fe58714a} [ ]", "slide": "prompt", "erro": false}
+{"id": 3848, "t": 1797524900.0236974, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dba {8a27f2ca9b7df344} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95323", "slide": "prompt", "erro": false}
+{"id": 3849, "t": 1797524900.1760583, "src": "serie", "d": "", "text": "I (104510) TELEMETRY: Amostra seq=95323 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3850, "t": 1797524905.1432767, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dba {8a27f2ca9b7df344} [ ]", "slide": "prompt", "erro": false}
+{"id": 3851, "t": 1797524905.1442204, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dbb {9406933689f138c2} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95324", "slide": "prompt", "erro": false}
+{"id": 3852, "t": 1797524905.3854792, "src": "serie", "d": "", "text": "I (109120) TELEMETRY: Amostra seq=95324 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3853, "t": 1797524910.0689006, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dbb {9406933689f138c2} [ ]", "slide": "prompt", "erro": false}
+{"id": 3854, "t": 1797524910.0696676, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dbc {554d7bc1b9bbc0e0} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95325", "slide": "prompt", "erro": false}
+{"id": 3855, "t": 1797524910.1936677, "src": "serie", "d": "", "text": "I (113530) TELEMETRY: Amostra seq=95325 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3856, "t": 1797524914.9899678, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dbc {554d7bc1b9bbc0e0} [ ]", "slide": "prompt", "erro": false}
+{"id": 3857, "t": 1797524914.9908826, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dbd {58695a91d71a9335} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95326", "slide": "prompt", "erro": false}
+{"id": 3858, "t": 1797524915.202826, "src": "serie", "d": "", "text": "I (118020) TELEMETRY: Amostra seq=95326 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3859, "t": 1797524919.9898157, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dbd {58695a91d71a9335} [ ]", "slide": "prompt", "erro": false}
+{"id": 3860, "t": 1797524919.990817, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dbe {fe1e55449fa33403} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95327", "slide": "prompt", "erro": false}
+{"id": 3861, "t": 1797524920.2118495, "src": "serie", "d": "", "text": "I (122530) TELEMETRY: Amostra seq=95327 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3862, "t": 1797524925.018382, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dbe {fe1e55449fa33403} [ ]", "slide": "prompt", "erro": false}
+{"id": 3863, "t": 1797524925.0191457, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dbf {c01c98c0fd1e403b} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95328", "slide": "prompt", "erro": false}
+{"id": 3864, "t": 1797524925.220739, "src": "serie", "d": "", "text": "I (127040) TELEMETRY: Amostra seq=95328 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3865, "t": 1797524930.0280616, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dbf {c01c98c0fd1e403b} [ ]", "slide": "prompt", "erro": false}
+{"id": 3866, "t": 1797524930.0290961, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc0 {ab7599fa5b871b9f} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95329", "slide": "prompt", "erro": false}
+{"id": 3867, "t": 1797524930.229954, "src": "serie", "d": "", "text": "I (131620) TELEMETRY: Amostra seq=95329 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3868, "t": 1797524935.0458462, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc0 {ab7599fa5b871b9f} [ ]", "slide": "prompt", "erro": false}
+{"id": 3869, "t": 1797524935.0468974, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc1 {cce79accab96835e} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95330", "slide": "prompt", "erro": false}
+{"id": 3870, "t": 1797524935.2392168, "src": "serie", "d": "", "text": "I (136120) TELEMETRY: Amostra seq=95330 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3871, "t": 1797524939.9926925, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc1 {cce79accab96835e} [ ]", "slide": "prompt", "erro": false}
+{"id": 3872, "t": 1797524939.993676, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc2 {45dd48d1468b7fa2} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95331", "slide": "prompt", "erro": false}
+{"id": 3873, "t": 1797524940.2483118, "src": "serie", "d": "", "text": "I (140500) TELEMETRY: Amostra seq=95331 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3874, "t": 1797524944.997581, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc2 {45dd48d1468b7fa2} [ ]", "slide": "prompt", "erro": false}
+{"id": 3875, "t": 1797524944.9985914, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc3 {e03a609dea08ff4b} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95332", "slide": "prompt", "erro": false}
+{"id": 3876, "t": 1797524945.2577806, "src": "serie", "d": "", "text": "I (145040) TELEMETRY: Amostra seq=95332 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3877, "t": 1797524950.2016525, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc3 {e03a609dea08ff4b} [ ]", "slide": "prompt", "erro": false}
+{"id": 3878, "t": 1797524950.2027304, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc4 {a2f60fb2d27dc36a} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95333", "slide": "prompt", "erro": false}
+{"id": 3879, "t": 1797524950.6679735, "src": "serie", "d": "", "text": "I (150040) TELEMETRY: Amostra seq=95333 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3880, "t": 1797524955.0163465, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc4 {a2f60fb2d27dc36a} [ ]", "slide": "prompt", "erro": false}
+{"id": 3881, "t": 1797524955.0174177, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc5 {4fee7d9126ab8284} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95334", "slide": "prompt", "erro": false}
+{"id": 3882, "t": 1797524955.275692, "src": "serie", "d": "", "text": "I (154110) TELEMETRY: Amostra seq=95334 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3883, "t": 1797524960.0267065, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc5 {4fee7d9126ab8284} [ ]", "slide": "prompt", "erro": false}
+{"id": 3884, "t": 1797524960.0276852, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc6 {6bdb415b6c3c232b} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95335", "slide": "prompt", "erro": false}
+{"id": 3885, "t": 1797524960.2844532, "src": "serie", "d": "", "text": "I (158570) TELEMETRY: Amostra seq=95335 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3886, "t": 1797524965.0484653, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc6 {6bdb415b6c3c232b} [ ]", "slide": "prompt", "erro": false}
+{"id": 3887, "t": 1797524965.0497942, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc7 {5c356ec54749ed39} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95336", "slide": "prompt", "erro": false}
+{"id": 3888, "t": 1797524965.2935848, "src": "serie", "d": "", "text": "I (163020) TELEMETRY: Amostra seq=95336 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3889, "t": 1797524970.0663247, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc7 {5c356ec54749ed39} [ ]", "slide": "prompt", "erro": false}
+{"id": 3890, "t": 1797524970.0674572, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc8 {ecaef376d3569aa6} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95337", "slide": "prompt", "erro": false}
+{"id": 3891, "t": 1797524970.3028605, "src": "serie", "d": "", "text": "I (167550) TELEMETRY: Amostra seq=95337 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3892, "t": 1797524975.0497313, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc8 {ecaef376d3569aa6} [ ]", "slide": "prompt", "erro": false}
+{"id": 3893, "t": 1797524975.0509303, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dc9 {08a62170fffc17a5} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95338", "slide": "prompt", "erro": false}
+{"id": 3894, "t": 1797524975.3118103, "src": "serie", "d": "", "text": "I (172100) TELEMETRY: Amostra seq=95338 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3895, "t": 1797524976.3143024, "src": "serie", "d": "", "text": "I (173020) DISPLAY: pagina 2", "slide": "prompt"}
+{"id": 3896, "t": 1797524977.7172298, "src": "serie", "d": "", "text": "I (174320) DISPLAY: pagina 1", "slide": "prompt"}
+{"id": 3897, "t": 1797524980.101859, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dc9 {08a62170fffc17a5} [ ]", "slide": "prompt", "erro": false}
+{"id": 3898, "t": 1797524980.1030452, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dca {46e3ed80589da661} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95339", "slide": "prompt", "erro": false}
+{"id": 3899, "t": 1797524980.322361, "src": "serie", "d": "", "text": "I (176590) TELEMETRY: Amostra seq=95339 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3900, "t": 1797524985.0088162, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dca {46e3ed80589da661} [ ]", "slide": "prompt", "erro": false}
+{"id": 3901, "t": 1797524985.0097494, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dcb {eb1ba4839091b64b} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95340", "slide": "prompt", "erro": false}
+{"id": 3902, "t": 1797524985.1310692, "src": "serie", "d": "", "text": "I (180980) TELEMETRY: Amostra seq=95340 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3903, "t": 1797524990.1367114, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dcb {eb1ba4839091b64b} [ ]", "slide": "prompt", "erro": false}
+{"id": 3904, "t": 1797524990.1377897, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dcc {3deb76a4308c0b74} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95341", "slide": "prompt", "erro": false}
+{"id": 3905, "t": 1797524990.3407674, "src": "serie", "d": "", "text": "I (185630) TELEMETRY: Amostra seq=95341 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3906, "t": 1797524995.1547682, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dcc {3deb76a4308c0b74} [ ]", "slide": "prompt", "erro": false}
+{"id": 3907, "t": 1797524995.1558132, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dcd {e706161e1fd47818} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95342", "slide": "prompt", "erro": false}
+{"id": 3908, "t": 1797524995.350053, "src": "serie", "d": "", "text": "I (190300) TELEMETRY: Amostra seq=95342 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3909, "t": 1797525000.1727786, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dcd {e706161e1fd47818} [ ]", "slide": "prompt", "erro": false}
+{"id": 3910, "t": 1797525000.1738708, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dce {2410444c8a44d355} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95343", "slide": "prompt", "erro": false}
+{"id": 3911, "t": 1797525000.3595598, "src": "serie", "d": "", "text": "I (194780) TELEMETRY: Amostra seq=95343 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3912, "t": 1797525005.0166967, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dce {2410444c8a44d355} [ ]", "slide": "prompt", "erro": false}
+{"id": 3913, "t": 1797525005.0177262, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dcf {5bcbbb83773dc417} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95344", "slide": "prompt", "erro": false}
+{"id": 3914, "t": 1797525005.1683373, "src": "serie", "d": "", "text": "I (199020) TELEMETRY: Amostra seq=95344 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3915, "t": 1797525010.1158078, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dcf {5bcbbb83773dc417} [ ]", "slide": "prompt", "erro": false}
+{"id": 3916, "t": 1797525010.1168766, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dd0 {39905a4c4e9945ef} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95345", "slide": "prompt", "erro": false}
+{"id": 3917, "t": 1797525010.377761, "src": "serie", "d": "", "text": "I (203600) TELEMETRY: Amostra seq=95345 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3918, "t": 1797525015.0116956, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dd0 {39905a4c4e9945ef} [ ]", "slide": "prompt", "erro": false}
+{"id": 3919, "t": 1797525015.0126789, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dd1 {805a2b6138da5412} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95346", "slide": "prompt", "erro": false}
+{"id": 3920, "t": 1797525015.1865246, "src": "serie", "d": "", "text": "I (208050) TELEMETRY: Amostra seq=95346 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3921, "t": 1797525020.1416612, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dd1 {805a2b6138da5412} [ ]", "slide": "prompt", "erro": false}
+{"id": 3922, "t": 1797525020.1426435, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dd2 {033f84d34f2849a6} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95347", "slide": "prompt", "erro": false}
+{"id": 3923, "t": 1797525020.3959494, "src": "serie", "d": "", "text": "I (212710) TELEMETRY: Amostra seq=95347 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3924, "t": 1797525025.055294, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dd2 {033f84d34f2849a6} [ ]", "slide": "prompt", "erro": false}
+{"id": 3925, "t": 1797525025.0563602, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dd3 {ae263747eac28638} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95348", "slide": "prompt", "erro": false}
+{"id": 3926, "t": 1797525025.2050087, "src": "serie", "d": "", "text": "I (217080) TELEMETRY: Amostra seq=95348 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3927, "t": 1797525029.9764566, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dd3 {ae263747eac28638} [ ]", "slide": "prompt", "erro": false}
+{"id": 3928, "t": 1797525029.9774492, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dd4 {e6181a0adf8f45ff} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95349", "slide": "prompt", "erro": false}
+{"id": 3929, "t": 1797525030.213668, "src": "serie", "d": "", "text": "I (221500) TELEMETRY: Amostra seq=95349 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3930, "t": 1797525034.9888687, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dd4 {e6181a0adf8f45ff} [ ]", "slide": "prompt", "erro": false}
+{"id": 3931, "t": 1797525034.9898965, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dd5 {691e72847413b8b3} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95350", "slide": "prompt", "erro": false}
+{"id": 3932, "t": 1797525035.2227852, "src": "serie", "d": "", "text": "I (226000) TELEMETRY: Amostra seq=95350 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3933, "t": 1797525040.016629, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dd5 {691e72847413b8b3} [ ]", "slide": "prompt", "erro": false}
+{"id": 3934, "t": 1797525040.0176709, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dd6 {46fef009ccdb1c98} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95351", "slide": "prompt", "erro": false}
+{"id": 3935, "t": 1797525040.2313604, "src": "serie", "d": "", "text": "I (230580) TELEMETRY: Amostra seq=95351 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3936, "t": 1797525045.0205262, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dd6 {46fef009ccdb1c98} [ ]", "slide": "prompt", "erro": false}
+{"id": 3937, "t": 1797525045.0216181, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dd7 {5781e05dbdc9ef1b} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95352", "slide": "prompt", "erro": false}
+{"id": 3938, "t": 1797525045.2408805, "src": "serie", "d": "", "text": "I (235000) TELEMETRY: Amostra seq=95352 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}
+{"id": 3939, "t": 1797525050.0431983, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:0dd7 {5781e05dbdc9ef1b} [ ]", "slide": "prompt", "erro": false}
+{"id": 3940, "t": 1797525050.04414, "src": "coap", "d": "<", "text": "t:CON c:POST i:0dd8 {2a6452951c0e94d2} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95353", "slide": "prompt", "erro": false}
+{"id": 3941, "t": 1797525050.2498147, "src": "serie", "d": "", "text": "I (239450) TELEMETRY: Amostra seq=95353 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "prompt"}

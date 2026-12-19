@@ -1,0 +1,77 @@
+{"id": 1934, "t": 1797524023.6050303, "src": "ble", "d": ">", "text": "write config: URI  \"v1|mqtt://172.20.10.5:1883\"", "slide": "reversao"}
+{"id": 1935, "t": 1797524023.6586514, "src": "serie", "d": "", "text": "I (426800) BLE_SERVICE: Parâmetro 4 recebido via BLE (23 bytes)", "slide": "reversao"}
+{"id": 1936, "t": 1797524023.6594124, "src": "serie", "d": "", "text": "W (426800) CONFIG: alteracao de rede em teste durante 60 s", "slide": "reversao"}
+{"id": 1937, "t": 1797524023.6601589, "src": "serie", "d": "", "text": "W (426810) TELEMETRY: Sessao CoAP em baixo (evento 0x0000)", "slide": "reversao"}
+{"id": 1938, "t": 1797524023.7183309, "src": "ble", "d": "<", "text": "aceite", "slide": "reversao"}
+{"id": 1939, "t": 1797524023.778061, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:901a {b30b1fd1a4e6f5c8} [ ]", "slide": "reversao", "erro": false}
+{"id": 1940, "t": 1797524023.778542, "src": "coap", "d": "<", "text": "session disconnected (COAP_NACK_TLS_FAILED)", "slide": "reversao", "erro": false}
+{"id": 1941, "t": 1797524023.861203, "src": "serie", "d": "", "text": "I (426820) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "reversao"}
+{"id": 1942, "t": 1797524023.9645035, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "reversao"}
+{"id": 1943, "t": 1797524024.0621452, "src": "serie", "d": "", "text": "I (427020) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "reversao"}
+{"id": 1944, "t": 1797524024.0625668, "src": "serie", "d": "", "text": "I (427070) CONFIG: alteracao de rede confirmada e gravada", "slide": "reversao"}
+{"id": 1945, "t": 1797524024.070525, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "reversao"}
+{"id": 1946, "t": 1797524026.2664204, "src": "serie", "d": "", "text": "I (429170) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 48470 ms aberta", "slide": "reversao"}
+{"id": 1947, "t": 1797524027.6556463, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "reversao"}
+{"id": 1948, "t": 1797524027.6566532, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95099,\"timestamp_ms\":475519,\"boot_id\":8834,\"utc\":\"2026-12-17T16:13:47Z\",\"temperature_c\":18.65,\"humidity_pct\":72.66,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "reversao"}
+{"id": 1949, "t": 1797524027.6693182, "src": "serie", "d": "", "text": "I (430350) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "reversao"}
+{"id": 1950, "t": 1797524027.6701734, "src": "serie", "d": "", "text": "W (430390) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "reversao"}
+{"id": 1951, "t": 1797524027.670802, "src": "serie", "d": "", "text": "I (430430) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "reversao"}
+{"id": 1952, "t": 1797524027.6715288, "src": "serie", "d": "", "text": "I (430430) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "reversao"}
+{"id": 1953, "t": 1797524027.6719015, "src": "serie", "d": "", "text": "I (430430) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "reversao"}
+{"id": 1954, "t": 1797524027.672288, "src": "serie", "d": "", "text": "W (430440) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "reversao"}
+{"id": 1955, "t": 1797524027.6726139, "src": "serie", "d": "", "text": "I (430460) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "reversao"}
+{"id": 1956, "t": 1797524027.8733394, "src": "serie", "d": "", "text": "I (430560) TELEMETRY: Amostra seq=95099 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "reversao"}
+{"id": 1957, "t": 1797524030.2777445, "src": "serie", "d": "", "text": "I (432800) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2510 ms aberta", "slide": "reversao"}
+{"id": 1958, "t": 1797524031.7199366, "src": "mqtt", "d": ">", "text": "config/set  {\"wifi_ssid\": \"rede-que-nao-existe\", \"wifi_password\": \"***\"}  hmac 91bbad90…", "slide": "reversao"}
+{"id": 1959, "t": 1797524031.7251837, "src": "mqtt", "d": "<", "text": "config/set  {\"cmd\": \"{\\\"counter\\\":1797524031719,\\\"set\\\":{\\\"wifi_ssid\\\":\\\"rede-que-nao-existe\\\",\\\"wifi_password\\\":\\\"12345678\\\"}}\", \"hmac\": \"91bbad9041e166e4aaa94615bdb4cc2a8e2d9212abf66dc2831a48dc9a9b4de6\"}", "slide": "reversao"}
+{"id": 1960, "t": 1797524031.7257438, "src": "sis", "d": "", "text": "reversão", "slide": "reversao", "contagem": 60, "rotulo": "reversão"}
+{"id": 1961, "t": 1797524032.5887833, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "reversao"}
+{"id": 1962, "t": 1797524032.6819787, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95100,\"timestamp_ms\":480513,\"boot_id\":8834,\"utc\":\"2026-12-17T16:13:52Z\",\"temperature_c\":18.66,\"humidity_pct\":72.73,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "reversao"}
+{"id": 1963, "t": 1797524032.6825454, "src": "serie", "d": "", "text": "I (434830) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "reversao"}
+{"id": 1964, "t": 1797524032.6836333, "src": "serie", "d": "", "text": "W (434860) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "reversao"}
+{"id": 1965, "t": 1797524032.684126, "src": "serie", "d": "", "text": "I (434890) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "reversao"}
+{"id": 1966, "t": 1797524032.6845515, "src": "serie", "d": "", "text": "I (434890) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "reversao"}
+{"id": 1967, "t": 1797524032.6848426, "src": "serie", "d": "", "text": "I (434890) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "reversao"}
+{"id": 1968, "t": 1797524032.685191, "src": "serie", "d": "", "text": "W (434910) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "reversao"}
+{"id": 1969, "t": 1797524032.6855888, "src": "serie", "d": "", "text": "I (434930) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "reversao"}
+{"id": 1970, "t": 1797524032.7025917, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":1797524031719,\"result\":\"pending\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "reversao"}
+{"id": 1971, "t": 1797524032.886185, "src": "serie", "d": "", "text": "W (435040) CONFIG: alteracao de rede em teste durante 60 s", "slide": "reversao"}
+{"id": 1972, "t": 1797524032.8868208, "src": "serie", "d": "", "text": "I (435090) WIFI_MGR: Atualização de credenciais detetada: a reiniciar ligação Wi-Fi", "slide": "reversao"}
+{"id": 1973, "t": 1797524032.8873053, "src": "serie", "d": "", "text": "I (435090) TELEMETRY: Amostra seq=95100 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "reversao"}
+{"id": 1974, "t": 1797524032.888001, "src": "serie", "d": "", "text": "W (435100) WIFI_MGR: Wi-Fi desligado (motivo=8). Nova tentativa em 50 ms", "slide": "reversao"}
+{"id": 1975, "t": 1797524032.8883502, "src": "serie", "d": "", "text": "E (435100) transport_base: tcp_read error, errno=Software caused connection abort", "slide": "reversao"}
+{"id": 1976, "t": 1797524032.8889885, "src": "serie", "d": "", "text": "E (435100) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=5", "slide": "reversao"}
+{"id": 1977, "t": 1797524032.8896472, "src": "serie", "d": "", "text": "W (435110) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "reversao"}
+{"id": 1978, "t": 1797524032.8902762, "src": "serie", "d": "", "text": "E (435120) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2", "slide": "reversao"}
+{"id": 1979, "t": 1797524032.8907502, "src": "serie", "d": "", "text": "W (435120) TELEMETRY: Desligado do broker MQTT/WS", "slide": "reversao"}
+{"id": 1980, "t": 1797524032.8911443, "src": "serie", "d": "", "text": "I (435180) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "reversao"}
+{"id": 1981, "t": 1797524037.8998878, "src": "serie", "d": "", "text": "W (440010) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "reversao"}
+{"id": 1982, "t": 1797524037.900579, "src": "serie", "d": "", "text": "E (440130) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "reversao"}
+{"id": 1983, "t": 1797524037.901144, "src": "serie", "d": "", "text": "E (440130) transport_base: Failed to open a new connection: 32772", "slide": "reversao"}
+{"id": 1984, "t": 1797524037.9018092, "src": "serie", "d": "", "text": "E (440130) mqtt_client: Error transport connect", "slide": "reversao"}
+{"id": 1985, "t": 1797524037.9024727, "src": "serie", "d": "", "text": "W (440130) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "reversao"}
+{"id": 1986, "t": 1797524037.9030137, "src": "serie", "d": "", "text": "W (440140) TELEMETRY: Desligado do broker MQTT/WS", "slide": "reversao"}
+{"id": 1987, "t": 1797524038.304022, "src": "serie", "d": "", "text": "I (440510) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "reversao"}
+{"id": 1988, "t": 1797524042.9124365, "src": "serie", "d": "", "text": "E (445140) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "reversao"}
+{"id": 1989, "t": 1797524042.9130926, "src": "serie", "d": "", "text": "E (445140) transport_base: Failed to open a new connection: 32772", "slide": "reversao"}
+{"id": 1990, "t": 1797524042.9138007, "src": "serie", "d": "", "text": "E (445140) mqtt_client: Error transport connect", "slide": "reversao"}
+{"id": 1991, "t": 1797524042.9142964, "src": "serie", "d": "", "text": "W (445140) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "reversao"}
+{"id": 1992, "t": 1797524042.91501, "src": "serie", "d": "", "text": "W (445150) TELEMETRY: Desligado do broker MQTT/WS", "slide": "reversao"}
+{"id": 1993, "t": 1797524043.1157317, "src": "serie", "d": "", "text": "W (445320) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "reversao"}
+{"id": 1994, "t": 1797524043.717359, "src": "serie", "d": "", "text": "I (445820) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "reversao"}
+{"id": 3719, "t": 1797524784.8921125, "src": "ble", "d": ">", "text": "a procurar EcoNode-1019", "slide": "reversao"}
+{"id": 3720, "t": 1797524784.895687, "src": "sis", "d": "", "text": "ação ble_write falhou: [org.bluez.Error.InProgress] Operation already in progress", "slide": "reversao", "erro": true}
+{"id": 3721, "t": 1797524784.9417753, "src": "serie", "d": "", "text": "I (840) SAMPLE_BUS_LOG: Cliente 1 inscrito (overwrite=1)", "slide": "reversao"}
+{"id": 3722, "t": 1797524784.9424965, "src": "serie", "d": "", "text": "I (840) SAMPLE_BUS_LOG: Cliente 2 inscrito (overwrite=1)", "slide": "reversao"}
+{"id": 3723, "t": 1797524784.9429965, "src": "serie", "d": "", "text": "I (840) SAMPLE_BUS_LOG: Distribuidor iniciado: buffer de 221 bytes, 3 clientes", "slide": "reversao"}
+{"id": 3724, "t": 1797524784.943543, "src": "serie", "d": "", "text": "I (890) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "reversao"}
+{"id": 3725, "t": 1797524784.9441102, "src": "serie", "d": "", "text": "W (910) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "reversao"}
+{"id": 3726, "t": 1797524784.9446745, "src": "serie", "d": "", "text": "I (950) SENSOR_LOG: seq comeca em 95300", "slide": "reversao"}
+{"id": 3727, "t": 1797524784.9452431, "src": "serie", "d": "", "text": "I (950) BLE_INIT: Using main XTAL as clock source, chip ver: 2", "slide": "reversao"}
+{"id": 3728, "t": 1797524784.945893, "src": "serie", "d": "", "text": "I (950) BLE_INIT: ble controller commit:[a651979]", "slide": "reversao"}
+{"id": 3729, "t": 1797524784.9464102, "src": "serie", "d": "", "text": "W (960) BLE_INIT: BLE modem sleep is enabled", "slide": "reversao"}
+{"id": 3730, "t": 1797524784.946943, "src": "serie", "d": "", "text": "I (960) BLE_INIT: Modem BLE MAC retention initialization", "slide": "reversao"}
+{"id": 3731, "t": 1797524784.9472823, "src": "serie", "d": "", "text": "W (960) BLE_INIT: Enable light sleep, the wake up source is BLE timer", "slide": "reversao"}
+{"id": 3732, "t": 1797524784.947602, "src": "serie", "d": "", "text": "I (970) BLE_INIT: Bluetooth MAC: 10:51:db:01:e6:c6", "slide": "reversao"}
+{"id": 3733, "t": 1797524784.9479084, "src": "serie", "d": "", "text": "W (970) wifi:<ba-add>idx:0, ifx:0, tid:6, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:0, win:64, cur_ssn:0), CONF:0xc0006005", "slide": "reversao"}
+{"id": 3734, "t": 1797524784.9481287, "src": "serie", "d": "", "text": "I (990) phy: libbtbb version: e4897a5, Jul 14 2026, 10:37:04", "slide": "reversao"}

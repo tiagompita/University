@@ -1,0 +1,56 @@
+== 1. ferramentas  (IP deste portatil: 172.20.10.5)
+programas                      OK     
+modulos python                 OK     
+chave HMAC e PSK de teste      OK     
+portas livres                  OK     
+IP na rede local               OK     172.20.10.5
+
+== 2. porta serie (reset da placa)
+serie a receber                OK     110 linhas em 12 s
+   SD_CARD  I (670) SD_CARD: cartao montado em /sdcard
+   CONFIG   (nada)
+   SENSOR   I (970) SENSOR_LOG: seq comeca em 95700
+   BLE_SERVICE I (1010) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada
+
+== 3. BLE
+anuncio EcoNode-1019           OK     10:51:DB:01:E6:C6
+ler temperatura (ESS)          OK     18.56 C
+ler bateria (0x180F)           OK     100 %
+SSID ilegivel (RNF6')          OK     BleakDBusError
+escrever URI                   OK     mqtt://172.20.10.5:1883
+escrever periodo               OK     5
+   (BLE: disconnect deu EOFError, ignorado)
+
+== 4. MQTT (broker proprio)
+broker a correr                OK     
+no e portatil na mesma rede    OK     no 172.20.10.12, portatil 172.20.10.5
+telemetria a chegar            OK     3 mensagens em 1 s
+campos do payload              OK     seq 95361, pending 286
+utc nas leituras novas         OK     2026-12-17T16:31:29Z
+seq seguidos                   OK     [95359, 95360, 95361]
+   intervalo entre leituras: 0.1 s (periodo pedido: 5 s)
+
+== 5. config/set assinado
+chave errada recusada          OK     ['err_auth']
+pedido certo aceite            OK     ['ok']
+
+== 6. mqtt -> ws
+telemetria por ws://           OK     2 mensagens
+
+== 7. ws -> coap
+CON a chegar ao servidor CoAP  OK     16:55:20.887 172.20.10.12:56691 CON 0.02 mid=63593 token=bec21a08860cf076 path=/econode/1019/telemetry seq=953
+sem retransmissoes             OK     78 CON
+
+== 8. coap -> coaps (por BLE)
+   (BLE: disconnect deu EOFError, ignorado)
+handshake DTLS                 OK     
+POST com ACK 2.xx              OK     v:1 t:ACK c:2.04 i:f97c {26abc7a9335fa3fd} [ ]
+
+== 9. de volta a mqtt (por BLE)
+   escrita BLE falhou (1/3): 
+   (BLE: disconnect deu EOFError, ignorado)
+telemetria por mqtt de novo    OK     
+   seq recebidos em MQTT/WS de 95359 a 95736 (os de CoAP foram para o servidor CoAP)
+
+== 10. reversao (SSID que nao existe, 60 s)
+eco pending                    FALHA  []  (firmware: o Wi-Fi muda 50 ms depois e o eco QoS 0 fica adiado e e substituido pelo reverted)

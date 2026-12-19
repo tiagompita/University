@@ -1,0 +1,26 @@
+{"id": 1909, "t": 1797524000.886933, "src": "cmd", "d": ">", "text": "servidor CoAP parado", "slide": "coaps"}
+{"id": 1910, "t": 1797524001.3892446, "src": "cmd", "d": ">", "text": "coap-server-openssl -A 0.0.0.0 -p 5683 -k *** -h econode -d 10 -v 7", "slide": "coaps"}
+{"id": 1911, "t": 1797524002.5810554, "src": "coap", "d": "<", "text": "t:CON c:POST i:253e {17043246b43cd4a7} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95094", "slide": "coaps", "erro": false}
+{"id": 1912, "t": 1797524002.8147604, "src": "serie", "d": "", "text": "I (407760) TELEMETRY: Amostra seq=95094 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coaps"}
+{"id": 1913, "t": 1797524002.892152, "src": "ble", "d": ">", "text": "write config: URI  \"v1|coaps://172.20.10.5:5684\"", "slide": "coaps"}
+{"id": 1914, "t": 1797524002.9502966, "src": "ble", "d": "<", "text": "aceite", "slide": "coaps"}
+{"id": 1915, "t": 1797524002.9896924, "src": "coap", "d": "<", "text": "t:ACK c:2.01 i:253e {17043246b43cd4a7} [ Location-Path:econode, Location-Path:1019, Location-Path:telemetry ]", "slide": "coaps", "erro": false}
+{"id": 1916, "t": 1797524003.015688, "src": "serie", "d": "", "text": "I (408010) BLE_SERVICE: Parâmetro 4 recebido via BLE (24 bytes)", "slide": "coaps"}
+{"id": 1917, "t": 1797524003.0166488, "src": "serie", "d": "", "text": "W (408010) CONFIG: alteracao de rede em teste durante 60 s", "slide": "coaps"}
+{"id": 1918, "t": 1797524003.0172765, "src": "serie", "d": "", "text": "I (408030) TELEMETRY: Cliente CoAPS/DTLS iniciado: coaps://172.20.10.5:5684 (path=/econode/1019/telemetry)", "slide": "coaps"}
+{"id": 1919, "t": 1797524003.1910071, "src": "coap", "d": "<", "text": "got psk_identity: 'econode-1019'", "slide": "coaps", "erro": false}
+{"id": 1920, "t": 1797524003.191832, "src": "coap", "d": "<", "text": "session connected", "slide": "coaps", "erro": false}
+{"id": 1921, "t": 1797524003.4184258, "src": "serie", "d": "", "text": "I (408340) TELEMETRY: Sessao DTLS estabelecida", "slide": "coaps"}
+{"id": 1922, "t": 1797524003.4193687, "src": "serie", "d": "", "text": "I (408390) CONFIG: alteracao de rede confirmada e gravada", "slide": "coaps"}
+{"id": 1923, "t": 1797524007.4856265, "src": "coap", "d": "<", "text": "t:CON c:POST i:9017 {5fd8140f7ad2b4e4} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95095", "slide": "coaps", "erro": false}
+{"id": 1924, "t": 1797524007.6274738, "src": "serie", "d": "", "text": "I (412240) TELEMETRY: Amostra seq=95095 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coaps"}
+{"id": 1925, "t": 1797524012.4953618, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:9017 {5fd8140f7ad2b4e4} [ ]", "slide": "coaps", "erro": false}
+{"id": 1926, "t": 1797524012.4963198, "src": "coap", "d": "<", "text": "t:CON c:POST i:9018 {d0580e68cc633200} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95096", "slide": "coaps", "erro": false}
+{"id": 1927, "t": 1797524012.6372073, "src": "serie", "d": "", "text": "I (416780) TELEMETRY: Amostra seq=95096 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coaps"}
+{"id": 1928, "t": 1797524017.4437568, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:9018 {d0580e68cc633200} [ ]", "slide": "coaps", "erro": false}
+{"id": 1929, "t": 1797524017.4447432, "src": "coap", "d": "<", "text": "t:CON c:POST i:9019 {b2b21b4470b5e855} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95097", "slide": "coaps", "erro": false}
+{"id": 1930, "t": 1797524017.64713, "src": "serie", "d": "", "text": "I (421220) TELEMETRY: Amostra seq=95097 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coaps"}
+{"id": 1931, "t": 1797524022.5392804, "src": "coap", "d": "<", "text": "t:ACK c:2.04 i:9019 {b2b21b4470b5e855} [ ]", "slide": "coaps", "erro": false}
+{"id": 1932, "t": 1797524022.5405097, "src": "coap", "d": "<", "text": "t:CON c:POST i:901a {b30b1fd1a4e6f5c8} [ Uri-Path:econode, Uri-Path:1019, Uri-Path:telemetry, Content-Format:application/json ] :: seq 95098", "slide": "coaps", "erro": false}
+{"id": 1933, "t": 1797524022.6564207, "src": "serie", "d": "", "text": "I (425840) TELEMETRY: Amostra seq=95098 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coaps"}
+{"id": 3718, "t": 1797524784.7622628, "src": "cmd", "d": ">", "text": "servidor CoAP parado", "slide": "coaps"}

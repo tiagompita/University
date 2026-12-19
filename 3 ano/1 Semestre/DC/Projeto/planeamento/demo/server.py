@@ -15,7 +15,7 @@ mosquitto_sub (MQTT). Segredos: a chave HMAC e a PSK leem-se de ../segredos/ e n
 para o ecra; cada linha de ../segredos/mascarar.txt e trocada por *** em todos os eventos.
 """
 import argparse, asyncio, hashlib, hmac, json, os, queue, random, re, shutil, socket
-import subprocess, sys, threading, time
+import signal, subprocess, sys, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -29,6 +29,7 @@ p = argparse.ArgumentParser()
 p.add_argument("--sim", action="store_true")
 p.add_argument("--gravar", action="store_true")
 p.add_argument("--porta", type=int, default=8100)
+p.add_argument("--diario", help="ficheiro onde fica tudo o que aconteceu (eventos, acoes, slides), para analisar depois")
 p.add_argument("--serie", default="/dev/ttyUSB0")
 p.add_argument("--ip", help="IP do portatil na rede da placa (por omissao, detetado)")
 p.add_argument("--chave", default=os.path.join(SEG, "hmac_key_teste.txt"))
@@ -68,6 +69,10 @@ LOCK = threading.Lock()
 STATE = {"slide": "capa", "broker": False}
 
 
+def uri_demo():
+    return "mqtt://%s:1883" % my_ip()
+
+
 def emit(src, text, d="", **extra):
     """src: cmd | mqtt | ble | serie | coap | nota | sis ; d: '>' enviado, '<' recebido"""
     text = ANSI.sub("", str(text)).rstrip()
@@ -78,10 +83,57 @@ def emit(src, text, d="", **extra):
         EVENTS.append(ev)
         for q in SUBS:
             q.put(ev)
+    if src == "serie" and not extra.get("gravado"):
+        pre_ligacao(text)
+    # leituras por entregar na placa, para a capa dizer quando a fila esvaziou
+    if not extra.get("gravado"):
+        m = re.search(r"pendentes=(\d+)", text) if src == "serie" else re.search(r'"pending":(\d+)', text) if src == "mqtt" else None
+        if m:
+            STATE["pend"] = int(m.group(1))
+        # o eco config/status diz em que transporte e periodo o no esta (chega a cada janela do Wi-Fi)
+        if src == "mqtt" and text.startswith("config/status"):
+            try:
+                cfg = json.loads(text[text.index("{"):]).get("config") or {}
+                STATE["cfg"] = cfg
+                if cfg.get("telemetry_uri") == uri_demo() and cfg.get("sample_period_s") == 5:
+                    STATE["prep"] = "ok"
+            except ValueError:
+                pass
+    diario(ev)
     if ARGS.gravar and not extra.get("gravado"):
         os.makedirs(os.path.join(HERE, "gravacoes"), exist_ok=True)
         with open(os.path.join(HERE, "gravacoes", ev["slide"] + ".jsonl"), "a", encoding="utf-8") as f:
             f.write(json.dumps(ev, ensure_ascii=False) + "\n")
+
+
+DIARIO_LOCK = threading.Lock()
+
+
+def diario(o):
+    """uma linha JSON por acontecimento, com a hora; os segredos ja vem trocados por ***"""
+    if not ARGS.diario:
+        return
+    o = dict(o, t=o.get("t", time.time()))
+    with DIARIO_LOCK, open(ARGS.diario, "a", encoding="utf-8") as f:
+        f.write(json.dumps(o, ensure_ascii=False) + "\n")
+
+
+def canal(msg):
+    """recado entre as janelas (slides, notas, miniatura); passa pelo servidor para funcionar entre
+    perfis e browsers diferentes. Nao fica nos eventos nem nas gravacoes."""
+    # o ultimo estado dos slides: se a janela dos slides for recarregada (F5), volta ao mesmo sitio
+    if isinstance(msg, dict) and "cur" in msg:
+        STATE["ultimo"] = msg
+    with LOCK:
+        for q in SUBS:
+            q.put({"canal": msg})
+    # o script do atalho prende o foco do teclado nas janelas da demo, salvo se existir este ficheiro
+    if isinstance(msg, dict) and "livre" in msg:
+        f = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".livre")
+        if msg["livre"]:
+            open(f, "w").close()
+        elif os.path.exists(f):
+            os.remove(f)
 
 
 def replay(slide):
@@ -141,15 +193,30 @@ SERIE = Serie()
 PROCS = {}
 
 
+# O perfil AppArmor do mosquitto no Ubuntu so o deixa ler configuracoes em /etc/mosquitto/.
+# Copia do dashboard/mosquitto.conf: sudo cp ../../econode/dashboard/mosquitto.conf /etc/mosquitto/econode-demo.conf
+CONF_ETC = "/etc/mosquitto/econode-demo.conf"
+
+
+def broker_conf():
+    return CONF_ETC if os.path.exists(CONF_ETC) else os.path.join(REPO, "dashboard", "mosquitto.conf")
+
+
 def broker(op):
     if op == "start" and "broker" not in PROCS:
         PROCS["broker"] = subprocess.Popen(
-            ["mosquitto", "-c", os.path.join(REPO, "dashboard", "mosquitto.conf")],
+            ["mosquitto", "-c", broker_conf()],
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         STATE["broker"] = True
         emit("cmd", "broker MQTT a correr (1883 e ws 9001)", ">")
     elif op == "stop" and "broker" in PROCS:
-        PROCS.pop("broker").terminate()
+        try:
+            PROCS["broker"].terminate()
+        except PermissionError:
+            # sem a regra de signal no AppArmor o broker nao pode ser parado (ver README)
+            emit("sis", "o AppArmor nao deixa parar o mosquitto: falta /etc/apparmor.d/local/mosquitto", erro=True)
+            return
+        PROCS.pop("broker")
         STATE["broker"] = False
         emit("cmd", "broker MQTT parado", ">")
 
@@ -176,6 +243,17 @@ def subst(v):
     return v
 
 
+PEDIDO = {}      # ultimo config/set aceitavel que foi enviado, para o slide do pedido repetido
+
+
+def repete():
+    """reenvia, byte a byte, um pedido antigo: quem o tivesse copiado da rede fazia o mesmo"""
+    if not PEDIDO:
+        raise RuntimeError("ainda não foi enviado nenhum config/set")
+    emit("mqtt", "config/set  %s  hmac %s…  (copiado)" % (PEDIDO["shown"], PEDIDO["mac"][:8]), ">")
+    subprocess.run(["mosquitto_pub", "-h", "127.0.0.1", "-t", BASE + "config/set", "-q", "1", "-m", PEDIDO["msg"]], check=False)
+
+
 def cfgset(fields, bad_hmac=False):
     fields = subst(fields)
     key = bytes(32) if bad_hmac else bytes.fromhex(read_secret(ARGS.chave))
@@ -183,8 +261,10 @@ def cfgset(fields, bad_hmac=False):
     mac = hmac.new(key, cmd.encode(), hashlib.sha256).hexdigest()
     shown = {k: ("***" if k in ("wifi_password", "dtls_psk") else v) for k, v in fields.items()}
     emit("mqtt", "config/set  %s  hmac %s…%s" % (json.dumps(shown), mac[:8], " (chave errada)" if bad_hmac else ""), ">")
-    subprocess.run(["mosquitto_pub", "-h", "127.0.0.1", "-t", BASE + "config/set", "-q", "1",
-                    "-m", json.dumps({"cmd": cmd, "hmac": mac})], check=False)
+    msg = json.dumps({"cmd": cmd, "hmac": mac})
+    if not bad_hmac and "wifi_ssid" not in fields:
+        PEDIDO.update(msg=msg, mac=mac, shown=json.dumps(shown))
+    subprocess.run(["mosquitto_pub", "-h", "127.0.0.1", "-t", BASE + "config/set", "-q", "1", "-m", msg], check=False)
 
 
 # ------------------------------------------------------------------ BLE
@@ -207,53 +287,214 @@ BLE_CHR = {
 }
 
 
+def liberta_bluez():
+    """desliga no BlueZ qualquer ligacao ao no que tenha ficado de um servidor anterior"""
+    try:
+        out = subprocess.run(["bluetoothctl", "devices"], capture_output=True, text=True, timeout=5).stdout
+        for linha in out.splitlines():
+            p = linha.split()
+            if len(p) >= 3 and p[0] == "Device" and ("EcoNode-%d" % NODE) in linha:
+                subprocess.run(["bluetoothctl", "disconnect", p[1]], capture_output=True, timeout=6)
+    except Exception:
+        pass
+
+
 class Ble:
     """uma ligacao que fica aberta entre slides (ligar demora alguns segundos)"""
     def __init__(self):
         self.loop = asyncio.new_event_loop()
         self.client = None
+        self.dev = None
         threading.Thread(target=self.loop.run_forever, daemon=True).start()
+        asyncio.run_coroutine_threadsafe(self.prepara(), self.loop)
+
+    async def prepara(self):
+        """
+        Na capa, antes de tudo: poe o no em mqtt://<este portatil>:1883 com periodo de 5 s, por BLE
+        (funciona seja qual for o transporte em que ficou o ultimo ensaio). Depois larga a ligacao,
+        para o telemovel conseguir emparelhar mais tarde. Fica tambem guardado o endereco do no.
+        Tenta ate conseguir: um ensaio anterior pode ter deixado o no ligado por BLE (e enquanto
+        esta ligado o no nao se anuncia).
+        """
+        STATE["prep"] = None
+        # uma ligacao BLE deixada pelo servidor anterior (fechado a meio) prende o no
+        liberta_bluez()
+        # se o no ja esta em mqtt para este portatil, o eco config/status chega em poucos segundos
+        # e nao e preciso BLE nenhum
+        for _ in range(30):
+            if STATE.get("prep") == "ok":
+                emit("ble", "nó já em %s, 5 s: não é preciso BLE" % uri_demo(), "<")
+                return
+            await asyncio.sleep(0.5)
+        for tentativa in range(1, 9):
+            if STATE.get("prep") == "ok":
+                return
+            cfg = STATE.get("cfg") or {}
+            try:
+                ok = True
+                # o periodo primeiro: mudar o URI abre a janela de 60 s em teste, e durante ela o no
+                # recusa outras alteracoes (ESP_ERR_INVALID_STATE)
+                if cfg.get("sample_period_s") != 5:
+                    ok = await self.write("period", "5")
+                if ok and cfg.get("telemetry_uri") != uri_demo():
+                    ok = await self.write("uri", uri_demo())
+                if ok:
+                    if STATE.get("prep") != "ok":
+                        STATE["prep"] = "escrito por BLE, à espera do 1.º eco por MQTT…"
+                    break
+                STATE["prep"] = "escrita recusada (tentativa %d)" % tentativa
+            except Exception as e:
+                m = motivo(e)
+                if "não encontrado" in m:
+                    m = "o nó não aparece por BLE: o telemóvel (nRF Connect) está ligado a ele? Desliga-o"
+                STATE["prep"] = "%s (tentativa %d)" % (m, tentativa)
+                emit("ble", STATE["prep"], "<", erro=True)
+            finally:
+                try:
+                    if self.client:
+                        await asyncio.wait_for(self.client.disconnect(), 5)
+                except Exception:
+                    pass
+                self.client = None
+            liberta_bluez()
+            await asyncio.sleep(8)
+
+    async def larga(self):
+        try:
+            if self.client:
+                await asyncio.wait_for(self.client.disconnect(), 4)
+        except Exception:
+            pass
+        self.client = None
 
     def run(self, coro):
-        return asyncio.run_coroutine_threadsafe(coro, self.loop).result(40)
+        return asyncio.run_coroutine_threadsafe(coro, self.loop).result(75)
 
     async def conn(self):
+        # a ligacao antecipada (slide da passkey) e as leituras do slide Ler podem cruzar-se:
+        # quem chega depois espera pela que ja esta a ligar, em vez de abrir outra
+        if getattr(self, "lock", None) is None:
+            self.lock = asyncio.Lock()
+        async with self.lock:
+            return await self._conn()
+
+    async def _conn(self):
         from bleak import BleakClient, BleakScanner
         if self.client and self.client.is_connected:
             return self.client
-        emit("ble", "a procurar EcoNode-%d" % NODE, ">")
-        dev = await BleakScanner.find_device_by_name("EcoNode-%d" % NODE, timeout=15)
-        if dev is None:
-            raise RuntimeError("nó não encontrado")
-        self.client = BleakClient(dev)
-        await self.client.connect()
+        # a ligacao as vezes fica pendurada depois de cifrada; enquanto dura, o no nao se anuncia.
+        # prazo curto, larga-se a ligacao e tenta-se outra vez
+        for tentativa in (1, 2):
+            if tentativa == 1 and self.dev is not None:
+                emit("ble", "a ligar a EcoNode-%d" % NODE, ">")
+                dev = self.dev
+            else:
+                emit("ble", "a procurar EcoNode-%d%s" % (NODE, "" if tentativa == 1 else " (2.ª tentativa)"), ">")
+                # o proprio scan ja ficou pendurado no BlueZ (sem devolver nada): prazo por fora
+                try:
+                    dev = await asyncio.wait_for(BleakScanner.find_device_by_name("EcoNode-%d" % NODE, timeout=12), 16)
+                except asyncio.TimeoutError:
+                    dev = None
+            if dev is None:
+                raise RuntimeError("nó não encontrado (há outro aparelho ligado por BLE?)")
+            self.dev = dev
+            self.client = BleakClient(dev)
+            try:
+                await asyncio.wait_for(self.client.connect(), 14)
+                break
+            except Exception:
+                try:
+                    await asyncio.wait_for(self.client.disconnect(), 5)
+                except Exception:
+                    pass
+                self.client = None
+                if tentativa == 2:
+                    raise
+                await asyncio.sleep(1)
         emit("ble", "ligado", "<")
         return self.client
 
+    async def pede(self, faz):
+        """faz(c): uma leitura ou escrita. Se a ligacao caiu, liga outra vez e repete uma vez."""
+        for tentativa in (1, 2):
+            c = await self.conn()
+            try:
+                return await faz(c)
+            except Exception as e:
+                # recusado pelo no (sem permissao, valor invalido): e a resposta, nao uma falha
+                if tentativa == 2 or not ligacao_caiu(e):
+                    raise
+                self.client = None
+
     async def read(self, car):
         u, name, dec = BLE_CHR[car]
-        c = await self.conn()
+        await self.conn()       # primeiro a ligacao: a linha "a ligar" fica completa antes do pedido
         emit("ble", "read  " + name, ">")
         try:
-            emit("ble", dec(bytes(await c.read_gatt_char(u))), "<")
+            emit("ble", dec(bytes(await self.pede(lambda c: c.read_gatt_char(u)))), "<")
         except Exception as e:
-            emit("ble", "recusado: %s" % e, "<", erro=True)
+            emit("ble", "recusado: %s" % curto(e) if not ligacao_caiu(e) else motivo(e), "<", erro=True)
 
     async def write(self, car, valor):
         u, name, _ = BLE_CHR[car]
-        c = await self.conn()
+        await self.conn()
         emit("ble", 'write %s  "v1|%s"' % (name, valor), ">")
         try:
-            await c.write_gatt_char(u, ("v1|" + valor).encode(), response=True)
+            await self.pede(lambda c: c.write_gatt_char(u, ("v1|" + valor).encode(), response=True))
             emit("ble", "aceite", "<")
+            return True
         except Exception as e:
-            emit("ble", "recusado: %s" % e, "<", erro=True)
+            emit("ble", "recusado: %s" % curto(e) if not ligacao_caiu(e) else motivo(e), "<", erro=True)
+            return False
+
+
+def curto(e):
+    """'[org.bluez.Error.NotPermitted] Read not permitted' -> 'Read not permitted'"""
+    return re.sub(r"\[org\.bluez\.Error\.\w+\]\s*", "", str(e)) or type(e).__name__
+
+
+def ligacao_caiu(e):
+    """a ligacao BLE nao existe ou caiu; o contrario e o no recusar o pedido (Not Permitted, etc.)"""
+    t = (str(e) + type(e).__name__).lower()
+    return not any(x in t for x in ("not permitted", "notpermitted", "not authorized", "insufficient", "invalid",
+                                    "not supported", "att error"))
+
+
+def motivo(e):
+    """o erro da ligacao numa frase curta, para o painel"""
+    t = str(e) + type(e).__name__
+    for chave, frase in (("InProgress", "já havia uma ligação a ser feita"), ("Timeout", "o nó não respondeu a tempo"),
+                         ("não encontrado", "o nó não se está a anunciar (o telemóvel ainda está ligado?)"),
+                         ("NotConnected", "a ligação caiu"), ("not connected", "a ligação caiu")):
+        if chave in t:
+            return "sem ligação BLE: " + frase
+    return "sem ligação BLE: " + (str(e) or type(e).__name__)[:80]
 
 
 BLE = None
 
+
+def pre_ligacao(text):
+    """
+    slide da passkey: depois de o telemovel emparelhar (ligacao cifrada) e desligar, o portatil
+    liga-se logo, para o slide "Ler" nao esperar pela ligacao. Antes disso nao: o no so aceita
+    uma ligacao e o telemovel ficava sem conseguir emparelhar.
+    """
+    fase = STATE.get("ble_pre")
+    if fase == "armado" and "Ligação BLE cifrada" in text:
+        STATE["ble_pre"] = "emparelhado"
+    elif fase == "emparelhado" and "Cliente BLE desligado" in text and BLE is not None:
+        STATE["ble_pre"] = None
+
+        async def liga():
+            try:
+                await BLE.conn()
+            except Exception:
+                pass    # o slide Ler volta a tentar; o painel ja mostrou "a ligar"
+        asyncio.run_coroutine_threadsafe(liga(), BLE.loop)
+
 # ------------------------------------------------------------------ processos de fundo (servidores CoAP)
-def proc(nome, cmd=None, op="start"):
+def proc(nome, cmd=None, op="start", filtro=None):
     if op == "stop":
         if nome in PROCS:
             PROCS.pop(nome).terminate()
@@ -267,9 +508,21 @@ def proc(nome, cmd=None, op="start"):
     pr = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     PROCS[nome] = pr
 
+    filtro = re.compile(filtro) if filtro else None
+
     def pump():
         for line in pr.stdout:
-            emit("coap", line, "<")
+            if filtro and not filtro.search(line):
+                continue
+            # tira a data e o nivel do libcoap ("Dec 17 12:10:09.180 DEBG ***127.0.0.1:5684 <-> ... DTLS: ")
+            line = re.sub(r"^\w{3} \d+ [\d:.]+ \w{4} [* ]*", "", line)
+            line = re.sub(r"\S+ <-> \S+ \(if\d+\) DTLS: ", "", line)
+            line = re.sub(r" \[ Uri-Path:telemetry, Request-Tag:\w+ \]", " /telemetry", line)
+            m = re.search(r'"seq":(\d+)', line)
+            if m and "c:POST" in line:
+                line = re.sub(r"::.*", ":: seq %s" % m.group(1), line)
+            line = re.sub(r"^v:1 ", "", line)
+            emit("coap", line.strip(), "<", erro="retransmit timeout" in line)
     threading.Thread(target=pump, daemon=True).start()
 
 
@@ -277,22 +530,62 @@ def proc(nome, cmd=None, op="start"):
 SIM = {"seq": 92400, "pending": 0, "period": 5, "uri": "mqtt", "boot": 41}
 
 
+def sim_log(nivel, tag, texto):
+    """linha de log com o formato e os textos do firmware v2.0, para os destaques baterem certo"""
+    emit("serie", "%s (%d) %s: %s" % (nivel, (time.time() - SIM.setdefault("t0", time.time())) * 1000 + 567, tag, texto))
+
+
 def sim_loop():
     while True:
         time.sleep(SIM["period"])
         SIM["seq"] += 1
-        emit("serie", "I (%d) sensor: leitura seq=%d" % (time.monotonic() * 1000 % 1e6, SIM["seq"]))
-        if STATE["broker"]:
-            n = SIM["pending"] + 1
-            for s in range(SIM["seq"] - n + 1, SIM["seq"] + 1):
-                emit("mqtt", 'telemetry  {"seq":%d,"boot_id":%d,"utc":"%s","temperature_c":%.2f,"humidity_pct":%.2f,"battery_pct":100,"pending":%d}'
-                     % (s, SIM["boot"], time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), 21 + random.random(), 48 + random.random(), SIM["seq"] - s), "<")
-                emit("serie", "I telemetry: seq=%d confirmada (%s)" % (s, "PUBACK" if SIM["uri"] in ("mqtt", "ws") else "CoAP ACK"))
-                time.sleep(0.15)
-            SIM["pending"] = 0
-        else:
+        coap = SIM["uri"].startswith("coap")
+        if SIM.get("fora") or (not coap and not STATE["broker"]):
             SIM["pending"] += 1
-            emit("serie", "W telemetry: sem servidor, %d pendentes no cartao" % SIM["pending"])
+            if not SIM.get("fora"):
+                sim_log("W", "TELEMETRY", "Erro no transporte MQTT/WS (type=1)")
+                sim_log("W", "TELEMETRY", "Desligado do broker MQTT/WS")
+            continue
+        n = SIM["pending"] + 1
+        SIM["pending"] = 0
+        for s in range(SIM["seq"] - n + 1, SIM["seq"] + 1):
+            falta = SIM["seq"] - s
+            if coap:
+                emit("coap", ("t:CON c:POST i:%04x /telemetry :: seq %d" if SIM["uri"] == "coaps" else
+                              "12:00:00.000 192.168.50.20:5683 CON 0.02 mid=%d token=9f3a61c27be40d18 path=/econode/1019/telemetry seq=%d fv=2 bat=100") % (s % 65536, s), "<")
+            else:
+                emit("mqtt", 'telemetry  {"format_version":2,"seq":%d,"boot_id":%d,"utc":"%s","temperature_c":%.2f,"humidity_pct":%.2f,"battery_pct":100,"pending":%d}'
+                     % (s, SIM["boot"], time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), 21 + random.random(), 48 + random.random(), falta), "<")
+            sim_log("I", "TELEMETRY", "Amostra seq=%d confirmada (%s, cartao, pendentes=%d)" % (s, "CoAP ACK" if coap else "MQTT PUBACK", falta))
+            time.sleep(0.15)
+        if not coap:
+            sim_log("I", "TELEMETRY", "Janela Wi-Fi fechada (fim da escuta), 2410 ms aberta")
+
+
+def sim_uri(uri):
+    """mudanca de transporte: fica em teste e so se grava quando liga ao servidor"""
+    esquema = uri.split(":")[0]
+    sim_log("W", "CONFIG", "alteracao de rede em teste durante 60 s")
+    time.sleep(0.6)
+    if esquema in ("mqtt", "ws"):
+        sim_log("I", "TELEMETRY", "Cliente MQTT/WS iniciado: " + uri)
+        sim_log("I", "TELEMETRY", "Ligado ao broker MQTT/WS")
+    else:
+        sim_log("I", "TELEMETRY", "Servidor CoAP do no em coap://<ip>:5683 (/telemetry e /config, observaveis)")
+        sim_log("I", "TELEMETRY", "Cliente %s iniciado: %s (path=/econode/1019/telemetry)" % ("CoAPS/DTLS" if esquema == "coaps" else "CoAP", uri))
+        if esquema == "coaps":
+            emit("coap", "got psk_identity: 'econode-1019'", "<")
+            emit("coap", "session connected", "<")
+            sim_log("I", "TELEMETRY", "Sessao DTLS estabelecida")
+    sim_log("I", "CONFIG", "alteracao de rede confirmada e gravada")
+    SIM["uri"] = esquema
+
+
+def sim_revert():
+    sim_log("W", "CONFIG", "alteracao de rede sem ligacao em 60 s, revertida")
+    sim_log("I", "WIFI_MGR", "Ligação Wi-Fi estabelecida. IP: 192.168.50.20")
+    emit("mqtt", 'config/status  {"counter":1797862000000,"result":"reverted","fields":["wifi_ssid","wifi_password"]}', "<")
+    SIM["fora"] = False
 
 
 def sim_act(a):
@@ -300,12 +593,20 @@ def sim_act(a):
     if t == "reset":
         SIM["boot"] += 1
         SIM["seq"] += 37
-        for l in ("I main: EcoNode 1019 a arrancar (boot_id %d)" % SIM["boot"], "I sd_card: cartao montado",
-                  "I config: config.json valido (v1), periodo %d s" % SIM["period"],
-                  "I sd_datalog: fila do cartao: %d por entregar" % SIM["pending"],
-                  "I sensor: DHT20 pronto", "I ble_service: a anunciar EcoNode-1019"):
-            emit("serie", l)
-            time.sleep(0.25)
+        SIM["t0"] = time.time()
+        emit("serie", "ESP-ROM:esp32c6-20220919")
+        emit("serie", "rst:0x1 (POWERON),boot:0xc (SPI_FAST_FLASH_BOOT)")
+        for i in range(40):
+            emit("serie", "I (%d) boot: linha %d do bootloader (simulada)" % (27 + i * 4, i))
+        for n, tag, l in (("W", "MAIN", "reset: POWERON"), ("I", "SD_CARD", "cartao montado em /sdcard"),
+                          ("I", "SD_DATALOG", "fila: %d por entregar, cursor no byte 918273" % SIM["pending"]),
+                          ("W", "MAIN", "arranque %d: reset POWERON, cartao ESP_OK, config lido" % SIM["boot"]),
+                          ("I", "SAMPLE_BUS_LOG", "Distribuidor iniciado: buffer de 221 bytes, 2 clientes"),
+                          ("I", "SENSOR_LOG", "seq comeca em %d" % SIM["seq"]),
+                          ("I", "BLE_SERVICE", "BLE inicializado como 'EcoNode-1019'"),
+                          ("I", "WIFI_MGR", "Ligação Wi-Fi estabelecida. IP: 192.168.50.20")):
+            sim_log(n, tag, l)
+            time.sleep(0.15)
     elif t == "broker":
         STATE["broker"] = a["op"] == "start"
         emit("cmd", "broker MQTT " + ("a correr" if STATE["broker"] else "parado"), ">")
@@ -315,14 +616,21 @@ def sim_act(a):
         emit("mqtt", "config/set  %s  hmac 52df9edd…%s" % (json.dumps(shown), " (chave errada)" if a.get("bad_hmac") else ""), ">")
         time.sleep(0.8)
         net = "wifi_ssid" in f
-        res = "err_auth" if a.get("bad_hmac") else ("pending" if net else "ok")
+        res = "err_auth" if a.get("bad_hmac") else ("pending" if net or "telemetry_uri" in f else "ok")
         if res == "ok" and "sample_period_s" in f:
             SIM["period"] = f["sample_period_s"]
-        if res == "ok" and "telemetry_uri" in f:
-            SIM["uri"] = f["telemetry_uri"].split(":")[0]
-        emit("mqtt", 'config/status  {"result":"%s"}' % res, "<", erro=res.startswith("err"))
+        emit("mqtt", 'config/status  {"counter":1797862000000,"result":"%s","config":{"sample_period_s":%d,"telemetry_uri":"%s"}}'
+             % (res, SIM["period"], f.get("telemetry_uri", SIM["uri"] + "://" + my_ip())), "<", erro=res.startswith("err"))
         if net:
-            threading.Timer(a.get("sim_revert", 60), lambda: emit("mqtt", 'config/status  {"result":"reverted"}', "<")).start()
+            SIM["fora"] = True
+            sim_log("W", "CONFIG", "alteracao de rede em teste durante 60 s")
+            threading.Timer(a.get("sim_revert", 60), sim_revert).start()
+        elif res == "pending":
+            sim_uri(f["telemetry_uri"])
+    elif t == "repete":
+        emit("mqtt", 'config/set  {"telemetry_uri": "coap://%s:5683"}  hmac 52df9edd…  (copiado)' % my_ip(), ">")
+        time.sleep(1.5)
+        emit("mqtt", 'config/status  {"counter":1797862000000,"result":"err_replay"}', "<", erro=True)
     elif t == "ble_read":
         _, name, _ = BLE_CHR[a["car"]]
         emit("ble", "read  " + name, ">")
@@ -338,10 +646,11 @@ def sim_act(a):
         emit("ble", 'write %s  "v1|%s"' % (name, v), ">")
         time.sleep(0.5)
         emit("ble", "aceite", "<")
+        sim_log("I", "BLE_SERVICE", "Parâmetro %d recebido via BLE (%d bytes)" % (0 if a["car"] == "period" else 3, len(v)))
         if a["car"] == "period":
             SIM["period"] = int(v)
         if a["car"] == "uri":
-            SIM["uri"] = v.split(":")[0]
+            sim_uri(v)
     elif t == "proc":
         emit("cmd", a["nome"] + (" parado" if a.get("op") == "stop" else " a correr"), ">")
 
@@ -366,14 +675,21 @@ def run_actions(acts):
                 broker(a["op"])
             elif t == "cfgset":
                 cfgset(a["set"], a.get("bad_hmac", False))
+            elif t == "repete":
+                repete()
+            elif t == "ble_pre":
+                STATE["ble_pre"] = "armado"
             elif t == "ble_read":
                 BLE.run(BLE.read(a["car"]))
             elif t == "ble_write":
                 BLE.run(BLE.write(a["car"], subst(a["valor"])))
             elif t == "proc":
-                proc(a["nome"], a.get("cmd"), a.get("op", "start"))
+                proc(a["nome"], a.get("cmd"), a.get("op", "start"), a.get("filtro"))
         except Exception as e:
-            emit("sis", "ação %s falhou: %s" % (a.get("tipo"), e), erro=True)
+            if a.get("tipo", "").startswith("ble"):
+                emit("ble", motivo(e), "<", erro=True)
+            else:
+                emit("sis", "ação %s falhou: %s" % (a.get("tipo"), str(e) or type(e).__name__), erro=True)
 
 
 def preflight():
@@ -392,7 +708,14 @@ def preflight():
     r.append(["PSK", bool(read_secret(ARGS.psk)), ""])
     ip = my_ip()
     r.append(["IP do portátil", not ip.startswith("127."), ip])
+    r.append(["conf do broker", os.path.exists(CONF_ETC), "" if os.path.exists(CONF_ETC) else "sudo cp ../../econode/dashboard/mosquitto.conf " + CONF_ETC])
     r.append(["broker", STATE["broker"], ""])
+    p = STATE.get("prep")
+    r.append(["nó em mqtt, 5 s", p == "ok", "a preparar…" if p is None else "" if p == "ok" else p])
+    # uma fila cheia de outros ensaios entrega-se toda no arranque da demo (LED amarelo, serie cheia)
+    p = STATE.get("pend")
+    r.append(["fila da placa vazia", p is not None and p <= 1,
+              "à espera da 1.ª leitura" if p is None else "%d leituras por entregar, espera" % p if p > 1 else "0 por entregar"])
     return r
 
 
@@ -439,7 +762,7 @@ class H(BaseHTTPRequestHandler):
                     SUBS.remove(q)
             return
         if path == "/api/info":
-            return self.send(200, json.dumps({"sim": ARGS.sim, "ip": my_ip(), "preflight": preflight()}).encode())
+            return self.send(200, json.dumps({"sim": ARGS.sim, "ip": my_ip(), "preflight": preflight(), "ultimo": STATE.get("ultimo")}).encode())
         if path == "/":
             path = "/index.html"
         for prefix, root in ROOTS.items():
@@ -454,7 +777,11 @@ class H(BaseHTTPRequestHandler):
         body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0)) or 0) or b"{}")
         if self.path == "/api/act":
             STATE["slide"] = body.get("slide", STATE["slide"])
+            diario({"src": "act", "slide": STATE["slide"], "acoes": [a.get("tipo") for a in body.get("acoes", [])]})
             threading.Thread(target=run_actions, args=(body.get("acoes", []),), daemon=True).start()
+        elif self.path == "/api/canal":
+            canal(body)
+            diario({"src": "canal", "msg": body})
         elif self.path == "/api/replay":
             STATE["slide"] = body["slide"]
             threading.Thread(target=replay, args=(body["slide"],), daemon=True).start()
@@ -475,13 +802,25 @@ def main():
         broker("start")
         threading.Thread(target=mqtt_watch, daemon=True).start()
     print("http://localhost:%d/  %s  IP %s" % (ARGS.porta, "(SIMULACAO)" if ARGS.sim else "", my_ip()))
+    # o atalho fecha o servidor com SIGTERM: tratado como Ctrl+C, para largar o BLE antes de sair
+    signal.signal(signal.SIGTERM, lambda *_: (_ for _ in ()).throw(KeyboardInterrupt()))
+    signal.signal(signal.SIGHUP, lambda *_: (_ for _ in ()).throw(KeyboardInterrupt()))
     try:
         ThreadingHTTPServer(("127.0.0.1", ARGS.porta), H).serve_forever()
     except KeyboardInterrupt:
         pass
     finally:
+        if BLE is not None:
+            try:
+                asyncio.run_coroutine_threadsafe(BLE.larga(), BLE.loop).result(5)
+            except Exception:
+                pass
+            liberta_bluez()
         for pr in PROCS.values():
-            pr.terminate()
+            try:
+                pr.terminate()
+            except PermissionError:
+                print("o AppArmor nao deixou parar o mosquitto")
 
 
 if __name__ == "__main__":

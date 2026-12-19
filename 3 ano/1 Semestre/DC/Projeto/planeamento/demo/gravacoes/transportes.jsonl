@@ -1,0 +1,52 @@
+{"id": 2028, "t": 1797524070.1830862, "src": "serie", "d": "", "text": "W (471870) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "transportes"}
+{"id": 2029, "t": 1797524070.5847397, "src": "serie", "d": "", "text": "I (472370) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "transportes"}
+{"id": 2030, "t": 1797524073.5904438, "src": "serie", "d": "", "text": "E (475200) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "transportes"}
+{"id": 2031, "t": 1797524073.5911624, "src": "serie", "d": "", "text": "E (475200) transport_base: Failed to open a new connection: 32772", "slide": "transportes"}
+{"id": 2032, "t": 1797524073.5916286, "src": "serie", "d": "", "text": "E (475200) mqtt_client: Error transport connect", "slide": "transportes"}
+{"id": 2033, "t": 1797524073.592105, "src": "serie", "d": "", "text": "W (475200) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "transportes"}
+{"id": 2034, "t": 1797524073.592463, "src": "serie", "d": "", "text": "W (475210) TELEMETRY: Desligado do broker MQTT/WS", "slide": "transportes"}
+{"id": 2035, "t": 1797524075.395923, "src": "serie", "d": "", "text": "W (477180) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "transportes"}
+{"id": 2036, "t": 1797524075.9974992, "src": "serie", "d": "", "text": "I (477680) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "transportes"}
+{"id": 2037, "t": 1797524078.60205, "src": "serie", "d": "", "text": "E (480210) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "transportes"}
+{"id": 2038, "t": 1797524078.6027224, "src": "serie", "d": "", "text": "E (480210) transport_base: Failed to open a new connection: 32772", "slide": "transportes"}
+{"id": 2039, "t": 1797524078.603349, "src": "serie", "d": "", "text": "E (480210) mqtt_client: Error transport connect", "slide": "transportes"}
+{"id": 2040, "t": 1797524078.6039214, "src": "serie", "d": "", "text": "W (480210) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "transportes"}
+{"id": 2041, "t": 1797524078.6044872, "src": "serie", "d": "", "text": "W (480220) TELEMETRY: Desligado do broker MQTT/WS", "slide": "transportes"}
+{"id": 2042, "t": 1797524080.808601, "src": "serie", "d": "", "text": "W (482490) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "transportes"}
+{"id": 2043, "t": 1797524081.4100595, "src": "serie", "d": "", "text": "I (482990) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "transportes"}
+{"id": 2044, "t": 1797524083.613998, "src": "serie", "d": "", "text": "E (485220) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "transportes"}
+{"id": 2045, "t": 1797524083.61433, "src": "serie", "d": "", "text": "E (485220) transport_base: Failed to open a new connection: 32772", "slide": "transportes"}
+{"id": 2046, "t": 1797524083.6148963, "src": "serie", "d": "", "text": "E (485220) mqtt_client: Error transport connect", "slide": "transportes"}
+{"id": 2047, "t": 1797524083.615354, "src": "serie", "d": "", "text": "W (485220) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "transportes"}
+{"id": 2048, "t": 1797524083.615938, "src": "serie", "d": "", "text": "W (485230) TELEMETRY: Desligado do broker MQTT/WS", "slide": "transportes"}
+{"id": 2049, "t": 1797524086.2207165, "src": "serie", "d": "", "text": "W (487800) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "transportes"}
+{"id": 2050, "t": 1797524086.82254, "src": "serie", "d": "", "text": "I (488300) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "transportes"}
+{"id": 2051, "t": 1797524088.8265495, "src": "serie", "d": "", "text": "E (490230) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "transportes"}
+{"id": 2052, "t": 1797524088.8271992, "src": "serie", "d": "", "text": "E (490230) transport_base: Failed to open a new connection: 32772", "slide": "transportes"}
+{"id": 2053, "t": 1797524088.8278112, "src": "serie", "d": "", "text": "E (490230) mqtt_client: Error transport connect", "slide": "transportes"}
+{"id": 2054, "t": 1797524088.8284526, "src": "serie", "d": "", "text": "W (490230) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "transportes"}
+{"id": 2055, "t": 1797524088.829033, "src": "serie", "d": "", "text": "W (490240) TELEMETRY: Desligado do broker MQTT/WS", "slide": "transportes"}
+{"id": 2056, "t": 1797524091.6340191, "src": "serie", "d": "", "text": "W (493110) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "transportes"}
+{"id": 2057, "t": 1797524092.235467, "src": "serie", "d": "", "text": "I (493610) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "transportes"}
+{"id": 2058, "t": 1797524092.8370018, "src": "serie", "d": "", "text": "W (494210) CONFIG: alteracao de rede sem ligacao em 60 s, revertida", "slide": "transportes"}
+{"id": 2059, "t": 1797524092.8378136, "src": "serie", "d": "", "text": "I (494270) WIFI_MGR: Atualização de credenciais detetada: a reiniciar ligação Wi-Fi", "slide": "transportes"}
+{"id": 2060, "t": 1797524092.838492, "src": "serie", "d": "", "text": "W (494270) WIFI_MGR: Wi-Fi desligado (motivo=36). Nova tentativa em 50 ms", "slide": "transportes"}
+{"id": 2061, "t": 1797524092.8388667, "src": "serie", "d": "", "text": "I (494320) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "transportes"}
+{"id": 2062, "t": 1797524093.039905, "src": "serie", "d": "", "text": "W (494360) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "transportes"}
+{"id": 2063, "t": 1797524093.0406356, "src": "serie", "d": "", "text": "W (494500) wifi:<ba-add>idx:0, ifx:0, tid:6, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:0, win:64, cur_ssn:0), CONF:0xc0006005", "slide": "transportes"}
+{"id": 2064, "t": 1797524094.0426798, "src": "serie", "d": "", "text": "I (495250) TELEMETRY: Janela Wi-Fi fechada (sem rede ou sem servidor), 60480 ms aberta", "slide": "transportes"}
+{"id": 2065, "t": 1797524097.6492457, "src": "serie", "d": "", "text": "I (498560) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "transportes"}
+{"id": 2066, "t": 1797524097.650053, "src": "serie", "d": "", "text": "W (498590) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "transportes"}
+{"id": 2067, "t": 1797524097.6506615, "src": "serie", "d": "", "text": "W (498630) wifi:<ba-add>idx:0, ifx:0, tid:6, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:0, win:64, cur_ssn:0), CONF:0xc0006005", "slide": "transportes"}
+{"id": 2068, "t": 1797524098.7430575, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "transportes"}
+{"id": 2069, "t": 1797524098.7438273, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":1797524031719,\"result\":\"reverted\",\"fields\":[\"wifi_ssid\",\"wifi_password\"],\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "transportes"}
+{"id": 2070, "t": 1797524098.826178, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95101,\"timestamp_ms\":485516,\"boot_id\":8834,\"utc\":\"2026-12-17T16:13:57Z\",\"temperature_c\":18.66,\"humidity_pct\":72.72,\"battery_pct\":100,\"sensor_status\":0,\"pending\":13}", "slide": "transportes"}
+{"id": 2071, "t": 1797524098.8530576, "src": "serie", "d": "", "text": "I (499640) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "transportes"}
+{"id": 2072, "t": 1797524098.8537738, "src": "serie", "d": "", "text": "I (499640) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "transportes"}
+{"id": 2073, "t": 1797524098.8543715, "src": "serie", "d": "", "text": "I (499640) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "transportes"}
+{"id": 2074, "t": 1797524098.8549824, "src": "serie", "d": "", "text": "W (499690) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "transportes"}
+{"id": 2075, "t": 1797524098.8555248, "src": "serie", "d": "", "text": "I (499700) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "transportes"}
+{"id": 2076, "t": 1797524098.9244828, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95102,\"timestamp_ms\":490512,\"boot_id\":8834,\"utc\":\"2026-12-17T16:14:02Z\",\"temperature_c\":18.64,\"humidity_pct\":72.74,\"battery_pct\":100,\"sensor_status\":0,\"pending\":12}", "slide": "transportes"}
+{"id": 3745, "t": 1797524785.5557234, "src": "serie", "d": "", "text": "W (1500) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "transportes"}
+{"id": 3746, "t": 1797524785.6319752, "src": "mqtt", "d": ">", "text": "config/set  {\"telemetry_uri\": \"coap://172.20.10.5:5683\"}  hmac 41f7aa61…", "slide": "transportes"}
+{"id": 3747, "t": 1797524785.6375704, "src": "mqtt", "d": "<", "text": "config/set  {\"cmd\": \"{\\\"counter\\\":1797524785631,\\\"set\\\":{\\\"telemetry_uri\\\":\\\"coap://172.20.10.5:5683\\\"}}\", \"hmac\": \"41f7aa611baa3894bb5b1a8eecb4557c10dcdd19d50bd5a8f3d0f8d516c99dfb\"}", "slide": "transportes"}

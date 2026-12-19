@@ -1,0 +1,33 @@
+{"id": 2159, "t": 1797524132.5436544, "src": "serie", "d": "", "text": "I (530280) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "fecho"}
+{"id": 2160, "t": 1797524132.6140695, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "fecho"}
+{"id": 2161, "t": 1797524132.7152963, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95120,\"timestamp_ms\":580512,\"boot_id\":8834,\"utc\":\"2026-12-17T16:15:32Z\",\"temperature_c\":18.66,\"humidity_pct\":73.03,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "fecho"}
+{"id": 2162, "t": 1797524132.744512, "src": "serie", "d": "", "text": "W (530340) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "fecho"}
+{"id": 2163, "t": 1797524132.7451854, "src": "serie", "d": "", "text": "I (530380) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "fecho"}
+{"id": 2164, "t": 1797524132.7458334, "src": "serie", "d": "", "text": "I (530380) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "fecho"}
+{"id": 2165, "t": 1797524132.746215, "src": "serie", "d": "", "text": "I (530380) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "fecho"}
+{"id": 2166, "t": 1797524132.7467716, "src": "serie", "d": "", "text": "W (530390) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "fecho"}
+{"id": 2167, "t": 1797524132.7472003, "src": "serie", "d": "", "text": "I (530410) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "fecho"}
+{"id": 2168, "t": 1797524132.947913, "src": "serie", "d": "", "text": "I (530560) TELEMETRY: Amostra seq=95120 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "fecho"}
+{"id": 2169, "t": 1797524135.5531497, "src": "serie", "d": "", "text": "I (533030) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2810 ms aberta", "slide": "fecho"}
+{"id": 2170, "t": 1797524137.5573158, "src": "serie", "d": "", "text": "I (534800) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "fecho"}
+{"id": 2171, "t": 1797524137.5580866, "src": "serie", "d": "", "text": "W (534840) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "fecho"}
+{"id": 2172, "t": 1797524137.6450179, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "fecho"}
+{"id": 2173, "t": 1797524137.7382023, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95121,\"timestamp_ms\":585529,\"boot_id\":8834,\"utc\":\"2026-12-17T16:15:37Z\",\"temperature_c\":18.65,\"humidity_pct\":73.05,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "fecho"}
+{"id": 2174, "t": 1797524137.758909, "src": "serie", "d": "", "text": "I (534880) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "fecho"}
+{"id": 2175, "t": 1797524137.7596662, "src": "serie", "d": "", "text": "I (534880) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "fecho"}
+{"id": 2176, "t": 1797524137.7602577, "src": "serie", "d": "", "text": "I (534880) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "fecho"}
+{"id": 2177, "t": 1797524137.76075, "src": "serie", "d": "", "text": "W (534910) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "fecho"}
+{"id": 2178, "t": 1797524137.761353, "src": "serie", "d": "", "text": "I (534940) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "fecho"}
+{"id": 2179, "t": 1797524137.9620032, "src": "serie", "d": "", "text": "I (535080) TELEMETRY: Amostra seq=95121 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "fecho"}
+{"id": 2180, "t": 1797524140.5668764, "src": "serie", "d": "", "text": "I (537610) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2870 ms aberta", "slide": "fecho"}
+{"id": 2181, "t": 1797524142.5706255, "src": "serie", "d": "", "text": "I (539350) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "fecho"}
+{"id": 2182, "t": 1797524142.5712545, "src": "serie", "d": "", "text": "W (539380) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "fecho"}
+{"id": 2183, "t": 1797524142.571796, "src": "serie", "d": "", "text": "I (539420) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "fecho"}
+{"id": 2184, "t": 1797524142.572352, "src": "serie", "d": "", "text": "I (539420) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "fecho"}
+{"id": 2185, "t": 1797524142.573069, "src": "serie", "d": "", "text": "I (539420) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "fecho"}
+{"id": 2186, "t": 1797524142.583536, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "fecho"}
+{"id": 2187, "t": 1797524142.6556969, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95122,\"timestamp_ms\":590513,\"boot_id\":8834,\"utc\":\"2026-12-17T16:15:42Z\",\"temperature_c\":18.64,\"humidity_pct\":73.05,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "fecho"}
+{"id": 2188, "t": 1797524142.7739496, "src": "serie", "d": "", "text": "W (539430) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "fecho"}
+{"id": 2189, "t": 1797524142.7745087, "src": "serie", "d": "", "text": "I (539450) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "fecho"}
+{"id": 2190, "t": 1797524142.7749097, "src": "serie", "d": "", "text": "I (539570) TELEMETRY: Amostra seq=95122 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "fecho"}
+{"id": 3754, "t": 1797524786.560434, "src": "serie", "d": "", "text": "I (2370) TELEMETRY: Amostra seq=95300 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "fecho"}

@@ -1,0 +1,255 @@
+{"id": 1410, "t": 1797523791.9190533, "src": "ble", "d": ">", "text": "a procurar EcoNode-1019", "slide": "ble-ler"}
+{"id": 1411, "t": 1797523792.6392, "src": "serie", "d": "", "text": "I (217810) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1412, "t": 1797523792.6399055, "src": "serie", "d": "", "text": "W (217860) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1413, "t": 1797523792.6405733, "src": "serie", "d": "", "text": "I (217900) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1414, "t": 1797523792.6410499, "src": "serie", "d": "", "text": "I (217900) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1415, "t": 1797523792.641472, "src": "serie", "d": "", "text": "I (217910) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1416, "t": 1797523792.8422055, "src": "serie", "d": "", "text": "W (218050) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1417, "t": 1797523792.9524622, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1418, "t": 1797523792.9533534, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95048,\"timestamp_ms\":240530,\"boot_id\":8834,\"utc\":\"2026-12-17T16:09:52Z\",\"temperature_c\":18.7,\"humidity_pct\":72.8,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1419, "t": 1797523793.0431197, "src": "serie", "d": "", "text": "I (218160) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1420, "t": 1797523793.2438455, "src": "serie", "d": "", "text": "I (218290) TELEMETRY: Amostra seq=95048 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1421, "t": 1797523795.6482391, "src": "serie", "d": "", "text": "I (220510) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2760 ms aberta", "slide": "ble-ler"}
+{"id": 1422, "t": 1797523797.6521022, "src": "serie", "d": "", "text": "I (222410) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1423, "t": 1797523797.6529677, "src": "serie", "d": "", "text": "W (222440) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1424, "t": 1797523797.6535892, "src": "serie", "d": "", "text": "I (222480) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1425, "t": 1797523797.6541722, "src": "serie", "d": "", "text": "I (222480) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1426, "t": 1797523797.6547785, "src": "serie", "d": "", "text": "I (222480) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1427, "t": 1797523797.6554155, "src": "serie", "d": "", "text": "W (222520) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1428, "t": 1797523797.796629, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1429, "t": 1797523797.8562455, "src": "serie", "d": "", "text": "I (222700) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1430, "t": 1797523797.866197, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95049,\"timestamp_ms\":245521,\"boot_id\":8834,\"utc\":\"2026-12-17T16:09:57Z\",\"temperature_c\":18.72,\"humidity_pct\":72.78,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1431, "t": 1797523798.0572798, "src": "serie", "d": "", "text": "I (222820) TELEMETRY: Amostra seq=95049 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1432, "t": 1797523800.6621907, "src": "serie", "d": "", "text": "I (225100) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2750 ms aberta", "slide": "ble-ler"}
+{"id": 1433, "t": 1797523802.666079, "src": "serie", "d": "", "text": "I (226980) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1434, "t": 1797523802.6668036, "src": "serie", "d": "", "text": "W (227020) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1435, "t": 1797523802.6691408, "src": "serie", "d": "", "text": "I (227070) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1436, "t": 1797523802.6698263, "src": "serie", "d": "", "text": "I (227070) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1437, "t": 1797523802.6701431, "src": "serie", "d": "", "text": "I (227070) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1438, "t": 1797523802.8710446, "src": "serie", "d": "", "text": "W (227260) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1439, "t": 1797523803.049263, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1440, "t": 1797523803.050083, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95050,\"timestamp_ms\":250528,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:02Z\",\"temperature_c\":18.7,\"humidity_pct\":72.77,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1441, "t": 1797523803.0722685, "src": "serie", "d": "", "text": "I (227380) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1442, "t": 1797523803.2731438, "src": "serie", "d": "", "text": "I (227590) TELEMETRY: Amostra seq=95050 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1443, "t": 1797523805.2770503, "src": "serie", "d": "", "text": "I (229510) BLE_SERVICE: Cliente BLE ligado (handle=0)", "slide": "ble-ler"}
+{"id": 1444, "t": 1797523805.6784525, "src": "serie", "d": "", "text": "I (229810) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2890 ms aberta", "slide": "ble-ler"}
+{"id": 1445, "t": 1797523805.879272, "src": "serie", "d": "", "text": "I (230020) BLE_SERVICE: Ligação BLE cifrada (enc=1, auth=1, bonded=1, key_size=16)", "slide": "ble-ler"}
+{"id": 1446, "t": 1797523807.6828918, "src": "serie", "d": "", "text": "I (231540) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1447, "t": 1797523807.6837008, "src": "serie", "d": "", "text": "W (231570) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1448, "t": 1797523807.6842742, "src": "serie", "d": "", "text": "I (231610) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1449, "t": 1797523807.684986, "src": "serie", "d": "", "text": "I (231610) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1450, "t": 1797523807.6855664, "src": "serie", "d": "", "text": "I (231610) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1451, "t": 1797523807.8861506, "src": "serie", "d": "", "text": "W (231830) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1452, "t": 1797523807.9369526, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1453, "t": 1797523808.0872073, "src": "serie", "d": "", "text": "I (231930) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1454, "t": 1797523808.1079476, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95051,\"timestamp_ms\":255527,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:07Z\",\"temperature_c\":18.68,\"humidity_pct\":72.78,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1455, "t": 1797523808.2880874, "src": "serie", "d": "", "text": "I (232160) TELEMETRY: Amostra seq=95051 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1456, "t": 1797523810.893091, "src": "serie", "d": "", "text": "I (234500) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3020 ms aberta", "slide": "ble-ler"}
+{"id": 1457, "t": 1797523812.6962628, "src": "serie", "d": "", "text": "I (236040) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1458, "t": 1797523812.6967015, "src": "serie", "d": "", "text": "W (236070) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1459, "t": 1797523812.6970654, "src": "serie", "d": "", "text": "I (236110) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1460, "t": 1797523812.6975243, "src": "serie", "d": "", "text": "I (236110) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1461, "t": 1797523812.6980424, "src": "serie", "d": "", "text": "I (236110) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1462, "t": 1797523812.6987455, "src": "serie", "d": "", "text": "W (236170) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1463, "t": 1797523812.744037, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1464, "t": 1797523812.8155425, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95052,\"timestamp_ms\":260521,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:12Z\",\"temperature_c\":18.67,\"humidity_pct\":72.79,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1465, "t": 1797523812.8994522, "src": "serie", "d": "", "text": "I (236280) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1466, "t": 1797523813.1001475, "src": "serie", "d": "", "text": "I (236410) TELEMETRY: Amostra seq=95052 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1467, "t": 1797523815.5047245, "src": "serie", "d": "", "text": "I (238680) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2700 ms aberta", "slide": "ble-ler"}
+{"id": 1468, "t": 1797523817.5083728, "src": "serie", "d": "", "text": "I (240530) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1469, "t": 1797523817.7093072, "src": "serie", "d": "", "text": "W (240560) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1470, "t": 1797523817.7099788, "src": "serie", "d": "", "text": "I (240630) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1471, "t": 1797523817.7104583, "src": "serie", "d": "", "text": "I (240630) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1472, "t": 1797523817.711137, "src": "serie", "d": "", "text": "I (240630) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1473, "t": 1797523817.8573253, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1474, "t": 1797523817.91188, "src": "serie", "d": "", "text": "W (240850) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1475, "t": 1797523817.9127276, "src": "serie", "d": "", "text": "I (240870) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1476, "t": 1797523818.042162, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95053,\"timestamp_ms\":265527,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:17Z\",\"temperature_c\":18.69,\"humidity_pct\":72.73,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1477, "t": 1797523818.313883, "src": "serie", "d": "", "text": "I (241100) TELEMETRY: Amostra seq=95053 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1478, "t": 1797523820.7185895, "src": "serie", "d": "", "text": "I (243340) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2870 ms aberta", "slide": "ble-ler"}
+{"id": 1479, "t": 1797523822.521809, "src": "serie", "d": "", "text": "I (245050) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1480, "t": 1797523822.722691, "src": "serie", "d": "", "text": "W (245090) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1481, "t": 1797523822.723315, "src": "serie", "d": "", "text": "I (245130) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1482, "t": 1797523822.7239099, "src": "serie", "d": "", "text": "I (245130) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1483, "t": 1797523822.7245245, "src": "serie", "d": "", "text": "I (245140) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1484, "t": 1797523822.725281, "src": "serie", "d": "", "text": "W (245210) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1485, "t": 1797523822.7258668, "src": "serie", "d": "", "text": "I (245220) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1486, "t": 1797523822.8485682, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1487, "t": 1797523822.8494446, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95054,\"timestamp_ms\":270517,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:22Z\",\"temperature_c\":18.7,\"humidity_pct\":72.74,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1488, "t": 1797523822.9266105, "src": "serie", "d": "", "text": "I (245440) TELEMETRY: Amostra seq=95054 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1489, "t": 1797523825.5317473, "src": "serie", "d": "", "text": "I (247740) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2750 ms aberta", "slide": "ble-ler"}
+{"id": 1490, "t": 1797523827.535822, "src": "serie", "d": "", "text": "I (249540) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1491, "t": 1797523827.736812, "src": "serie", "d": "", "text": "W (249570) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1492, "t": 1797523827.7377021, "src": "serie", "d": "", "text": "I (249630) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1493, "t": 1797523827.7382374, "src": "serie", "d": "", "text": "I (249630) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1494, "t": 1797523827.7388465, "src": "serie", "d": "", "text": "I (249630) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1495, "t": 1797523827.939626, "src": "serie", "d": "", "text": "W (249810) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1496, "t": 1797523827.9401977, "src": "serie", "d": "", "text": "I (249830) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1497, "t": 1797523827.9707565, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1498, "t": 1797523827.971495, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95055,\"timestamp_ms\":275524,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:27Z\",\"temperature_c\":18.71,\"humidity_pct\":72.7,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1499, "t": 1797523828.1409872, "src": "serie", "d": "", "text": "I (250050) TELEMETRY: Amostra seq=95055 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1500, "t": 1797523830.7462296, "src": "serie", "d": "", "text": "I (252360) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2880 ms aberta", "slide": "ble-ler"}
+{"id": 1501, "t": 1797523831.9191182, "src": "sis", "d": "", "text": "ação ble_read falhou:", "slide": "ble-ler", "erro": true}
+{"id": 1502, "t": 1797523831.9201586, "src": "ble", "d": ">", "text": "a procurar EcoNode-1019", "slide": "ble-ler"}
+{"id": 1503, "t": 1797523832.5502017, "src": "serie", "d": "", "text": "I (254040) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1504, "t": 1797523832.550861, "src": "serie", "d": "", "text": "W (254070) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1505, "t": 1797523832.7518218, "src": "serie", "d": "", "text": "I (254120) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1506, "t": 1797523832.752586, "src": "serie", "d": "", "text": "I (254120) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1507, "t": 1797523832.7529805, "src": "serie", "d": "", "text": "I (254120) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1508, "t": 1797523832.9539123, "src": "serie", "d": "", "text": "W (254310) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1509, "t": 1797523833.0111241, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1510, "t": 1797523833.1545308, "src": "serie", "d": "", "text": "I (254520) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1511, "t": 1797523833.184918, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95056,\"timestamp_ms\":280522,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:32Z\",\"temperature_c\":18.69,\"humidity_pct\":72.71,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1512, "t": 1797523833.3555846, "src": "serie", "d": "", "text": "I (254760) TELEMETRY: Amostra seq=95056 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1513, "t": 1797523836.161139, "src": "serie", "d": "", "text": "I (257270) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3290 ms aberta", "slide": "ble-ler"}
+{"id": 1514, "t": 1797523837.5643013, "src": "serie", "d": "", "text": "I (258620) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1515, "t": 1797523837.5649397, "src": "serie", "d": "", "text": "W (258650) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1516, "t": 1797523837.6360042, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1517, "t": 1797523837.76564, "src": "serie", "d": "", "text": "I (258690) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1518, "t": 1797523837.765965, "src": "serie", "d": "", "text": "I (258690) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1519, "t": 1797523837.7663248, "src": "serie", "d": "", "text": "I (258690) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1520, "t": 1797523837.7669399, "src": "serie", "d": "", "text": "W (258720) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1521, "t": 1797523837.7676508, "src": "serie", "d": "", "text": "I (258760) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1522, "t": 1797523837.8130279, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95057,\"timestamp_ms\":285520,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:37Z\",\"temperature_c\":18.69,\"humidity_pct\":72.67,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1523, "t": 1797523837.9684958, "src": "serie", "d": "", "text": "I (258980) TELEMETRY: Amostra seq=95057 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1524, "t": 1797523840.773769, "src": "serie", "d": "", "text": "I (261450) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2890 ms aberta", "slide": "ble-ler"}
+{"id": 1525, "t": 1797523842.5773551, "src": "serie", "d": "", "text": "I (263130) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1526, "t": 1797523842.5776904, "src": "serie", "d": "", "text": "W (263160) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1527, "t": 1797523842.7318347, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1528, "t": 1797523842.7780647, "src": "serie", "d": "", "text": "I (263210) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1529, "t": 1797523842.7784123, "src": "serie", "d": "", "text": "I (263210) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1530, "t": 1797523842.7790618, "src": "serie", "d": "", "text": "I (263210) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1531, "t": 1797523842.7796283, "src": "serie", "d": "", "text": "W (263280) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1532, "t": 1797523842.78032, "src": "serie", "d": "", "text": "I (263350) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1533, "t": 1797523842.8684525, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95058,\"timestamp_ms\":290515,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:42Z\",\"temperature_c\":18.7,\"humidity_pct\":72.63,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1534, "t": 1797523842.982115, "src": "serie", "d": "", "text": "I (263590) TELEMETRY: Amostra seq=95058 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1535, "t": 1797523845.5867288, "src": "serie", "d": "", "text": "I (265870) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2800 ms aberta", "slide": "ble-ler"}
+{"id": 1536, "t": 1797523846.9882588, "src": "sis", "d": "", "text": "ação ble_read falhou: nó não encontrado", "slide": "ble-ler", "erro": true}
+{"id": 1537, "t": 1797523846.9887667, "src": "ble", "d": ">", "text": "a procurar EcoNode-1019", "slide": "ble-ler"}
+{"id": 1538, "t": 1797523847.5902653, "src": "serie", "d": "", "text": "I (267620) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1539, "t": 1797523847.590907, "src": "serie", "d": "", "text": "W (267650) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1540, "t": 1797523847.5915563, "src": "serie", "d": "", "text": "I (267690) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1541, "t": 1797523847.5922267, "src": "serie", "d": "", "text": "I (267690) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1542, "t": 1797523847.5928051, "src": "serie", "d": "", "text": "I (267690) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1543, "t": 1797523847.7447984, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1544, "t": 1797523847.7935953, "src": "serie", "d": "", "text": "W (267700) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1545, "t": 1797523847.7942922, "src": "serie", "d": "", "text": "I (267850) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1546, "t": 1797523847.7949977, "src": "serie", "d": "", "text": "I (267870) BLE_SERVICE: Cliente BLE desligado (motivo=531)", "slide": "ble-ler"}
+{"id": 1547, "t": 1797523847.7956314, "src": "serie", "d": "", "text": "I (267880) NimBLE: GAP procedure initiated: advertise;", "slide": "ble-ler"}
+{"id": 1548, "t": 1797523847.796109, "src": "serie", "d": "", "text": "I (267880) NimBLE: disc_mode=2", "slide": "ble-ler"}
+{"id": 1549, "t": 1797523847.7966146, "src": "serie", "d": "", "text": "I (267880) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=1600 adv_itvl_max=1600", "slide": "ble-ler"}
+{"id": 1550, "t": 1797523847.7970414, "src": "serie", "d": "", "text": "I (267890) NimBLE:", "slide": "ble-ler"}
+{"id": 1551, "t": 1797523847.8707144, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95059,\"timestamp_ms\":295522,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:47Z\",\"temperature_c\":18.7,\"humidity_pct\":72.64,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1552, "t": 1797523847.997705, "src": "serie", "d": "", "text": "I (268020) TELEMETRY: Amostra seq=95059 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1553, "t": 1797523850.6025195, "src": "serie", "d": "", "text": "I (270350) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2790 ms aberta", "slide": "ble-ler"}
+{"id": 1554, "t": 1797523852.0053432, "src": "serie", "d": "", "text": "I (271710) BLE_SERVICE: Cliente BLE ligado (handle=0)", "slide": "ble-ler"}
+{"id": 1555, "t": 1797523852.2060091, "src": "serie", "d": "", "text": "I (271880) BLE_SERVICE: Ligação BLE cifrada (enc=1, auth=1, bonded=1, key_size=16)", "slide": "ble-ler"}
+{"id": 1556, "t": 1797523852.607027, "src": "serie", "d": "", "text": "I (272230) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1557, "t": 1797523852.6073472, "src": "serie", "d": "", "text": "W (272270) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1558, "t": 1797523852.6077769, "src": "serie", "d": "", "text": "I (272320) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1559, "t": 1797523852.608587, "src": "serie", "d": "", "text": "I (272320) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1560, "t": 1797523852.6092615, "src": "serie", "d": "", "text": "I (272320) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1561, "t": 1797523852.76842, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1562, "t": 1797523852.7691448, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95060,\"timestamp_ms\":300518,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:52Z\",\"temperature_c\":18.66,\"humidity_pct\":72.65,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1563, "t": 1797523852.8100028, "src": "serie", "d": "", "text": "W (272350) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1564, "t": 1797523852.8107162, "src": "serie", "d": "", "text": "I (272430) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1565, "t": 1797523853.011711, "src": "serie", "d": "", "text": "I (272550) TELEMETRY: Amostra seq=95060 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1566, "t": 1797523853.2454712, "src": "ble", "d": "<", "text": "ligado", "slide": "ble-ler"}
+{"id": 1567, "t": 1797523853.2462425, "src": "ble", "d": ">", "text": "read  Battery Level 0x2A19", "slide": "ble-ler"}
+{"id": 1568, "t": 1797523853.526799, "src": "ble", "d": "<", "text": "100 %", "slide": "ble-ler"}
+{"id": 1569, "t": 1797523853.52789, "src": "ble", "d": ">", "text": "read  config: SSID", "slide": "ble-ler"}
+{"id": 1570, "t": 1797523853.6223545, "src": "ble", "d": "<", "text": "recusado: [org.bluez.Error.NotPermitted] Read not permitted", "slide": "ble-ler", "erro": true}
+{"id": 1571, "t": 1797523853.8135734, "src": "serie", "d": "", "text": "I (273240) NimBLE: ATT read not permitted; conn_handle=0x0000 attr_handle=0x001a", "slide": "ble-ler"}
+{"id": 1572, "t": 1797523855.416737, "src": "serie", "d": "", "text": "I (274850) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2680 ms aberta", "slide": "ble-ler"}
+{"id": 1573, "t": 1797523857.6210072, "src": "serie", "d": "", "text": "I (276770) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1574, "t": 1797523857.621568, "src": "serie", "d": "", "text": "W (276800) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1575, "t": 1797523857.622079, "src": "serie", "d": "", "text": "I (276840) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1576, "t": 1797523857.6225736, "src": "serie", "d": "", "text": "I (276840) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1577, "t": 1797523857.62316, "src": "serie", "d": "", "text": "I (276840) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1578, "t": 1797523857.6236248, "src": "serie", "d": "", "text": "W (276860) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1579, "t": 1797523857.6750183, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1580, "t": 1797523857.7878392, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95061,\"timestamp_ms\":305506,\"boot_id\":8834,\"utc\":\"2026-12-17T16:10:57Z\",\"temperature_c\":18.66,\"humidity_pct\":72.6,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1581, "t": 1797523857.8244104, "src": "serie", "d": "", "text": "I (276950) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1582, "t": 1797523858.0254955, "src": "serie", "d": "", "text": "I (277120) TELEMETRY: Amostra seq=95061 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1583, "t": 1797523860.4304135, "src": "serie", "d": "", "text": "I (279380) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2670 ms aberta", "slide": "ble-ler"}
+{"id": 1584, "t": 1797523862.6344833, "src": "serie", "d": "", "text": "I (281280) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1585, "t": 1797523862.6351702, "src": "serie", "d": "", "text": "W (281310) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1586, "t": 1797523862.6357543, "src": "serie", "d": "", "text": "I (281350) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1587, "t": 1797523862.6365101, "src": "serie", "d": "", "text": "I (281350) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1588, "t": 1797523862.6371202, "src": "serie", "d": "", "text": "I (281350) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1589, "t": 1797523862.722619, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1590, "t": 1797523862.7882006, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95062,\"timestamp_ms\":310519,\"boot_id\":8834,\"utc\":\"2026-12-17T16:11:02Z\",\"temperature_c\":18.67,\"humidity_pct\":72.63,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1591, "t": 1797523862.8378005, "src": "serie", "d": "", "text": "W (281470) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1592, "t": 1797523862.8386548, "src": "serie", "d": "", "text": "I (281490) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1593, "t": 1797523863.0395315, "src": "serie", "d": "", "text": "I (281610) TELEMETRY: Amostra seq=95062 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1594, "t": 1797523865.444369, "src": "serie", "d": "", "text": "I (283940) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2720 ms aberta", "slide": "ble-ler"}
+{"id": 1595, "t": 1797523867.6222723, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1596, "t": 1797523867.6484065, "src": "serie", "d": "", "text": "I (285790) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1597, "t": 1797523867.648937, "src": "serie", "d": "", "text": "W (285850) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1598, "t": 1797523867.6493442, "src": "serie", "d": "", "text": "I (285890) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1599, "t": 1797523867.6497188, "src": "serie", "d": "", "text": "I (285890) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1600, "t": 1797523867.6500285, "src": "serie", "d": "", "text": "I (285890) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1601, "t": 1797523867.6503122, "src": "serie", "d": "", "text": "W (285900) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1602, "t": 1797523867.6505601, "src": "serie", "d": "", "text": "I (285920) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1603, "t": 1797523867.7057242, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95063,\"timestamp_ms\":315514,\"boot_id\":8834,\"utc\":\"2026-12-17T16:11:07Z\",\"temperature_c\":18.66,\"humidity_pct\":72.6,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1604, "t": 1797523867.8510432, "src": "serie", "d": "", "text": "I (286050) TELEMETRY: Amostra seq=95063 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1605, "t": 1797523870.4559813, "src": "serie", "d": "", "text": "I (288450) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2720 ms aberta", "slide": "ble-ler"}
+{"id": 1606, "t": 1797523872.6606615, "src": "serie", "d": "", "text": "I (290250) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1607, "t": 1797523872.6611187, "src": "serie", "d": "", "text": "W (290280) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1608, "t": 1797523872.661617, "src": "serie", "d": "", "text": "I (290320) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1609, "t": 1797523872.6622176, "src": "serie", "d": "", "text": "I (290320) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1610, "t": 1797523872.6629238, "src": "serie", "d": "", "text": "I (290320) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1611, "t": 1797523872.6634355, "src": "serie", "d": "", "text": "W (290370) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1612, "t": 1797523872.6641192, "src": "serie", "d": "", "text": "I (290400) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1613, "t": 1797523872.7191346, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1614, "t": 1797523872.719953, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95064,\"timestamp_ms\":320535,\"boot_id\":8834,\"utc\":\"2026-12-17T16:11:12Z\",\"temperature_c\":18.65,\"humidity_pct\":72.59,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1615, "t": 1797523872.8648808, "src": "serie", "d": "", "text": "I (290510) TELEMETRY: Amostra seq=95064 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1616, "t": 1797523875.4695625, "src": "serie", "d": "", "text": "I (292800) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2610 ms aberta", "slide": "ble-ler"}
+{"id": 1617, "t": 1797523877.6515849, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1618, "t": 1797523877.673601, "src": "serie", "d": "", "text": "I (294710) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1619, "t": 1797523877.674284, "src": "serie", "d": "", "text": "W (294740) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1620, "t": 1797523877.6750193, "src": "serie", "d": "", "text": "I (294780) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1621, "t": 1797523877.6756928, "src": "serie", "d": "", "text": "I (294780) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1622, "t": 1797523877.6762471, "src": "serie", "d": "", "text": "I (294780) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1623, "t": 1797523877.6766593, "src": "serie", "d": "", "text": "W (294800) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1624, "t": 1797523877.677336, "src": "serie", "d": "", "text": "I (294850) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1625, "t": 1797523877.8448324, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95065,\"timestamp_ms\":325523,\"boot_id\":8834,\"utc\":\"2026-12-17T16:11:17Z\",\"temperature_c\":18.65,\"humidity_pct\":72.6,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1626, "t": 1797523878.0783792, "src": "serie", "d": "", "text": "I (295090) TELEMETRY: Amostra seq=95065 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 1627, "t": 1797523880.4831753, "src": "serie", "d": "", "text": "I (297390) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2740 ms aberta", "slide": "ble-ler"}
+{"id": 1628, "t": 1797523882.6872716, "src": "serie", "d": "", "text": "I (299240) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ble-ler"}
+{"id": 1629, "t": 1797523882.687769, "src": "serie", "d": "", "text": "W (299270) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ble-ler"}
+{"id": 1630, "t": 1797523882.6884475, "src": "serie", "d": "", "text": "I (299310) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ble-ler"}
+{"id": 1631, "t": 1797523882.689099, "src": "serie", "d": "", "text": "I (299310) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ble-ler"}
+{"id": 1632, "t": 1797523882.6897323, "src": "serie", "d": "", "text": "I (299310) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ble-ler"}
+{"id": 1633, "t": 1797523882.8904066, "src": "serie", "d": "", "text": "W (299500) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ble-ler"}
+{"id": 1634, "t": 1797523882.8910391, "src": "serie", "d": "", "text": "I (299620) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ble-ler"}
+{"id": 1635, "t": 1797523882.895124, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ble-ler"}
+{"id": 1636, "t": 1797523883.0987656, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95066,\"timestamp_ms\":330523,\"boot_id\":8834,\"utc\":\"2026-12-17T16:11:22Z\",\"temperature_c\":18.64,\"humidity_pct\":72.59,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ble-ler"}
+{"id": 1637, "t": 1797523883.2922611, "src": "serie", "d": "", "text": "I (299920) TELEMETRY: Amostra seq=95066 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ble-ler"}
+{"id": 3631, "t": 1797524784.1022644, "src": "ble", "d": ">", "text": "a procurar EcoNode-1019", "slide": "ble-ler"}
+{"id": 3632, "t": 1797524784.1124408, "src": "serie", "d": "", "text": "ESP-ROM:esp32c6-20220919", "slide": "ble-ler"}
+{"id": 3633, "t": 1797524784.1129372, "src": "serie", "d": "", "text": "Build:Sep 19 2022", "slide": "ble-ler"}
+{"id": 3634, "t": 1797524784.1133783, "src": "serie", "d": "", "text": "rst:0x1 (POWERON),boot:0x6f (SPI_FAST_FLASH_BOOT)", "slide": "ble-ler"}
+{"id": 3635, "t": 1797524784.1140964, "src": "serie", "d": "", "text": "SPIWP:0xee", "slide": "ble-ler"}
+{"id": 3636, "t": 1797524784.1145196, "src": "serie", "d": "", "text": "mode:DIO, clock div:2", "slide": "ble-ler"}
+{"id": 3637, "t": 1797524784.115024, "src": "serie", "d": "", "text": "load:0x40875730,len:0x1648", "slide": "ble-ler"}
+{"id": 3638, "t": 1797524784.1154082, "src": "serie", "d": "", "text": "load:0x4086b910,len:0xdbc", "slide": "ble-ler"}
+{"id": 3639, "t": 1797524784.1157737, "src": "serie", "d": "", "text": "load:0x4086e610,len:0x31f0", "slide": "ble-ler"}
+{"id": 3640, "t": 1797524784.1161478, "src": "serie", "d": "", "text": "entry 0x4086b91a", "slide": "ble-ler"}
+{"id": 3641, "t": 1797524784.1164963, "src": "serie", "d": "", "text": "I (23) boot: ESP-IDF v6.1 2nd stage bootloader", "slide": "ble-ler"}
+{"id": 3642, "t": 1797524784.1167502, "src": "serie", "d": "", "text": "I (24) boot: compile time Dec  8 2026 01:00:45", "slide": "ble-ler"}
+{"id": 3643, "t": 1797524784.1169646, "src": "serie", "d": "", "text": "I (24) boot: chip revision: v0.2", "slide": "ble-ler"}
+{"id": 3644, "t": 1797524784.1171064, "src": "serie", "d": "", "text": "I (24) boot: efuse block revision: v0.3", "slide": "ble-ler"}
+{"id": 3645, "t": 1797524784.1173675, "src": "serie", "d": "", "text": "I (27) boot.esp32c6: SPI Speed      : 80MHz", "slide": "ble-ler"}
+{"id": 3646, "t": 1797524784.1176858, "src": "serie", "d": "", "text": "I (31) boot.esp32c6: SPI Mode       : DIO", "slide": "ble-ler"}
+{"id": 3647, "t": 1797524784.1179278, "src": "serie", "d": "", "text": "I (35) boot.esp32c6: SPI Flash Size : 8MB", "slide": "ble-ler"}
+{"id": 3648, "t": 1797524784.1181426, "src": "serie", "d": "", "text": "I (38) boot: Enabling RNG early entropy source...", "slide": "ble-ler"}
+{"id": 3649, "t": 1797524784.1183648, "src": "serie", "d": "", "text": "I (43) boot: Partition Table:", "slide": "ble-ler"}
+{"id": 3650, "t": 1797524784.1185923, "src": "serie", "d": "", "text": "I (45) boot: ## Label            Usage          Type ST Offset   Length", "slide": "ble-ler"}
+{"id": 3651, "t": 1797524784.1188731, "src": "serie", "d": "", "text": "I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000", "slide": "ble-ler"}
+{"id": 3652, "t": 1797524784.119093, "src": "serie", "d": "", "text": "I (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000", "slide": "ble-ler"}
+{"id": 3653, "t": 1797524784.1194236, "src": "serie", "d": "", "text": "I (65) boot:  2 factory          factory app      00 00 00010000 00300000", "slide": "ble-ler"}
+{"id": 3654, "t": 1797524784.1199205, "src": "serie", "d": "", "text": "I (71) boot: End of partition table", "slide": "ble-ler"}
+{"id": 3655, "t": 1797524784.1204684, "src": "serie", "d": "", "text": "I (75) esp_image: segment 0: paddr=00010020 vaddr=42160020 size=3cec0h (249536) map", "slide": "ble-ler"}
+{"id": 3656, "t": 1797524784.1210353, "src": "serie", "d": "", "text": "I (130) esp_image: segment 1: paddr=0004cee8 vaddr=40800000 size=03130h ( 12592) load", "slide": "ble-ler"}
+{"id": 3657, "t": 1797524784.1217446, "src": "serie", "d": "", "text": "I (133) esp_image: segment 2: paddr=00050020 vaddr=42000020 size=15974ch (1414988) map", "slide": "ble-ler"}

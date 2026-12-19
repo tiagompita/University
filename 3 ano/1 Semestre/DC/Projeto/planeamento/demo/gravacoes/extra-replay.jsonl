@@ -1,0 +1,46 @@
+{"id": 2191, "t": 1797524144.8041935, "src": "mqtt", "d": ">", "text": "config/set  {\"telemetry_uri\": \"coap://172.20.10.5:5683\"}  hmac ec83d480…  (copiado)", "slide": "extra-replay"}
+{"id": 2192, "t": 1797524144.8092024, "src": "mqtt", "d": "<", "text": "config/set  {\"cmd\": \"{\\\"counter\\\":1797523970480,\\\"set\\\":{\\\"telemetry_uri\\\":\\\"coap://172.20.10.5:5683\\\"}}\", \"hmac\": \"ec83d480ad6eabacdc7f0a807a19d203758575532f8f0091fb7ba587f10f5d17\"}", "slide": "extra-replay"}
+{"id": 2193, "t": 1797524145.0116537, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":1797523970480,\"result\":\"err_replay\"}", "slide": "extra-replay"}
+{"id": 2194, "t": 1797524145.380005, "src": "serie", "d": "", "text": "I (541930) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2640 ms aberta", "slide": "extra-replay"}
+{"id": 2195, "t": 1797524147.5840018, "src": "serie", "d": "", "text": "I (543870) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "extra-replay"}
+{"id": 2196, "t": 1797524147.5845823, "src": "serie", "d": "", "text": "W (543900) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "extra-replay"}
+{"id": 2197, "t": 1797524147.6722288, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "extra-replay"}
+{"id": 2198, "t": 1797524147.6731045, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95123,\"timestamp_ms\":595528,\"boot_id\":8834,\"utc\":\"2026-12-17T16:15:47Z\",\"temperature_c\":18.63,\"humidity_pct\":73.01,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "extra-replay"}
+{"id": 2199, "t": 1797524147.7852862, "src": "serie", "d": "", "text": "I (543940) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "extra-replay"}
+{"id": 2200, "t": 1797524147.7860358, "src": "serie", "d": "", "text": "I (543940) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "extra-replay"}
+{"id": 2201, "t": 1797524147.7867641, "src": "serie", "d": "", "text": "I (543950) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "extra-replay"}
+{"id": 2202, "t": 1797524147.7874916, "src": "serie", "d": "", "text": "W (543960) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "extra-replay"}
+{"id": 2203, "t": 1797524147.7880497, "src": "serie", "d": "", "text": "I (543980) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "extra-replay"}
+{"id": 2204, "t": 1797524147.7886834, "src": "serie", "d": "", "text": "I (544080) TELEMETRY: Amostra seq=95123 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "extra-replay"}
+{"id": 2205, "t": 1797524150.1932218, "src": "serie", "d": "", "text": "I (546350) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2540 ms aberta", "slide": "extra-replay"}
+{"id": 2206, "t": 1797524152.5979393, "src": "serie", "d": "", "text": "I (548360) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "extra-replay"}
+{"id": 2207, "t": 1797524152.598598, "src": "serie", "d": "", "text": "W (548400) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "extra-replay"}
+{"id": 2208, "t": 1797524152.5992708, "src": "serie", "d": "", "text": "I (548440) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "extra-replay"}
+{"id": 2209, "t": 1797524152.5999644, "src": "serie", "d": "", "text": "I (548440) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "extra-replay"}
+{"id": 2210, "t": 1797524152.600542, "src": "serie", "d": "", "text": "I (548450) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "extra-replay"}
+{"id": 2211, "t": 1797524152.6168456, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "extra-replay"}
+{"id": 2212, "t": 1797524152.6888852, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95124,\"timestamp_ms\":600521,\"boot_id\":8834,\"utc\":\"2026-12-17T16:15:52Z\",\"temperature_c\":18.63,\"humidity_pct\":73.07,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "extra-replay"}
+{"id": 2213, "t": 1797524152.8013127, "src": "serie", "d": "", "text": "W (548460) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "extra-replay"}
+{"id": 2214, "t": 1797524152.802119, "src": "serie", "d": "", "text": "I (548480) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "extra-replay"}
+{"id": 2215, "t": 1797524152.8027902, "src": "serie", "d": "", "text": "I (548600) TELEMETRY: Amostra seq=95124 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "extra-replay"}
+{"id": 2216, "t": 1797524155.4076884, "src": "serie", "d": "", "text": "I (551050) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2750 ms aberta", "slide": "extra-replay"}
+{"id": 2217, "t": 1797524157.6116066, "src": "serie", "d": "", "text": "I (552890) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "extra-replay"}
+{"id": 2218, "t": 1797524157.612275, "src": "serie", "d": "", "text": "W (552950) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "extra-replay"}
+{"id": 2219, "t": 1797524157.6129735, "src": "serie", "d": "", "text": "I (552990) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "extra-replay"}
+{"id": 2220, "t": 1797524157.6136153, "src": "serie", "d": "", "text": "I (552990) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "extra-replay"}
+{"id": 2221, "t": 1797524157.6140084, "src": "serie", "d": "", "text": "I (552990) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "extra-replay"}
+{"id": 2222, "t": 1797524157.6326108, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "extra-replay"}
+{"id": 2223, "t": 1797524157.7066014, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95125,\"timestamp_ms\":605522,\"boot_id\":8834,\"utc\":\"2026-12-17T16:15:57Z\",\"temperature_c\":18.64,\"humidity_pct\":73.03,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "extra-replay"}
+{"id": 2224, "t": 1797524157.8147075, "src": "serie", "d": "", "text": "W (553020) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "extra-replay"}
+{"id": 2225, "t": 1797524157.8154535, "src": "serie", "d": "", "text": "I (553030) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "extra-replay"}
+{"id": 2226, "t": 1797524157.8159103, "src": "serie", "d": "", "text": "I (553150) TELEMETRY: Amostra seq=95125 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "extra-replay"}
+{"id": 3755, "t": 1797524786.7170846, "src": "mqtt", "d": ">", "text": "config/set  {\"telemetry_uri\": \"coap://172.20.10.5:5683\"}  hmac 41f7aa61…  (copiado)", "slide": "extra-replay"}
+{"id": 3756, "t": 1797524786.722278, "src": "mqtt", "d": "<", "text": "config/set  {\"cmd\": \"{\\\"counter\\\":1797524785631,\\\"set\\\":{\\\"telemetry_uri\\\":\\\"coap://172.20.10.5:5683\\\"}}\", \"hmac\": \"41f7aa611baa3894bb5b1a8eecb4557c10dcdd19d50bd5a8f3d0f8d516c99dfb\"}", "slide": "extra-replay"}
+{"id": 3757, "t": 1797524786.7639132, "src": "ble", "d": ">", "text": "a procurar EcoNode-1019", "slide": "extra-replay"}
+{"id": 3758, "t": 1797524786.767174, "src": "sis", "d": "", "text": "ação ble_write falhou: [org.bluez.Error.InProgress] Operation already in progress", "slide": "extra-replay", "erro": true}
+{"id": 3759, "t": 1797524786.8031752, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":1797524785631,\"result\":\"pending\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"coap://172.20.10.5:5683\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "extra-replay"}
+{"id": 3760, "t": 1797524786.9616728, "src": "serie", "d": "", "text": "W (2720) CONFIG: alteracao de rede em teste durante 60 s", "slide": "extra-replay"}
+{"id": 3761, "t": 1797524786.9626904, "src": "serie", "d": "", "text": "I (2730) TELEMETRY: Servidor CoAP do no em coap://<ip>:5683 (/telemetry e /config, observaveis)", "slide": "extra-replay"}
+{"id": 3762, "t": 1797524786.9638152, "src": "serie", "d": "", "text": "I (2730) TELEMETRY: Cliente CoAP iniciado: coap://172.20.10.5:5683 (path=/econode/1019/telemetry)", "slide": "extra-replay"}
+{"id": 3763, "t": 1797524786.964286, "src": "serie", "d": "", "text": "I (2840) TELEMETRY: Servidor CoAP respondeu ao ping", "slide": "extra-replay"}
+{"id": 3764, "t": 1797524786.9647453, "src": "serie", "d": "", "text": "I (2880) CONFIG: alteracao de rede confirmada e gravada", "slide": "extra-replay"}

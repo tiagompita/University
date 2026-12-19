@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<title>EcoNode · notas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  Vista do apresentador: abre-se no ecra do portatil, com os slides (index.html) no projetor.
+  Segue o slide e o requisito abertos pelos recados do servidor (/api/canal); as teclas daqui comandam os slides.
+  Em cima a direita, uma copia passiva dos slides (index.html?espelho) mostra o que esta no projetor.
+-->
+<style>
+  :root { --bg: #0b0f0e; --painel: #111816; --linha: #1e2a26; --txt: #e9f1ee; --fraco: #7d8f88; --eco: #4ade80; --ambar: #fbbf24;
+    --mono: ui-monospace, "JetBrains Mono", "DejaVu Sans Mono", monospace; --sans: "Inter", "Segoe UI", Ubuntu, system-ui, sans-serif; }
+  * { box-sizing: border-box; margin: 0; }
+  [hidden] { display: none !important; }
+  html, body { height: 100%; }
+  body { background: var(--bg); color: var(--txt); font-family: var(--sans); display: grid; grid-template-rows: auto 1fr auto; overflow: hidden; }
+  header { display: flex; align-items: center; gap: 22px; padding: 12px 28px; border-bottom: 1px solid var(--linha); font-family: var(--mono); }
+  #pos { color: var(--fraco); } #ato { color: var(--eco); letter-spacing: .14em; text-transform: uppercase; font-size: 14px; }
+  #quem { border-radius: 10px; padding: 4px 18px; font: 800 clamp(26px, 2.4vw, 40px) var(--sans, system-ui); letter-spacing: .02em; }
+  #quem.Tiago { background: #f5b83d; color: #1d1300; }
+  #quem.Dinis { background: #60a5fa; color: #04122b; }
+  #quem.Ambos { background: var(--eco); color: #04140c; }
+  #depois i.troca { color: #fff; background: #60a5fa33; padding: 1px 6px; border-radius: 4px; }
+  #semfoco { position: fixed; inset: 0; z-index: 9; display: none; place-items: center; background: rgba(120,0,0,.55); pointer-events: none;
+    font: 700 clamp(28px, 3vw, 52px) var(--mono); color: #fff; text-align: center; cursor: pointer; }
+  body.semfoco #semfoco { display: grid; }
+  #nav { display: flex; gap: 10px; margin-left: 22px; position: relative; z-index: 10; }
+  #nav button { font: 700 28px var(--mono); width: 92px; height: 56px; border-radius: 10px; cursor: pointer;
+    border: 1px solid #2a3a33; background: #14201b; color: var(--eco); }
+  #nav #frente { width: 130px; background: var(--eco); color: #04140c; }
+  #nav button:active { transform: scale(.95); }
+  #parados { position: fixed; left: 0; right: 0; bottom: 34px; z-index: 11; padding: 14px 24px; background: #b91c1c; color: #fff;
+    font: 700 clamp(18px, 1.6vw, 26px) var(--mono); text-align: center; }
+  #parados[hidden] { display: none; }
+  #livre { background: #ff5555; color: #fff; padding: 3px 10px; border-radius: 4px; font-weight: 700; }
+  #pausa { background: var(--ambar); color: #201400; padding: 3px 10px; border-radius: 4px; font-weight: 700; }
+  #relogio { margin-left: auto; font-size: 34px; font-variant-numeric: tabular-nums; } #relogio.fim { color: #f87171; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) clamp(320px, 32vw, 560px); gap: 28px; padding: 20px 28px; min-height: 0; }
+
+  /* texto do requisito atual grande; o que vem a seguir em baixo, esbatido e so o inicio */
+  .fala { display: grid; grid-template-rows: auto 1fr auto; min-height: 0; }
+  #titulo { font-size: clamp(18px, 1.6vw, 26px); color: var(--fraco); font-weight: 600; }
+  #req { font: 700 clamp(15px, 1.2vw, 20px) var(--mono); color: var(--eco); margin-top: 6px; min-height: 1.4em; display: flex; gap: 18px; align-items: baseline; }
+  #falta { font-weight: 600; color: var(--ambar); font-variant-numeric: tabular-nums; }
+  #agora { align-self: center; animation: entra .45s ease both; }
+  #agora h3 { font-size: clamp(20px, 1.7vw, 30px); color: var(--fraco); font-weight: 600; margin-bottom: 18px; }
+  #agora h3 b { font-family: var(--mono); color: var(--eco); margin-right: 10px; }
+  #agora ul { list-style: none; padding: 0; display: grid; gap: 16px; }
+  #agora li { font-size: clamp(25px, 2.4vw, 42px); line-height: 1.28; padding-left: 34px; position: relative; }
+  #agora li::before { content: ""; position: absolute; left: 4px; top: .5em; width: 12px; height: 12px; border-radius: 50%; background: var(--eco); }
+  @keyframes entra { from { opacity: 0; transform: translateY(10px); } }
+  #depois { display: grid; gap: 6px; padding-top: 14px; border-top: 1px solid var(--linha); }
+  #depois div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: clamp(21px, 1.9vw, 31px); line-height: 1.35; color: var(--fraco); }
+  #depois div:nth-child(1) { opacity: .65; } #depois div:nth-child(2) { opacity: .4; } #depois div:nth-child(n+3) { display: none; }
+  #depois i { font-style: normal; font: 700 13px var(--mono); letter-spacing: .1em; margin-right: 12px; color: var(--eco); }
+
+  aside { display: flex; flex-direction: column; gap: 12px; min-height: 0; }
+  .ecra { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; border: 1px solid var(--linha); background: #000; flex-shrink: 0; }
+  .ecra iframe { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  .ecra span { position: absolute; right: 8px; bottom: 6px; font: 600 10px var(--mono); letter-spacing: .12em; color: #fff9; background: #0009; padding: 2px 6px; border-radius: 4px; }
+  .caixa { background: var(--painel); border: 1px solid var(--linha); border-radius: 12px; padding: 12px 14px; }
+  .caixa h2 { font: 600 11px var(--mono); letter-spacing: .14em; color: var(--fraco); margin-bottom: 8px; }
+  .r { display: flex; gap: 10px; align-items: baseline; padding: 3px 0; color: var(--fraco); font-size: 15px; }
+  .r b { font-family: var(--mono); min-width: 3.6em; } .r.on { color: #fff; } .r.on b { color: var(--eco); }
+  #pista { font-size: 15px; line-height: 1.35; color: var(--ambar); }
+  #prox { font-size: 16px; } #prox em { display: block; font-style: normal; color: var(--fraco); font-size: 13px; margin-top: 3px; }
+  footer { padding: 8px 28px 12px; color: #56655f; font: 12px var(--mono); border-top: 1px solid var(--linha); }
+  #espera { position: fixed; inset: 0; display: grid; place-items: center; background: var(--bg); font-size: 22px; color: var(--fraco); text-align: center; }
+</style>
+</head>
+<body>
+<div id="parados" hidden>OS SLIDES NÃO RESPONDEM · clica na janela do projetor e carrega F5 (voltam ao mesmo requisito)</div>
+<div id="semfoco">SEM FOCO<br>clica em qualquer sítio para voltar a controlar os slides</div>
+<header><span id="pos"></span><span id="ato"></span><span id="quem"></span><span id="pausa" hidden>PAUSA</span><span id="livre" hidden>FOCO LIVRE (L)</span><span id="relogio">10:00</span><span id="nav"><button id="tras" title="anterior (←)">◀</button><button id="frente" title="seguinte (→)">▶</button></span></header>
+<main>
+  <section class="fala">
+    <div><div id="titulo"></div><div id="req"><span id="reqnome"></span><span id="falta"></span></div></div>
+    <div id="agora"></div>
+    <div id="depois"></div>
+  </section>
+  <aside>
+    <div class="ecra"><iframe src="index.html?espelho" tabindex="-1" title="o que está no projetor"></iframe><span>PROJETOR</span></div>
+    <div class="caixa"><h2>REQUISITOS</h2><div id="reqs"></div></div>
+    <div class="caixa"><h2>PISTA</h2><div id="pista"></div></div>
+    <div class="caixa"><h2>SLIDE SEGUINTE</h2><div id="prox"></div></div>
+  </aside>
+</main>
+<footer>▶ ou → avança · ◀ ou ← recua (requisito a requisito, depois o slide) · ↓ ↑ requisito · P pausa · L liberta o foco · A repete as ações · F gravação · as teclas daqui comandam os slides</footer>
+<div id="espera">À espera dos slides…<br>abre http://localhost:8100/ noutra janela do mesmo browser</div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+let G = [], REQ = {}, est = { cur: 0, req: null, t0: null, pausa: false };
+const canal = { postMessage: m => fetch("/api/canal", { method: "POST", body: JSON.stringify(m) }).catch(() => {}) };
+
+function desenha() {
+  const s = G[est.cur]; if (!s) return;
+  $("#espera").hidden = true;
+  $("#pos").textContent = `${est.cur} / ${G.length - 1}`;
+  $("#ato").textContent = s.ato || "";
+  $("#quem").textContent = s.quem || ""; $("#quem").hidden = !s.quem; $("#quem").className = s.quem || "";
+  $("#pausa").hidden = !est.pausa;
+  $("#titulo").textContent = s.titulo;
+  $("#reqnome").textContent = "";      // o requisito ja esta no cabecalho das frases
+
+  // frases prontas a dizer, agrupadas por requisito; "" e a abertura do slide
+  const gs = s.fala || [];
+  let k = gs.findIndex(g => g.r && g.r === est.req);
+  if (k < 0) k = gs.findIndex(g => !g.r);
+  if (k < 0) k = 0;
+  const g = gs[k] || { r: "", frases: [] };
+  const cab = g.r ? `<h3><b>${esc(g.r)}</b> ${esc((REQ[g.r] || {}).nome || "")}</h3>` : `<h3>Abertura do slide</h3>`;
+  const html = cab + `<ul>${g.frases.map(f => `<li>${esc(f)}</li>`).join("")}</ul>`;
+  if ($("#agora").dataset.v !== html) { $("#agora").innerHTML = html; $("#agora").dataset.v = html; }
+  // o que vem a seguir: os outros requisitos deste slide e o inicio do slide seguinte
+  const p = G[est.cur + 1];
+  const seg = gs.slice(k + 1).map(x => `<div><i>${esc(x.r || "")}</i>${esc(x.frases[0] || "")}</div>`);
+  // no proximo slide fala outra pessoa: o nome dela aparece em destaque
+  const troca = p && p.quem && p.quem !== s.quem;
+  if (p && p.fala && p.fala.length) seg.push(`<div><i${troca ? ' class="troca"' : ""}>PRÓXIMO SLIDE${troca ? " · " + esc(p.quem.toUpperCase()) : ""}${p.fala[0].r ? " · " + esc(p.fala[0].r) : ""}</i>${esc(p.fala[0].frases[0] || "")}</div>`);
+  $("#depois").innerHTML = seg.join("");
+
+  $("#reqs").innerHTML = (s.reqs || []).map(r => `<div class="r ${r === est.req ? "on" : ""}"><b>${esc(r)}</b><span>${esc((REQ[r] || {}).nome || "")}</span></div>`).join("") || "—";
+  $("#pista").textContent = s.pista || "—";
+  $("#prox").innerHTML = p ? `${esc(p.titulo)}<em>${esc(p.ato || "")}${p.quem ? " · " + esc(p.quem) : ""}</em>` : "fim";
+}
+
+// a pre-visualizacao e a pagina inteira a 1920x1080, encolhida para caber no canto
+function encaixa() {
+  const box = $(".ecra"), f = $(".ecra iframe");
+  f.style.transform = `scale(${box.clientWidth / 1920})`;
+}
+addEventListener("resize", encaixa);
+
+setInterval(() => {
+  // quanto falta para o requisito seguinte (ou a espera da placa)
+  const f = est.pausa ? "pausa" : est.espera ? "à espera da placa" : "";
+  if ($("#falta").textContent !== f) $("#falta").textContent = f;
+  const rel = $("#relogio");
+  if (est.t0 === null) { rel.textContent = "10:00"; rel.className = ""; return; }
+  const left = 600 - (Date.now() - est.t0) / 1000, a = Math.abs(Math.floor(left));
+  rel.textContent = (left < 0 ? "+" : "") + Math.floor(a / 60) + ":" + String(a % 60).padStart(2, "0");
+  rel.className = left < 0 ? "fim" : "";
+}, 250);
+
+// os slides mandam o estado de 2 em 2 s: se deixarem de o mandar, a janela deles parou
+let ultimoAviso = Date.now();
+setInterval(() => { $("#parados").hidden = Date.now() - ultimoAviso < 7000; }, 1000);
+new EventSource("/events").onmessage = m => {
+  const d = JSON.parse(m.data);
+  if (d.canal && "cur" in d.canal) { est = d.canal; ultimoAviso = Date.now(); desenha(); }
+};
+/* As teclas so chegam aqui se esta janela tiver o foco. Um clique dentro da pagina nunca o tira
+   (a miniatura nao recebe cliques); se o foco sair para outra janela, aparece o aviso vermelho. */
+// um clique na pagina so devolve o foco; so os botoes ◀ ▶ mudam de requisito ou de slide
+document.addEventListener("mousedown", e => { e.preventDefault(); window.focus(); });
+$("#tras").onclick = () => canal.postMessage({ tecla: "ArrowLeft" });
+$("#frente").onclick = () => canal.postMessage({ tecla: "ArrowRight" });
+window.addEventListener("blur", () => { document.body.classList.add("semfoco"); setTimeout(() => window.focus(), 50); });
+window.addEventListener("focus", () => document.body.classList.remove("semfoco"));
+if (!document.hasFocus()) document.body.classList.add("semfoco");
+// L liberta o foco (para usar o terminal ou outra janela nas perguntas); L outra vez prende-o
+let livre = false;
+document.addEventListener("keydown", e => {
+  if (e.key === "l" || e.key === "L") {
+    livre = !livre; $("#livre").hidden = !livre;
+    canal.postMessage({ livre });
+    return;
+  }
+  if (["ArrowRight", "ArrowLeft", "ArrowDown", "ArrowUp", " ", "PageDown", "PageUp"].includes(e.key)) e.preventDefault();
+  if (e.key.length === 1 || e.key.startsWith("Arrow") || e.key.startsWith("Page")) canal.postMessage({ tecla: e.key });
+});
+
+(async () => {
+  let reqs;
+  [G, reqs] = await Promise.all(["guiao.json", "requisitos.json"].map(u => fetch(u).then(r => r.json())));
+  reqs.forEach(r => REQ[r.id] = r);
+  encaixa();
+  canal.postMessage({ ola: 1 });      // os slides respondem com o estado atual
+})();
+</script>
+</body>
+</html>

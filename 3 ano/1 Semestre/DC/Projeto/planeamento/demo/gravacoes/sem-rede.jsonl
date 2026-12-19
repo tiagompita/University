@@ -1,0 +1,22 @@
+{"id": 804, "t": 1797523530.632356, "src": "cmd", "d": ">", "text": "broker MQTT parado", "slide": "sem-rede"}
+{"id": 805, "t": 1797523530.7277308, "src": "serie", "d": "", "text": "E (180810) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read(): EOF", "slide": "sem-rede"}
+{"id": 806, "t": 1797523530.7284145, "src": "serie", "d": "", "text": "E (180810) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=5", "slide": "sem-rede"}
+{"id": 807, "t": 1797523530.9294088, "src": "serie", "d": "", "text": "W (180810) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "sem-rede"}
+{"id": 808, "t": 1797523530.9301593, "src": "serie", "d": "", "text": "E (180820) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2", "slide": "sem-rede"}
+{"id": 809, "t": 1797523530.9309514, "src": "serie", "d": "", "text": "W (180830) TELEMETRY: Desligado do broker MQTT/WS", "slide": "sem-rede"}
+{"id": 810, "t": 1797523536.3403647, "src": "serie", "d": "", "text": "E (185870) esp-tls: [sock=54] delayed connect error: Connection reset by peer", "slide": "sem-rede"}
+{"id": 811, "t": 1797523536.3410957, "src": "serie", "d": "", "text": "E (185870) transport_base: Failed to open a new connection: 32772", "slide": "sem-rede"}
+{"id": 812, "t": 1797523536.341724, "src": "serie", "d": "", "text": "E (185870) mqtt_client: Error transport connect", "slide": "sem-rede"}
+{"id": 813, "t": 1797523536.3421855, "src": "serie", "d": "", "text": "W (185880) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "sem-rede"}
+{"id": 814, "t": 1797523536.3427248, "src": "serie", "d": "", "text": "W (185880) TELEMETRY: Desligado do broker MQTT/WS", "slide": "sem-rede"}
+{"id": 815, "t": 1797523541.9528432, "src": "serie", "d": "", "text": "E (190930) esp-tls: [sock=54] delayed connect error: Connection reset by peer", "slide": "sem-rede"}
+{"id": 816, "t": 1797523541.9536023, "src": "serie", "d": "", "text": "E (190930) transport_base: Failed to open a new connection: 32772", "slide": "sem-rede"}
+{"id": 817, "t": 1797523541.9541879, "src": "serie", "d": "", "text": "E (190930) mqtt_client: Error transport connect", "slide": "sem-rede"}
+{"id": 818, "t": 1797523541.954803, "src": "serie", "d": "", "text": "W (190940) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "sem-rede"}
+{"id": 819, "t": 1797523541.9554718, "src": "serie", "d": "", "text": "W (190940) TELEMETRY: Desligado do broker MQTT/WS", "slide": "sem-rede"}
+{"id": 820, "t": 1797523547.5647368, "src": "serie", "d": "", "text": "E (195960) esp-tls: [sock=54] delayed connect error: Connection reset by peer", "slide": "sem-rede"}
+{"id": 821, "t": 1797523547.5654588, "src": "serie", "d": "", "text": "E (195960) transport_base: Failed to open a new connection: 32772", "slide": "sem-rede"}
+{"id": 822, "t": 1797523547.5660486, "src": "serie", "d": "", "text": "E (195960) mqtt_client: Error transport connect", "slide": "sem-rede"}
+{"id": 823, "t": 1797523547.566665, "src": "serie", "d": "", "text": "W (195960) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "sem-rede"}
+{"id": 824, "t": 1797523547.5670896, "src": "serie", "d": "", "text": "W (195970) TELEMETRY: Desligado do broker MQTT/WS", "slide": "sem-rede"}
+{"id": 3625, "t": 1797524783.585743, "src": "cmd", "d": ">", "text": "broker MQTT parado", "slide": "sem-rede"}

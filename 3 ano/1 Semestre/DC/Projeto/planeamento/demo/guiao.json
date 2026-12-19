@@ -1,102 +1,1355 @@
 [
-  {"id": "capa", "tipo": "capa", "titulo": "EcoNode", "sub": "Nó de monitorização ambiental · ESP32-C6", "tempo": 0},
-
-  {"id": "arranque", "ato": "Arranque", "quem": "Tiago", "titulo": "Do cartão ao ecrã", "sub": "config.json → sensor → TFT, LED, microSD",
-   "reqs": ["RF7", "RF1", "RF2", "RF3", "RF4"], "tempo": 65, "img": "/ev/RF2/paginas/ecra_arranque.jpg",
-   "pista": "Apontar: ecrã de arranque (node_id, UUID, tópicos), LED verde, 1.ª leitura, oplog",
-   "acoes": [{"tipo": "reset"}]},
-
-  {"id": "local", "ato": "Local", "quem": "Tiago", "titulo": "Na mão", "sub": "brilho · páginas · resposta imediata",
-   "reqs": ["RF6", "RNF3", "RNF4"], "tempo": 40, "img": "/ev/RF2/paginas/barras_pagina2.jpg",
-   "pista": "Rodar o potenciómetro; carregar no BOOT (muda de página)",
-   "acoes": [{"tipo": "nota", "texto": "potenciómetro → brilho"}, {"tipo": "nota", "texto": "BOOT → página 2"}]},
-
-  {"id": "telemetria", "ato": "Telemetria", "quem": "Tiago", "titulo": "Em tempo real", "sub": "MQTT QoS 1 · só sai da fila com PUBACK",
-   "reqs": ["RF5", "RF5′", "RF4′", "RF19"], "tempo": 60, "dash": true,
-   "pista": "No payload: seq, boot_id, utc (SNTP), battery_pct, pending"},
-
-  {"id": "sem-rede", "ato": "Sem perdas", "quem": "Tiago", "titulo": "O servidor cai", "sub": "as leituras ficam no cartão",
-   "reqs": ["RF17", "RF18", "RNF2"], "tempo": 35,
-   "pista": "Olhar para o TFT: o número de pendentes sobe",
-   "acoes": [{"tipo": "broker", "op": "stop"}]},
-
-  {"id": "reinicio", "ato": "Sem perdas", "quem": "Tiago", "titulo": "E a placa reinicia", "sub": "a fila sobrevive",
-   "reqs": ["RF4′"], "tempo": 25,
-   "pista": "No arranque: 'fila do cartão: N por entregar'",
-   "acoes": [{"tipo": "reset"}]},
-
-  {"id": "rede-volta", "ato": "Sem perdas", "quem": "Tiago", "titulo": "O servidor volta", "sub": "tudo entregue, pela ordem",
-   "reqs": ["RF17", "RF5′"], "tempo": 30,
-   "pista": "seq seguidos, sem buracos; pendentes volta a 0",
-   "acoes": [{"tipo": "broker", "op": "start"}]},
-
-  {"id": "ble-par", "ato": "BLE", "quem": "Dinis", "titulo": "Passkey no ecrã", "sub": "LE Secure Connections",
-   "reqs": ["RF9′"], "tempo": 35, "img": "/ev/RF9p/passkey_no_tft.jpg",
-   "pista": "Telemóvel (nRF Connect): ligar, escrever numa característica, PIN do TFT",
-   "acoes": [{"tipo": "nota", "texto": "telemóvel → emparelhar com o PIN do TFT"}]},
-
-  {"id": "ble-ler", "ato": "BLE", "quem": "Dinis", "titulo": "Ler", "sub": "o que se pode ler, e o que não",
-   "reqs": ["RF8", "RF19", "RNF6′"], "tempo": 25,
-   "pista": "O SSID não se consegue ler: só escrita",
-   "acoes": [{"tipo": "ble_read", "car": "temp"}, {"tipo": "ble_read", "car": "hum"}, {"tipo": "ble_read", "car": "bat"}, {"tipo": "ble_read", "car": "ssid"}]},
-
-  {"id": "ble-escrever", "ato": "BLE", "quem": "Dinis", "titulo": "Escrever", "sub": "aplica sem reiniciar",
-   "reqs": ["RF9", "RF7′", "RNF5"], "tempo": 20,
-   "pista": "O período passa a 3 s: ver o ritmo das leituras",
-   "acoes": [{"tipo": "ble_write", "car": "period", "valor": "3"}]},
-
-  {"id": "assinado", "ato": "Config remota", "quem": "Tiago", "titulo": "Pedido assinado", "sub": "HMAC-SHA256 + contador",
-   "reqs": ["RF7′", "RNF6"], "tempo": 30,
-   "pista": "1.º com a chave errada (err_auth); 2.º certo (ok) e o eco do estado",
-   "acoes": [{"tipo": "cfgset", "set": {"sample_period_s": 5}, "bad_hmac": true},
-             {"tipo": "cfgset", "set": {"sample_period_s": 5, "dtls_psk_id": "econode-1019", "dtls_psk": "${PSK}"}, "antes": 6}]},
-
-  {"id": "ws", "ato": "Transportes", "quem": "Tiago", "titulo": "mqtt → ws", "sub": "só muda o URI",
-   "reqs": ["RF13"], "tempo": 25,
-   "pista": "Sem buracos no seq",
-   "acoes": [{"tipo": "cfgset", "set": {"telemetry_uri": "ws://${IP}:9001/"}}]},
-
-  {"id": "coap", "ato": "Transportes", "quem": "Tiago", "titulo": "ws → coap", "sub": "CON · ACK · token",
-   "reqs": ["RF12", "RF14"], "tempo": 35,
-   "pista": "No servidor: CON POST com o seq, ACK 2.04",
-   "acoes": [{"tipo": "proc", "nome": "servidor CoAP", "cmd": ["python3", "${REPO}/tools/coap_tool.py", "server", "--port", "5683"]},
-             {"tipo": "cfgset", "set": {"telemetry_uri": "coap://${IP}:5683"}, "antes": 1}]},
-
-  {"id": "coaps", "ato": "Transportes", "quem": "Tiago", "titulo": "coap → coaps", "sub": "DTLS com PSK",
-   "reqs": ["RF15", "RF13"], "tempo": 30,
-   "pista": "Handshake e depois as leituras cifradas",
-   "acoes": [{"tipo": "proc", "nome": "servidor DTLS", "cmd": ["coap-server-openssl", "-p", "5684", "-k", "${PSK}", "-h", "econode-1019", "-v", "6"]},
-             {"tipo": "ble_write", "car": "uri", "valor": "coaps://${IP}:5684", "antes": 1}]},
-
-  {"id": "reversao", "ato": "Reversão", "quem": "Tiago", "titulo": "Uma rede que não existe", "sub": "60 s para ligar, ou volta atrás",
-   "reqs": ["RF7′"], "tempo": 25,
-   "pista": "Volta a mqtt e muda para um SSID errado: eco 'pending'",
-   "acoes": [{"tipo": "ble_write", "car": "uri", "valor": "mqtt://${IP}:1883"},
-             {"tipo": "cfgset", "set": {"wifi_ssid": "rede-que-nao-existe", "wifi_password": "12345678"}, "antes": 8},
-             {"tipo": "contagem", "segundos": 60, "rotulo": "reversão"}]},
-
-  {"id": "atomica", "ato": "Enquanto esperamos", "quem": "Tiago", "titulo": "Corte de energia a meio da escrita", "sub": "o config.json nunca fica corrompido",
-   "reqs": ["RF7′"], "tempo": 15, "img": "/ev/RF7p/powercut/traco_ciclo_25.png"},
-
-  {"id": "energia", "ato": "Enquanto esperamos", "quem": "Dinis", "titulo": "82,41 → 13,68 mA", "sub": "−83 % · light sleep, Wi-Fi por janela",
-   "reqs": ["RF11", "RNF8"], "tempo": 20, "img": "/ev/RNF8/v2/periodo_60s.png",
-   "pista": "Dizer a condição: potenciómetro na metade de baixo (luz apagada)"},
-
-  {"id": "transportes", "ato": "Enquanto esperamos", "quem": "Tiago", "titulo": "Quatro transportes, medidos", "sub": "",
-   "reqs": ["RF16"], "tempo": 20,
-   "tabela": {"cols": ["", "mqtt", "ws", "coap", "coaps"],
-              "linhas": [["bytes por leitura", "1059", "1872", "315", "389"],
-                         ["volta a entregar em", "6 s", "13 s", "8,5 s", "18,5 s"],
-                         ["energia por leitura", "0,70 J", "0,74 J", "0,60 J", "0,64 J"]]}},
-
-  {"id": "prov", "ato": "Enquanto esperamos", "quem": "Dinis", "titulo": "Sem configuração", "sub": "provisionamento por BLE",
-   "reqs": ["RF10"], "tempo": 15, "video": "/ev/RF3/led_prov_sem_erro.mp4", "img": "/ev/RF2/prov_pagina1.jpg"},
-
-  {"id": "revertido", "ato": "Reversão", "quem": "Tiago", "titulo": "Voltou sozinho", "sub": "eco 'reverted', sem perder leituras",
-   "reqs": ["RF7′", "RF17"], "tempo": 20,
-   "pista": "Esperar pelo eco reverted e pelas leituras em atraso"},
-
-  {"id": "fecho", "tipo": "fecho", "ato": "Fecho", "quem": "Ambos", "titulo": "Tudo o que viram", "sub": "tarefas independentes · interfaces públicas",
-   "reqs": ["RNF1", "RNF7"], "tempo": 30,
-   "pista": "Limitações ditas por nós: RF19 fixo a 100 %; RNF8 só com a luz apagada"}
+ {
+  "id": "capa",
+  "tipo": "capa",
+  "titulo": "EcoNode",
+  "sub": "Nó de monitorização de temperatura e humidade · ESP32-C6",
+  "tempo": 0,
+  "fala": [
+   {
+    "r": "",
+    "frases": [
+     "Bom dia. Somos o grupo 10 e vamos apresentar o EcoNode.",
+     "É um nó de monitorização de temperatura e humidade",
+     "Vamos mostrar tudo ao vivo nesta placa.",
+     "O que não dá para mostrar ao vivo, mostramos com as evidências que recolhemos."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "arranque",
+  "ato": "Arranque",
+  "quem": "Tiago",
+  "titulo": "Do cartão ao ecrã",
+  "sub": "config.json → sensor → TFT, LED, microSD",
+  "reqs": [
+   "RF7",
+   "RF1",
+   "RF2",
+   "RF3",
+   "RF4"
+  ],
+  "img": "extras/arranque.jpg",
+  "pista": "Apontar: ecrã de arranque (node_id, UUID, tópicos), LED verde, 1.ª leitura, oplog",
+  "acoes": [
+   {
+    "tipo": "reset"
+   }
+  ],
+  "prova": {
+   "RF7": [
+    {
+     "src": "serie",
+     "re": "cartao ESP_OK, config lido"
+    }
+   ],
+   "RF1": [
+    {
+     "src": "serie",
+     "re": "Amostra seq=\\d+",
+     "n": 2
+    }
+   ],
+   "RF4": [
+    {
+     "src": "serie",
+     "re": "cartao montado em /sdcard"
+    }
+   ]
+  },
+  "ver": {
+   "RF2": "no TFT",
+   "RF3": "no LED (verde)"
+  },
+  "fala": [
+   {
+    "r": "RF7",
+    "tempo": 17,
+    "frases": [
+     "Ao arrancar, a primeira coisa que o nó faz é ler o config.json do cartão.",
+     "É daí que vêm o node_id, o URI do servidor e o período de amostragem.",
+     "Para a demo pusemos o período a 5 segundos, para se ver acontecer."
+    ]
+   },
+   {
+    "r": "RF1",
+    "tempo": 15,
+    "frases": [
+     "Uma tarefa própria a cada período lê o DHT20 ",
+     "A amostra é entregue ao resto do sistema por um Message Buffer, que foi o mecanismo que nos calhou.",
+     "Depois um distribuidor passa uma cópia a cada módulo que precisa dela."
+    ]
+   },
+   {
+    "r": "RF2",
+    "tempo": 10,
+    "frases": [
+     "No ecrã de arranque é vísivel o node_id, o UUID do serviço BLE e a base dos tópicos.",
+     "Logo a seguir, transiciona ao ecrã normal, com temperatura, humidade, estado da rede e do BLE."
+    ]
+   },
+   {
+    "r": "RF3",
+    "tempo": 10,
+    "frases": [
+     "O LED verde quer dizer que está tudo normal.",
+     "Amarelo quando está a enviar, vermelho quando há um erro e azul em provisionamento."
+    ]
+   },
+   {
+    "r": "RF4",
+    "tempo": 10,
+    "frases": [
+     "Cada leitura fica gravada no datalog.csv do cartão.",
+     "E os acontecimentos do sistema ficam no oplog.txt, que serve de registo de auditoria."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "local",
+  "ato": "Local",
+  "quem": "Tiago",
+  "titulo": "Na mão",
+  "sub": "brilho · páginas · resposta imediata",
+  "reqs": [
+   "RF6",
+   "RNF3",
+   "RNF4"
+  ],
+  "img": "/ev/RF2/paginas/barras_pagina2.jpg",
+  "pista": "Rodar o potenciómetro; carregar no BOOT (muda de página)",
+  "acoes": [
+   {
+    "tipo": "nota",
+    "texto": "potenciómetro → brilho"
+   },
+   {
+    "tipo": "nota",
+    "texto": "BOOT → página 2"
+   }
+  ],
+  "prova": {
+   "RNF3": [
+    {
+     "src": "serie",
+     "re": "DISPLAY: pagina \\d+",
+     "n": 2
+    }
+   ]
+  },
+  "ver": {
+   "RF6": "no brilho do TFT",
+   "RNF3": "carregar no BOOT: a página muda logo",
+   "RNF4": "no TFT: barra de estado fixa, duas páginas e LED por cores"
+  },
+  "fala": [
+   {
+    "r": "RF6",
+    "tempo": 10,
+    "frases": [
+     "Agora rodo o potenciómetro e o brilho do ecrã acompanha.",
+     "Na metade de baixo a luz apaga-se sozinha ao fim de 30 segundos, para poupar energia."
+    ]
+   },
+   {
+    "r": "RNF3",
+    "tempo": 10,
+    "frases": [
+     "Carrego no botão BOOT e a página muda logo.",
+     "Mesmo com o nó a dormir em light sleep, o botão acorda-o na hora."
+    ]
+   },
+   {
+    "r": "RNF4",
+    "tempo": 10,
+    "frases": [
+     "A interface é simples: a barra de cima mostra o Wi-Fi, o transporte, o BLE e o cartão.",
+     "A de baixo mostra as leituras por entregar e o número de sequência.",
+     "E o LED dá o estado só pela cor, sem ser preciso ler nada."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "telemetria",
+  "ato": "Telemetria",
+  "quem": "Dinis",
+  "titulo": "Em tempo real",
+  "sub": "MQTT QoS 1 · só sai da fila com PUBACK",
+  "reqs": [
+   "RF5",
+   "RF5′",
+   "RF4′",
+   "RF19"
+  ],
+  "dash": true,
+  "pista": "No payload: seq, boot_id, utc (SNTP), battery_pct, pending",
+  "prova": {
+   "RF5": [
+    {
+     "src": "mqtt",
+     "re": "[\\d.]+ °C · [\\d.]+ %",
+     "n": 2
+    }
+   ],
+   "RF5′": [
+    {
+     "src": "serie",
+     "re": "MQTT PUBACK",
+     "n": 2
+    }
+   ],
+   "RF4′": [
+    {
+     "src": "mqtt",
+     "re": "seq \\d+",
+     "n": 2
+    },
+    {
+     "src": "mqtt",
+     "re": "\\d{4}-\\d\\d-\\d\\dT[\\d:]+Z",
+     "n": 2
+    }
+   ],
+   "RF19": [
+    {
+     "src": "mqtt",
+     "re": "bateria \\d+ %",
+     "n": 2
+    }
+   ]
+  },
+  "ver": {
+   "RF5": "no dashboard"
+  },
+  "fala": [
+   {
+    "r": "RF5",
+    "tempo": 8,
+    "frases": [
+     "Este é o nosso dashboard, a receber as leituras em tempo real pelo broker MQTT."
+    ]
+   },
+   {
+    "r": "RF5′",
+    "tempo": 8,
+    "frases": [
+     "Usamos QoS 1: uma leitura só sai da fila quando o broker responde com o PUBACK.",
+     "Na porta série vê-se isso: cada amostra aparece como confirmada por PUBACK."
+    ]
+   },
+   {
+    "r": "RF4′",
+    "tempo": 8,
+    "frases": [
+     "Cada leitura leva um número de sequência que nunca volta atrás, mesmo depois de reiniciar.",
+     "Leva também o boot_id e a hora UTC, que vem do SNTP."
+    ]
+   },
+   {
+    "r": "RF19",
+    "tempo": 8,
+    "frases": [
+     "E leva o nível da bateria, que também está no Battery Service do BLE.",
+     "Está sempre a 100% porque a placa está alimentada pelo USB: é uma limitação que assumimos."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sem-rede",
+  "ato": "Sem perdas",
+  "quem": "Dinis",
+  "titulo": "Simulação de falha no servidor",
+  "sub": "as leituras ficam no cartão",
+  "reqs": [
+   "RF17",
+   "RF18"
+  ],
+  "pista": "O servidor parou; o nó continua a medir e a guardar no cartão (TFT: seq e pendentes sobem)",
+  "acoes": [
+   {
+    "tipo": "broker",
+    "op": "stop"
+   }
+  ],
+  "prova": {
+   "RF17": [
+    {
+     "src": "serie",
+     "re": "Desligado do broker MQTT/WS"
+    }
+   ]
+  },
+  "ver": {
+   "RF17": "no TFT: o seq continua a subir",
+   "RF18": "no TFT: os pendentes sobem"
+  },
+  "fala": [
+   {
+    "r": "",
+    "frases": [
+     "Agora vamos simular uma falha: desligo o servidor."
+    ]
+   },
+   {
+    "r": "RF17",
+    "tempo": 11,
+    "frases": [
+     "O nó percebe que perdeu o broker, mas continua a medir normalmente.",
+     "As leituras ficam guardadas no cartão, à espera de serem entregues."
+    ]
+   },
+   {
+    "r": "RF18",
+    "tempo": 11,
+    "frases": [
+     "No ecrã, o número de pendentes vai subindo a cada leitura.",
+     "Esse número também vai em cada mensagem de telemetria."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reinicio",
+  "ato": "Sem perdas",
+  "quem": "Tiago",
+  "titulo": "A placa volta a iniciar",
+  "sub": "a fila sobrevive",
+  "reqs": [
+   "RF4′"
+  ],
+  "pista": "No arranque: 'fila: N por entregar'",
+  "acoes": [
+   {
+    "tipo": "reset"
+   }
+  ],
+  "prova": {
+   "RF4′": [
+    {
+     "src": "serie",
+     "re": "fila: \\d+ por entregar"
+    }
+   ]
+  },
+  "fala": [
+   {
+    "r": "RF4′",
+    "tempo": 17,
+    "frases": [
+     "E se a placa reiniciar com leituras por entregar? Vamos ver.",
+     "No arranque aparece 'fila: N por entregar': a fila está no cartão e sobreviveu à reinicialização",
+     "O número de sequência continua de onde estava: é reservado na NVS em blocos de 100."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rede-volta",
+  "ato": "Sem perdas",
+  "quem": "Dinis",
+  "titulo": "O servidor volta",
+  "sub": "tudo entregue, pela ordem",
+  "reqs": [
+   "RF17",
+   "RNF2",
+   "RF5′"
+  ],
+  "pista": "As leituras feitas durante a falha saem do cartão, pela ordem; pendentes desce até 0",
+  "acoes": [
+   {
+    "tipo": "broker",
+    "op": "start"
+   }
+  ],
+  "prova": {
+   "RF17": [
+    {
+     "src": "serie",
+     "re": "seq=\\d+",
+     "n": 5
+    },
+    {
+     "src": "serie",
+     "re": "pendentes=0\\b"
+    },
+    {
+     "src": "mqtt",
+     "re": "seq \\d+",
+     "n": 5
+    }
+   ],
+   "RF5′": [
+    {
+     "src": "serie",
+     "re": "MQTT PUBACK",
+     "n": 5
+    }
+   ],
+   "RNF2": [
+    {
+     "src": "serie",
+     "re": "cartao, pendentes=[1-9]\\d*",
+     "n": 3
+    }
+   ]
+  },
+  "detalhe": {
+   "RNF2": "leituras feitas durante a falha, guardadas no cartão"
+  },
+  "fala": [
+   {
+    "r": "",
+    "frases": [
+     "Agora volto a ligar o servidor."
+    ]
+   },
+   {
+    "r": "RF17",
+    "tempo": 8,
+    "frases": [
+     "As leituras saem do cartão pela ordem em que foram feitas, sem buracos.",
+     "E os pendentes descem até zero."
+    ]
+   },
+   {
+    "r": "RNF2",
+    "tempo": 8,
+    "frases": [
+     "Estas leituras foram feitas durante a falha.",
+     "A falha da rede não parou a amostragem, o cartão nem o BLE: isto é a nossa tolerância a falhas."
+    ]
+   },
+   {
+    "r": "RF5′",
+    "tempo": 8,
+    "frases": [
+     "E cada uma só conta como entregue depois do PUBACK do broker."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ble-par",
+  "ato": "BLE",
+  "quem": "Dinis",
+  "titulo": "Passkey no ecrã",
+  "sub": "LE Secure Connections",
+  "reqs": [
+   "RF9′"
+  ],
+  "img": "/ev/RF9p/passkey_no_tft.jpg",
+  "pista": "Telemóvel (nRF Connect): ligar, escrever numa característica, PIN do TFT; no fim, Disconnect. O slide espera por isso (→ salta)",
+  "acoes": [
+   {
+    "tipo": "nota",
+    "texto": "telemóvel → emparelhar com o PIN do TFT"
+   },
+   {
+    "tipo": "ble_pre"
+   }
+  ],
+  "prova": {
+   "RF9′": [
+    {
+     "src": "serie",
+     "re": "passkey BLE no ecra"
+    },
+    {
+     "src": "serie",
+     "re": "cifrada \\(enc=1, auth=1, bonded=1"
+    }
+   ]
+  },
+  "ver": {
+   "RF9′": "no TFT e na porta série"
+  },
+  "ate": [
+   "Ligação BLE cifrada",
+   "Cliente BLE desligado"
+  ],
+  "fala": [
+   {
+    "r": "RF9′",
+    "tempo": 35,
+    "frases": [
+     "Agora o BLE. O telemóvel liga-se e tenta escrever numa característica de configuração.",
+     "Isso exige uma ligação cifrada e autenticada, com LE Secure Connections.",
+     "O código de 6 dígitos aparece no ecrã do nó e tem de ser escrito no telemóvel.",
+     "A associação fica guardada: da próxima vez já não pede o código, mesmo depois de reiniciar."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ble-ler",
+  "ato": "BLE",
+  "quem": "Dinis",
+  "titulo": "Ler",
+  "sub": "o que se pode ler, e o que não",
+  "reqs": [
+   "RF8",
+   "RF19",
+   "RNF6′"
+  ],
+  "pista": "O SSID não se consegue ler: só escrita",
+  "acoes": [
+   {
+    "tipo": "ble_read",
+    "car": "temp"
+   },
+   {
+    "tipo": "ble_read",
+    "car": "hum"
+   },
+   {
+    "tipo": "ble_read",
+    "car": "bat"
+   },
+   {
+    "tipo": "ble_read",
+    "car": "ssid"
+   }
+  ],
+  "prova": {
+   "RF8": [
+    {
+     "src": "ble",
+     "re": "^-?\\d+\\.\\d+ °C"
+    },
+    {
+     "src": "ble",
+     "re": "^\\d+\\.\\d+ %"
+    }
+   ],
+   "RF19": [
+    {
+     "src": "ble",
+     "re": "^\\d+ %"
+    }
+   ],
+   "RNF6′": [
+    {
+     "src": "ble",
+     "re": "^recusado.*"
+    }
+   ]
+  },
+  "fala": [
+   {
+    "r": "RF8",
+    "tempo": 11,
+    "frases": [
+     "As leituras do BLE, agora, estam a ser feitas a partir do portatil",
+     "Isto é o Environmental Sensing Service, com a temperatura e a humidade.",
+     "Dá para ler e também para receber notificações."
+    ]
+   },
+   {
+    "r": "RF19",
+    "tempo": 11,
+    "frases": [
+     "Este é o Battery Service, com o mesmo nível que vai na telemetria."
+    ]
+   },
+   {
+    "r": "RNF6′",
+    "tempo": 11,
+    "frases": [
+     "Agora é feita uma tentativa de ler o SSID da rede.",
+     "É recusado: as credenciais e a chave do DTLS só se podem escrever, nunca ler."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ble-escrever",
+  "ato": "BLE",
+  "quem": "Dinis",
+  "titulo": "Escrever",
+  "sub": "aplica sem reiniciar",
+  "reqs": [
+   "RF9",
+   "RF7′",
+   "RNF5"
+  ],
+  "pista": "O período passa a 3 s: ver o ritmo das leituras",
+  "acoes": [
+   {
+    "tipo": "ble_write",
+    "car": "period",
+    "valor": "3"
+   }
+  ],
+  "prova": {
+   "RF9": [
+    {
+     "src": "ble",
+     "re": "v1\\|\\d+"
+    }
+   ],
+   "RF7′": [
+    {
+     "src": "ble",
+     "re": "^aceite"
+    }
+   ],
+   "RNF5": [
+    {
+     "src": "serie",
+     "re": "Parâmetro \\d+ recebido via BLE"
+    }
+   ]
+  },
+  "fala": [
+   {
+    "r": "RF9",
+    "tempo": 7,
+    "frases": [
+     "É possivel alterar o período de amostragem por BLE",
+     "O valor leva 'v1' à frente, que é a versão do formato."
+    ]
+   },
+   {
+    "r": "RF7′",
+    "tempo": 7,
+    "frases": [
+     "A configuração muda com o nó a correr, sem reiniciar.",
+     "Passa pela mesma validação e é gravada no cartão de forma atómica."
+    ]
+   },
+   {
+    "r": "RNF5",
+    "tempo": 7,
+    "frases": [
+     "E não foi preciso recompilar nada: vê-se o ritmo das leituras a mudar."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "assinado",
+  "ato": "Config remota",
+  "quem": "Tiago",
+  "titulo": "Pedido assinado",
+  "sub": "HMAC-SHA256 + contador",
+  "reqs": [
+   "RNF6",
+   "RF7′"
+  ],
+  "pista": "1.º com a chave errada (err_auth); 2.º certo (ok) e o eco do estado",
+  "acoes": [
+   {
+    "tipo": "cfgset",
+    "set": {
+     "sample_period_s": 5
+    },
+    "bad_hmac": true
+   },
+   {
+    "tipo": "cfgset",
+    "set": {
+     "sample_period_s": 5,
+     "dtls_psk_id": "econode-1019",
+     "dtls_psk": "${PSK}"
+    },
+    "antes": 6
+   }
+  ],
+  "prova": {
+   "RNF6": [
+    {
+     "src": "mqtt",
+     "re": "\"result\":\"err_auth\""
+    }
+   ],
+   "RF7′": [
+    {
+     "src": "mqtt",
+     "re": "\"result\":\"(ok|pending)\"",
+     "n": 2
+    }
+   ]
+  },
+  "fala": [
+   {
+    "r": "",
+    "frases": [
+     "A segunda forma de configurar é pelo próprio canal da telemetria."
+    ]
+   },
+   {
+    "r": "RNF6",
+    "tempo": 11,
+    "frases": [
+     "Cada pedido leva uma assinatura HMAC-SHA256 e um contador.",
+     "O primeiro envio de um pedido assinado é feito com a chave errada: o nó responde err_auth e não muda nada."
+    ]
+   },
+   {
+    "r": "RF7′",
+    "tempo": 11,
+    "frases": [
+     "Agora o pedido certo: o nó aceita e responde ok.",
+     "E publica o estado da configuração, sem a password nem a chave."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ws",
+  "ato": "Transportes",
+  "quem": "Dinis",
+  "titulo": "mqtt → ws",
+  "sub": "só muda o URI",
+  "reqs": [
+   "RF13"
+  ],
+  "pista": "Sem buracos no seq",
+  "acoes": [
+   {
+    "tipo": "cfgset",
+    "set": {
+     "telemetry_uri": "ws://${IP}:9001/"
+    }
+   }
+  ],
+  "prova": {
+   "RF13": [
+    {
+     "src": "serie",
+     "re": "iniciado: ws://\\S+"
+    },
+    {
+     "src": "serie",
+     "re": "alteracao de rede confirmada e gravada"
+    },
+    {
+     "src": "serie",
+     "re": "seq=\\d+",
+     "n": 3
+    }
+   ]
+  },
+  "fala": [
+   {
+    "r": "RF13",
+    "tempo": 14,
+    "frases": [
+     "É possivel mudar o URI para ws://,  sem recompilar",
+     "A troca é ordenada: o que estava pendente segue pelo novo transporte, sem buracos."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coap",
+  "ato": "Transportes",
+  "quem": "Dinis",
+  "titulo": "ws → coap",
+  "sub": "CON · ACK · token",
+  "reqs": [
+   "RF12",
+   "RF14"
+  ],
+  "pista": "No servidor: CON POST com o seq, ACK 2.04",
+  "acoes": [
+   {
+    "tipo": "proc",
+    "nome": "servidor CoAP",
+    "cmd": [
+     "python3",
+     "${REPO}/tools/coap_tool.py",
+     "server",
+     "--port",
+     "5683"
+    ],
+    "filtro": "CON|RETX|DUP"
+   },
+   {
+    "tipo": "cfgset",
+    "set": {
+     "telemetry_uri": "coap://${IP}:5683"
+    },
+    "antes": 1
+   }
+  ],
+  "prova": {
+   "RF12": [
+    {
+     "src": "serie",
+     "re": "Cliente CoAP iniciado: coap://[\\d.]+"
+    },
+    {
+     "src": "coap",
+     "re": "CON 0\\.02",
+     "n": 2
+    }
+   ],
+   "RF14": [
+    {
+     "src": "serie",
+     "re": "/telemetry e /config, observaveis"
+    },
+    {
+     "src": "serie",
+     "re": "CoAP ACK",
+     "n": 2
+    },
+    {
+     "src": "coap",
+     "re": "mid=\\d+ token=\\w+",
+     "n": 2
+    }
+   ]
+  },
+  "fala": [
+   {
+    "r": "RF12",
+    "tempo": 12,
+    "frases": [
+     "Agora passa para CoAP.",
+     "Cada leitura vai numa mensagem confirmável, e o servidor responde com um ACK."
+    ]
+   },
+   {
+    "r": "RF14",
+    "tempo": 12,
+    "frases": [
+     "O ACK traz o mesmo token: é assim que o nó sabe qual leitura foi confirmada.",
+     "Se o ACK não chegar, a mensagem é retransmitida, e os duplicados detetam-se pelo número de sequência.",
+     "E o nó também é servidor CoAP: as leituras podem ser observadas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coaps",
+  "ato": "Transportes",
+  "quem": "Dinis",
+  "titulo": "coap → coaps",
+  "sub": "DTLS com PSK",
+  "reqs": [
+   "RF15",
+   "RF13"
+  ],
+  "pista": "Handshake e depois as leituras cifradas",
+  "acoes": [
+   {
+    "tipo": "proc",
+    "nome": "servidor CoAP",
+    "op": "stop"
+   },
+   {
+    "tipo": "proc",
+    "nome": "servidor DTLS",
+    "antes": 0.5,
+    "cmd": [
+     "coap-server-openssl",
+     "-A",
+     "0.0.0.0",
+     "-p",
+     "5683",
+     "-k",
+     "${PSK}",
+     "-h",
+     "econode",
+     "-d",
+     "10",
+     "-v",
+     "7"
+    ],
+    "filtro": "got psk_identity|session connected|t:CON c:POST|t:ACK|retransmit timeout|NACK"
+   },
+   {
+    "tipo": "ble_write",
+    "car": "uri",
+    "valor": "coaps://${IP}:5684",
+    "antes": 1.5
+   }
+  ],
+  "prova": {
+   "RF15": [
+    {
+     "src": "serie",
+     "re": "Sessao DTLS estabelecida"
+    },
+    {
+     "src": "coap",
+     "re": "session connected"
+    },
+    {
+     "src": "coap",
+     "re": "psk_identity.*"
+    }
+   ],
+   "RF13": [
+    {
+     "src": "serie",
+     "re": "iniciado: coaps://[\\d.]+(:\\d+)?"
+    },
+    {
+     "src": "serie",
+     "re": "seq=\\d+",
+     "n": 2
+    }
+   ]
+  },
+  "fala": [
+   {
+    "r": "RF15",
+    "tempo": 12,
+    "frases": [
+     "Agora muda para coaps:// pelo BLE.",
+     "A sessão é cifrada com DTLS, com a chave pré-partilhada que está na configuração.",
+     "Aqui vê-se o handshake e depois as leituras a chegar cifradas."
+    ]
+   },
+   {
+    "r": "RF13",
+    "tempo": 12,
+    "frases": [
+     "Mais uma troca de transporte, só pelo URI, e a telemetria continua sem perdas."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reversao",
+  "ato": "Reversão",
+  "quem": "Tiago",
+  "titulo": "Uma rede que não existe",
+  "sub": "60 s para ligar, ou volta atrás",
+  "reqs": [
+   "RF7′"
+  ],
+  "pista": "Volta a mqtt e muda para um SSID errado; o eco 'pending' pode não chegar (a rede cai logo); ~60 s depois chega 'reverted'",
+  "acoes": [
+   {
+    "tipo": "ble_write",
+    "car": "uri",
+    "valor": "mqtt://${IP}:1883"
+   },
+   {
+    "tipo": "cfgset",
+    "set": {
+     "wifi_ssid": "rede-que-nao-existe",
+     "wifi_password": "12345678"
+    },
+    "antes": 8
+   },
+   {
+    "tipo": "contagem",
+    "segundos": 60,
+    "rotulo": "reversão"
+   }
+  ],
+  "prova": {
+   "RF7′": [
+    {
+     "src": "mqtt",
+     "re": "\"result\":\"pending\""
+    },
+    {
+     "src": "serie",
+     "re": "alteracao de rede em teste durante 60 s"
+    }
+   ]
+  },
+  "fala": [
+   {
+    "r": "RF7′",
+    "tempo": 21,
+    "frases": [
+     "De volta ao MQTT e mudando para uma rede que não existe.",
+     "Uma alteração de rede fica 60 segundos em teste.",
+     "Se não conseguir ligar nesse tempo, volta sozinha à configuração anterior.",
+     "Enquanto esperamos, mostramos o que não dá para fazer ao vivo."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "atomica",
+  "ato": "Enquanto esperamos",
+  "quem": "Tiago",
+  "titulo": "Corte de energia a meio da escrita",
+  "sub": "o config.json nunca fica corrompido",
+  "reqs": [
+   "RF7′"
+  ],
+  "img": "/ev/RF7p/powercut/traco_ciclo_25.png",
+  "fala": [
+   {
+    "r": "RF7′",
+    "tempo": 20,
+    "frases": [
+     "A escrita do config.json é atómica: escrevemos num ficheiro temporário e só depois o trocamos pelo antigo.",
+     "Testámos isto a cortar a energia a meio da escrita, com o PPK2.",
+     "Em 50 cortes, a configuração nunca ficou corrompida."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "energia",
+  "ato": "Enquanto esperamos",
+  "quem": "Dinis",
+  "titulo": "82,41 → 13,68 mA",
+  "sub": "−83 % · light sleep, Wi-Fi por janela",
+  "reqs": [
+   "RF11",
+   "RNF8"
+  ],
+  "img": "/ev/RNF8/v2/periodo_60s.png",
+  "pista": "Dizer a condição: potenciómetro na metade de baixo (luz apagada)",
+  "fala": [
+   {
+    "r": "RF11",
+    "tempo": 11,
+    "frases": [
+     "Para poupar energia usamos light sleep e o Wi-Fi só liga numa janela a cada leitura.",
+     "O BLE anuncia-se uma vez por segundo e a luz do ecrã apaga-se."
+    ]
+   },
+   {
+    "r": "RNF8",
+    "tempo": 11,
+    "frases": [
+     "A versão 1 gastava 82 miliamperes; esta versão gasta 13,7mA ( menos 83% )",
+     "A meta era ficar abaixo de 20% da versão 1, e cumprimos.",
+     "Mas só com o potenciómetro na metade de baixo, com a luz apagada: com a luz sempre acesa não cumprimos."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "transportes",
+  "ato": "Enquanto esperamos",
+  "quem": "Dinis",
+  "titulo": "Quatro transportes, medidos",
+  "sub": "",
+  "reqs": [
+   "RF16"
+  ],
+  "tabela": {
+   "cols": [
+    "",
+    "mqtt",
+    "ws",
+    "coap",
+    "coaps"
+   ],
+   "linhas": [
+    [
+     "bytes por leitura",
+     "1059",
+     "1872",
+     "315",
+     "389"
+    ],
+    [
+     "volta a entregar em",
+     "6 s",
+     "13 s",
+     "8,5 s",
+     "18,5 s"
+    ],
+    [
+     "energia por leitura",
+     "0,70 J",
+     "0,74 J",
+     "0,60 J",
+     "0,64 J"
+    ]
+   ]
+  },
+  "fala": [
+   {
+    "r": "RF16",
+    "tempo": 22,
+    "frases": [
+     "Medimos os quatro transportes.",
+     "O CoAP é o mais leve em relaçao a bytes por leitura",
+     "O MQTT é o que volta a entregar mais depressa depois de uma falha",
+     "O CoAPS demora mais por causa do handshake do DTLS.",
+     "Em energia por leitura, o CoAP também é o melhor."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prov",
+  "ato": "Enquanto esperamos",
+  "quem": "Dinis",
+  "titulo": "Sem configuração",
+  "sub": "provisionamento por BLE",
+  "reqs": [
+   "RF10"
+  ],
+  "video": "/ev/RF3/led_prov_sem_erro.mp4",
+  "img": "/ev/RF2/prov_pagina1.jpg",
+  "fala": [
+   {
+    "r": "RF10",
+    "tempo": 20,
+    "frases": [
+     "Sem configuração de rede, o nó entra em provisionamento: LED azul e 'PROV' no ecrã.",
+     "Recebe o SSID, a password e o URI por BLE e grava-os no cartão."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "revertido",
+  "ato": "Reversão",
+  "quem": "Tiago",
+  "titulo": "Voltou sozinho",
+  "sub": "eco 'reverted', sem perder leituras",
+  "reqs": [
+   "RF7′",
+   "RF17"
+  ],
+  "pista": "Esperar pelo eco reverted e pelas leituras em atraso",
+  "prova": {
+   "RF7′": [
+    {
+     "src": "serie",
+     "re": "sem ligacao em 60 s, revertida"
+    },
+    {
+     "src": "mqtt",
+     "re": "\"result\":\"reverted\""
+    }
+   ],
+   "RF17": [
+    {
+     "src": "serie",
+     "re": "seq=\\d+",
+     "n": 4
+    }
+   ]
+  },
+  "desde": "reversao",
+  "fala": [
+   {
+    "r": "RF7′",
+    "tempo": 8,
+    "frases": [
+     "Passaram os 60 segundos: a alteração foi revertida sozinha.",
+     "O eco diz 'reverted' e o nó voltou à rede certa."
+    ]
+   },
+   {
+    "r": "RF17",
+    "tempo": 8,
+    "frases": [
+     "E as leituras feitas entretanto foram entregues, sem nenhuma perder-se."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fecho",
+  "tipo": "fecho",
+  "ato": "Fecho",
+  "quem": "Ambos",
+  "titulo": "Tudo o que viram",
+  "sub": "tarefas independentes · interfaces públicas",
+  "reqs": [
+   "RNF1",
+   "RNF7"
+  ],
+  "pista": "Limitações ditas por nós: RF19 fixo a 100 %; RNF8 só com a luz apagada",
+  "fala": [
+   {
+    "r": "RNF1",
+    "tempo": 10,
+    "frases": [
+     "Cada função é uma tarefa FreeRTOS: sensor, distribuidor, cartão, ecrã, telemetria e BLE.",
+     "Nenhuma bloqueia as outras: foi isso que vimos quando o servidor caiu."
+    ]
+   },
+   {
+    "r": "RNF7",
+    "tempo": 10,
+    "frases": [
+     "Cada módulo tem uma interface pública num .h.",
+     "O ecrã não conhece o módulo de rede: falam através do system_status.",
+     "As limitações que ficam são a bateria fixa a 100% e o RNF8 só com a luz apagada."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "extra-replay",
+  "ato": "Extras",
+  "quem": "Tiago",
+  "titulo": "E se alguém copiar o pedido?",
+  "sub": "mesma mensagem, mesma assinatura válida",
+  "reqs": [
+   "+1"
+  ],
+  "pista": "Reenviamos um pedido antigo tal e qual. O contador em NVS já passou: err_replay",
+  "acoes": [
+   {
+    "tipo": "repete"
+   }
+  ],
+  "detalhe": {
+   "+1": "o contador fica em NVS e mantem-se pós reiniciar"
+  },
+  "prova": {
+   "+1": [
+    {
+     "src": "mqtt",
+     "re": "\"result\":\"err_replay\""
+    }
+   ]
+  },
+  "fala": [
+   {
+    "r": "+1",
+    "tempo": 14,
+    "frases": [
+     "Para terminar, uns extras que não eram pedidos.",
+     "Se alguém copiar um pedido válido e o reenviar, o nó recusa-o com err_replay.",
+     "O contador fica guardado na NVS, por isso também vale depois de reiniciar."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "extras",
+  "ato": "Extras",
+  "quem": "Tiago",
+  "titulo": "Para além do enunciado",
+  "sub": "",
+  "reqs": [
+   "+2",
+   "+3",
+   "+4",
+   "+5"
+  ],
+  "pista": "Uma frase por extra (6 s). Resistência: firmware anterior à poupança; com a janela do Wi-Fi foram mais 4 h e 241 leituras, sem buracos",
+  "detalhe": {
+   "+2": "MQTT e HMAC em JavaScript nosso · exporta CSV",
+   "+3": "deteta, continua a medir (fila em RAM) e remonta sem reiniciar",
+   "+4": "LED vermelho, leituras marcadas como erro, reinicia o DHT20",
+   "+5": "295 leituras, 0 perdidas, 0 reinícios"
+  },
+  "galeria": {
+   "+2": {
+    "img": "/ev/RF5/merge-rnf8/dashboard_tempo_real.png"
+   },
+   "+3": {
+    "passos": [
+     {
+      "img": "extras/cartao_1.jpg",
+      "t": "Cartão dentro",
+      "s": "LED verde · leitura #2"
+     },
+     {
+      "img": "extras/cartao_2.jpg",
+      "t": "Cartão retirado",
+      "s": "LED e SD a vermelho · já vai na #4, continua a medir"
+     },
+     {
+      "img": "extras/cartao_3.jpg",
+      "t": "Cartão reposto",
+      "s": "volta a verde sozinho, sem reiniciar · leitura #7"
+     }
+    ]
+   },
+   "+4": {
+    "passos": [
+     {
+      "img": "extras/sensor_1.jpg",
+      "t": "Sensor ligado",
+      "s": "LED verde · 22,6 °C no TFT"
+     },
+     {
+      "img": "extras/sensor_2.jpg",
+      "t": "Sensor desligado",
+      "s": "LED vermelho · o TFT deixa de mostrar valores, a placa continua"
+     },
+     {
+      "log": [
+       "25628 WARN SENSOR_LOG: sensor sem resposta",
+       "40709 INFO SENSOR_LOG: sensor recuperado"
+      ],
+      "t": "Sensor de volta",
+      "s": "oplog.txt de outro ensaio: recuperou em 15 s"
+     }
+    ]
+   },
+   "+5": {
+    "img": "/ev/resistencia/resistencia.png"
+   }
+  },
+  "fala": [
+   {
+    "r": "+2",
+    "tempo": 12,
+    "frases": [
+     "O dashboard não é apenas um gráfico",
+     "Conta as leituras perdidas e duplicadas",
+     "As leituras aparecem na hora em que foram medidas e não quando chegam."
+    ]
+   },
+   {
+    "r": "+3",
+    "tempo": 15,
+    "frases": [
+     "Se tirarmos o cartão com o nó a correr, é detetado e o LED fica vermelho.",
+     "Medições e envios das leituras para o servidor não pára",
+     "Quando o cartão volta, o oplog regista quantas ficaram por escrever e nao reinicia a placa",
+     "A limitação: sem cartão, a fila só está em RAM, por isso perde-se se o nó reiniciar nesse intervalo."
+    ]
+   },
+   {
+    "r": "+4",
+    "tempo": 15,
+    "frases": [
+     "Se o sensor deixar de responder três vezes seguidas, o LED fica vermelho e o oplog regista 'sensor sem resposta'.",
+     "O nó não pára: continua a contar o número de sequência e envia cada leitura marcada como erro do sensor.",
+     "Assim o servidor sabe que naquela leitura o sensor falhou, e não que se perdeu uma mensagem.",
+     "Entretanto tenta reiniciar o DHT20 e, quando ele responde, as leituras voltam ao normal."
+    ]
+   },
+   {
+    "r": "+5",
+    "tempo": 30,
+    "frases": [
+     "Por fim, deixámos o nó ligado quase 5 horas sem ninguém mexer, com uma leitura por minuto.",
+     "No gráfico de cima está a corrente média de cada minuto: anda entre 81 e 88 miliamperes, sem tendência para subir.",
+     "Os picos repetem-se de 7 em 7 minutos certos: é uma atividade periódica",
+     "Este ensaio foi feito antes da poupança de energia; por isso são 83 miliamperes, e não os 13,7 da versão final.",
+     "Grafico do meio: 295 leituras, sem buracos.",
+     "Em baixo estão a temperatura e a humidade: variam pouco e devagar, como numa sala fechada, sem valores absurdos.",
+     "Resultado: zero leituras perdidas, zero reinícios e nada em fila durante as 5 horas."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prompt",
+  "tipo": "prompt",
+  "ato": "Extras",
+  "titulo": "O prompt desta demo",
+  "sub": "exemplo, reconstruído a partir dos pedidos que fizemos ao Claude · na prática foram várias rondas, com testes na placa",
+  "pista": "C: copiar o prompt. Fica no ecrã durante as perguntas",
+  "tempo": 0,
+  "fala": [
+   {
+    "r": "",
+    "frases": [
+     "Usámos IA como está declarado nos registos semanais."
+    ]
+   }
+  ]
+ }
 ]

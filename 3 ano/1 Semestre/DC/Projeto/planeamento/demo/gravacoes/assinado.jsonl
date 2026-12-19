@@ -1,0 +1,83 @@
+{"id": 1723, "t": 1797523910.1107106, "src": "mqtt", "d": ">", "text": "config/set  {\"sample_period_s\": 5}  hmac eb02a3eb… (chave errada)", "slide": "assinado"}
+{"id": 1724, "t": 1797523910.1163347, "src": "mqtt", "d": "<", "text": "config/set  {\"cmd\": \"{\\\"counter\\\":1797523910110,\\\"set\\\":{\\\"sample_period_s\\\":5}}\", \"hmac\": \"eb02a3ebd3889f6c81062c1708620a263f2a36e8019abc1de182588d2704eb1b\"}", "slide": "assinado"}
+{"id": 1725, "t": 1797523910.4080093, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"err_auth\"}", "slide": "assinado"}
+{"id": 1726, "t": 1797523911.5772874, "src": "serie", "d": "", "text": "I (325610) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2650 ms aberta", "slide": "assinado"}
+{"id": 1727, "t": 1797523911.5780904, "src": "serie", "d": "", "text": "I (325740) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "assinado"}
+{"id": 1728, "t": 1797523911.5787466, "src": "serie", "d": "", "text": "W (325770) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "assinado"}
+{"id": 1729, "t": 1797523911.5792415, "src": "serie", "d": "", "text": "I (325820) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "assinado"}
+{"id": 1730, "t": 1797523911.659255, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":3,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "assinado"}
+{"id": 1731, "t": 1797523911.736176, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95075,\"timestamp_ms\":359509,\"boot_id\":8834,\"utc\":\"2026-12-17T16:11:51Z\",\"temperature_c\":18.65,\"humidity_pct\":72.67,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "assinado"}
+{"id": 1732, "t": 1797523911.7800834, "src": "serie", "d": "", "text": "I (325820) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "assinado"}
+{"id": 1733, "t": 1797523911.7807293, "src": "serie", "d": "", "text": "I (325830) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "assinado"}
+{"id": 1734, "t": 1797523911.7812738, "src": "serie", "d": "", "text": "W (325840) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "assinado"}
+{"id": 1735, "t": 1797523911.781813, "src": "serie", "d": "", "text": "W (325860) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "assinado"}
+{"id": 1736, "t": 1797523911.7821977, "src": "serie", "d": "", "text": "I (325910) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "assinado"}
+{"id": 1737, "t": 1797523911.9828515, "src": "serie", "d": "", "text": "I (326040) TELEMETRY: Amostra seq=95075 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "assinado"}
+{"id": 1738, "t": 1797523914.3874955, "src": "serie", "d": "", "text": "I (328250) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2570 ms aberta", "slide": "assinado"}
+{"id": 1739, "t": 1797523914.588309, "src": "serie", "d": "", "text": "I (328490) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "assinado"}
+{"id": 1740, "t": 1797523914.5889895, "src": "serie", "d": "", "text": "W (328520) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "assinado"}
+{"id": 1741, "t": 1797523914.5896676, "src": "serie", "d": "", "text": "I (328550) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "assinado"}
+{"id": 1742, "t": 1797523914.5901601, "src": "serie", "d": "", "text": "I (328560) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "assinado"}
+{"id": 1743, "t": 1797523914.5905116, "src": "serie", "d": "", "text": "I (328560) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "assinado"}
+{"id": 1744, "t": 1797523914.6352766, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":3,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "assinado"}
+{"id": 1745, "t": 1797523914.704005, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95076,\"timestamp_ms\":362523,\"boot_id\":8834,\"utc\":\"2026-12-17T16:11:54Z\",\"temperature_c\":18.65,\"humidity_pct\":72.69,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "assinado"}
+{"id": 1746, "t": 1797523914.7909474, "src": "serie", "d": "", "text": "W (328600) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "assinado"}
+{"id": 1747, "t": 1797523914.791469, "src": "serie", "d": "", "text": "I (328620) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "assinado"}
+{"id": 1748, "t": 1797523914.7922833, "src": "serie", "d": "", "text": "I (328730) TELEMETRY: Amostra seq=95076 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "assinado"}
+{"id": 1749, "t": 1797523916.1183016, "src": "mqtt", "d": ">", "text": "config/set  {\"sample_period_s\": 5, \"dtls_psk_id\": \"econode-1019\", \"dtls_psk\": \"***\"}  hmac 6823d4eb…", "slide": "assinado"}
+{"id": 1750, "t": 1797523916.1242263, "src": "mqtt", "d": "<", "text": "config/set  {\"cmd\": \"{\\\"counter\\\":1797523916118,\\\"set\\\":{\\\"sample_period_s\\\":5,\\\"dtls_psk_id\\\":\\\"econode-1019\\\",\\\"dtls_psk\\\":\\\"***\\\"}}\", \"hmac\": \"6823d4ebd902e453ec15015b2074c7e1c93429f2eb546664e3d803caf768cc2f\"}", "slide": "assinado"}
+{"id": 1751, "t": 1797523916.3424776, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":1797523916118,\"result\":\"pending\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "assinado"}
+{"id": 1752, "t": 1797523916.395482, "src": "serie", "d": "", "text": "W (330110) CONFIG: alteracao de rede em teste durante 60 s", "slide": "assinado"}
+{"id": 1753, "t": 1797523916.3961978, "src": "serie", "d": "", "text": "I (330180) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "assinado"}
+{"id": 1754, "t": 1797523916.3968987, "src": "serie", "d": "", "text": "I (330200) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "assinado"}
+{"id": 1755, "t": 1797523916.440581, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":1797523916118,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "assinado"}
+{"id": 1756, "t": 1797523916.597867, "src": "serie", "d": "", "text": "I (330240) CONFIG: alteracao de rede confirmada e gravada", "slide": "assinado"}
+{"id": 1757, "t": 1797523917.4824688, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95077,\"timestamp_ms\":365524,\"boot_id\":8834,\"utc\":\"2026-12-17T16:11:57Z\",\"temperature_c\":18.63,\"humidity_pct\":72.63,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "assinado"}
+{"id": 1758, "t": 1797523917.6001196, "src": "serie", "d": "", "text": "I (331250) TELEMETRY: Amostra seq=95077 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "assinado"}
+{"id": 1759, "t": 1797523920.0047622, "src": "serie", "d": "", "text": "I (333460) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 5030 ms aberta", "slide": "assinado"}
+{"id": 1760, "t": 1797523922.6095092, "src": "serie", "d": "", "text": "I (335690) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "assinado"}
+{"id": 1761, "t": 1797523922.6103175, "src": "serie", "d": "", "text": "W (335720) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "assinado"}
+{"id": 1762, "t": 1797523922.6109757, "src": "serie", "d": "", "text": "I (335770) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "assinado"}
+{"id": 1763, "t": 1797523922.6115878, "src": "serie", "d": "", "text": "I (335770) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "assinado"}
+{"id": 1764, "t": 1797523922.612341, "src": "serie", "d": "", "text": "I (335770) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "assinado"}
+{"id": 1765, "t": 1797523922.7314477, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "assinado"}
+{"id": 1766, "t": 1797523922.7956557, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95078,\"timestamp_ms\":370519,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:02Z\",\"temperature_c\":18.64,\"humidity_pct\":72.66,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "assinado"}
+{"id": 1767, "t": 1797523922.812961, "src": "serie", "d": "", "text": "W (335900) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "assinado"}
+{"id": 1768, "t": 1797523922.8137941, "src": "serie", "d": "", "text": "I (335910) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "assinado"}
+{"id": 1769, "t": 1797523923.0145516, "src": "serie", "d": "", "text": "I (336030) TELEMETRY: Amostra seq=95078 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "assinado"}
+{"id": 1770, "t": 1797523925.4192166, "src": "serie", "d": "", "text": "I (338260) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2630 ms aberta", "slide": "assinado"}
+{"id": 1771, "t": 1797523927.6239774, "src": "serie", "d": "", "text": "I (340200) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "assinado"}
+{"id": 1772, "t": 1797523927.6243103, "src": "serie", "d": "", "text": "W (340230) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "assinado"}
+{"id": 1773, "t": 1797523927.6247704, "src": "serie", "d": "", "text": "W (340290) wifi:<ba-add>idx:0, ifx:0, tid:6, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:0, win:64, cur_ssn:0), CONF:0xc0006005", "slide": "assinado"}
+{"id": 1774, "t": 1797523928.7658215, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "assinado"}
+{"id": 1775, "t": 1797523928.8277135, "src": "serie", "d": "", "text": "I (341300) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "assinado"}
+{"id": 1776, "t": 1797523928.8280504, "src": "serie", "d": "", "text": "I (341300) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "assinado"}
+{"id": 1777, "t": 1797523928.828202, "src": "serie", "d": "", "text": "I (341300) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "assinado"}
+{"id": 1778, "t": 1797523928.8291955, "src": "serie", "d": "", "text": "W (341340) wifi:<ba-add>idx:1, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "assinado"}
+{"id": 1779, "t": 1797523928.8299303, "src": "serie", "d": "", "text": "I (341350) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "assinado"}
+{"id": 1780, "t": 1797523928.8354714, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95079,\"timestamp_ms\":375529,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:07Z\",\"temperature_c\":18.66,\"humidity_pct\":72.71,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "assinado"}
+{"id": 1781, "t": 1797523929.0308323, "src": "serie", "d": "", "text": "I (341470) TELEMETRY: Amostra seq=95079 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "assinado"}
+{"id": 1782, "t": 1797523931.4356697, "src": "serie", "d": "", "text": "I (343710) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 3570 ms aberta", "slide": "assinado"}
+{"id": 1783, "t": 1797523932.6382878, "src": "serie", "d": "", "text": "I (344750) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "assinado"}
+{"id": 1784, "t": 1797523932.6391113, "src": "serie", "d": "", "text": "W (344780) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "assinado"}
+{"id": 1785, "t": 1797523932.63975, "src": "serie", "d": "", "text": "I (344820) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "assinado"}
+{"id": 1786, "t": 1797523932.6403708, "src": "serie", "d": "", "text": "I (344820) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "assinado"}
+{"id": 1787, "t": 1797523932.6409886, "src": "serie", "d": "", "text": "I (344830) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "assinado"}
+{"id": 1788, "t": 1797523932.6413841, "src": "serie", "d": "", "text": "W (344860) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "assinado"}
+{"id": 1789, "t": 1797523932.661744, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "assinado"}
+{"id": 1790, "t": 1797523932.6626194, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95080,\"timestamp_ms\":380527,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:12Z\",\"temperature_c\":18.65,\"humidity_pct\":72.68,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "assinado"}
+{"id": 1791, "t": 1797523932.8425248, "src": "serie", "d": "", "text": "I (344890) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "assinado"}
+{"id": 1792, "t": 1797523932.8431334, "src": "serie", "d": "", "text": "I (344960) TELEMETRY: Amostra seq=95080 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "assinado"}
+{"id": 1793, "t": 1797523935.247411, "src": "serie", "d": "", "text": "I (347190) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2500 ms aberta", "slide": "assinado"}
+{"id": 1794, "t": 1797523937.645841, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "assinado"}
+{"id": 1795, "t": 1797523937.6465342, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95081,\"timestamp_ms\":385523,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:17Z\",\"temperature_c\":18.65,\"humidity_pct\":72.74,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "assinado"}
+{"id": 1796, "t": 1797523937.6520581, "src": "serie", "d": "", "text": "I (349200) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "assinado"}
+{"id": 1797, "t": 1797523937.652726, "src": "serie", "d": "", "text": "W (349250) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "assinado"}
+{"id": 1798, "t": 1797523937.6532695, "src": "serie", "d": "", "text": "I (349290) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "assinado"}
+{"id": 1799, "t": 1797523937.653697, "src": "serie", "d": "", "text": "I (349290) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "assinado"}
+{"id": 1800, "t": 1797523937.654432, "src": "serie", "d": "", "text": "I (349290) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "assinado"}
+{"id": 1801, "t": 1797523937.6551938, "src": "serie", "d": "", "text": "W (349300) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "assinado"}
+{"id": 1802, "t": 1797523937.655796, "src": "serie", "d": "", "text": "I (349320) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "assinado"}
+{"id": 1803, "t": 1797523937.8565319, "src": "serie", "d": "", "text": "I (349400) TELEMETRY: Amostra seq=95081 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "assinado"}
+{"id": 1804, "t": 1797523940.2611396, "src": "serie", "d": "", "text": "I (351700) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2560 ms aberta", "slide": "assinado"}
+{"id": 3660, "t": 1797524784.3617043, "src": "mqtt", "d": ">", "text": "config/set  {\"sample_period_s\": 5}  hmac 881fe393… (chave errada)", "slide": "assinado"}

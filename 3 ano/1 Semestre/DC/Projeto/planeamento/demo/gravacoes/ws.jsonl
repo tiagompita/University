@@ -1,0 +1,106 @@
+{"id": 1805, "t": 1797523940.2659335, "src": "mqtt", "d": ">", "text": "config/set  {\"telemetry_uri\": \"ws://172.20.10.5:9001/\"}  hmac 985af64c…", "slide": "ws"}
+{"id": 1806, "t": 1797523940.2707715, "src": "mqtt", "d": "<", "text": "config/set  {\"cmd\": \"{\\\"counter\\\":1797523940265,\\\"set\\\":{\\\"telemetry_uri\\\":\\\"ws://172.20.10.5:9001/\\\"}}\", \"hmac\": \"985af64c1a354781bbf72cd79fad1f8fd574c534eca0afd06883cb8d692fcc32\"}", "slide": "ws"}
+{"id": 1807, "t": 1797523942.6661563, "src": "serie", "d": "", "text": "I (353710) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ws"}
+{"id": 1808, "t": 1797523942.6668096, "src": "serie", "d": "", "text": "W (353750) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ws"}
+{"id": 1809, "t": 1797523942.6675358, "src": "serie", "d": "", "text": "I (353790) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ws"}
+{"id": 1810, "t": 1797523942.668188, "src": "serie", "d": "", "text": "I (353790) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ws"}
+{"id": 1811, "t": 1797523942.668746, "src": "serie", "d": "", "text": "I (353790) TELEMETRY: Cliente MQTT/WS iniciado: mqtt://172.20.10.5:1883", "slide": "ws"}
+{"id": 1812, "t": 1797523942.8024576, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"mqtt://172.20.10.5:1883\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ws"}
+{"id": 1813, "t": 1797523942.803175, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95082,\"timestamp_ms\":390514,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:22Z\",\"temperature_c\":18.66,\"humidity_pct\":72.7,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ws"}
+{"id": 1814, "t": 1797523942.8694189, "src": "serie", "d": "", "text": "W (353980) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ws"}
+{"id": 1815, "t": 1797523942.8701136, "src": "serie", "d": "", "text": "I (354000) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ws"}
+{"id": 1816, "t": 1797523942.8850217, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":1797523940265,\"result\":\"pending\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"ws://172.20.10.5:9001/\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ws"}
+{"id": 1817, "t": 1797523943.0710511, "src": "serie", "d": "", "text": "W (354090) CONFIG: alteracao de rede em teste durante 60 s", "slide": "ws"}
+{"id": 1818, "t": 1797523943.0718288, "src": "serie", "d": "", "text": "I (354140) TELEMETRY: Amostra seq=95082 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ws"}
+{"id": 1819, "t": 1797523943.0742793, "src": "serie", "d": "", "text": "I (354180) TELEMETRY: Cliente MQTT/WS iniciado: ws://172.20.10.5:9001/", "slide": "ws"}
+{"id": 1820, "t": 1797523943.2751458, "src": "serie", "d": "", "text": "I (354380) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ws"}
+{"id": 1821, "t": 1797523943.2758338, "src": "serie", "d": "", "text": "I (354430) CONFIG: alteracao de rede confirmada e gravada", "slide": "ws"}
+{"id": 1822, "t": 1797523943.2781048, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":1797523940265,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"ws://172.20.10.5:9001/\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ws"}
+{"id": 1823, "t": 1797523945.680541, "src": "serie", "d": "", "text": "I (356520) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2870 ms aberta", "slide": "ws"}
+{"id": 1824, "t": 1797523947.6845407, "src": "serie", "d": "", "text": "I (358260) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ws"}
+{"id": 1825, "t": 1797523947.6848783, "src": "serie", "d": "", "text": "W (358290) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ws"}
+{"id": 1826, "t": 1797523947.6850412, "src": "serie", "d": "", "text": "I (358330) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ws"}
+{"id": 1827, "t": 1797523947.685711, "src": "serie", "d": "", "text": "I (358330) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ws"}
+{"id": 1828, "t": 1797523947.6862574, "src": "serie", "d": "", "text": "I (358340) TELEMETRY: Cliente MQTT/WS iniciado: ws://172.20.10.5:9001/", "slide": "ws"}
+{"id": 1829, "t": 1797523947.6872036, "src": "serie", "d": "", "text": "W (358370) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ws"}
+{"id": 1830, "t": 1797523947.8878937, "src": "serie", "d": "", "text": "I (358540) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ws"}
+{"id": 1831, "t": 1797523947.9064813, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"ws://172.20.10.5:9001/\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ws"}
+{"id": 1832, "t": 1797523947.9072022, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95083,\"timestamp_ms\":395522,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:27Z\",\"temperature_c\":18.66,\"humidity_pct\":72.66,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ws"}
+{"id": 1833, "t": 1797523948.088903, "src": "serie", "d": "", "text": "I (358690) TELEMETRY: Amostra seq=95083 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ws"}
+{"id": 1834, "t": 1797523950.6945205, "src": "serie", "d": "", "text": "I (361050) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2850 ms aberta", "slide": "ws"}
+{"id": 1835, "t": 1797523952.4983582, "src": "serie", "d": "", "text": "I (362760) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ws"}
+{"id": 1836, "t": 1797523952.6992652, "src": "serie", "d": "", "text": "W (362790) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ws"}
+{"id": 1837, "t": 1797523952.6997323, "src": "serie", "d": "", "text": "I (362830) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ws"}
+{"id": 1838, "t": 1797523952.7000828, "src": "serie", "d": "", "text": "I (362830) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ws"}
+{"id": 1839, "t": 1797523952.7008815, "src": "serie", "d": "", "text": "I (362830) TELEMETRY: Cliente MQTT/WS iniciado: ws://172.20.10.5:9001/", "slide": "ws"}
+{"id": 1840, "t": 1797523952.901755, "src": "serie", "d": "", "text": "W (362960) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ws"}
+{"id": 1841, "t": 1797523953.0073047, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"ws://172.20.10.5:9001/\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ws"}
+{"id": 1842, "t": 1797523953.0081742, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95084,\"timestamp_ms\":400516,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:32Z\",\"temperature_c\":18.64,\"humidity_pct\":72.68,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ws"}
+{"id": 1843, "t": 1797523953.102614, "src": "serie", "d": "", "text": "I (363150) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ws"}
+{"id": 1844, "t": 1797523953.103248, "src": "serie", "d": "", "text": "I (363290) TELEMETRY: Amostra seq=95084 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ws"}
+{"id": 1845, "t": 1797523955.9087741, "src": "serie", "d": "", "text": "I (365640) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2940 ms aberta", "slide": "ws"}
+{"id": 1846, "t": 1797523957.51216, "src": "serie", "d": "", "text": "I (367220) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ws"}
+{"id": 1847, "t": 1797523957.7132225, "src": "serie", "d": "", "text": "W (367250) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ws"}
+{"id": 1848, "t": 1797523957.713606, "src": "serie", "d": "", "text": "I (367290) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ws"}
+{"id": 1849, "t": 1797523957.7140632, "src": "serie", "d": "", "text": "I (367290) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ws"}
+{"id": 1850, "t": 1797523957.714565, "src": "serie", "d": "", "text": "I (367290) TELEMETRY: Cliente MQTT/WS iniciado: ws://172.20.10.5:9001/", "slide": "ws"}
+{"id": 1851, "t": 1797523957.7150927, "src": "serie", "d": "", "text": "W (367300) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ws"}
+{"id": 1852, "t": 1797523957.8161244, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"ws://172.20.10.5:9001/\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ws"}
+{"id": 1853, "t": 1797523957.8168757, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95085,\"timestamp_ms\":405525,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:37Z\",\"temperature_c\":18.64,\"humidity_pct\":72.66,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ws"}
+{"id": 1854, "t": 1797523957.915839, "src": "serie", "d": "", "text": "I (367450) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ws"}
+{"id": 1855, "t": 1797523957.9164782, "src": "serie", "d": "", "text": "I (367580) TELEMETRY: Amostra seq=95085 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ws"}
+{"id": 1856, "t": 1797523960.721272, "src": "serie", "d": "", "text": "I (370010) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2850 ms aberta", "slide": "ws"}
+{"id": 1857, "t": 1797523962.524939, "src": "serie", "d": "", "text": "I (371740) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ws"}
+{"id": 1858, "t": 1797523962.725915, "src": "serie", "d": "", "text": "W (371770) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ws"}
+{"id": 1859, "t": 1797523962.726646, "src": "serie", "d": "", "text": "I (371820) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ws"}
+{"id": 1860, "t": 1797523962.7272937, "src": "serie", "d": "", "text": "I (371820) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ws"}
+{"id": 1861, "t": 1797523962.7278595, "src": "serie", "d": "", "text": "I (371820) TELEMETRY: Cliente MQTT/WS iniciado: ws://172.20.10.5:9001/", "slide": "ws"}
+{"id": 1862, "t": 1797523962.7283452, "src": "serie", "d": "", "text": "W (371830) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ws"}
+{"id": 1863, "t": 1797523962.834718, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"ws://172.20.10.5:9001/\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ws"}
+{"id": 1864, "t": 1797523962.8352153, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95086,\"timestamp_ms\":410522,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:42Z\",\"temperature_c\":18.66,\"humidity_pct\":72.64,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ws"}
+{"id": 1865, "t": 1797523962.9290514, "src": "serie", "d": "", "text": "I (371990) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ws"}
+{"id": 1866, "t": 1797523962.929805, "src": "serie", "d": "", "text": "I (372130) TELEMETRY: Amostra seq=95086 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ws"}
+{"id": 1867, "t": 1797523965.734979, "src": "serie", "d": "", "text": "I (374510) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2830 ms aberta", "slide": "ws"}
+{"id": 1868, "t": 1797523967.538196, "src": "serie", "d": "", "text": "I (376260) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "ws"}
+{"id": 1869, "t": 1797523967.5389552, "src": "serie", "d": "", "text": "W (376290) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "ws"}
+{"id": 1870, "t": 1797523967.7399821, "src": "serie", "d": "", "text": "I (376330) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "ws"}
+{"id": 1871, "t": 1797523967.7407348, "src": "serie", "d": "", "text": "I (376330) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "ws"}
+{"id": 1872, "t": 1797523967.7412634, "src": "serie", "d": "", "text": "I (376330) TELEMETRY: Cliente MQTT/WS iniciado: ws://172.20.10.5:9001/", "slide": "ws"}
+{"id": 1873, "t": 1797523967.7418847, "src": "serie", "d": "", "text": "W (376360) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "ws"}
+{"id": 1874, "t": 1797523967.8516564, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"ws://172.20.10.5:9001/\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "ws"}
+{"id": 1875, "t": 1797523967.8523262, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95087,\"timestamp_ms\":415522,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:47Z\",\"temperature_c\":18.67,\"humidity_pct\":72.66,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "ws"}
+{"id": 1876, "t": 1797523967.942718, "src": "serie", "d": "", "text": "I (376520) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "ws"}
+{"id": 1877, "t": 1797523968.1437392, "src": "serie", "d": "", "text": "I (376660) TELEMETRY: Amostra seq=95087 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "ws"}
+{"id": 3661, "t": 1797524784.4907622, "src": "mqtt", "d": ">", "text": "config/set  {\"telemetry_uri\": \"ws://172.20.10.5:9001/\"}  hmac b6e127e1…", "slide": "ws"}
+{"id": 3662, "t": 1797524784.5228233, "src": "serie", "d": "", "text": "I (403) esp_image: segment 3: paddr=001a9774 vaddr=40803130 size=23284h (144004) load", "slide": "ws"}
+{"id": 3663, "t": 1797524784.5237393, "src": "serie", "d": "", "text": "I (435) esp_image: segment 4: paddr=001cca00 vaddr=408263c0 size=04e14h ( 19988) load", "slide": "ws"}
+{"id": 3664, "t": 1797524784.5242586, "src": "serie", "d": "", "text": "I (440) esp_image: segment 5: paddr=001d181c vaddr=50000000 size=00054h (    84) load", "slide": "ws"}
+{"id": 3665, "t": 1797524784.5248146, "src": "serie", "d": "", "text": "I (440) esp_image: segment 6: paddr=001d1878 vaddr=50000058 size=00024h (    36) load", "slide": "ws"}
+{"id": 3666, "t": 1797524784.5254989, "src": "serie", "d": "", "text": "I (455) boot: Loaded app from partition at offset 0x10000", "slide": "ws"}
+{"id": 3667, "t": 1797524784.526123, "src": "serie", "d": "", "text": "I (456) boot: Disabling RNG early entropy source...", "slide": "ws"}
+{"id": 3668, "t": 1797524784.5265162, "src": "serie", "d": "", "text": "I (468) cpu_start: Unicore app", "slide": "ws"}
+{"id": 3669, "t": 1797524784.5268807, "src": "serie", "d": "", "text": "I (476) cpu_start: GPIO 17 and 16 are used as console UART I/O pins", "slide": "ws"}
+{"id": 3670, "t": 1797524784.5272686, "src": "serie", "d": "", "text": "I (476) cpu_start: Pro cpu start user code", "slide": "ws"}
+{"id": 3671, "t": 1797524784.527659, "src": "serie", "d": "", "text": "I (477) cpu_start: cpu freq: 160000000 Hz", "slide": "ws"}
+{"id": 3672, "t": 1797524784.5279539, "src": "serie", "d": "", "text": "I (478) app_init: Application information:", "slide": "ws"}
+{"id": 3673, "t": 1797524784.5282605, "src": "serie", "d": "", "text": "I (482) app_init: Project name:     econode", "slide": "ws"}
+{"id": 3674, "t": 1797524784.5285373, "src": "serie", "d": "", "text": "I (486) app_init: App version:      rnf8-medido-56-g26c8bfc", "slide": "ws"}
+{"id": 3675, "t": 1797524784.528771, "src": "serie", "d": "", "text": "I (491) app_init: Compile time:     Dec 10 2026 02:49:35", "slide": "ws"}
+{"id": 3676, "t": 1797524784.5289662, "src": "serie", "d": "", "text": "I (496) app_init: ELF file SHA256:  cb0c27a24...", "slide": "ws"}
+{"id": 3677, "t": 1797524784.5292437, "src": "serie", "d": "", "text": "I (501) app_init: ESP-IDF:          v6.1", "slide": "ws"}
+{"id": 3678, "t": 1797524784.5295322, "src": "serie", "d": "", "text": "I (504) efuse_init: Min chip rev:     v0.0", "slide": "ws"}
+{"id": 3679, "t": 1797524784.5298078, "src": "serie", "d": "", "text": "I (508) efuse_init: Max chip rev:     v0.99", "slide": "ws"}
+{"id": 3680, "t": 1797524784.5300722, "src": "serie", "d": "", "text": "I (512) efuse_init: Chip rev:         v0.2", "slide": "ws"}
+{"id": 3681, "t": 1797524784.5302894, "src": "serie", "d": "", "text": "I (516) heap_init: Initializing. RAM available for dynamic allocation:", "slide": "ws"}
+{"id": 3682, "t": 1797524784.5305595, "src": "serie", "d": "", "text": "I (522) heap_init: At 408358E0 len 00046D30 (283 KiB): RAM", "slide": "ws"}
+{"id": 3683, "t": 1797524784.53076, "src": "serie", "d": "", "text": "I (527) heap_init: At 4087C610 len 00002F54 (11 KiB): RAM", "slide": "ws"}
+{"id": 3684, "t": 1797524784.5309258, "src": "serie", "d": "", "text": "I (533) heap_init: At 5000007C len 00003F6C (15 KiB): RTCRAM", "slide": "ws"}
+{"id": 3685, "t": 1797524784.5311296, "src": "serie", "d": "", "text": "I (539) spi_flash: detected chip: generic", "slide": "ws"}
+{"id": 3686, "t": 1797524784.531334, "src": "serie", "d": "", "text": "I (542) spi_flash: flash io: dio", "slide": "ws"}
+{"id": 3687, "t": 1797524784.531596, "src": "serie", "d": "", "text": "I (546) sleep_gpio: Configure to isolate all GPIO pins in sleep state", "slide": "ws"}
+{"id": 3688, "t": 1797524784.531923, "src": "serie", "d": "", "text": "I (551) sleep_gpio: Enable automatic switching of GPIO sleep configuration", "slide": "ws"}
+{"id": 3689, "t": 1797524784.5321949, "src": "serie", "d": "", "text": "I (569) coexist: coex firmware version: a830d28", "slide": "ws"}
+{"id": 3690, "t": 1797524784.5324702, "src": "serie", "d": "", "text": "I (569) coexist: coexist rom version 5b8dcfa", "slide": "ws"}
+{"id": 3691, "t": 1797524784.5327675, "src": "serie", "d": "", "text": "I (570) main_task: Started on CPU0", "slide": "ws"}
+{"id": 3692, "t": 1797524784.533052, "src": "serie", "d": "", "text": "I (580) main_task: Calling app_main()", "slide": "ws"}
+{"id": 3693, "t": 1797524784.5332868, "src": "serie", "d": "", "text": "W (580) MAIN: reset: POWERON", "slide": "ws"}

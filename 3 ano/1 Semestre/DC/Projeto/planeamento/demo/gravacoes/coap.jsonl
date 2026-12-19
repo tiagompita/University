@@ -1,0 +1,55 @@
+{"id": 1878, "t": 1797523969.4777508, "src": "cmd", "d": ">", "text": "python3 coap_tool.py server --port 5683", "slide": "coap"}
+{"id": 1879, "t": 1797523970.4801302, "src": "mqtt", "d": ">", "text": "config/set  {\"telemetry_uri\": \"coap://172.20.10.5:5683\"}  hmac ec83d480…", "slide": "coap"}
+{"id": 1880, "t": 1797523970.4848545, "src": "mqtt", "d": "<", "text": "config/set  {\"cmd\": \"{\\\"counter\\\":1797523970480,\\\"set\\\":{\\\"telemetry_uri\\\":\\\"coap://172.20.10.5:5683\\\"}}\", \"hmac\": \"ec83d480ad6eabacdc7f0a807a19d203758575532f8f0091fb7ba587f10f5d17\"}", "slide": "coap"}
+{"id": 1881, "t": 1797523970.548308, "src": "serie", "d": "", "text": "I (379010) TELEMETRY: Janela Wi-Fi fechada (fim da escuta), 2810 ms aberta", "slide": "coap"}
+{"id": 1882, "t": 1797523972.5524366, "src": "serie", "d": "", "text": "I (380760) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "coap"}
+{"id": 1883, "t": 1797523972.552893, "src": "serie", "d": "", "text": "W (380790) wifi:(trc)band:2G, phymode:3, highestRateIdx:0, lowestRateIdx:11, dataSchedTableSize:14", "slide": "coap"}
+{"id": 1884, "t": 1797523972.7537296, "src": "serie", "d": "", "text": "I (380830) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1", "slide": "coap"}
+{"id": 1885, "t": 1797523972.7543416, "src": "serie", "d": "", "text": "I (380830) WIFI_MGR: Ligação Wi-Fi estabelecida. IP: 172.20.10.12", "slide": "coap"}
+{"id": 1886, "t": 1797523972.7548957, "src": "serie", "d": "", "text": "I (380830) TELEMETRY: Cliente MQTT/WS iniciado: ws://172.20.10.5:9001/", "slide": "coap"}
+{"id": 1887, "t": 1797523972.9557173, "src": "serie", "d": "", "text": "W (381030) wifi:<ba-add>idx:0, ifx:0, tid:0, TAHI:0x100934f, TALO:0x9d7ad5da, (ssn:2, win:64, cur_ssn:2), CONF:0xc0000005", "slide": "coap"}
+{"id": 1888, "t": 1797523972.9566324, "src": "serie", "d": "", "text": "I (381150) TELEMETRY: Ligado ao broker MQTT/WS", "slide": "coap"}
+{"id": 1889, "t": 1797523972.9812179, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":0,\"result\":\"ok\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"ws://172.20.10.5:9001/\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "coap"}
+{"id": 1890, "t": 1797523972.981951, "src": "mqtt", "d": "<", "text": "telemetry  {\"format_version\":2,\"sample_version\":1,\"seq\":95088,\"timestamp_ms\":420523,\"boot_id\":8834,\"utc\":\"2026-12-17T16:12:52Z\",\"temperature_c\":18.65,\"humidity_pct\":72.68,\"battery_pct\":100,\"sensor_status\":0,\"pending\":1}", "slide": "coap"}
+{"id": 1891, "t": 1797523973.0818255, "src": "mqtt", "d": "<", "text": "config/status  {\"counter\":1797523970480,\"result\":\"pending\",\"config\":{\"sample_period_s\":5,\"telemetry_uri\":\"coap://172.20.10.5:5683\",\"dtls_psk_id\":\"econode-1019\"}}", "slide": "coap"}
+{"id": 1892, "t": 1797523973.1062732, "src": "coap", "d": "<", "text": "16:12:53.105 172.20.10.12:61372 CON 0.00 mid=9528 token= path=/ seq=None", "slide": "coap", "erro": false}
+{"id": 1893, "t": 1797523973.157411, "src": "serie", "d": "", "text": "W (381250) CONFIG: alteracao de rede em teste durante 60 s", "slide": "coap"}
+{"id": 1894, "t": 1797523973.1582153, "src": "serie", "d": "", "text": "I (381300) TELEMETRY: Amostra seq=95088 confirmada (MQTT PUBACK, cartao, pendentes=0)", "slide": "coap"}
+{"id": 1895, "t": 1797523973.1590016, "src": "serie", "d": "", "text": "I (381350) TELEMETRY: Servidor CoAP do no em coap://<ip>:5683 (/telemetry e /config, observaveis)", "slide": "coap"}
+{"id": 1896, "t": 1797523973.159384, "src": "serie", "d": "", "text": "I (381350) TELEMETRY: Cliente CoAP iniciado: coap://172.20.10.5:5683 (path=/econode/1019/telemetry)", "slide": "coap"}
+{"id": 1897, "t": 1797523973.359944, "src": "serie", "d": "", "text": "I (381460) TELEMETRY: Servidor CoAP respondeu ao ping", "slide": "coap"}
+{"id": 1898, "t": 1797523973.3608036, "src": "serie", "d": "", "text": "I (381500) CONFIG: alteracao de rede confirmada e gravada", "slide": "coap"}
+{"id": 1899, "t": 1797523977.4775856, "src": "coap", "d": "<", "text": "16:12:57.477 172.20.10.12:61372 CON 0.02 mid=9529 token=14fda34164ad6405 path=/econode/1019/telemetry seq=95089 fv=2 bat=100", "slide": "coap", "erro": false}
+{"id": 1900, "t": 1797523977.7687695, "src": "serie", "d": "", "text": "I (385310) TELEMETRY: Amostra seq=95089 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coap"}
+{"id": 1901, "t": 1797523982.509333, "src": "coap", "d": "<", "text": "16:13:02.509 172.20.10.12:61372 CON 0.02 mid=9530 token=9fd2124370b9cf0b path=/econode/1019/telemetry seq=95090 fv=2 bat=100", "slide": "coap", "erro": false}
+{"id": 1902, "t": 1797523982.7780085, "src": "serie", "d": "", "text": "I (389800) TELEMETRY: Amostra seq=95090 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coap"}
+{"id": 1903, "t": 1797523987.4582934, "src": "coap", "d": "<", "text": "16:13:07.458 172.20.10.12:61372 CON 0.02 mid=9531 token=33b2e5901dc5018f path=/econode/1019/telemetry seq=95091 fv=2 bat=100", "slide": "coap", "erro": false}
+{"id": 1904, "t": 1797523987.5868676, "src": "serie", "d": "", "text": "I (394300) TELEMETRY: Amostra seq=95091 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coap"}
+{"id": 1905, "t": 1797523992.4474173, "src": "coap", "d": "<", "text": "16:13:12.447 172.20.10.12:61372 CON 0.02 mid=9532 token=db9ba0092ef520c9 path=/econode/1019/telemetry seq=95092 fv=2 bat=100", "slide": "coap", "erro": false}
+{"id": 1906, "t": 1797523992.5959818, "src": "serie", "d": "", "text": "I (398720) TELEMETRY: Amostra seq=95092 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coap"}
+{"id": 1907, "t": 1797523997.4602444, "src": "coap", "d": "<", "text": "16:13:17.459 172.20.10.12:61372 CON 0.02 mid=9533 token=6d5b7084b54141e7 path=/econode/1019/telemetry seq=95093 fv=2 bat=100", "slide": "coap", "erro": false}
+{"id": 1908, "t": 1797523997.6054409, "src": "serie", "d": "", "text": "I (403190) TELEMETRY: Amostra seq=95093 confirmada (CoAP ACK, cartao, pendentes=0)", "slide": "coap"}
+{"id": 3694, "t": 1797524784.6296332, "src": "cmd", "d": ">", "text": "python3 coap_tool.py server --port 5683", "slide": "coap"}
+{"id": 3695, "t": 1797524784.733699, "src": "serie", "d": "", "text": "I (610) sdspi_transaction: cmd=52, R1 response: command not supported", "slide": "coap"}
+{"id": 3696, "t": 1797524784.7342029, "src": "serie", "d": "", "text": "I (650) sdspi_transaction: cmd=5, R1 response: command not supported", "slide": "coap"}
+{"id": 3697, "t": 1797524784.7346003, "src": "serie", "d": "", "text": "I (670) SD_CARD: cartao montado em /sdcard", "slide": "coap"}
+{"id": 3698, "t": 1797524784.7349627, "src": "serie", "d": "", "text": "I (670) SD_OPLOG: iniciado", "slide": "coap"}
+{"id": 3699, "t": 1797524784.735311, "src": "serie", "d": "", "text": "I (700) SAMPLE_BUS_LOG: Cliente 0 inscrito (overwrite=0)", "slide": "coap"}
+{"id": 3700, "t": 1797524784.7356517, "src": "serie", "d": "", "text": "W (700) MAIN: arranque 8835: reset POWERON, cartao ESP_OK, config lido", "slide": "coap"}
+{"id": 3701, "t": 1797524784.7359452, "src": "serie", "d": "", "text": "I (700) pm: Frequency switching config: CPU_MAX: 160, APB_MAX: 80, APB_MIN: 40, Light sleep: ENABLED", "slide": "coap"}
+{"id": 3702, "t": 1797524784.7362292, "src": "serie", "d": "", "text": "I (710) pp: pp rom version: 5b8dcfa", "slide": "coap"}
+{"id": 3703, "t": 1797524784.736556, "src": "serie", "d": "", "text": "I (710) net80211: net80211 rom version: 5b8dcfa", "slide": "coap"}
+{"id": 3704, "t": 1797524784.736897, "src": "serie", "d": "", "text": "I (730) sleep_clock: Modem Power, Clock and Reset sleep retention initialization", "slide": "coap"}
+{"id": 3705, "t": 1797524784.7372487, "src": "serie", "d": "", "text": "I (730) SD_DATALOG: fila: 0 por entregar, cursor no byte 727609", "slide": "coap"}
+{"id": 3706, "t": 1797524784.7376213, "src": "serie", "d": "", "text": "I (740) wifi_init: rx ba win: 6", "slide": "coap"}
+{"id": 3707, "t": 1797524784.7379184, "src": "serie", "d": "", "text": "I (740) wifi_init: accept mbox: 6", "slide": "coap"}
+{"id": 3708, "t": 1797524784.7383273, "src": "serie", "d": "", "text": "I (740) wifi_init: tcpip mbox: 32", "slide": "coap"}
+{"id": 3709, "t": 1797524784.7388115, "src": "serie", "d": "", "text": "I (740) wifi_init: udp mbox: 6", "slide": "coap"}
+{"id": 3710, "t": 1797524784.7391706, "src": "serie", "d": "", "text": "I (740) wifi_init: tcp mbox: 6", "slide": "coap"}
+{"id": 3711, "t": 1797524784.7395692, "src": "serie", "d": "", "text": "I (750) wifi_init: tcp tx win: 5760", "slide": "coap"}
+{"id": 3712, "t": 1797524784.739838, "src": "serie", "d": "", "text": "I (750) wifi_init: tcp rx win: 5760", "slide": "coap"}
+{"id": 3713, "t": 1797524784.7401154, "src": "serie", "d": "", "text": "I (750) wifi_init: tcp mss: 1440", "slide": "coap"}
+{"id": 3714, "t": 1797524784.7404163, "src": "serie", "d": "", "text": "I (750) wifi_init: WiFi IRAM OP enabled", "slide": "coap"}
+{"id": 3715, "t": 1797524784.7406693, "src": "serie", "d": "", "text": "I (760) wifi_init: WiFi RX IRAM OP enabled", "slide": "coap"}
+{"id": 3716, "t": 1797524784.7409024, "src": "serie", "d": "", "text": "I (760) wifi_init: WiFi SLP IRAM OP enabled", "slide": "coap"}
+{"id": 3717, "t": 1797524784.7412422, "src": "serie", "d": "", "text": "I (770) phy_init: phy_version 345,552b044,Jul 14 2026,10:37:00", "slide": "coap"}

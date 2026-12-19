@@ -1,0 +1,27 @@
+{"id": 1995, "t": 1797524048.1254728, "src": "serie", "d": "", "text": "E (450150) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "atomica"}
+{"id": 1996, "t": 1797524048.1262321, "src": "serie", "d": "", "text": "E (450150) transport_base: Failed to open a new connection: 32772", "slide": "atomica"}
+{"id": 1997, "t": 1797524048.126676, "src": "serie", "d": "", "text": "E (450150) mqtt_client: Error transport connect", "slide": "atomica"}
+{"id": 1998, "t": 1797524048.1271176, "src": "serie", "d": "", "text": "W (450150) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "atomica"}
+{"id": 1999, "t": 1797524048.1276944, "src": "serie", "d": "", "text": "W (450160) TELEMETRY: Desligado do broker MQTT/WS", "slide": "atomica"}
+{"id": 2000, "t": 1797524048.5286605, "src": "serie", "d": "", "text": "W (450630) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "atomica"}
+{"id": 2001, "t": 1797524049.1299672, "src": "serie", "d": "", "text": "I (451130) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "atomica"}
+{"id": 2002, "t": 1797524053.1370397, "src": "serie", "d": "", "text": "E (455160) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "atomica"}
+{"id": 2003, "t": 1797524053.1377313, "src": "serie", "d": "", "text": "E (455160) transport_base: Failed to open a new connection: 32772", "slide": "atomica"}
+{"id": 2004, "t": 1797524053.1383562, "src": "serie", "d": "", "text": "E (455160) mqtt_client: Error transport connect", "slide": "atomica"}
+{"id": 2005, "t": 1797524053.1388931, "src": "serie", "d": "", "text": "W (455160) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "atomica"}
+{"id": 2006, "t": 1797524053.139426, "src": "serie", "d": "", "text": "W (455170) TELEMETRY: Desligado do broker MQTT/WS", "slide": "atomica"}
+{"id": 2007, "t": 1797524053.9411073, "src": "serie", "d": "", "text": "W (455940) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "atomica"}
+{"id": 2008, "t": 1797524054.542852, "src": "serie", "d": "", "text": "I (456440) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "atomica"}
+{"id": 2009, "t": 1797524058.3503542, "src": "serie", "d": "", "text": "E (460170) esp-tls: [sock=54] connect() error: Host is unreachable", "slide": "atomica"}
+{"id": 2010, "t": 1797524058.3510776, "src": "serie", "d": "", "text": "E (460170) transport_base: Failed to open a new connection: 32772", "slide": "atomica"}
+{"id": 2011, "t": 1797524058.351647, "src": "serie", "d": "", "text": "E (460170) mqtt_client: Error transport connect", "slide": "atomica"}
+{"id": 2012, "t": 1797524058.3521316, "src": "serie", "d": "", "text": "W (460170) TELEMETRY: Erro no transporte MQTT/WS (type=1)", "slide": "atomica"}
+{"id": 2013, "t": 1797524058.3526568, "src": "serie", "d": "", "text": "W (460180) TELEMETRY: Desligado do broker MQTT/WS", "slide": "atomica"}
+{"id": 2014, "t": 1797524059.3546834, "src": "serie", "d": "", "text": "W (461250) WIFI_MGR: Wi-Fi desligado (motivo=201). Nova tentativa em 500 ms", "slide": "atomica"}
+{"id": 2015, "t": 1797524059.9559877, "src": "serie", "d": "", "text": "I (461750) WIFI_MGR: A iniciar ligação Wi-Fi STA com credenciais do config...", "slide": "atomica"}
+{"id": 3735, "t": 1797524785.1488814, "src": "serie", "d": "", "text": "I (1000) BLE_SERVICE: Tarefa FreeRTOS NimBLE Host iniciada", "slide": "atomica"}
+{"id": 3736, "t": 1797524785.149614, "src": "serie", "d": "", "text": "I (1010) NimBLE: GAP procedure initiated: stop advertising.", "slide": "atomica"}
+{"id": 3737, "t": 1797524785.1501443, "src": "serie", "d": "", "text": "I (1020) NimBLE: GAP procedure initiated: stop advertising.", "slide": "atomica"}
+{"id": 3738, "t": 1797524785.1507106, "src": "serie", "d": "", "text": "I (1020) NimBLE: GAP procedure initiated: stop advertising.", "slide": "atomica"}
+{"id": 3739, "t": 1797524785.1514869, "src": "serie", "d": "", "text": "I (1020) NimBLE: GAP procedure initiated: advertise;", "slide": "atomica"}
+{"id": 3740, "t": 1797524785.1521778, "src": "serie", "d": "", "text": "I (1020) NimBLE: disc_mode=2", "slide": "atomica"}
