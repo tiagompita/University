@@ -61,7 +61,7 @@ function build() {
       d.append(el("div", "esq fim", `<div class="topo"><h1>${s.titulo}</h1></div><div class="sub">${s.sub}</div>
         <div class="prompt">${partes.map(([t, ...l]) => `<div class="parte"><h3>${esc(t)}</h3>${l.map(x => `<p>${esc(x)}</p>`).join("")}</div>`).join("")}</div>`));
     } else {
-      const esq = el("div", "esq", `<div class="ato">${s.ato}</div><h1>${s.titulo}</h1>
+      const esq = el("div", "esq", `<div class="ato">${s.ato}${s.quem ? `<em>${s.quem}</em>` : ""}</div><h1>${s.titulo}</h1>
         ${s.sub ? `<div class="sub">${s.sub}</div>` : ""}
         <div class="reqs">${(s.reqs || []).map(r => caixa(s, r)).join("")}</div>`);
       // slide so de evidencia (sem acoes na placa): a imagem ocupa o lado direito

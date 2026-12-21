@@ -1,7 +1,8 @@
-== 19/12 16:18:55 iniciar-demo
+== 21/12 12:49:51 iniciar-demo
 http://localhost:8100/    IP 172.20.10.5
 
-Ecras: 2. Portatil: eDP-1 1920 1080 0 0 +*. Projetor: HDMI-1 1920 1080 1920 0 +.
+Ecras: 1. Portatil: eDP-1 1920 1080 0 0 +*. Projetor: nenhum.
+So ha um ecra: os slides abrem numa janela normal (liga o projetor e usa Juntar ecras).
 Slides no projetor (Alt+F4 fecha) e notas no portatil, com brave-browser.
 Foco preso nas notas (L nas notas liberta, L outra vez prende).
 

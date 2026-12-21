@@ -29,6 +29,7 @@
   #nav { display: flex; gap: 10px; margin-left: 22px; position: relative; z-index: 10; }
   #nav button { font: 700 28px var(--mono); width: 92px; height: 56px; border-radius: 10px; cursor: pointer;
     border: 1px solid #2a3a33; background: #14201b; color: var(--eco); }
+  #nav #repete { width: auto; padding: 0 16px; font-size: 18px; color: var(--ambar, #f5b83d); }
   #nav #frente { width: 130px; background: var(--eco); color: #04140c; }
   #nav button:active { transform: scale(.95); }
   #parados { position: fixed; left: 0; right: 0; bottom: 34px; z-index: 11; padding: 14px 24px; background: #b91c1c; color: #fff;
@@ -73,7 +74,7 @@
 <body>
 <div id="parados" hidden>OS SLIDES NÃO RESPONDEM · clica na janela do projetor e carrega F5 (voltam ao mesmo requisito)</div>
 <div id="semfoco">SEM FOCO<br>clica em qualquer sítio para voltar a controlar os slides</div>
-<header><span id="pos"></span><span id="ato"></span><span id="quem"></span><span id="pausa" hidden>PAUSA</span><span id="livre" hidden>FOCO LIVRE (L)</span><span id="relogio">10:00</span><span id="nav"><button id="tras" title="anterior (←)">◀</button><button id="frente" title="seguinte (→)">▶</button></span></header>
+<header><span id="pos"></span><span id="ato"></span><span id="quem"></span><span id="pausa" hidden>PAUSA</span><span id="livre" hidden>FOCO LIVRE (L)</span><span id="relogio">10:00</span><span id="nav"><button id="repete" title="volta a fazer as ações deste slide na placa (A)">↻ ações</button><button id="tras" title="anterior (←)">◀</button><button id="frente" title="seguinte (→)">▶</button></span></header>
 <main>
   <section class="fala">
     <div><div id="titulo"></div><div id="req"><span id="reqnome"></span><span id="falta"></span></div></div>
@@ -158,6 +159,8 @@ new EventSource("/events").onmessage = m => {
 document.addEventListener("mousedown", e => { e.preventDefault(); window.focus(); });
 $("#tras").onclick = () => canal.postMessage({ tecla: "ArrowLeft" });
 $("#frente").onclick = () => canal.postMessage({ tecla: "ArrowRight" });
+// as acoes de um slide so correm da primeira vez; depois de recuar e voltar, este botao repete-as
+$("#repete").onclick = () => canal.postMessage({ tecla: "a" });
 window.addEventListener("blur", () => { document.body.classList.add("semfoco"); setTimeout(() => window.focus(), 50); });
 window.addEventListener("focus", () => document.body.classList.remove("semfoco"));
 if (!document.hasFocus()) document.body.classList.add("semfoco");

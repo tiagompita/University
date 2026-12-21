@@ -90,6 +90,13 @@ def emit(src, text, d="", **extra):
         m = re.search(r"pendentes=(\d+)", text) if src == "serie" else re.search(r'"pending":(\d+)', text) if src == "mqtt" else None
         if m:
             STATE["pend"] = int(m.group(1))
+        # leituras a chegar a este broker de ~5 em 5 s: o no ja esta em mqtt para aqui com 5 s,
+        # mesmo sem eco config/status (o no so o publica depois de uma alteracao)
+        if src == "mqtt" and text.startswith("telemetry"):
+            agora = time.time(); antes = STATE.get("tel_t")
+            STATE["tel_t"] = agora
+            if antes and 3.0 < agora - antes < 8.0:
+                STATE["prep"] = "ok"
         # o eco config/status diz em que transporte e periodo o no esta (chega a cada janela do Wi-Fi)
         if src == "mqtt" and text.startswith("config/status"):
             try:
@@ -327,7 +334,8 @@ class Ble:
                 return
             await asyncio.sleep(0.5)
         for tentativa in range(1, 9):
-            if STATE.get("prep") == "ok":
+            # ja esta bem, ou a apresentacao ja comecou: nao prender o BLE que os slides vao usar
+            if STATE.get("prep") == "ok" or (STATE.get("ultimo") or {}).get("cur", 0) > 0:
                 return
             cfg = STATE.get("cfg") or {}
             try:
@@ -357,7 +365,10 @@ class Ble:
                     pass
                 self.client = None
             liberta_bluez()
-            await asyncio.sleep(8)
+            for _ in range(16):
+                if STATE.get("prep") == "ok":
+                    return
+                await asyncio.sleep(0.5)
 
     async def larga(self):
         try:
