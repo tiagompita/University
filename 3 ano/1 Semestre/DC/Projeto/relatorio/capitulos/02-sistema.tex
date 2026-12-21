@@ -6,7 +6,7 @@ Este capítulo apresenta o quadro global do EcoNode antes do detalhe das decisõ
 \section{Hardware}
 \label{sec:hardware}
 
-O dispositivo assenta na placa de desenvolvimento \textbf{ESP32-C6-DevKitC-1-N8}~\cite{devkitc} (\SI{8}{\mega\byte} de \emph{flash}, Wi-Fi~6 e \ac{ble}~5.3), alimentada por USB ou a \SI{5,0}{\volt} no pino \texttt{5V} durante as medições de consumo. Os periféricos ligam-se da seguinte forma:
+O dispositivo assenta na placa de desenvolvimento \textbf{ESP32-C6-DevKitC-1-N8}~\cite{devkitc} (\SI{8}{\mega\byte} de \emph{flash}, Wi-Fi~6 e \ac{ble}~5.3). Os periféricos ligam-se da seguinte forma:
 
 \begin{itemize}
   \item \textbf{Sensor ambiental DHT20~\cite{dht20}:} ligado por \ac{i2c} (\texttt{GPIO6}/\texttt{GPIO7}) para aquisição de temperatura e humidade relativa.
@@ -19,7 +19,7 @@ O mapeamento completo de pinos e sinais encontra-se no Apêndice~\ref{ap:hardwar
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.72\textwidth]{figs/montagem.jpg}
-  \caption{Montagem do protótipo EcoNode: placa ESP32-C6 à esquerda, ecrã e leitor de microSD ao centro, potenciómetro à direita.}
+  \caption{Montagem do protótipo EcoNode: placa ESP32-C6 à esquerda, ecrã e leitor de microSD ao centro, potenciómetro e sensor DHT20 à direita.}
   \label{fig:hardware}
 \end{figure}
 
@@ -46,58 +46,94 @@ Os módulos não comunicam diretamente entre si para estado nem configuração: 
   rot/.style={font=\sffamily\scriptsize,color=cinza},
   seta/.style={-{Stealth[length=2mm]},thick,color=escuro!80},
   linha/.style={thick,color=escuro!80},
-  aviso/.style={-{Stealth[length=2mm]},thick,dashed,color=acento}]
-  % linha 1: aquisição
+  grupo/.style={draw=acento,dashed,rounded corners=3pt,thick}]
+  % linha 1: aquisição e distribuição
   \node[ext]    (dht)  at (0,0)    {DHT20\\[-1pt]\scriptsize I\textsuperscript{2}C};
   \node[tarefa] (sens) at (4.4,0)  {\texttt{sensor}\\[-1pt]\scriptsize prio 9};
   \node[canal]  (mb)   at (8.8,0)  {Message Buffer\\221 B (11 amostras)};
-  \node[tarefa] (dist) at (13.2,0) {distribuidor\\[-1pt]\scriptsize \texttt{sample\_bus}, prio 8};
-  % linha 2: consumidores
-  \node[ext]    (ble)  at (0,-2.6)    {telemóvel\\[-1pt]\scriptsize GATT (ESS)};
-  \node[tarefa] (blerx) at (4.4,-2.6) {consumidor BLE\\[-1pt]\scriptsize prio 5};
-  \node[tarefa] (disp) at (8.8,-2.6)  {\texttt{display}\\[-1pt]\scriptsize prio 5};
-  \node[tarefa] (sdl)  at (13.2,-2.6) {\texttt{sd\_datalog}\\[-1pt]\scriptsize prio 7};
-  % linha 3: entrega
-  \node[ext]    (srv)  at (4.4,-5.0)  {servidor\\[-1pt]\scriptsize MQTT / WS / CoAP / CoAPS};
-  \node[tarefa] (tel)  at (8.8,-5.0)  {\texttt{telemetry}\\[-1pt]\scriptsize prio 6};
-  \node[ext]    (csv)  at (13.2,-5.0) {cartão microSD\\[-1pt]\scriptsize \texttt{datalog.csv} + \texttt{queue.idx}};
+  \node[tarefa] (dist) at (13.2,0) {\texttt{sample\_distributor}\\[-1pt]\scriptsize prio 8};
+  % linha 2: os três consumidores, cada um com a sua queue
+  \draw[grupo] (2.6,-1.95) rectangle (15.0,-3.3);
+  \node[tarefa] (blerx) at (4.4,-2.6)  {\texttt{ble\_bus\_rx}\\[-1pt]\scriptsize prio 5};
+  \node[tarefa] (disp)  at (8.8,-2.6)  {\texttt{display}\\[-1pt]\scriptsize prio 5};
+  \node[tarefa] (sdl)   at (13.2,-2.6) {\texttt{sd\_datalog}\\[-1pt]\scriptsize prio 7};
+  \node[color=acento,align=center] at (0.4,-2.6) {consumidores\\[-1pt]\scriptsize uma \emph{queue} cada};
+  % linha 3: o que cada consumidor alimenta
+  \node[canal]  (ess)  at (4.4,-5.0)  {ESS: temperatura e humidade\\\texttt{ble\_service}};
+  \node[ext]    (tft)  at (8.8,-5.0)  {ecrã TFT};
+  \node[ext]    (csv)  at (13.2,-5.0) {cartão microSD\\[-1pt]\scriptsize \texttt{datalog.csv}};
+  % linha 4: o lado BLE que fala com o telemóvel
+  \node[tarefa] (bh)   at (4.4,-7.4)  {\texttt{ble\_host}\\[-1pt]\scriptsize NimBLE, prio 10};
+  \node[ext]    (fone) at (0,-7.4)    {telemóvel};
   \draw[seta] (dht) -- (sens);
   \draw[seta] (sens) -- (mb);
   \draw[seta] (mb) -- (dist);
   % cópia para as queues dos consumidores
   \draw[linha] (dist.south) -- (13.2,-1.3) -- (4.4,-1.3);
-  \draw[seta] (13.2,-1.3) -- node[right,rot]{queue 16} (sdl.north);
-  \draw[seta] (8.8,-1.3) -- node[right,rot]{queue 1, overwrite} (disp.north);
-  \draw[seta] (4.4,-1.3) -- node[right,rot]{queue 1, overwrite} (blerx.north);
-  \draw[seta] (blerx) -- node[below,rot]{notifica} (ble);
+  \draw[seta] (13.2,-1.3) -- node[right,rot]{\emph{queue} 16} (sdl.north);
+  \draw[seta] (8.8,-1.3) -- node[right,rot]{\emph{queue} 1, \emph{overwrite}} (disp.north);
+  \draw[seta] (4.4,-1.3) -- node[right,rot]{\emph{queue} 1, \emph{overwrite}} (blerx.north);
+  \draw[seta] (blerx) -- node[right,rot]{atualiza} (ess);
+  \draw[seta] (ess) -- node[right,rot]{notifica} (bh);
+  \draw[seta] (bh) -- node[above,rot]{GATT} (fone);
+  \draw[seta] (disp) -- node[right,rot]{desenha} (tft);
   \draw[seta] (sdl) -- node[right,rot]{grava} (csv);
-  \draw[aviso] (sdl.south west) -- node[above left,font=\sffamily\scriptsize,color=acento]{notificação} (tel.north east);
-  \draw[seta] (csv) -- node[below,rot]{peek / ack} (tel);
-  \draw[seta,{Stealth[length=2mm]}-{Stealth[length=2mm]}] (tel) -- node[below,rot]{envio / ACK} (srv);
 \end{tikzpicture}}
-  \caption{Arquitetura de \emph{software} e fluxo de uma amostra. Setas cheias transportam dados; a tracejada só sinaliza que há trabalho (\emph{task notification}). O \texttt{config} e o \texttt{system\_status} não estão desenhados: qualquer módulo os consulta pela interface pública.}
+  \caption{Aquisição e distribuição de uma amostra. Só as três tarefas dentro da moldura a tracejado são consumidores, cada uma com a sua \emph{queue}. Não estão desenhados o \texttt{config} e o \texttt{system\_status} (qualquer módulo os consulta pela interface pública) nem as tarefas \texttt{sd\_card}, \texttt{sd\_oplog}, \texttt{led} e \texttt{brightness}.}
   \label{fig:arquitetura}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\sffamily\small,
+  tarefa/.style={draw=acento,fill=acentoclaro!50,rounded corners=2pt,minimum height=9mm,minimum width=27mm,align=center},
+  ext/.style={draw=linha,fill=white,rounded corners=2pt,minimum height=9mm,minimum width=27mm,align=center},
+  rot/.style={font=\sffamily\scriptsize,color=cinza},
+  seta/.style={-{Stealth[length=2mm]},thick,color=escuro!80},
+  aviso/.style={-{Stealth[length=2mm]},thick,dashed,color=acento}]
+  \node[tarefa] (sdl) at (0,0)     {\texttt{sd\_datalog}\\[-1pt]\scriptsize prio 7};
+  \node[tarefa] (tel) at (8.8,0)   {\texttt{telemetry\_task}\\[-1pt]\scriptsize prio 6};
+  \node[ext]    (srv) at (14.0,0)  {servidor\\[-1pt]\scriptsize MQTT / WS /\\[-1pt]\scriptsize CoAP / CoAPS};
+  \node[ext]    (csv) at (4.4,-2.8) {cartão microSD\\[-1pt]\scriptsize \texttt{datalog.csv} + \texttt{queue.idx}};
+  \draw[aviso] (sdl) -- node[above,font=\sffamily\scriptsize,color=acento]{notificação} (tel);
+  \draw[seta] (sdl.south) |- node[above,rot,pos=0.75]{grava} (csv.west);
+  \draw[seta,{Stealth[length=2mm]}-{Stealth[length=2mm]}] (csv.east) -| node[above,rot,pos=0.25]{\emph{peek} / \emph{ack}} (tel.south);
+  \draw[seta,{Stealth[length=2mm]}-{Stealth[length=2mm]}] (tel) -- node[above,rot]{envio / ACK} (srv);
+\end{tikzpicture}}
+  \caption{Persistência e entrega confirmada. A \texttt{sd\_datalog} grava cada amostra no cartão e avisa a \texttt{telemetry\_task}; a seta tracejada só sinaliza que há trabalho (\emph{task notification}). A telemetria lê a cabeça da fila (\emph{peek}) e só avança o cursor (\emph{ack}) depois de o servidor confirmar o envio.}
+  \label{fig:entrega}
 \end{figure}
 
 \begin{table}[H]
   \centering
   \small
-  \caption{Tarefas FreeRTOS do \emph{firmware} entregue, ordenadas por prioridade decrescente.}
+  \caption{Tarefas FreeRTOS do \emph{firmware} entregue, agrupadas pelo papel no fluxo de uma amostra e, dentro de cada grupo, por prioridade decrescente.}
   \label{tab:tarefas}
   \begin{tabularx}{\textwidth}{l l c c X}
     \toprule
     \cab{Tarefa} & \cab{Módulo} & \cab{Prio.} & \cab{Stack (B)} & \cab{Comunicação e papel} \\
     \midrule
-    \texttt{ble\_host} & \texttt{ble\_service} & 10 & 4096 & Eventos NimBLE; \ac{gatt} (\ac{ess}, bateria, config), \ac{lesc} \\
+    \multicolumn{5}{l}{\cab{Aquisição}} \\
     \texttt{sensor} & \texttt{sensor} & 9 & 3072 & \texttt{esp\_timer} $\to$ notificação; lê DHT20 e escreve no \emph{Message Buffer} \\
-    \texttt{sample\_distributor} & \texttt{sample\_bus} & 8 & 2048 & Lê \emph{Message Buffer}; copia para \emph{queues} (timeout~0) \\
-    \texttt{sd\_datalog} & \texttt{sd\_datalog} & 7 & 4096 & \emph{Queue} (16); grava CSV/fila (v2) e notifica telemetria \\
+    \addlinespace[4pt]
+    \multicolumn{5}{l}{\cab{Distribuição}} \\
+    \texttt{sample\_distributor} & \texttt{sample\_bus} & 8 & 2048 & Lê o \emph{Message Buffer}; copia para as \emph{queues} dos consumidores (timeout~0) \\
+    \addlinespace[4pt]
+    \multicolumn{5}{l}{\cab{Consumidores (leem de uma \emph{queue} alimentada pelo distribuidor)}} \\
+    \texttt{sd\_datalog} & \texttt{sd\_datalog} & 7 & 4096 & \emph{Queue} (16); grava CSV/fila (v2) e notifica a telemetria \\
+    \texttt{display} & \texttt{display} & 5 & 4096 & \emph{Queue} (1, \emph{overwrite}); notificação \mbox{BOOT}/\emph{passkey}; \texttt{system\_status} \\
+    \texttt{ble\_bus\_rx} & \texttt{main} & 5 & 2048 & \emph{Queue} (1, \emph{overwrite}); atualiza o \ac{ess} no \texttt{ble\_service}; não fala com o telemóvel \\
+    \addlinespace[4pt]
+    \multicolumn{5}{l}{\cab{Entrega}} \\
+    \texttt{telemetry\_task} & \texttt{telemetry} & 6 & 8192 & Notificação + fila SD/RAM; \ac{mqtt}/\ac{ws}/\ac{coap}, \ac{sntp}, janela Wi-Fi (v2) \\
+    \addlinespace[4pt]
+    \multicolumn{5}{l}{\cab{Apoio (não recebem amostras)}} \\
+    \texttt{ble\_host} & \texttt{ble\_service} & 10 & 4096 & Eventos NimBLE; fala com o telemóvel por \ac{gatt} (\ac{ess}, bateria, config) e trata do \ac{lesc} \\
     \texttt{sd\_card} & \texttt{sd\_card} & 7 & 4096 & Notificação de falha; desmonta/remonta a \SI{5}{\second} (v2) \\
     \texttt{sd\_oplog} & \texttt{sd\_oplog} & 7 & 4096 & \emph{Queue} de eventos; grava \texttt{oplog.txt} \\
-    \texttt{telemetry\_task} & \texttt{telemetry} & 6 & 8192 & Notificação + fila SD/RAM; \ac{mqtt}/\ac{ws}/\ac{coap}, \ac{sntp}, janela Wi-Fi (v2) \\
-    \texttt{display} & \texttt{display} & 5 & 4096 & \emph{Queue} (1, \emph{overwrite}), notificação BOOT/\emph{passkey}, \texttt{system\_status} \\
     \texttt{led} & \texttt{led} & 5 & 2560 & Leitura periódica de \texttt{system\_status}; padrões RMT \\
-    \texttt{ble\_bus\_rx} & \texttt{main} & 5 & 2048 & \emph{Queue} (1, \emph{overwrite}); atualiza \ac{ess} no \texttt{ble\_service} \\
     \texttt{brightness} & \texttt{display} & 3 & 2048 & \ac{adc} potenciómetro e \texttt{BOOT}; \ac{pwm} e janela de \SI{30}{\second} \\
     \bottomrule
   \end{tabularx}
@@ -106,6 +142,6 @@ Os módulos não comunicam diretamente entre si para estado nem configuração: 
 \section{Ambiente de desenvolvimento e build}
 \label{sec:ambiente}
 
-O projeto compila sobre o \textbf{ESP-IDF~v6.1.0}~\cite{esp-idf} de forma reprodutível num clone limpo, sem passos manuais adicionais (requisito transversal da v1.0~\cite{enunciado-v1}). A configuração base do alvo (\texttt{esp32c6}, \emph{flash} de \SI{8}{\mega\byte}, partição de aplicação de \SI{3}{\mega\byte} em \repo{partitions.csv}, NimBLE com \ac{lesc}, \ac{dtls}/\ac{psk} e gestão de energia) é aplicada automaticamente a partir de \repo{sdkconfig.defaults}. As dependências externas descarregadas pelo gestor de componentes estão declaradas em \repo{main/idf_component.yml} e fixadas em \repo{dependencies.lock}: \texttt{espressif/mqtt}, \texttt{espressif/cjson}, \texttt{espressif/led\_strip} e \texttt{espressif/coap} (adicionada na v2.0~\cite{enunciado-v2}).
+O projeto compila sobre o \textbf{ESP-IDF~v6.1.0}~\cite{esp-idf} de forma reprodutível num clone limpo, sem passos manuais adicionais (requisito transversal da v1.0~\cite{enunciado-v1}). A configuração base é aplicada automaticamente a partir de \repo{sdkconfig.defaults}. As dependências externas descarregadas pelo gestor de componentes estão declaradas em \repo{main/idf_component.yml} e fixadas em \repo{dependencies.lock}.
 
 Para validação e medição foram desenvolvidos utilitários em \repo{tools/} (ensaios de resistência, cortes de energia, configuração remota via \ac{ble}/telemetria, servidor/cliente \ac{coap} e análise de consumo) e um \repo[dashboard web]{dashboard/} em tempo real sobre \ac{mqtt}/\ac{ws}. As medições de corrente e os cortes de alimentação controlados recorreram a um Nordic Power Profiler Kit~II (PPK2), e a verificação de tráfego de rede foi feita com \texttt{tshark}.

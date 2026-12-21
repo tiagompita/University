@@ -17,13 +17,15 @@ Exemplo de \cod{config.json} do repositório (\repo{sdcard/config.json}), sem cr
     "telemetry": { "uri": "mqtt://192.168.1.10:1883" }
 }
 \end{lstlisting}
-Campos opcionais: a identidade e a chave do \ac{dtls}, para \texttt{coaps://}, e a \cod{hmac_key} (64 dígitos hexadecimais), que é importada para a NVS no primeiro arranque e apagada do ficheiro.
+Campos opcionais: a identidade e a chave do \ac{dtls}, usadas em \texttt{coaps://}, e a \cod{hmac_key} (64 dígitos hexadecimais). A \cod{hmac_key} é importada para a NVS no primeiro arranque e apagada do ficheiro.
 
 \section{Mensagem de telemetria}
 
-Tópico \texttt{econode/1019/telemetry} (MQTT e WS) ou recurso \texttt{/econode/1019/telemetry} (CoAP), um objeto JSON por leitura:
+Tópico \texttt{econode/1019/telemetry} (MQTT e WS) ou recurso \texttt{/econode/1019/telemetry} (CoAP), um objeto JSON por leitura (Tabela~\ref{tab:telemetria}).
 \begin{table}[H]
   \centering
+  \caption{Campos da mensagem de telemetria.}
+  \label{tab:telemetria}
   \small
   \begin{tabularx}{\textwidth}{ll>{\raggedright\arraybackslash}X}
     \toprule
@@ -37,7 +39,7 @@ Tópico \texttt{econode/1019/telemetry} (MQTT e WS) ou recurso \texttt{/econode/
     \cod{utc} & texto ISO 8601 & hora UTC da leitura (só quando conhecida) \\
     \cod{temperature_c}, \cod{humidity_pct} & número & medidas, com duas casas decimais \\
     \cod{battery_pct} & inteiro & nível de carga (RF19) \\
-    \cod{sensor_status} & inteiro & 0 certa, 1 falha de comunicação, 2 dados corrompidos, 3 ocupado \\
+    \cod{sensor_status} & inteiro & 0 leitura certa, 1 falha de comunicação, 2 dados corrompidos, 3 sensor ocupado \\
     \cod{pending} & inteiro & leituras por confirmar no dispositivo (RF18) \\
     \bottomrule
   \end{tabularx}
@@ -50,7 +52,7 @@ Pedido em \texttt{econode/1019/config/set} (ou \texttt{POST /config} em CoAP). O
 { "cmd":  "{\"counter\":1796518482291,\"set\":{\"sample_period_s\":10}}",
   "hmac": "<64 digitos hexadecimais>" }
 \end{lstlisting}
-O eco sai em \texttt{econode/1019/config/status}, com o \texttt{counter} do pedido, o resultado (\texttt{ok}, \texttt{pending}, \texttt{reverted}, \texttt{err\_validation}, \texttt{err\_busy}, \texttt{err\_auth} ou \texttt{err\_replay}) e a configuração atual, sem SSID, password nem PSK.
+O eco sai em \texttt{econode/1019/config/status}, com o \texttt{counter} do pedido, o resultado e a configuração atual, sem SSID, password nem PSK. O resultado é um destes valores: \texttt{ok}, \texttt{pending}, \texttt{reverted}, \texttt{err\_validation}, \texttt{err\_busy}, \texttt{err\_auth} ou \texttt{err\_replay}.
 
 \section{Registos no cartão}
 
@@ -65,8 +67,12 @@ O \cod{utc} fica vazio antes da primeira sincronização \ac{sntp}.
 
 \section{Serviços e características GATT}
 
+A Tabela~\ref{tab:gatt} lista os três serviços \ac{ble} e as suas características.
+
 \begin{table}[H]
   \centering
+  \caption{Serviços e características GATT.}
+  \label{tab:gatt}
   \small
   \begin{tabular}{lll}
     \toprule
@@ -88,4 +94,4 @@ O \cod{utc} fica vazio antes da primeira sincronização \ac{sntp}.
     \bottomrule
   \end{tabular}
 \end{table}
-As características do serviço de configuração têm o mesmo sufixo do UUID base e uma descrição (\texttt{0x2901}). Os valores escritos levam o prefixo de versão \texttt{v1|}.
+As características do serviço de configuração têm o mesmo sufixo do UUID base e um descritor de texto (\texttt{0x2901}) que diz o que é cada uma. Os valores escritos levam o prefixo de versão \texttt{v1|}.

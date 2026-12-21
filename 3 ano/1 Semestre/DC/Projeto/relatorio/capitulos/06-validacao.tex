@@ -5,13 +5,13 @@
 
 Cada requisito foi verificado em placa, e o resultado ficou como evidência em \repo{docs/evidences/}, numa pasta por requisito. Um requisito só é declarado \emph{validado} quando existe essa evidência~\cite{enunciado-v1}. As ferramentas usadas foram:
 \begin{itemize}
-  \item a consola série (\texttt{idf.py monitor}) e o \cod{oplog.txt} do cartão;
-  \item o broker Mosquitto e o dashboard, para a telemetria e a configuração remota;
-  \item um servidor e um cliente CoAP no PC (libcoap), com e sem \ac{dtls};
-  \item o nRF Connect, para o \ac{gatt} e o emparelhamento;
-  \item o tshark, para contar os bytes por leitura;
-  \item o Power Profiler Kit II, a \SI{100}{\kilo\hertz}, para a corrente;
-  \item scripts próprios (\repo{tools/}) para ensaios longos e cortes de energia.
+  \item A consola série (\texttt{idf.py monitor}) e o \cod{oplog.txt} do cartão.
+  \item O broker Mosquitto e o dashboard, para a telemetria e a configuração remota.
+  \item Um servidor e um cliente CoAP no PC (libcoap), com e sem \ac{dtls}.
+  \item O nRF Connect, para o \ac{gatt} e o emparelhamento.
+  \item O tshark, para contar os bytes por leitura.
+  \item O Power Profiler Kit II, a \SI{100}{\kilo\hertz}, para a corrente.
+  \item Scripts próprios (\repo{tools/}) para ensaios longos e cortes de energia.
 \end{itemize}
 Antes de entrarem no repositório, os registos passam por um filtro que retira o nome da rede e verifica que nenhum segredo (password, PSK, chave \ac{hmac}) ficou nos ficheiros.
 
@@ -71,7 +71,7 @@ Os RNF1 a RNF7 não têm uma evidência própria. Estão cumpridos no desenho (c
 \section{Comparação entre transportes (RF16)}
 \label{sec:rf16}
 
-O RF16 pede uma comparação com medições próprias~\cite{enunciado-v2}. A análise completa, com a origem de cada número, está em \repo{docs/rf16-transportes.md}; a Tabela~\ref{tab:rf16} resume-a. O payload JSON de uma leitura tem cerca de \SI{209}{\byte} em todos os transportes.
+O RF16 pede uma comparação com medições próprias~\cite{enunciado-v2}. A análise completa, com a origem de cada número, está em \repo{docs/rf16-transportes.md}. A Tabela~\ref{tab:rf16} resume-a. O payload JSON de uma leitura tem cerca de \SI{209}{\byte} em todos os transportes.
 
 \begin{table}[H]
   \centering
@@ -92,18 +92,24 @@ O RF16 pede uma comparação com medições próprias~\cite{enunciado-v2}. A an�
   \end{tabular}
 \end{table}
 
-\paragraph{Bytes.} Com a janela do Wi-Fi, MQTT e WebSocket pagam a ligação inteira em cada leitura: TCP, CONNECT, SUBSCRIBE, eco de estado e fecho. Ficam com cerca de 3,4 vezes os bytes do CoAP, e o WebSocket soma ainda o \emph{upgrade} HTTP (\SI{382}{\byte}). Sem a janela, uma leitura MQTT custaria só o PUBLISH e o PUBACK (\SI{321}{\byte} no IP). O CoAP precisa de dois datagramas (CON e ACK); o CoAPS soma \SI{37}{\byte} de \ac{dtls} a cada um, e um \emph{handshake} de cerca de \SI{1,1}{\kilo\byte} por sessão.
+\paragraph{Bytes:} Com a janela do Wi-Fi, MQTT e WebSocket repetem a ligação inteira em cada leitura: TCP, CONNECT, SUBSCRIBE, eco de estado e fecho. Ficam com cerca de 3,4 vezes os bytes do CoAP, e o WebSocket soma ainda o \emph{upgrade} HTTP (\SI{382}{\byte}). Sem a janela, uma leitura MQTT custaria só o PUBLISH e o PUBACK (\SI{321}{\byte} no IP). O CoAP precisa de dois datagramas (CON e ACK). O CoAPS acrescenta \SI{37}{\byte} de \ac{dtls} a cada um, mais um \emph{handshake} de cerca de \SI{1,1}{\kilo\byte} por sessão.
 
-\paragraph{Perda de ligação.} Nos quatro transportes, as três leituras feitas com o servidor parado chegaram depois, por ordem de \cod{seq}, sem falhas nem duplicados e sem reinícios. O tempo até à primeira entrega depende de onde o dispositivo está quando o servidor volta: no MQTT e no WS, da janela seguinte; no CoAP, da espera entre tentativas (que duplica até \SI{60}{\second}). O CoAPS demora mais porque o servidor perdeu a sessão \ac{dtls} e é preciso um \emph{handshake} novo.
+\paragraph{Perda de ligação:} Nos quatro transportes, as três leituras feitas com o servidor parado chegaram depois, por ordem de \cod{seq}, sem falhas nem duplicados e sem reinícios. O tempo até à primeira entrega depende do momento em que o servidor volta. No MQTT e no WS, a entrega espera pela janela seguinte. No CoAP, espera pela tentativa seguinte, e o intervalo entre tentativas duplica até \SI{60}{\second}. O CoAPS demora mais porque o servidor perdeu a sessão \ac{dtls} e é preciso um \emph{handshake} novo.
 
-\paragraph{Energia.} Com a janela, cada leitura custa 0,6 a \SI{0,74}{\joule}, e o CoAP gasta cerca de \SI{15}{\percent} menos que o MQTT. As diferenças entre MQTT e WS, e entre CoAP e CoAPS, estão dentro da incerteza das medições de 5 minutos. O que pesa é outra coisa: no firmware entregue, o CoAP não usa a janela, porque o dispositivo tem de ser servidor (Observe e \texttt{POST /config}). Isso dá cerca de \SI{29}{\milli\ampere}, contra cerca de \SI{14}{\milli\ampere} com MQTT e janela.
+\paragraph{Energia:} Com a janela, cada leitura custa 0,6 a \SI{0,74}{\joule}, e o CoAP gasta cerca de \SI{15}{\percent} menos que o MQTT. As diferenças entre MQTT e WS, e entre CoAP e CoAPS, estão dentro da incerteza das medições de 5 minutos. A diferença que mais pesa é outra: no firmware entregue, o CoAP não usa a janela, porque o dispositivo tem de ser servidor (Observe e \texttt{POST /config}). Por isso, em CoAP a corrente média fica em cerca de \SI{29}{\milli\ampere}, contra cerca de \SI{14}{\milli\ampere} com MQTT e janela.
 
-\paragraph{Escolha.} Para o EcoNode, MQTT com janela é o melhor compromisso: entrega confirmada, configuração remota sem o dispositivo estar ligado (o broker guarda o pedido) e o menor consumo médio. O CoAP é a melhor escolha em ligações muito más, onde manter uma sessão TCP é caro, ou quando se quer que um cliente observe o dispositivo diretamente.
+\paragraph{Escolha:} Para o EcoNode, MQTT com janela é o melhor compromisso: entrega confirmada, configuração remota mesmo com o rádio desligado (o broker guarda o pedido) e o menor consumo médio. O CoAP é a melhor escolha em ligações muito más, onde manter uma sessão TCP é caro, ou quando se quer que um cliente observe o dispositivo diretamente.
 
 \section{Orçamento energético (RNF8)}
 \label{sec:rnf8}
 
-O RNF8 pede que, com período de pelo menos \SI{60}{\second}, a corrente média da v2.0 seja no máximo \SI{20}{\percent} da v1.0, medida nas mesmas condições, com o perfil de consumo documentado~\cite{enunciado-v2}. As duas medições foram feitas com o PPK2 em modo fonte, a \SI{5,0}{\volt} no pino 5V, USB desligado, \SI{100}{\kilo\hertz} durante 30 minutos, período de \SI{60}{\second}, \texttt{mqtt://} para um broker no PC e BLE a anunciar sem cliente (\evid{RNF8/v1}, \evid{RNF8/v2}).
+O RNF8 pede que, com período de pelo menos \SI{60}{\second}, a corrente média da v2.0 seja no máximo \SI{20}{\percent} da v1.0, medida nas mesmas condições, com o perfil de consumo documentado~\cite{enunciado-v2}. As duas medições foram feitas nas mesmas condições (\evid{RNF8/v1}, \evid{RNF8/v2}):
+\begin{itemize}
+  \item PPK2 em modo fonte, a \SI{5,0}{\volt} no pino 5V, com o USB desligado.
+  \item Amostragem a \SI{100}{\kilo\hertz} durante 30 minutos.
+  \item Período de \SI{60}{\second} e \texttt{mqtt://} para um broker no PC.
+  \item BLE a anunciar, sem nenhum cliente ligado.
+\end{itemize}
 
 \begin{table}[H]
   \centering
@@ -132,7 +138,7 @@ O RNF8 pede que, com período de pelo menos \SI{60}{\second}, a corrente média 
     \centering\includegraphics[width=\textwidth]{figs/rnf8-v2-30min.png}
     \caption{v2.0}
   \end{subfigure}
-  \caption{Corrente nos 30 minutos medidos (mínimo e máximo por segundo; as linhas verticais marcam as publicações). As escalas verticais são diferentes.}
+  \caption{Corrente nos 30 minutos medidos (mínimo e máximo por segundo). As linhas verticais marcam as publicações. As escalas verticais são diferentes nos dois gráficos.}
   \label{fig:rnf8}
 \end{figure}
 
@@ -148,8 +154,11 @@ O RNF8 pede que, com período de pelo menos \SI{60}{\second}, a corrente média 
     \cab{Patamar} & \cab{Corrente} & \cab{Tempo} & \cab{Estado do sistema} \\
     \midrule
     Base & \SI{10,6}{\milli\ampere} (mediana) & \SI{87,6}{\percent} & light sleep, Wi-Fi desligado, BLE a dormir entre anúncios, luz de fundo apagada, LED verde \\
+    \midrule
     CPU acordado & $\sim$\SI{20,8}{\milli\ampere} & \SI{7,0}{\percent} & tarefas periódicas (LED, brilho e BOOT, temporizadores do NimBLE) \\
+    \midrule
     Anúncio BLE & picos até $\sim$\SI{130}{\milli\ampere} & $<$\SI{1}{\percent} & um anúncio por segundo nos três canais \\
+    \midrule
     Janela do Wi-Fi & 85 a \SI{100}{\milli\ampere}, picos até $\sim$\SI{330}{\milli\ampere} & $\sim$\SI{4,5}{\second} por leitura & arranque do rádio, associação, MQTT, escuta de \SI{2}{\second}, paragem \\
     \bottomrule
   \end{tabularx}
@@ -164,10 +173,10 @@ O RNF8 pede que, com período de pelo menos \SI{60}{\second}, a corrente média 
 
 \paragraph{Condições em que o RNF8 é cumprido.} O resultado tem de ser lido com todas as condições:
 \begin{itemize}
-  \item a v1.0 foi medida com o potenciómetro \textbf{no máximo} (luz sempre acesa);
-  \item os \SI{13,68}{\milli\ampere} da v2.0 valem com o potenciómetro \textbf{na metade de baixo}, em que a luz apaga ao fim de \SI{30}{\second}. A meta é atingida porque a v2.0 apaga a luz sozinha, o que a v1.0 não fazia;
-  \item na condição da v1.0 (potenciómetro no máximo) a luz da v2.0 fica sempre acesa. A \textbf{estimativa}, não medida, é de $\sim$\SI{31}{\milli\ampere} ($-$\SI{62}{\percent}), \textbf{acima da meta}. Os $\sim$\SI{17,7}{\milli\ampere} da luz vêm de uma medição da luz no máximo e desligada;
-  \item o binário medido é o da tag \texttt{rnf8-medido} (f3222b5), e não o entregue. Depois dele entraram a sessão MQTT persistente, a janela só em MQTT e WS, o período pelo \cod{esp_timer} e correções. A estimativa para o binário entregue, com o período real de \SI{60}{\second} em vez de $\sim$\SI{65}{\second}, é de $\sim$\SI{13,86}{\milli\ampere}. Não foi medida, porque o PPK2 já tinha sido devolvido.
+  \item A v1.0 foi medida com o potenciómetro \textbf{no máximo} (luz sempre acesa).
+  \item Os \SI{13,68}{\milli\ampere} da v2.0 valem com o potenciómetro \textbf{na metade de baixo}, em que a luz apaga ao fim de \SI{30}{\second}. A meta é atingida porque a v2.0 apaga a luz sozinha, o que a v1.0 não fazia.
+  \item Na condição da v1.0, com a luz da v2.0 sempre acesa. A \textbf{estimativa}, não medida, é de $\sim$\SI{31}{\milli\ampere} ($-$\SI{62}{\percent}), \textbf{acima da meta}. O consumo da luz ($\sim$\SI{17,7}{\milli\ampere}) foi obtido medindo a placa com a luz no máximo e com a luz desligada.
+  \item O binário medido é o da tag \texttt{rnf8-medido} (f3222b5), e não o entregue. Depois dele entraram a sessão MQTT persistente, a janela só em MQTT e WS, o período pelo \cod{esp_timer} e correções. A estimativa para o binário entregue, com o período real de \SI{60}{\second} em vez de $\sim$\SI{65}{\second}, é de $\sim$\SI{13,86}{\milli\ampere}. Não foi medida, porque o PPK2 já tinha sido devolvido.
 \end{itemize}
 Em resumo: o RNF8 é cumprido com a luz de fundo apagada, que é o funcionamento normal de um dispositivo sem ninguém a olhar para o ecrã, mas não na condição exata em que a v1.0 foi medida. Por isso fica declarado como \emph{funcional} e não como \emph{validado}. Outras medições do mesmo binário deram \SI{13,59}{\milli\ampere} (outros 30 min) e \SI{12,12}{\milli\ampere} com período de \SI{180}{\second}.
 
@@ -178,7 +187,7 @@ Em resumo: o RNF8 é cumprido com a luz de fundo apagada, que é o funcionamento
   \item \textbf{Ensaios de 4\,h e 1\,h com a janela do Wi-Fi} (\evid{resistencia/firmware-final}): 241 e 58 leituras seguidas, um só \cod{boot_id}, intervalo médio de \SI{60000}{\milli\second}, 0 pânicos e 0 avisos do \emph{watchdog}.
   \item \textbf{Ensaio de 1\,h com o firmware entregue} (\evid{revisao-final}): 65 leituras seguidas, sem buracos nem duplicados. Pelo meio o router caiu: uma janela falhou, a leitura ficou no cartão e saiu na janela seguinte.
   \item \textbf{Falhas provocadas} (\evid{RF17}, \evid{RF14/servidor-parado-5min}): broker parado, dispositivo reiniciado com pendentes, cartão retirado com o broker parado, servidor CoAP parado 5 minutos. Em todos os casos, as leituras chegaram depois, por ordem e sem perdas.
-  \item \textbf{Cortes de energia durante a gravação da configuração} (\evid{RF7p/powercut}): 50 cortes com o PPK2, 41 deles a meio de uma gravação; nos 50 arranques seguintes a configuração era sempre válida (0 corrompidas).
+  \item \textbf{Cortes de energia durante a gravação da configuração} (\evid{RF7p/powercut}): 50 cortes com o PPK2, 41 deles a meio de uma gravação. Nos 50 arranques seguintes, a configuração era sempre válida (0 corrompidas).
 \end{itemize}
 
 \section{Demonstração}
@@ -196,11 +205,11 @@ A telemetria vê-se em tempo real no dashboard web do repositório (\repo{dashbo
 
 As limitações estão todas listadas no \repo[README]{README.md}. As mais relevantes são:
 \begin{itemize}
-  \item \textbf{RNF8}: cumprido só com a luz de fundo apagada; binário entregue não medido (secção~\ref{sec:rnf8}).
+  \item \textbf{RNF8}: cumprido só com a luz de fundo apagada. O binário entregue não foi medido (secção~\ref{sec:rnf8}).
   \item \textbf{RF19}: nível de carga fixo a \SI{100}{\percent}, sem medição pelo ADC.
-  \item \textbf{Latência da configuração}: com a janela do Wi-Fi, um \texttt{config/set} chega no máximo um período depois; uma mudança de período só tem efeito no fim do período em curso.
-  \item \textbf{Segredos pela telemetria}: o \ac{hmac} autentica, mas não cifra; por MQTT a password e a PSK passam em claro, e o recurso \texttt{config} do dispositivo em CoAP não usa \ac{dtls}. O \texttt{config/status} não é autenticado.
-  \item \textbf{Sem cartão}: as amostras ficam na fila em RAM (64) e perdem-se num reinício.
+  \item \textbf{Latência da configuração}: com a janela do Wi-Fi, um \texttt{config/set} chega no máximo um período depois. Uma mudança de período só tem efeito no fim do período em curso.
+  \item \textbf{Segredos pela telemetria}: o \ac{hmac} autentica os pedidos, mas não os cifra. Por MQTT, a password e a PSK passam em claro, e o recurso \texttt{config} do dispositivo em CoAP não usa \ac{dtls}. O \texttt{config/status} não é autenticado.
+  \item \textbf{Sem cartão}: as amostras ficam na fila em RAM, com 64 registos, e perdem-se num reinício.
   \item \textbf{IP reutilizado}: com a janela, se o router der o mesmo endereço a outro dispositivo, há um conflito até à ligação seguinte com DHCP.
-  \item \textbf{Observe}: a primeira notificação a seguir a uma troca de URI pode perder-se (é NON).
+  \item \textbf{Observe}: a primeira notificação a seguir a uma troca de URI pode perder-se, porque é enviada como mensagem não confirmável (NON).
 \end{itemize}

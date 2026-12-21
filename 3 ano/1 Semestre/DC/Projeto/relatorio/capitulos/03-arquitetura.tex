@@ -6,7 +6,7 @@ Este capítulo sintetiza as decisões estruturais que sustentam o EcoNode, apres
 \section{Resumo dos registos de decisão}
 \label{sec:resumo-adr}
 
-Todas as escolhas arquiteturais relevantes foram registadas de forma datada em 10 \acp{adr} (ultrapassando o mínimo de cinco exigido~\cite{enunciado-v1}). A Tabela~\ref{tab:adrs} resume o registo completo (\repo{docs/adr/README.md}): nove encontram-se aceites na versão final e um (\adr{0006-remontagem-do-cartao-sd}) foi formalmente substituído após ensaios em placa.
+Todas as escolhas arquiteturais relevantes foram registadas de forma datada em 10 \acp{adr}. A Tabela~\ref{tab:adrs} resume o registo completo (\repo{docs/adr/README.md}).
 
 \begin{table}[H]
   \centering
@@ -31,64 +31,161 @@ Todas as escolhas arquiteturais relevantes foram registadas de forma datada em 1
   \end{tabularx}
 \end{table}
 
-\section{Modularidade e interfaces públicas}
+\section{Visão geral: módulos e caminho dos dados}
 \label{sec:modularidade}
 
-Para cumprir o \req{RNF7}, cada funcionalidade reside num componente autónomo em \repo{components/} com um único cabeçalho público (\texttt{include/<módulo>.h}), e as dependências são restringidas explicitamente por \texttt{REQUIRES} e \texttt{PRIV\_REQUIRES} no respetivo \texttt{CMakeLists.txt}. Desta forma, o sistema de compilação impede inclusões cruzadas entre módulos consumidores.
+Para cumprir o \req{RNF7}, cada funcionalidade é um componente autónomo em \repo{components/}, com um único cabeçalho público (\texttt{include/<módulo>.h}). As dependências de cada componente são declaradas em \texttt{REQUIRES} e \texttt{PRIV\_REQUIRES} no seu \texttt{CMakeLists.txt}, e o sistema de compilação recusa inclusões entre módulos que não as declarem.
 
-O desacoplamento apoia-se em dois mecanismos: o módulo \texttt{system\_status} atua como ponto de encontro protegido por \emph{mutex} (\adr{0003-config-e-estado-do-sistema}, \adr{0005-estado-de-transmissao-e-erros-no-system-status}), permitindo que \texttt{display} e \texttt{led} apresentem o estado da rede, do \ac{ble}, dos erros e das transmissões sem incluir cabeçalhos de \texttt{wifi\_manager}, \texttt{telemetry} ou \texttt{ble\_service}; e a injeção de \emph{callbacks} em \repo{main/main.c} liga o \texttt{ble\_service} ao \texttt{config} e ao \texttt{display} sem introduzir dependências diretas entre eles.
+Antes das decisões individuais, convém ter presente o caminho de uma leitura pelo sistema (Figura~\ref{fig:caminho}). O sensor produz a amostra, o \emph{Message Buffer} transporta-a até um distribuidor, que a entrega ao ecrã, ao \ac{ble} e ao cartão. No cartão, o ficheiro de registo funciona também como fila de envio, de onde a telemetria tira os registos para o servidor. As secções seguintes descrevem cada etapa deste caminho, pela ordem da figura. A configuração remota segue o sentido contrário, do servidor para o dispositivo, e é descrita na última secção.
 
-\section{Tarefas, prioridades e aquisição por Message Buffer}
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[
+      font=\footnotesize,
+      caixa/.style={draw=acento, fill=acentoclaro, rounded corners=2pt, align=center,
+                    minimum width=19mm, minimum height=10mm, inner sep=2pt},
+      dados/.style={-{Stealth[length=2mm]}, thick, color=escuro},
+      sinal/.style={-{Stealth[length=2mm]}, dashed, color=acento}]
+    \node[caixa] (sen) {\texttt{sensor}\\DHT20};
+    \node[caixa, right=4.5mm of sen] (mb) {\emph{Message}\\\emph{Buffer}};
+    \node[caixa, right=4.5mm of mb] (dist) {\texttt{sample\_}\\\texttt{distributor}};
+    \node[caixa, right=4.5mm of dist] (sdd) {\texttt{sd\_datalog}};
+    \node[caixa, right=4.5mm of sdd] (fila) {\texttt{datalog.csv}\\+ \texttt{queue.idx}};
+    \node[caixa, right=4.5mm of fila] (tel) {\texttt{telemetry}};
+    \node[caixa, above=5mm of dist] (ui) {\texttt{display}, \ac{ble}\\(valor atual)};
+    \node[caixa, above=5mm of tel] (srv) {servidor};
+    \draw[dados] (sen) -- (mb);
+    \draw[dados] (mb) -- (dist);
+    \draw[dados] (dist) -- (sdd);
+    \draw[dados] (dist) -- (ui);
+    \draw[dados] (sdd) -- (fila);
+    \draw[dados] (fila) -- (tel);
+    \draw[dados] (tel) -- (srv);
+    \draw[sinal] (sdd.south) to[bend right=25] node[below, font=\scriptsize] {notificação} (tel.south);
+  \end{tikzpicture}
+  \caption{Caminho de uma leitura.}
+  \label{fig:caminho}
+\end{figure}
+
+Para que os módulos ao longo deste caminho não dependam uns dos outros, usam-se dois mecanismos:
+
+\begin{itemize}
+  \item \textbf{O quadro de estado \texttt{system\_status}} (\adr{0003-config-e-estado-do-sistema}), protegido por \emph{mutex}. Cada módulo escreve nele o seu próprio estado, por exemplo a telemetria escreve o estado da rede. O \texttt{display} e o \texttt{led} leem daí o que têm de mostrar, sem dependerem dos módulos que o escreveram.
+  \item \textbf{\emph{Callbacks}} entregues pelo \repo{main/main.c} ao \texttt{ble\_service}, que o ligam ao \texttt{config} e ao \texttt{display} sem dependências diretas.
+\end{itemize}
+
+O \adr{0005-estado-de-transmissao-e-erros-no-system-status} acrescentou ao quadro três informações:
+
+\begin{itemize}
+  \item Os erros separados por fonte (\texttt{sd\_card\_error}, \texttt{sensor\_error}, \texttt{config\_error}).
+  \item O indicador \texttt{transmitting}, com o instante de início \texttt{tx\_start\_us}. Com ele, o LED distingue um envio normal de um envio que está à espera há mais de \SI{300}{\milli\second}.
+  \item Os registos pendentes (\req{RF18}) em duas parcelas, RAM e cartão. Assim, quando o cartão está ausente, não aparece um zero falso.
+\end{itemize}
+
+\section{Aquisição: Message Buffer e distribuidor}
 \label{sec:aquisicao}
 
-O mecanismo sorteado para a tarefa de aquisição foi o \emph{Message Buffer} do FreeRTOS~\cite{freertos-book}. Como um \emph{Message Buffer} suporta apenas um leitor e consome a mensagem ao lê-la, o \adr{0001-distribuicao-amostras} introduziu a tarefa dedicada \texttt{sample\_distributor} (\texttt{sample\_bus}), único leitor do \emph{buffer}, que copia cada amostra com \emph{timeout}~0 para a \emph{queue} de cada consumidor registado: \texttt{sd\_datalog} (16 itens), \texttt{display} e \texttt{ble\_bus\_rx} (1 item com \emph{overwrite}, por precisarem apenas do valor atual). Na v2.0, a telemetria deixou de subscrever o \texttt{sample\_bus} e passou a consumir a fila persistente do cartão.
+O mecanismo atribuído ao grupo para a tarefa de aquisição foi o \emph{Message Buffer} do FreeRTOS~\cite{freertos-book}. Um \emph{Message Buffer} admite um só leitor e a leitura consome a mensagem, mas cada amostra tem vários destinatários. Por isso, o \adr{0001-distribuicao-amostras} criou a tarefa \texttt{sample\_distributor} (componente \texttt{sample\_bus}), único leitor do \emph{buffer}, que copia cada amostra para a \emph{queue} de cada consumidor registado:
 
-\textbf{Dimensionamento e esgotamento da capacidade.} A estrutura \texttt{sample\_t} (\repo{components/common/include/common.h}) contém \texttt{seq} (\texttt{uint32\_t}), \texttt{timestamp\_ms} (\texttt{uint32\_t}), \texttt{temperature} (\texttt{int16\_t}, em centésimas de \si{\celsius}), \texttt{humidity} (\texttt{uint16\_t}, em centésimas de \si{\percent}), \texttt{sensor\_status} (\texttt{uint8\_t}) e \texttt{sample\_version} (\texttt{uint8\_t}), ocupando \SI{14}{\byte} úteis alinhados a \SI{16}{\byte} (verificado por \texttt{\_Static\_assert}). No FreeRTOS em arquiteturas de 32~bits, cada mensagem num \emph{Message Buffer} acrescenta um cabeçalho de comprimento \texttt{sizeof(size\_t)} (\SI{4}{\byte}), e o \emph{buffer} armazena no máximo $M - 1$ bytes úteis~\cite{freertos-book}. Para tolerar até \SI{10}{\second} de bloqueio do distribuidor ao período mínimo de \SI{1}{\second} (\req{RF1}), dimensionou-se o \emph{buffer} para $N = \lceil 10 / 1 \rceil + 1 = 11$ mensagens (\adr{0002-amostra-buffers-prioridades}): \[ M = N \times (\mathrm{sizeof}(\text{\texttt{sample\_t}}) + 4) + 1 = 11 \times (16 + 4) + 1 = \SI{221}{\byte}. \] Quando o \emph{Message Buffer} ou a \emph{queue} de um consumidor enche, a escrita usa \emph{timeout}~0: a amostra é descartada sem atrasar o produtor nem afetar outros consumidores (\req{RF1}, \req{RNF1}), o contador de perdas é incrementado, a ocorrência fica no log série e o salto em \texttt{seq} torna a perda detetável a jusante. As prioridades (Tabela~\ref{tab:tarefas}) mantêm \texttt{ble\_host} (10), \texttt{sensor} (9) e \texttt{sample\_distributor} (8) acima dos consumidores de I/O (\texttt{sd\_*}, \texttt{telemetry}) e da interface local (\texttt{display}, \texttt{led}, \texttt{brightness}).
+\begin{itemize}
+  \item \texttt{sd\_datalog}: 16 itens, porque grava todas as amostras no cartão.
+  \item \texttt{display} e \texttt{ble\_bus\_rx}: 1 item com \emph{overwrite}, porque só precisam do valor atual.
+\end{itemize}
 
-\textbf{Revisão na versão~2.0.} Apesar de o \req{RF4′} introduzir data/hora \ac{utc} e \texttt{boot\_id} nos registos do cartão, esses metadados são acrescentados pelo \texttt{sd\_datalog} no momento da gravação (milissegundos após a leitura), pelo que \texttt{sample\_t} manteve exatamente \SI{16}{\byte} e o dimensionamento de \SI{221}{\byte} permaneceu válido sem reescrita (\adr{0002-amostra-buffers-prioridades}, atualização v2). Em contrapartida, a \emph{stack} da \texttt{telemetry\_task} subiu de \SI{4096}{\byte} para \SI{8192}{\byte} devido ao \texttt{libcoap} e resolução DNS, a do \texttt{led} passou para \SI{2560}{\byte}, e a cadência do \texttt{sensor} migrou de \texttt{xTaskDelayUntil} para um \texttt{esp\_timer} devido ao atraso dos \emph{ticks} durante o \emph{light sleep}.
+Na v2.0, a telemetria deixou de receber as amostras do distribuidor e passou a lê-las da fila do cartão (secção~\ref{sec:fila}).
 
-\section{Configuração e estado do sistema}
+\paragraph{Dimensionamento.} A estrutura \texttt{sample\_t} (\repo[\texttt{common.h}]{components/common/include/common.h}) guarda o \texttt{seq}, o \texttt{timestamp\_ms}, a temperatura e a humidade em centésimas, o \texttt{sensor\_status} e o \texttt{sample\_version}. Num \emph{Message Buffer}, cada mensagem leva um cabeçalho de \texttt{sizeof(size\_t)}, \SI{4}{\byte} no ESP32-C6, e o \emph{buffer} guarda no máximo $M - 1$ bytes~\cite{freertos-book}. Para aguentar até \SI{10}{\second} de bloqueio do distribuidor com o período mínimo de \SI{1}{\second} (\req{RF1}), o \adr{0002-amostra-buffers-prioridades} dimensiona o \emph{buffer} para $N = \lceil 10/1 \rceil + 1 = 11$ mensagens:
+\[ M = N \times (\mathrm{sizeof}(\text{\texttt{sample\_t}}) + 4) + 1 = 11 \times (16 + 4) + 1 = \SI{221}{\byte}. \]
+Na v2.0, a data \ac{utc} e o \texttt{boot\_id} exigidos pelo \req{RF4′} são acrescentados pelo \texttt{sd\_datalog} no momento da gravação, e não na amostra. O \texttt{sample\_t} manteve os \SI{16}{\byte} e o dimensionamento continuou válido.
+
+\paragraph{Quando um \emph{buffer} enche:} Todas as escritas, no \emph{Message Buffer} e nas \emph{queues} dos consumidores, usam \emph{timeout}~0, ou seja, não esperam que se liberte espaço. Se o \emph{buffer} estiver cheio, a amostra é descartada de imediato, sem atrasar o produtor nem afetar os outros consumidores (\req{RF1}, \req{RNF1}). O contador de perdas sobe e a ocorrência fica no log série. Como cada amostra tem um \texttt{seq} consecutivo, quem recebe os dados (o cartão ou o servidor) vê um número em falta e sabe que houve uma perda.
+
+\paragraph{Prioridades:} O \texttt{ble\_host} (10), o \texttt{sensor} (9) e o \texttt{sample\_distributor} (8) ficam acima das tarefas de I/O (\texttt{sd\_*}, \texttt{telemetry}) e da interface local (\texttt{display}, \texttt{led}, \texttt{brightness}), para que a aquisição nunca espere por elas. A Tabela~\ref{tab:tarefas} lista todas as tarefas, com prioridade e \emph{stack}.
+
+\section{Configuração local}
 \label{sec:config-estado}
 
-Respeitando a proibição de copiar parâmetros para variáveis locais no arranque~\cite{enunciado-v1}, o módulo \texttt{config} oferece \emph{getters} por campo protegidos por \emph{mutex} interno e valida \texttt{config\_version} e todos os domínios antes de aceitar valores (\adr{0003-config-e-estado-do-sistema}). Na ausência de \texttt{config.json} válido ou de SSID, o dispositivo arranca com valores por omissão e entra em modo de provisionamento \ac{ble} (\req{RF10}, \req{RNF2}) em vez de bloquear. Os módulos de rede registam \emph{callbacks} de alteração para reagir sem reinício; o sensor consulta o período em cada ciclo.
+O enunciado proíbe copiar os parâmetros para variáveis locais no arranque~\cite{enunciado-v1}: uma alteração tem de ter efeito sem reiniciar. Por isso, o módulo \texttt{config} oferece um \emph{getter} por campo, protegido por um \emph{mutex} interno, e só aceita valores depois de validar o \texttt{config\_version} e o domínio de cada campo (\adr{0003-config-e-estado-do-sistema}). Cada módulo lê o valor no momento em que precisa dele: o sensor pede o período em cada ciclo, e os módulos de rede registam \emph{callbacks} de alteração para reagirem sem reinício.
 
-No \texttt{system\_status}, o \adr{0005-estado-de-transmissao-e-erros-no-system-status} separou os erros por fonte (\texttt{sd\_card\_error}, \texttt{sensor\_error}, \texttt{config\_error}), acrescentou \texttt{transmitting} com o instante \texttt{tx\_start\_us} (permitindo ao LED distinguir envios normais de envios à espera há mais de \SI{300}{\milli\second} com visibilidade mínima de \SI{500}{\milli\second}) e dividiu os pendentes (\req{RF18}) em duas parcelas independentes (RAM e cartão), evitando zeros falsos quando o cartão está ausente. Com a janela do Wi-Fi fechada de forma intencional, preserva-se o último estado da telemetria para não sinalizar uma falha inexistente.
+Se não houver um \texttt{config.json} válido, ou se faltar o SSID, o dispositivo não bloqueia: arranca com os valores por omissão e entra em modo de provisionamento \ac{ble} (\req{RF10}, \req{RNF2}).
 
 \section{Cartão microSD: propriedade, deteção e remontagem}
 \label{sec:sdcard-adr}
 
-Dado que o sistema de ficheiros FAT só pode ser montado uma vez e é acedido por \texttt{config}, \texttt{sd\_datalog} e \texttt{sd\_oplog} sobre o barramento \ac{spi} partilhado com o \ac{tft}, o \adr{0004-propriedade-do-cartao-sd} isolou a montagem e desmontagem no componente \texttt{sd\_card}, com \emph{lock} exclusivo para coordenar acessos e proteção contra desmontagem com ficheiros abertos. Cada escrita abre, sincroniza e fecha o ficheiro para garantir integridade do tamanho no FAT; desde a revisão final, as linhas do \texttt{oplog.txt} incluem também o prefixo de versão \texttt{v1}.
+O sistema de ficheiros FAT só pode ser montado uma vez, mas três módulos usam o cartão (\texttt{config}, \texttt{sd\_datalog} e \texttt{sd\_oplog}), num barramento \ac{spi} partilhado com o \ac{tft}. O \adr{0004-propriedade-do-cartao-sd} deu a montagem e a desmontagem a um único componente, o \texttt{sd\_card}, com um \emph{lock} exclusivo para coordenar os acessos e proteção contra desmontar com ficheiros abertos. Cada escrita abre, sincroniza e fecha o ficheiro, para que o tamanho registado no FAT esteja sempre certo. As linhas do \texttt{oplog.txt} levam o prefixo de versão \texttt{v1}.
 
-A gestão da remoção em execução constitui um exemplo claro de revisão guiada por testes em placa. A solução inicial (\adr{0006-remontagem-do-cartao-sd}) delegava a deteção e remontagem nos escritores com verificação a cada \SI{5}{\second} no \texttt{sd\_datalog}, mas os ensaios mostraram que \texttt{fclose} devolvia \texttt{0} com o cartão removido e que o \emph{polling} periódico contrariava o \req{RNF8}. O \adr{0007-detecao-e-remontagem-do-cartao-sd} substituiu esta decisão: cada escritor chama \texttt{sd\_card\_check()} (\texttt{CMD13}) após a escrita sob o \emph{lock} do cartão e reporta falhas à tarefa dedicada \texttt{sd\_card}, que permanece bloqueada sem \emph{timeout} enquanto o cartão está montado (custo de CPU nulo). Em falha, desmonta, assinala \texttt{sd\_card\_error}, tenta remontar de \SI{5}{\second} em \SI{5}{\second} e notifica os módulos interessados via \emph{callbacks} (\texttt{REMOVED}/\texttt{MOUNTED}), permitindo reinicializar o \ac{tft}, retomar a fila do cartão ou reiniciar automaticamente se o dispositivo estava em valores por omissão e surgir um \texttt{config.json} válido.
+\paragraph{Remoção com o sistema a correr:} A primeira solução (\adr{0006-remontagem-do-cartao-sd}) deixava a deteção aos próprios escritores, com uma verificação a cada \SI{5}{\second} no \texttt{sd\_datalog}. Os testes em placa mostraram dois problemas:
+
+\begin{itemize}
+  \item Com o cartão removido, o \texttt{fclose} devolvia \texttt{0}, pelo que a falha passava despercebida.
+  \item A verificação periódica contrariava o \req{RNF8}, porque acordava o processador sem necessidade.
+\end{itemize}
+
+O \adr{0007-detecao-e-remontagem-do-cartao-sd} substituiu esta decisão:
+
+\begin{enumerate}
+  \item Depois de cada escrita, ainda com o \emph{lock} do cartão, o escritor chama \texttt{sd\_card\_check()} (comando \texttt{CMD13}). Se falhar, avisa a tarefa \texttt{sd\_card}.
+  \item Enquanto o cartão está montado, essa tarefa fica bloqueada sem \emph{timeout}, sem gastar CPU.
+  \item Quando recebe um aviso de falha, desmonta o cartão, assinala \texttt{sd\_card\_error} e tenta remontá-lo de \SI{5}{\second} em \SI{5}{\second}.
+  \item Sempre que o cartão é removido ou volta a ser montado, a tarefa avisa os outros módulos através de \emph{callbacks} (eventos \texttt{REMOVED} e \texttt{MOUNTED}). Cada módulo reage à sua maneira:
+  \begin{itemize}
+    \item O \texttt{display} reinicializa o \ac{tft}, que partilha o barramento \ac{spi} com o cartão.
+    \item A telemetria volta a enviar a partir da fila do cartão.
+    \item Se o dispositivo arrancou com os valores por omissão, por não haver configuração, e o cartão inserido traz um \texttt{config.json} válido, o dispositivo reinicia para arrancar com essa configuração.
+  \end{itemize}
+\end{enumerate}
 
 \section{Fila persistente e entrega garantida}
 \label{sec:fila}
 
-Para assegurar entrega ordenada sem perdas mesmo perante quedas prolongadas de rede ou reinícios (\req{RF4′}, \req{RF5′}, \req{RF17}), o \adr{0009-fila-persistente-no-cartao} transforma o próprio \texttt{datalog.csv} (escrito exclusivamente por acrescento no fim) na fila persistente, indexada por um cursor atómico em \texttt{queue.idx} (contendo o \emph{offset} e o \texttt{seq} da cabeça). Apenas o \texttt{sd\_datalog} manipula os ficheiros, expondo \texttt{sd\_datalog\_queue\_peek}, \texttt{ack} e \texttt{pending} à telemetria. O número de sequência \texttt{seq} é monótono entre arranques --- reservado em NVS por blocos de 100 para limitar escritas na \emph{flash}, provocando saltos até 99 num reinício --- e complementado por um contador de arranques \texttt{boot\_id}.
+O sistema tem de entregar as leituras por ordem e sem perdas, mesmo com quedas longas de rede ou reinícios (\req{RF4′}, \req{RF5′}, \req{RF17}). O \adr{0009-fila-persistente-no-cartao} não cria uma fila à parte: o próprio \texttt{datalog.csv}, escrito apenas por acrescento no fim, é a fila. Basta um cursor, guardado de forma atómica em \texttt{queue.idx}, com o \emph{offset} e o \texttt{seq} do primeiro registo por entregar (a cabeça da fila). Só o \texttt{sd\_datalog} mexe nos ficheiros. A telemetria acede à fila através de três funções: \texttt{sd\_datalog\_queue\_peek} para ler a cabeça, \texttt{sd\_datalog\_queue\_ack} para a dar como entregue e \texttt{sd\_datalog\_queue\_pending} para contar os pendentes.
 
-A entrega segue semântica \emph{pelo menos uma vez}: o cursor só avança após confirmação explícita do transporte (\texttt{PUBACK} em \ac{mqtt}/\ac{ws} ou resposta \texttt{2.xx} à mensagem \ac{con} em \ac{coap}/CoAPS, \adr{0010-entrega-por-coap-falhas-e-confirmacao}); respostas \texttt{4.xx}/\texttt{5.xx} ou ausência de resposta mantêm o registo pendente com espera exponencial crescente (2 a \SI{60}{\second}). Eventuais duplicados após reinício entre a confirmação e a gravação do cursor são descartados pelo \texttt{seq}. Se o cartão for removido, uma fila de recurso em RAM (64 registos) absorve as leituras, enviando-se sempre o menor \texttt{seq} entre as cabeças de RAM e cartão.
+\paragraph{Quando é que o cursor avança.} A entrega segue a semântica \emph{pelo menos uma vez}:
 
-\textbf{Estratégia antes da primeira sincronização \ac{sntp} (\req{RF4′}).} As leituras adquiridas antes de o dispositivo obter hora \ac{utc} via \ac{sntp} são gravadas imediatamente no cartão com o campo \texttt{utc} vazio, acompanhadas de \texttt{seq}, \texttt{uptime\_ms} e \texttt{boot\_id}. Optou-se por não reter nem descartar amostras à espera do \ac{sntp} porque a fila persistente é indispensável precisamente durante períodos sem rede (nos quais o \ac{sntp} não sincroniza). Os registos conservam ordem total pelo \texttt{seq} e referência temporal relativa dentro do arranque por \texttt{uptime\_ms} e \texttt{boot\_id}; os ficheiros em formato v1 são migrados automaticamente para \texttt{datalog\_v1.csv} para não misturar cabeçalhos.
+\begin{enumerate}
+  \item A telemetria lê a cabeça da fila e envia-a.
+  \item Espera pela confirmação do transporte: \texttt{PUBACK} em \ac{mqtt} e \ac{ws}, ou uma resposta \texttt{2.xx} à mensagem \ac{con} em \ac{coap} e CoAPS (\adr{0010-entrega-por-coap-falhas-e-confirmacao}).
+  \item Só com a confirmação chama o \emph{ack} e o cursor avança.
+  \item Se a resposta for \texttt{4.xx}/\texttt{5.xx}, ou se não houver resposta, o registo continua na cabeça e volta a ser enviado, com uma espera que duplica de \SI{2}{\second} até \SI{60}{\second}.
+\end{enumerate}
 
-\section{Sinalização da fila: task notification}
-\label{sec:notificacao}
+Se o dispositivo reiniciar entre a confirmação e a gravação do cursor, o registo é enviado outra vez. O duplicado é reconhecido pelo \texttt{seq} e descartado.
 
-A secção~5 do enunciado v2.0~\cite{enunciado-v2} exige que a existência de registos pendentes seja comunicada à telemetria por \emph{task notification} e que se distinga \emph{sinalizar um evento} de \emph{transportar dados} (\repo{docs/arquitetura-v2.md}):
+\paragraph{Numeração: \texttt{seq} e \texttt{boot\_id}.} O \texttt{seq} nunca volta atrás, nem entre arranques. Para limitar as escritas na \emph{flash}, é reservado na NVS em blocos de 100, pelo que um reinício pode provocar um salto até 99. O \texttt{boot\_id} conta os arranques e identifica a que arranque pertence cada registo.
+
+\paragraph{Casos-limite.}
 
 \begin{itemize}
-  \item \textbf{Transportar dados} implica alocar memória para armazenar e mover a carga útil entre produtor e consumidor --- papel desempenhado pelo \emph{Message Buffer} de \SI{221}{\byte} (aquisição) e pela fila persistente em \texttt{datalog.csv} (telemetria).
-  \item \textbf{Sinalizar um evento} comunica apenas que há trabalho pendente, sem copiar \emph{payloads}. A \emph{task notification} do FreeRTOS (\texttt{xTaskNotifyGive} / \texttt{ulTaskNotifyTake}) utiliza apenas um contador de 32~bits residente no TCB da tarefa, com custo de memória nulo e coalescência automática de avisos consecutivos.
+  \item \textbf{Cartão removido:} Uma fila de recurso em RAM, com 64 registos, recebe as leituras. Envia-se sempre o menor \texttt{seq} entre as cabeças das duas filas, para manter a ordem.
+  \item \textbf{Leituras antes da primeira sincronização \ac{sntp} (\req{RF4′}):}  São gravadas logo, com o campo \texttt{utc} vazio, mas com \texttt{seq}, \texttt{uptime\_ms} e \texttt{boot\_id}. Não se retêm nem se descartam: a fila é precisamente para os períodos sem rede, e sem rede o \ac{sntp} não sincroniza. A ordem fica garantida pelo \texttt{seq}, e o tempo relativo dentro de cada arranque pelo \texttt{uptime\_ms}.
+  \item \textbf{Ficheiros do formato v1:} São migrados automaticamente para \texttt{datalog\_v1.csv}, para não misturar cabeçalhos.
 \end{itemize}
 
-Na \texttt{telemetry\_task}, a fila do cartão é a única fonte de verdade; uma \emph{queue} com dados duplicaria essa informação e obrigaria a dimensioná-la para o pior caso de ausência de rede. A tarefa é acordada por notificação sempre que chega uma amostra nova (\emph{callback} do \texttt{sd\_datalog}), o cartão remonta, o dispositivo obtém IP, chegam eventos \ac{mqtt} ou muda a configuração. O mesmo padrão é usado no \texttt{display} (\texttt{BOOT}/\emph{passkey}) e no \texttt{sensor} (\texttt{esp\_timer}).
+\section{Como a telemetria sabe que há trabalho}
+\label{sec:notificacao}
 
-\textbf{Cumprimento parcial a registar.} Embora a chegada de pendentes seja sinalizada por notificação, a \texttt{telemetry\_task} desperta ainda periodicamente por exigências de protocolo e janela: de \SI{1}{\second} em \SI{1}{\second} em \ac{coap} (\SI{100}{\milli\second} com observadores) para atender o \emph{socket} do servidor \texttt{libcoap}, e de \SI{200}{\milli\second} em \SI{200}{\milli\second} enquanto a janela Wi-Fi está aberta. Nessas iterações consulta apenas o contador em RAM \texttt{queue\_pending}: sem pendentes, o cartão nunca é lido (\repo{docs/arquitetura-v2.md}).
+A secção~5 do enunciado v2.0~\cite{enunciado-v2} exige que a existência de registos pendentes seja comunicada à telemetria por \emph{task notification}, e que se distinga \emph{transportar dados} de \emph{sinalizar um evento} (\repo{docs/arquitetura-v2.md}):
+
+\begin{itemize}
+  \item \textbf{Transportar dados} obriga a reservar memória para guardar e mover a carga útil entre produtor e consumidor. É o papel do \emph{Message Buffer} de \SI{221}{\byte}, na aquisição, e da fila em \texttt{datalog.csv}, na telemetria.
+  \item \textbf{Sinalizar um evento} só comunica que há trabalho, sem copiar dados. A \emph{task notification} do FreeRTOS (\texttt{xTaskNotifyGive} / \texttt{ulTaskNotifyTake}) usa apenas um contador de 32~bits que já existe no TCB da tarefa: não gasta memória extra, e vários avisos seguidos acumulam-se num só.
+\end{itemize}
+
+Na \texttt{telemetry\_task}, a fila do cartão é a única fonte de verdade. Uma \emph{queue} com os dados duplicaria essa informação e teria de ser dimensionada para o pior caso sem rede. Em vez disso, a tarefa é acordada por notificação quando chega uma amostra nova (\emph{callback} do \texttt{sd\_datalog}), quando o cartão é remontado, quando o dispositivo obtém IP, quando chegam eventos \ac{mqtt} ou quando a configuração muda. O \texttt{display} (botão \texttt{BOOT} e \emph{passkey}) e o \texttt{sensor} (\texttt{esp\_timer}) usam o mesmo padrão.
+
+\paragraph{Janela do Wi-Fi:} Em \texttt{mqtt://} e \texttt{ws://}, para poupar energia, o rádio só liga uma vez por leitura, durante uma janela de cerca de \SI{4,5}{\second} em que entrega a fila e ouve pedidos (secção~\ref{sec:conetividade}). Fora da janela, o \texttt{system\_status} mantém o último estado da telemetria, para o LED não sinalizar uma falha que não existe.
+
+\paragraph{Limitação:} Apesar de a chegada de pendentes ser sinalizada por notificação, a \texttt{telemetry\_task} ainda acorda periodicamente por exigência do protocolo ou da janela: de \SI{1}{\second} em \SI{1}{\second} em \ac{coap} (\SI{100}{\milli\second} com observadores), para atender o \emph{socket} do servidor \texttt{libcoap}, e de \SI{200}{\milli\second} em \SI{200}{\milli\second} enquanto a janela do Wi-Fi está aberta. Nessas iterações consulta apenas o contador \texttt{queue\_pending}, em RAM: sem pendentes, o cartão nunca é lido.
 
 \section{Configuração remota, persistência atómica e reversão}
 \label{sec:config-remota}
 
-O \req{RF7′} foi unificado numa única porta de entrada (\texttt{config\_apply()}), invocada pela telemetria e, através dos \emph{callbacks} de \repo{main/main.c}, pelo \texttt{ble\_service} (\adr{0008-configuracao-remota-e-reversao}). Todos os parâmetros recebidos são validados em conjunto antes de qualquer aplicação (incluindo consistência entre \texttt{coaps://} e \texttt{dtls\_psk}), evitando configurações parcialmente aplicadas.
+O \req{RF7′} entra por uma única porta, a função \texttt{config\_apply()}, chamada pela telemetria e, através dos \emph{callbacks} do \repo{main/main.c}, pelo \texttt{ble\_service} (\adr{0008-configuracao-remota-e-reversao}). Todos os parâmetros de um pedido são validados em conjunto antes de qualquer um ser aplicado (por exemplo, um URI \texttt{coaps://} exige uma \texttt{dtls\_psk}), para que nunca fique uma configuração aplicada a meio.
 
-Nos canais remotos (\texttt{econode/1019/config/set} em \ac{mqtt}/\ac{ws} com \ac{qos}~1 em sessão persistente, e \texttt{POST /config} em \ac{coap}, \adr{0010-entrega-por-coap-falhas-e-confirmacao}), cada pedido inclui um contador monótono anti-repetição e uma assinatura \ac{hmac}-SHA256 calculada com uma chave de \SI{32}{\byte} guardada em NVS (importada do \texttt{config.json} no primeiro arranque e imediatamente removida do ficheiro). No \ac{ble}, a proteção assenta na ligação cifrada e autenticada por \ac{lesc} com \emph{passkey} (\req{RF9′}).
+\paragraph{Autenticação por canal:} Os pedidos remotos chegam pelo tópico \texttt{econode/1019/config/set} em \ac{mqtt}/\ac{ws}, com \ac{qos}~1 em sessão persistente, ou por \texttt{POST /config} em \ac{coap} (\adr{0010-entrega-por-coap-falhas-e-confirmacao}). Cada pedido traz um contador que só pode crescer, contra repetições, e uma assinatura \ac{hmac}-SHA256 feita com uma chave de \SI{32}{\byte} guardada na NVS. A chave é importada do \texttt{config.json} no primeiro arranque e apagada logo do ficheiro. No \ac{ble}, a proteção vem da ligação cifrada e autenticada por \ac{lesc} com \emph{passkey} (\req{RF9′}).
 
-\textbf{Persistência atómica e reversão em \SI{60}{\second}.} Para resistir a cortes de energia, cada gravação escreve integralmente em \texttt{config.tmp}, força \texttt{fflush} e \texttt{fsync}, remove \texttt{config.json} e renomeia o temporário; no arranque, um \texttt{config.tmp} órfão é promovido se válido (e inexistindo \texttt{config.json}) ou descartado caso contrário. Após a primeira confirmação de rede do arranque, alterações a parâmetros de rede (\texttt{wifi\_ssid}, \texttt{wifi\_password}, \texttt{telemetry\_uri} ou \texttt{dtls\_psk}) mantêm-se apenas em RAM sob um \texttt{esp\_timer} de \SI{60}{\second}, rejeitando novos pedidos nesse intervalo (\texttt{err\_busy} / ATT \texttt{0x81}). Se o dispositivo estabelecer ligação ao servidor (ou concluir \emph{ping} \ac{coap} / \emph{handshake} \ac{dtls}), a configuração é gravada no cartão; caso contrário, reverte automaticamente em RAM para a cópia anterior e publica o eco de estado em \texttt{config/status} (ou recurso \texttt{/config}), omitindo sempre SSID, \emph{password} e \ac{psk} (\req{RNF6′}). Por \ac{ble}, com a rede já confirmada, a escrita de SSID fica retida até à chegada da \emph{password} para testar ambos numa única janela, sendo descartada se o cliente desligar antes.
+\paragraph{Escrita atómica:} Para resistir a cortes de energia, cada gravação escreve o ficheiro completo em \texttt{config.tmp}, força \texttt{fflush} e \texttt{fsync}, remove o \texttt{config.json} e renomeia o temporário. No arranque, um \texttt{config.tmp} que tenha ficado para trás é promovido se for válido e não existir \texttt{config.json}. Caso contrário, é apagado.
+
+\paragraph{Reversão em \SI{60}{\second}:} Um parâmetro de rede errado pode deixar o dispositivo sem ligação e, portanto, sem forma de ser corrigido à distância. Por isso, depois da primeira ligação confirmada do arranque, as alterações a \texttt{wifi\_ssid}, \texttt{wifi\_password}, \texttt{telemetry\_uri} ou \texttt{dtls\_psk} ficam primeiro só em RAM, durante \SI{60}{\second} contados por um \texttt{esp\_timer}. Durante esse intervalo, novos pedidos são recusados (\texttt{err\_busy} / ATT \texttt{0x81}). Se o dispositivo voltar a ligar ao servidor (ou concluir o \emph{ping} \ac{coap} ou o \emph{handshake} \ac{dtls}), a configuração é gravada no cartão. Se não ligar, volta à cópia anterior. Em ambos os casos o resultado é publicado em \texttt{config/status} (ou no recurso \texttt{/config}), sempre sem SSID, \emph{password} nem \ac{psk} (\req{RNF6′}).
+
+Por \ac{ble}, com a rede já confirmada, um novo SSID fica retido até chegar a \emph{password}, para que os dois sejam testados de uma só vez. Se o cliente desligar antes, o SSID é descartado.

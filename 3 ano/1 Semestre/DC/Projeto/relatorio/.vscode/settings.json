@@ -1,0 +1,30 @@
+﻿{
+    "latex-workshop.latex.rootFile.useSubFile": false,
+    "latex-workshop.latex.search.rootFiles.include": ["relatorio.tex"],
+    "latex-workshop.latex.outDir": "%DIR%/build",
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "latex-workshop.latex.autoClean.run": "never",
+    "latex-workshop.view.pdf.viewer": "tab",
+    "latex-workshop.latex.tools": [
+        {
+            "name": "pdflatex",
+            "command": "C:/Users/tiago/AppData/Local/Programs/MiKTeX/miktex/bin/x64/pdflatex.exe",
+            "args": ["-synctex=1", "-interaction=nonstopmode", "-file-line-error", "-output-directory=%OUTDIR%", "%DOC%"]
+        },
+        {
+            "name": "biber",
+            "command": "C:/Users/tiago/AppData/Local/Programs/MiKTeX/miktex/bin/x64/biber.exe",
+            "args": ["--input-directory", "%OUTDIR%", "--output-directory", "%OUTDIR%", "%DOCFILE%"]
+        }
+    ],
+    "latex-workshop.latex.recipes": [
+        { "name": "rapido (pdflatex)", "tools": ["pdflatex"] },
+        { "name": "completo (pdflatex, biber, pdflatex x2)", "tools": ["pdflatex", "biber", "pdflatex", "pdflatex"] }
+    ],
+    "latex-workshop.latex.recipe.default": "first",
+    "latex-workshop.latex.build.forceRecipeUsage": true,
+    "latex-workshop.latex.build.enableMagicComments": false,
+    "latex-workshop.synctex.path": "C:/Users/tiago/AppData/Local/Programs/MiKTeX/miktex/bin/x64/synctex.exe",
+    "latex-utilities.countWord.format": "",
+    "latex.linter.enabled": false
+}

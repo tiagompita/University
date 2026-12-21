@@ -3,18 +3,19 @@
 
 \section{Resultados alcançados}
 
-O EcoNode cumpre a especificação 1.0 e a revisão 2.0 nos dois âmbitos. Todo o âmbito mínimo está validado com evidência, e do âmbito completo só o RF19 (nível de carga fixo, sem bateria) e o RNF8 (cumprido apenas com a luz de fundo apagada) ficam como funcionais. Três resultados resumem o trabalho:
+O EcoNode cumpre a especificação 1.0 e a revisão 2.0 nos dois âmbitos. Todo o âmbito mínimo está validado com evidência. Do âmbito completo, só o RF19 (nível de carga fixo, sem bateria) e o RNF8 (cumprido apenas com a luz de fundo apagada) ficam como funcionais, e não como validados. Três resultados resumem o trabalho:
 \begin{itemize}
-  \item \textbf{nenhuma leitura perdida} nos ensaios de várias horas e nas falhas provocadas (servidor parado, cartão retirado, reinícios, cortes de energia), graças à fila persistente no cartão e à confirmação explícita de entrega;
-  \item \textbf{quatro transportes} selecionados só pelo URI e trocados em execução sem perdas, com uma comparação medida que justifica a escolha de MQTT com janela;
-  \item \textbf{corrente média de \SI{82,41}{\milli\ampere} para \SI{13,68}{\milli\ampere}} com a luz de fundo apagada, com o BLE descobrível e a telemetria confirmada a cada leitura.
+  \item \textbf{Nenhuma leitura perdida} nos ensaios de várias horas e nas falhas provocadas (servidor parado, cartão retirado, reinícios, cortes de energia), graças à fila persistente no cartão e à confirmação explícita de entrega.
+  \item \textbf{Quatro transportes} selecionados só pelo URI e trocados em execução sem perdas, com uma comparação medida que justifica a escolha de MQTT com janela.
+  \item \textbf{Corrente média reduzida de \SI{82,41}{\milli\ampere} para \SI{13,68}{\milli\ampere}} com a luz de fundo apagada, com o BLE descobrível e a telemetria confirmada a cada leitura.
 \end{itemize}
 A arquitetura da primeira fase (distribuidor, dono único do cartão, configuração só pela interface, estado partilhado num só módulo) absorveu a revisão sem reescrever o sistema. O que custou mais foi o que não tinha sido pensado para isso desde o início: a energia e a entrega confirmada.
 
 \section{Trabalho futuro}
 
 \begin{itemize}
-  \item Medir o binário entregue e a condição com a luz acesa, e reduzir o patamar de CPU acordado (\SI{7}{\percent} do tempo), passando o LED e o brilho a acordar só por eventos.
+  \item Medir o binário entregue e a condição com a luz acesa.
+  \item Reduzir o tempo com o CPU acordado (\SI{7}{\percent}), passando o LED e o brilho a acordar só por eventos.
   \item Ler a tensão de alimentação pelo ADC, para que o RF19 tenha um valor real com bateria.
   \item Cifrar a configuração remota (MQTT sobre TLS, recurso \texttt{config} sobre \ac{dtls}) e autenticar o eco \texttt{config/status}.
   \item Separar o \cod{telemetry.c} numa interface comum e num módulo por transporte.
@@ -25,8 +26,8 @@ A arquitetura da primeira fase (distribuidor, dono único do cartão, configura�
 
 O trabalho foi dividido em duas frentes, com tarefas conjuntas na integração, nos testes e na documentação. O registo semanal do \repo[README]{README.md} tem a divisão semana a semana.
 \begin{itemize}
-  \item \textbf{120152 (Tiago Pita)}: dispositivo local (configuração, cartão e fila persistente, sensor e Message Buffer, ecrã, LED, potenciómetro); na v2.0, a configuração remota com \ac{hmac}, a telemetria a partir da fila do cartão, a robustez do CoAP, a gestão de energia e a janela do Wi-Fi, o dashboard, as medições do RNF8 e do RF16, os ADR 0005 a 0010 (com o 0007 em conjunto) e a análise de impacto.
-  \item \textbf{126036 (Dinis Monteiro)}: conetividade (Wi-Fi, telemetria MQTT, serviço \ac{ble} \ac{ess} e de configuração, provisionamento); na v2.0, a confirmação por PUBACK com fila sem \emph{polling}, o transporte CoAP com CON e Observe, o \texttt{coaps://} com \ac{dtls}, o Battery Service, o emparelhamento \ac{lesc} com \emph{bonds} e as características só de escrita; montagem e primeiros testes em placa.
+  \item \textbf{120152 (Tiago Pita)}: dispositivo local (configuração, cartão e fila persistente, sensor e Message Buffer, ecrã, LED, potenciómetro). Na v2.0, a configuração remota com \ac{hmac}, a telemetria a partir da fila do cartão, a robustez do CoAP, a gestão de energia e a janela do Wi-Fi, o dashboard, as medições do RNF8 e do RF16, os ADR 0005 a 0010 (com o 0007 em conjunto) e a análise de impacto.
+  \item \textbf{126036 (Dinis Monteiro)}: conetividade (Wi-Fi, telemetria MQTT, serviço \ac{ble} \ac{ess} e de configuração, provisionamento). Na v2.0, a confirmação por PUBACK com fila sem \emph{polling}, o transporte CoAP com CON e Observe, o \texttt{coaps://} com \ac{dtls}, o Battery Service, o emparelhamento \ac{lesc} com \emph{bonds} e as características só de escrita. Fez também a montagem e os primeiros testes em placa.
 \end{itemize}
 
 \section{Utilização de ferramentas de IA}
