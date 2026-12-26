@@ -12,6 +12,7 @@ Só regista o que foi feito a partir de 25/12/2026.
 | 25/12 | S01-protocolo/protocolo.md | Misto | AI: estrutura, tabela de tipos, exemplo ClientHello e pistas. Tiago: campos por preencher (ainda em branco) |
 | 25/12 | S01-protocolo/pedidos-aos-colegas.md | AI | Interfaces mínimas a pedir ao Alexandre e ao Gonçalo |
 | 25/12 | Zip para os colegas (plano, regras, contratos, pedidos da W2 e Excel) | AI | Reunido a partir de ficheiros já existentes, com um LEIA-ME; o Tiago aprovou o Excel |
+| 26/12 | Backup dos ficheiros internos no repositório University e clone do SecureLabBLE no desktop | AI | Cópia, commit e push, com o ok do Tiago; sem código do projeto |
 | 26/12 | Arrumação da pasta SIC\Projeto (repositório University) | AI | Apagados 2 zips e o Excel antigo, Excel novo renomeado; commit e push com o ok do Tiago |
 | 26/12 | README.md e READMEs das pastas | Misto | Tiago definiu o que fica no repositório; AI escreveu o README neutro e juntou a divisão do trabalho num só sítio; no main desde 26/12, com o ok do Tiago |
 | 26/12 | Excel das tarefas: quem fez cada tarefa | AI | A pedido do Tiago, colunas Feito por e Com ajuda de; sem horas gastas nem percentagem |
